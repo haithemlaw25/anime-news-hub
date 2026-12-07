@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نبض الأوتاكو | أخبار الأنمي والمانغا والمانهوا بالعربية</title>
+  <meta name="description" content="مجمع أخبار الأنمي والمانغا والمانهوا المحدث تلقائياً مع ترجمة عربية فورية من أشهر المصادر العالمية." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <div class="header-top">
+        <div class="brand">
+          <div class="brand-logo" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="36" height="36" rx="10" fill="url(#brandGrad)" />
+              <path d="M18 8L26 26H21.8L20.1 22H15.9L14.2 26H10L18 8ZM17.1 18.8H18.9L18 16.4L17.1 18.8Z" fill="#0b1120" />
+              <defs>
+                <linearGradient id="brandGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#38bdf8" />
+                  <stop offset="1" stop-color="#818cf8" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <h1>نبض الأوتاكو</h1>
+            <p class="brand-subtitle">أخبار الأنمي والمانغا والمانهوا</p>
+          </div>
+        </div>
+
+        <div class="header-meta">
+          <div class="last-updated" id="last-updated" title="">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>آخر تحديث:</span>
+            <strong id="last-updated-text">جاري التحميل...</strong>
+          </div>
+          <button type="button" id="global-lang-toggle" class="btn-lang-toggle" aria-pressed="false">
+            <span class="lang-icon" aria-hidden="true">🌐</span>
+            <span id="global-lang-label">عرض النص الأصلي</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <nav class="category-tabs" aria-label="تصنيف الأخبار" id="category-tabs">
+          <button type="button" class="tab-btn active" data-category="all">
+            <span>الكل</span>
+            <span class="tab-count" id="count-all">0</span>
+          </button>
+          <button type="button" class="tab-btn" data-category="anime">
+            <span>أنمي</span>
+            <span class="tab-count" id="count-anime">0</span>
+          </button>
+          <button type="button" class="tab-btn" data-category="manga">
+            <span>مانغا</span>
+            <span class="tab-count" id="count-manga">0</span>
+          </button>
+          <button type="button" class="tab-btn" data-category="manhwa">
+            <span>مانهوا</span>
+            <span class="tab-count" id="count-manhwa">0</span>
+          </button>
+        </nav>
+
+        <div class="filter-inputs">
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <input
+              type="search"
+              id="search-input"
+              placeholder="ابحث بالعربية أو الإنجليزية..."
+              aria-label="ابحث في الأخبار"
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="source-select-wrap">
+            <select id="source-filter" aria-label="تصفية حسب المصدر">
+              <option value="all">كل المصادر</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section id="status-banner" class="status-banner hidden" aria-live="polite"></section>
+
+    <section id="news-grid" class="news-grid" aria-live="polite"></section>
+
+    <div id="pagination-wrap" class="pagination-wrap hidden">
+      <button type="button" id="load-more-btn" class="btn-load-more">
+        <span>عرض المزيد</span>
+        <span id="remaining-count" class="remaining-count"></span>
+      </button>
+    </div>
+  </main>
+
+  <div id="article-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title-ar">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog" role="document">
+      <button type="button" class="modal-close" id="modal-close" aria-label="إغلاق النافذة">×</button>
+      <div class="modal-media">
+        <img id="modal-image" src="" alt="" />
+        <div class="modal-badges">
+          <span id="modal-category" class="category-pill"></span>
+          <span id="modal-new-badge" class="new-badge hidden">جديد</span>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-meta">
+          <span id="modal-source" class="source-badge"></span>
+          <span id="modal-time" class="time-text"></span>
+        </div>
+
+        <div class="modal-lang-block modal-ar-block">
+          <span class="lang-tag">الترجمة العربية</span>
+          <h2 id="modal-title-ar" dir="rtl"></h2>
+          <p id="modal-summary-ar" dir="rtl"></p>
+        </div>
+
+        <div class="modal-lang-block modal-orig-block">
+          <span class="lang-tag">النص الأصلي</span>
+          <h3 id="modal-title-original" dir="auto"></h3>
+          <p id="modal-summary-original" dir="auto"></p>
+        </div>
+
+        <div class="modal-actions">
+          <a id="modal-source-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-source-primary">
+            المصدر الأصلي ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>نبض الأوتاكو — تحديث تلقائي كل 20 دقيقة من مصادر الأنمي والمانغا والمانهوا العالمية</p>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
