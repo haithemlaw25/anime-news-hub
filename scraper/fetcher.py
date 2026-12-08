@@ -450,8 +450,8 @@ def translate_batch_with_groq(
 
     system_prompt = (
         "You are an expert Arabic anime, manga, and manhwa news translator. "
-        "Translate each item's 'title' and 'summary' into natural, journalistic Modern Standard Arabic. "
-        "Keep official anime, manga, manhwa, character, and studio proper nouns accurate. "
+        "Translate EVERY item's 'title' and 'summary' into natural, journalistic Modern Standard Arabic (العربية). "
+        "NEVER leave 'title_ar' or 'summary_ar' in English; always translate the full sentence into Arabic while keeping official anime/manga/studio proper nouns accurate. "
         "Output raw JSON ONLY (no markdown, no code fences, no extra text) with a single key "
         '"translations" containing an array of objects, each with keys "id" (matching the input integer id), '
         '"title_ar", and "summary_ar". If an item\'s "summary" is empty, set "summary_ar" to "".'
@@ -653,11 +653,11 @@ def main() -> None:
                 for idx, art in enumerate(chunk):
                     if idx in batch_results:
                         t_ar, s_ar = batch_results[idx]
-                        if t_ar:
+                        if t_ar and t_ar != art.get("title_original"):
                             art["title_ar"] = t_ar
-                        if art.get("summary_original") and s_ar:
+                            translated_count += 1
+                        if art.get("summary_original") and s_ar and s_ar != art.get("summary_original"):
                             art["summary_ar"] = s_ar
-                        translated_count += 1
 
                 if chunk_idx < total_chunks - 1 and not circuit_breaker.is_open:
                     time.sleep(GROQ_BATCH_DELAY)

@@ -323,6 +323,7 @@ body {
   position: relative;
   display: flex;
   flex-direction: column;
+  min-width: 0;
   background: var(--bg-card);
   border: 1px solid var(--border-light);
   border-radius: var(--radius-lg);
