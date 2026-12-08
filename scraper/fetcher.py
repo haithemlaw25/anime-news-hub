@@ -82,11 +82,23 @@ RSS_SOURCES: list[tuple[str, str, str | None]] = [
     ("https://mangabookshelf.com/feed/", "Manga Bookshelf", None),
     # Anime & Industry
     ("https://www.animesenpai.net/feed/", "Anime Senpai", None),
-    ("https://animeuknews.net/feed/", "Anime UK News", None),
+    (
+        "https://news.google.com/rss/search?q=site:animeuknews.net&hl=en-US&gl=US&ceid=US:en",
+        "Anime UK News",
+        None,
+    ),
     ("https://honeysanime.com/feed/", "Honey's Anime", None),
     ("https://gamerant.com/feed/anime/", "GameRant Anime", None),
-    ("https://www.siliconera.com/feed/", "Siliconera", None),
-    ("https://www.polygon.com/rss/anime/index.xml", "Polygon Anime", None),
+    (
+        "https://news.google.com/rss/search?q=site:siliconera.com+anime+OR+manga&hl=en-US&gl=US&ceid=US:en",
+        "Siliconera",
+        None,
+    ),
+    (
+        "https://news.google.com/rss/search?q=site:polygon.com+anime&hl=en-US&gl=US&ceid=US:en",
+        "Polygon Anime",
+        None,
+    ),
     # Manga & Light Novels
     (
         "https://news.google.com/rss/search?q=site:viz.com/blog+OR+site:viz.com/news&hl=en-US&gl=US&ceid=US:en",
@@ -103,7 +115,6 @@ RSS_SOURCES: list[tuple[str, str, str | None]] = [
         "Yen Press News",
         None,
     ),
-    ("https://mangahelpers.com/news/feed/", "MangaHelpers", None),
     # Manhwa & Webtoon
     (
         "https://news.google.com/rss/search?q=webtoon+manhwa+adaptation+OR+release&hl=en-US&gl=US&ceid=US:en",
@@ -111,8 +122,13 @@ RSS_SOURCES: list[tuple[str, str, str | None]] = [
         None,
     ),
     (
-        "https://news.google.com/rss/search?q=site:tapas.io+OR+manhwa+anime+adaptation&hl=en-US&gl=US&ceid=US:en",
-        "Tapas & Tappytoon News",
+        "https://news.google.com/rss/search?q=site:tapas.io+OR+site:tappytoon.com&hl=en-US&gl=US&ceid=US:en",
+        "Tapas & Tappytoon",
+        None,
+    ),
+    (
+        "https://news.google.com/rss/search?q=%22manhwa%22+anime+OR+adaptation&hl=en-US&gl=US&ceid=US:en",
+        "Manhwa Adaptations",
         None,
     ),
     (
@@ -323,6 +339,21 @@ def classify_article(title: str, summary: str) -> str:
     return "anime"
 
 
+YOUTUBE_ID_PATTERN = re.compile(
+    r"(?:youtube\.com/(?:watch\?v=|embed/)|youtu\.be/)([A-Za-z0-9_-]{11})"
+)
+
+
+def extract_youtube_id(*texts: str) -> str | None:
+    for text in texts:
+        if not text:
+            continue
+        match = YOUTUBE_ID_PATTERN.search(text)
+        if match:
+            return match.group(1)
+    return None
+
+
 def _parse_rss_url(
     session: requests.Session,
     feed_url: str,
@@ -355,6 +386,10 @@ def _parse_rss_url(
         )
         category = classify_article(title_original, summary_original)
         image_candidate = extract_entry_image(entry, url)
+        content_html = ""
+        if entry.get("content") and isinstance(entry["content"][0], dict):
+            content_html = entry["content"][0].get("value") or ""
+        youtube_id = extract_youtube_id(url, entry.get("summary") or "", content_html)
 
         articles.append(
             {
@@ -366,6 +401,9 @@ def _parse_rss_url(
                 "image_candidate": image_candidate,
                 "title_original": title_original,
                 "summary_original": summary_original,
+                "youtube_id": youtube_id,
+                "genres": [],
+                "score": None,
             }
         )
     return articles
@@ -396,58 +434,40 @@ def fetch_rss_source(
     return []
 
 
-def fetch_jikan_upcoming() -> list[dict[str, Any]]:
-    articles: list[dict[str, Any]] = []
-    url = "https://api.jikan.moe/v4/anime?status=upcoming&order_by=popularity&limit=10"
-    try:
-        logger.info("Fetching upcoming anime from Jikan")
-        resp = requests.get(url, headers=HEADERS, timeout=REQUEST_TIMEOUT)
-        resp.raise_for_status()
-        items = resp.json().get("data") or []
-        now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-        for item in items:
-            mal_url = (item.get("url") or "").strip()
-            title = clean_text(item.get("title_english") or item.get("title") or "")
-            if not mal_url or not title:
-                continue
-            synopsis = clean_summary(item.get("synopsis") or "Upcoming anime announcement on MyAnimeList.")
-            images = item.get("images") or {}
-            img_url = (images.get("jpg") or {}).get("large_image_url") or (images.get("jpg") or {}).get("image_url")
-            articles.append(
-                {
-                    "id": compute_article_id(mal_url),
-                    "url": mal_url,
-                    "source": "MyAnimeList",
-                    "category": "anime",
-                    "published_at": now_iso,
-                    "image_candidate": img_url if is_valid_image_url(img_url) else None,
-                    "title_original": f"Upcoming Anime: {title}",
-                    "summary_original": synopsis,
-                }
-            )
-        logger.info("Collected %d upcoming items from Jikan", len(articles))
-    except Exception as exc:
-        logger.error("Failed to fetch Jikan upcoming anime: %s", exc)
-    return articles
-
-
 def fetch_anilist_announcements() -> list[dict[str, Any]]:
     articles: list[dict[str, Any]] = []
     query = """
     query {
-      Page(perPage: 10) {
-        media(sort: ID_DESC, type: ANIME) {
+      anime: Page(perPage: 15) {
+        media(sort: ID_DESC, type: ANIME, status: NOT_YET_RELEASED, format_in: [TV, MOVIE, OVA, ONA]) {
           id
           siteUrl
           title { romaji english }
           description(asHtml: false)
           coverImage { large }
+          averageScore
+          genres
+          status
+          trailer { id site }
+        }
+      }
+      manhwa: Page(perPage: 10) {
+        media(sort: ID_DESC, type: MANGA, countryOfOrigin: "KR") {
+          id
+          siteUrl
+          title { romaji english }
+          description(asHtml: false)
+          coverImage { large }
+          averageScore
+          genres
+          status
+          trailer { id site }
         }
       }
     }
     """
     try:
-        logger.info("Fetching recent anime announcements from AniList")
+        logger.info("Fetching upcoming anime & Korean manhwa announcements from AniList")
         resp = requests.post(
             "https://graphql.anilist.co",
             headers={**HEADERS, "Content-Type": "application/json", "Accept": "application/json"},
@@ -455,28 +475,43 @@ def fetch_anilist_announcements() -> list[dict[str, Any]]:
             timeout=REQUEST_TIMEOUT,
         )
         resp.raise_for_status()
-        media_list = ((resp.json().get("data") or {}).get("Page") or {}).get("media") or []
+        data = resp.json().get("data") or {}
         now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-        for media in media_list:
-            site_url = (media.get("siteUrl") or "").strip()
-            title_obj = media.get("title") or {}
-            title = clean_text(title_obj.get("english") or title_obj.get("romaji") or "")
-            if not site_url or not title:
-                continue
-            desc = clean_summary(media.get("description") or "New anime listing on AniList.")
-            img_url = (media.get("coverImage") or {}).get("large")
-            articles.append(
-                {
-                    "id": compute_article_id(site_url),
-                    "url": site_url,
-                    "source": "AniList",
-                    "category": "anime",
-                    "published_at": now_iso,
-                    "image_candidate": img_url if is_valid_image_url(img_url) else None,
-                    "title_original": f"AniList New Entry: {title}",
-                    "summary_original": desc,
-                }
-            )
+
+        groups = [
+            ((data.get("anime") or {}).get("media") or [], "anime", "New Anime Announcement"),
+            ((data.get("manhwa") or {}).get("media") or [], "manhwa", "New Manhwa Announcement"),
+        ]
+        for media_list, category, prefix in groups:
+            for media in media_list:
+                site_url = (media.get("siteUrl") or "").strip()
+                title_obj = media.get("title") or {}
+                title = clean_text(title_obj.get("english") or title_obj.get("romaji") or "")
+                if not site_url or not title:
+                    continue
+                desc = clean_summary(media.get("description") or f"{prefix} on AniList.")
+                img_url = (media.get("coverImage") or {}).get("large")
+                trailer = media.get("trailer") or {}
+                youtube_id = (
+                    trailer.get("id")
+                    if str(trailer.get("site") or "").lower() == "youtube" and trailer.get("id")
+                    else None
+                )
+                articles.append(
+                    {
+                        "id": compute_article_id(site_url),
+                        "url": site_url,
+                        "source": "AniList",
+                        "category": category,
+                        "published_at": now_iso,
+                        "image_candidate": img_url if is_valid_image_url(img_url) else None,
+                        "title_original": f"{prefix}: {title}",
+                        "summary_original": desc,
+                        "youtube_id": youtube_id,
+                        "genres": media.get("genres") or [],
+                        "score": media.get("averageScore"),
+                    }
+                )
         logger.info("Collected %d items from AniList", len(articles))
     except Exception as exc:
         logger.error("Failed to fetch AniList announcements: %s", exc)
@@ -490,7 +525,6 @@ def fetch_all_feeds_concurrently() -> list[dict[str, Any]]:
             executor.submit(fetch_rss_source, feed_url, source_name, fallback_url): source_name
             for feed_url, source_name, fallback_url in RSS_SOURCES
         }
-        futures[executor.submit(fetch_jikan_upcoming)] = "Jikan Upcoming"
         futures[executor.submit(fetch_anilist_announcements)] = "AniList"
         for future in as_completed(futures):
             source_name = futures[future]
@@ -612,7 +646,12 @@ def translate_batch_with_groq(
     system_prompt = (
         "You are an expert Arabic anime, manga, and manhwa news translator. "
         "Translate EVERY item's 'title' and 'summary' into natural, journalistic Modern Standard Arabic (العربية). "
-        "NEVER leave 'title_ar' or 'summary_ar' in English; always translate the full sentence into Arabic while keeping official anime/manga/studio proper nouns accurate. "
+        "NEVER leave 'title_ar' or 'summary_ar' in English; always translate the full sentence into Arabic while "
+        "preserving official anime/manga/character/studio proper nouns and using this exact glossary: "
+        "Season -> موسم, Cour -> شطر/كُور, Light Novel -> رواية خفيفة, One-shot -> فصل ون-شوت, "
+        "PV / Trailer -> عرض تشويقي, Key Visual -> ملصق ترويجي, OVA -> حلقة خاصة (OVA), "
+        "Manhwa -> مانهوا, Webtoon -> ويبتون. "
+        "Do NOT include trailing truncated '...' artifacts if unnecessary. "
         "Output raw JSON ONLY (no markdown, no code fences, no extra text) with a single key "
         '"translations" containing an array of objects, each with keys "id" (matching the input integer id), '
         '"title_ar", and "summary_ar". If an item\'s "summary" is empty, set "summary_ar" to "".'
@@ -761,6 +800,9 @@ def main() -> None:
                 "summary_original": item["summary_original"],
                 "title_ar": item["title_original"],
                 "summary_ar": item["summary_original"],
+                "youtube_id": item.get("youtube_id"),
+                "genres": item.get("genres") or [],
+                "score": item.get("score"),
             }
             new_count += 1
 
