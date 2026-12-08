@@ -1,6 +1,126 @@
 {
-  "last_updated": "2026-12-08T13:18:34Z",
+  "last_updated": "2026-12-08T13:31:08Z",
   "articles": [
+    {
+      "id": "dc3b58e8799cd316bcdb7e759b74dbe7",
+      "url": "https://anilist.co/anime/220760",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-08T13:28:48Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220760-5mVlKTybcGYQ.jpg",
+      "title_original": "AniList New Entry: Sekigan, Sekiwan, Sekkyaku no Majutsushi: Mori no Koya ni Komotteitara Haya 2000-Nen. Kizukeba Majin to Yobareteita. Boku wa Tada Majutsu no Tankyuu wo Shitai Dake nanoni",
+      "summary_original": "New anime listing on AniList.",
+      "title_ar": "إدخال جديد في AniList: Sekigan, Sekiwan, Sekkyaku no Majutsushi: Mori no Koya ni Komotteitara Haya 2000-Nen. Kizukeba Majin to Yobareteita. Boku wa Tada Majutsu no Tankyuu wo Shitai Dake nanoni",
+      "summary_ar": "قائمة أنمي جديدة على AniList."
+    },
+    {
+      "id": "814b3208fb72557624ff8da38da023ab",
+      "url": "https://anilist.co/anime/220742",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-08T13:28:48Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220742-AFsiIrsYo8MI.png",
+      "title_original": "AniList New Entry: C.Y.: CHISA YEARNING",
+      "summary_original": "It was a beautiful full-moon night when Chisa landed on the earth in her space ship from a garaxy far away. She is a student from another planet and was to come to the earth to have earthly friends in order to graduate university....",
+      "title_ar": "إدخال جديد في AniList: C.Y.: CHISA YEARNING",
+      "summary_ar": "كانت ليلة قمر كامل جميلة عندما هبطت تشيزا على الأرض في سفينتها الفضائية من مجرة بعيدة. هي طالبة من كوكب آخر وقد جاءت إلى الأرض لتكوين أصدقاء بشريين من أجل التخرج من الجامعة...."
+    },
+    {
+      "id": "60b303a021be0bebd13cdbf399979cea",
+      "url": "https://anilist.co/anime/220741",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-08T13:28:48Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220741-rAfjGJQctC4P.png",
+      "title_original": "AniList New Entry: SPARKLE",
+      "summary_original": "Music video for the song SPARKLE by Ionic Spark for Teamfight Tactics.",
+      "title_ar": "إدخال جديد في AniList: SPARKLE",
+      "summary_ar": "فيديو موسيقي لأغنية SPARKLE من أداء Ionic Spark للعبة Teamfight Tactics."
+    },
+    {
+      "id": "083d391586c1f8ae69746b983706ee30",
+      "url": "https://anilist.co/anime/220733",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-08T13:28:48Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220733-eFqqcVGyRi5a.jpg",
+      "title_original": "AniList New Entry: Hinekure Kishi to Fuwafuwa Hime-sama: Kojou Gurashi to Chiisana Ouchi",
+      "summary_original": "The knight Lux fully intended to decline the engagement to Princess Cronya, despite the request coming from her father, the king himself. However, upon arriving, he’s surprised to find that the princess is a bit eccentric, living in an...",
+      "title_ar": "إدخال جديد في AniList: Hinekure Kishi to Fuwafuwa Hime-sama: Kojou Gurashi to Chiisana Ouchi",
+      "summary_ar": "كان الفارس لوكس يعتزم تمامًا رفض الخطوبة من الأميرة كرونيا، رغم أن الطلب جاء من والدها الملك نفسه. ومع ذلك، عند وصوله، فوجئ باكتشاف أن الأميرة غريبة بعض الشيء وتعيش في..."
+    },
+    {
+      "id": "875ad0d7b779fd220812496504d70ee9",
+      "url": "https://anilist.co/anime/220722",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-08T13:28:48Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220722-k5wYFdaS7oGK.jpg",
+      "title_original": "AniList New Entry: Kuru Hi mo Neko Me~waku",
+      "summary_original": "Yuriko Murakami is a college student who is repeatedly summoned by evolved bipedal cats living in the future. Having inherited human culture, the cats adore Yuriko and look to her for guidance, but their strange requests lead to a...",
+      "title_ar": "إدخال جديد في AniList: Kuru Hi mo Neko Me~waku",
+      "summary_ar": "يورِيكو موراكامي طالبة جامعية تُستدعى مرارًا من قبل قطط ثنائية القوائم متطورة تعيش في المستقبل. بعد أن ورثت الثقافة البشرية، تعشق القطط يوريكو وتطلب إرشادها، لكن طلباتهم الغريبة تؤدي إلى..."
+    },
+    {
+      "id": "92a6394b524c930d34a02e9d0333e11e",
+      "url": "https://anilist.co/anime/220698",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-08T13:28:48Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220698-ozmRYczY0UIk.jpg",
+      "title_original": "AniList New Entry: Douluo Dalu 3: Longwang Chuanshuo",
+      "summary_original": "In an era of highly advanced soul-tool technology, humanity has conquered the oceans and discovered new continents, pushing the power of soul masters to its zenith. Meanwhile, soul beasts face extinction, driven to the brink by...",
+      "title_ar": "إدخال جديد في AniList: Douluo Dalu 3: Longwang Chuanshuo",
+      "summary_ar": "في عصر تكنولوجيا الأدوات الروحية المتقدمة للغاية، سيطرت البشرية على المحيطات واكتشفت قارات جديدة، مما رفع قوة سادة الروح إلى ذروتها. وفي الوقت نفسه، تواجه وحوش الروح خطر الانقراض، مدفوعة إلى حافة الهاوية بـ..."
+    },
+    {
+      "id": "db27169d78ed3082b692ff75ad8bf507",
+      "url": "https://anilist.co/anime/220687",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-08T13:28:48Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220687-Qsx7JiUZurt9.jpg",
+      "title_original": "AniList New Entry: CHOPPER's Season 2",
+      "summary_original": "New anime listing on AniList.",
+      "title_ar": "إدخال جديد في AniList: الموسم الثاني من CHOPPER",
+      "summary_ar": "قائمة أنمي جديدة على AniList."
+    },
+    {
+      "id": "7db7e9724091a7bd3374beb10da50c4e",
+      "url": "https://anilist.co/anime/220670",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-08T13:28:48Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220670-0KdtCDZY6szo.png",
+      "title_original": "AniList New Entry: BABY",
+      "summary_original": "Music video for the song BABY by YOASOBI. Note: The song featured in this music video also serves as the ending theme of the anime Hanazakari no Kimitachi e.",
+      "title_ar": "إدخال جديد في AniList: BABY",
+      "summary_ar": "فيديو موسيقي لأغنية BABY من أداء YOASOBI. ملاحظة: الأغنية التي تظهر في هذا الفيديو الموسيقي تُستخدم أيضًا كموضوع ختامي للأنمي Hanazakari no Kimitachi e."
+    },
+    {
+      "id": "7811293daae78104a2e4d9c97fe16af8",
+      "url": "https://anilist.co/anime/220669",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-08T13:28:48Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220669-0OD1IFNq8gqz.png",
+      "title_original": "AniList New Entry: Pickles",
+      "summary_original": "Music video directed by Yoshiki Imazu for the song Pickles by Kocchi no Kento. Note: A tie-up song for McDonald's commercial \"Aokunai Seishun ga, Aru.\", which they released a 30 second version of.",
+      "title_ar": "إدخال جديد في AniList: Pickles",
+      "summary_ar": "فيديو موسيقي أخرجه يوشيكي إمازو لأغنية Pickles من فرقة Kocchi no Kento. ملاحظة: الأغنية مرتبطة بإعلان ماكدونالدز \"Aokunai Seishun ga, Aru\"، وقد أصدروا نسخة مدتها 30 ثانية."
+    },
+    {
+      "id": "63f4d8af610aa99132b911cb43c67988",
+      "url": "https://anilist.co/anime/220668",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-08T13:28:48Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b220668-JsnWmUrm1Tok.jpg",
+      "title_original": "AniList New Entry: Ui Mugibatake de Tsukamaete",
+      "summary_original": "Music video for the song Ui Mugibatake De Tsukamaete by Shigure Ui.",
+      "title_ar": "إدخال جديد في AniList: Ui Mugibatake de Tsukamaete",
+      "summary_ar": "فيديو موسيقي لأغنية Ui Mugibatake De Tsukamaete للفنان Shigure Ui."
+    },
     {
       "id": "1ae7639f4f54cf0c782255a0b727e0d1",
       "url": "https://www.animenewsnetwork.com/review/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/episode-10/.244556",
@@ -14,6 +134,18 @@
       "summary_ar": "فجأةً، لم يعد الشعور بالوحدة المستمرة آمناً كما كان."
     },
     {
+      "id": "f1e66a6594ed31474eaef0c19e8006f2",
+      "url": "https://gamerant.com/gachiakuta-season-2-crunchyroll-release-window-trailer/",
+      "source": "GameRant Anime",
+      "category": "anime",
+      "published_at": "2026-12-08T12:12:49Z",
+      "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/1000033956.jpg",
+      "title_original": "Gachiakuta Season 2 Unveils Crunchyroll Release Window And New Trailer",
+      "summary_original": "Gachiakuta Season 2 release window has finally been confirmed on December 8, 2026.",
+      "title_ar": "الموسم الثاني من Gachiakuta يكشف نافذة الإصدار على Crunchyroll والعرض الدعائي الجديد",
+      "summary_ar": "تم تأكيد نافذة إصدار الموسم الثاني من Gachiakuta في 8 ديسمبر 2026."
+    },
+    {
       "id": "07dc5beec2c9ab155f82ca7bbb68f805",
       "url": "https://www.animenewsnetwork.com/news/2026-12-08/pokemon-wild-card-anime-film-2nd-teaser-confirms-real-world-setting-summer-2027-opening/.244589",
       "source": "Anime News Network",
@@ -24,6 +156,18 @@
       "summary_original": "CloverWorks animates 24th anime film following Pokémon player's journey via card battles",
       "title_ar": "الفيلم الأنيمي «بوكيمون: بطاقة برية» يُظهر الإعلان الترويجي الثاني تأكيدًا لإعداد واقعي وافتتاح صيف 2027",
       "summary_ar": "ستقوم شركة CloverWorks بتحريك الفيلم الأنيمي الرابع والعشرين الذي يتبع رحلة لاعب البوكيمون عبر معارك البطاقات."
+    },
+    {
+      "id": "214ae6f201f5f92dd998abab79560167",
+      "url": "https://gamerant.com/demon-slayer-strongest-hashira-infinity-castle/",
+      "source": "GameRant Anime",
+      "category": "anime",
+      "published_at": "2026-12-08T12:00:15Z",
+      "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/10/demon-slayer-removing-hashira.jpeg",
+      "title_original": "Demon Slayer: 7 Strongest Hashira In Infinity Castle",
+      "summary_original": "The Hashira are essential in the raid on the Infinity Castle, and their immense strength allows them to take down various demons.",
+      "title_ar": "قاتل الشياطين: أقوى سبعة هاشيرا في قلعة اللانهاية",
+      "summary_ar": "يُعدّ الهاشيرا عنصرًا أساسيًا في غارة قلعة اللانهاية، وتتيح قوتهم الهائلة لهم القضاء على شياطين متعددة."
     },
     {
       "id": "7a1e25687079e02ce05edf248a11d3a7",
@@ -254,6 +398,18 @@
       "summary_ar": "أعلنت شركة النشر TO Books عن تحويل رواية سوزوسوكي الخفيفة \"Sekigan Sekiwan Sekkyaku no Majutsushi: Mori no Koya ni Komotteitara Haya 2000-nen. Kizukeba Majin to Yobareteita. Boku wa Tada Majutsu no Tankyuu wo Shitai dake...\" إلى أنمي."
     },
     {
+      "id": "65b920922ab95bdf4243345284a2b891",
+      "url": "https://comicbook.com/anime/feature/netflixs-new-dark-fantasy-anime-is-perfect-for-tokyo-ghoul-fans/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-08T03:56:58Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Fool-Night-Tokyo-Ghoul.jpg?w=1056",
+      "title_original": "Netflix’s New Dark Fantasy Anime Is Perfect for Tokyo Ghoul Fans",
+      "summary_original": "Image Courtesy of Studio SHAFT / Pierrot Shortly before 2026 was about to wrap up, Netflix gave fans one of the greatest anime in recent years, and not enough people are talking about it. The year has already been incredible for anime...",
+      "title_ar": "الأنمي الجديد للخيال المظلم من نتفليكس مثالي لعشّاق Tokyo Ghoul",
+      "summary_ar": "الصورة من استوديو SHAFT / Pierrot. قبل انتهاء عام 2026 بقليل، قدمت نتفليكس للمشاهدين أحد أعظم الأنميات في السنوات الأخيرة، إلا أن القليل من الناس يتحدثون عنه. لقد كان العام بالفعل مذهلًا للأنمي..."
+    },
+    {
       "id": "f6ad1e9931dd30aed63e399f59dda911",
       "url": "https://animecorner.me/the-one-eyed-one-armed-one-legged-sorcerer-gets-anime-adaptation/",
       "source": "Anime Corner",
@@ -264,6 +420,18 @@
       "summary_original": "The One-Eyed, One-Armed, One-Legged Sorcerer light novel series by Suzusuke and Sumihei is officially getting an anime adaptation",
       "title_ar": "الساحر أحادي العين، أحادي الذراع، أحادي الساق يحصل على تحويل أنمي",
       "summary_ar": "سلسلة الرواية الخفيفة \"الساحر أحادي العين، أحادي الذراع، أحادي الساق\" للكاتب سوزوسوكي وسوميهي تم الإعلان رسميًا عن تحويلها إلى أنمي"
+    },
+    {
+      "id": "eed10023d398539ddc992c033b5f4ddd",
+      "url": "https://comicbook.com/anime/news/a-legendary-shonen-returns-after-50-years-with-new-reboot-from-frieren-studio/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-08T03:24:42Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Esper-Mami.jpg?w=1056",
+      "title_original": "A Legendary Shonen Returns After 50 Years With New Reboot From Frieren Studio",
+      "summary_original": "Image Courtesy of Madhouse / NHK A classic anime from Doraemon‘s creator is getting a new reboot by Madhouse, the same animation studio behind Frieren: Beyond Journey’s End. Established in 1972, Madhouse is one of the most legendary...",
+      "title_ar": "عودة شونن أسطوري بعد خمسين عامًا بإعادة إنتاج جديدة من استوديو Frieren",
+      "summary_ar": "الصورة من Madhouse / NHK. أنيم كلاسيكي من مبتكر Doraemon يحصل على إعادة إنتاج جديدة من Madhouse، استوديو الرسوم المتحركة نفسه الذي أبدع في Frieren: Beyond Journey’s End. تأسس Madhouse عام 1972 ويُعدّ من أكثر الاستوديوهات أسطوريةً..."
     },
     {
       "id": "b4460a5e3c689040478948a44bca188d",
@@ -298,8 +466,8 @@
       "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/female-titan-aot-anime.png",
       "title_original": "Attack on Titan Officially Brings Back the Female Titan With New 2027 Release",
       "summary_original": "Attack on Titan fans can officially look forward to bringing home the Female Titan as one of the coolest collectible releases of 2027.",
-      "title_ar": "Attack on Titan Officially Brings Back the Female Titan With New 2027 Release",
-      "summary_ar": "Attack on Titan fans can officially look forward to bringing home the Female Titan as one of the coolest collectible releases of 2027."
+      "title_ar": "هجوم العمالقة يعيد رسميًا عملاق الأنثى بإصدار جديد لعام 2027",
+      "summary_ar": "يمكن لعشّاق هجوم العمالقة أن يتطلعوا رسميًا إلى اقتناء عملاق الأنثى كواحدة من أروع الإصدارات القابلة للجمع في عام 2027."
     },
     {
       "id": "38aa7965e1356f9cc9c2e91eef799514",
@@ -310,8 +478,20 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "title_original": "Magical Buffs: The Support Caster is Stronger Than He Realized! Anime Previews Mori Calliope Ending Theme Song in New Trailer - Crunchyroll",
       "summary_original": "Magical Buffs: The Support Caster is Stronger Than He Realized! Anime Previews Mori Calliope Ending Theme Song in New Trailer Crunchyroll",
-      "title_ar": "Magical Buffs: The Support Caster is Stronger Than He Realized! Anime Previews Mori Calliope Ending Theme Song in New Trailer - Crunchyroll",
-      "summary_ar": "Magical Buffs: The Support Caster is Stronger Than He Realized! Anime Previews Mori Calliope Ending Theme Song in New Trailer Crunchyroll"
+      "title_ar": "Magical Buffs: الساحر الداعم أقوى مما يظن! الأنمي يعرض أغنية النهاية لموري كاليوب في العرض الدعائي الجديد - Crunchyroll",
+      "summary_ar": "Magical Buffs: الساحر الداعم أقوى مما يظن! الأنمي يعرض أغنية النهاية لموري كاليوب في العرض الدعائي الجديد على Crunchyroll."
+    },
+    {
+      "id": "28a52c37c99b2811b6257d79cb0ebffa",
+      "url": "https://comicbook.com/anime/news/demon-slayer-studio-celebrates-new-movie-release-with-special-trailer-watch-now/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-08T02:48:52Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Witch-on-the-Holy-Night-Anime-Movie.jpeg?w=1056",
+      "title_original": "Demon Slayer Studio Celebrates New Movie Release With Special Trailer – Watch Now",
+      "summary_original": "Image Courtesy of Ufotable The animation studio behind Demon Slayer returned with another massive hit last month, and the movie only continues to get more popular. There’s no denying that Demon Slayer is by far the biggest anime under...",
+      "title_ar": "استوديو Demon Slayer يحتفل بإصدار الفيلم الجديد عبر عرض ترويجي خاص – شاهد الآن",
+      "summary_ar": "الصورة مقدمة من Ufotable. استوديو الرسوم المتحركة وراء Demon Slayer عاد بإصدار ضخم آخر الشهر الماضي، والفيلم يواصل اكتساب المزيد من الشعبية. لا يمكن إنكار أن Demon Slayer هو بلا شك أكبر أنمي حتى الآن..."
     },
     {
       "id": "6651862cef386c998024202c5de5a696",
@@ -322,8 +502,8 @@
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKI/youtube/5-2WvLWOuTI.jpg",
       "title_original": "Gachiakuta Anime's New Season 2 Video Confirms 2027 Debut",
       "summary_original": "Anime's 1st season debuted in July 2025",
-      "title_ar": "Gachiakuta Anime's New Season 2 Video Confirms 2027 Debut",
-      "summary_ar": "Anime's 1st season debuted in July 2025"
+      "title_ar": "فيديو الموسم الثاني الجديد لأنمي Gachiakuta يؤكد موعد الظهور في 2027",
+      "summary_ar": "عُرض الموسم الأول للأنمي في يوليو 2025"
     },
     {
       "id": "95cb989cd9b4a76a181ee969ed125390",
@@ -334,8 +514,8 @@
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJA/cms/news.10/244572/noisyroommate-cast.jpg",
       "title_original": "Live-Action My Noisy Roommate Series Reveals Main Cast, January 24 Debut",
       "summary_original": "Sōsuke Ogata, ICEx's Ryūto Yamamoto play Nijio Yūki, Osuke Kuroe",
-      "title_ar": "Live-Action My Noisy Roommate Series Reveals Main Cast, January 24 Debut",
-      "summary_ar": "Sōsuke Ogata, ICEx's Ryūto Yamamoto play Nijio Yūki, Osuke Kuroe"
+      "title_ar": "مسلسل البث الحي \"زميلي الصاخب\" يكشف عن الطاقم الرئيسي، ويُعرض في 24 يناير",
+      "summary_ar": "سوسوكي أوجاتا، ورُيوتو ياماموتو من ICEx يلعبان دور نيجيو يوكي وأوسوكي كورو"
     },
     {
       "id": "5452e5d68f6cc75a5608a7b1a5a14798",
@@ -346,8 +526,8 @@
       "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796696474-81c9a9a512a9e88143f93cda552eb95c.jpeg",
       "title_original": "'Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made' Reveals Additional Cast, Staff, Ending Theme, Third Promo",
       "summary_original": "The official website of the Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made (Magical Buffs: The Support Caster Is Stronger Than He Realized!) television anime revealed additional cast, staff, the ending theme, and a third...",
-      "title_ar": "'Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made' Reveals Additional Cast, Staff, Ending Theme, Third Promo",
-      "summary_ar": "The official website of the Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made (Magical Buffs: The Support Caster Is Stronger Than He Realized!) television anime revealed additional cast, staff, the ending theme, and a third..."
+      "title_ar": "مسلسل \"Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made\" يكشف عن طاقم إضافي، وفريق العمل، وموسيقى النهاية، والعرض الترويجي الثالث",
+      "summary_ar": "أفصحت الموقع الرسمي لأنمي Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made (Magical Buffs: The Support Caster Is Stronger Than He Realized!) عن طاقم إضافي، وفريق العمل، وموسيقى النهاية، والعرض الترويجي الثالث."
     },
     {
       "id": "79b18e82cce8b30be8c3deee86ac3619",
@@ -358,8 +538,20 @@
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH7/youtube/4vyulc_fWzQ.jpg",
       "title_original": "Musicians Hiroyuki Sawano, Kohta Yamamoto to Play Greatest Hits from Attack on Titan Live on YouTube",
       "summary_original": "1st of 6 live videos debuts on Tuesday",
-      "title_ar": "Musicians Hiroyuki Sawano, Kohta Yamamoto to Play Greatest Hits from Attack on Titan Live on YouTube",
-      "summary_ar": "1st of 6 live videos debuts on Tuesday"
+      "title_ar": "الموسيقيان هيرويكي سوانو، وكوختا ياماموتو سيؤديان أشهر أغاني Attack on Titan مباشرة على يوتيوب",
+      "summary_ar": "أول فيديو من ستة فيديوهات مباشرة سيُعرض يوم الثلاثاء"
+    },
+    {
+      "id": "20c406baf303395d3a9b83fe992341a4",
+      "url": "https://gamerant.com/best-anime-like-solo-leveling/",
+      "source": "GameRant Anime",
+      "category": "manhwa",
+      "published_at": "2026-12-08T01:31:14Z",
+      "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/09/anime-like-solo-leveling-to-watch-tomb-raider-king-and-overgeared-with-sung.jpg",
+      "title_original": "25 Best Anime Like Solo Leveling",
+      "summary_original": "The Solo Leveling movie should be released in 2027, so die-hard fans should watch these anime in the meantime.",
+      "title_ar": "أفضل 25 أنمي شبيهاً بـ Solo Leveling",
+      "summary_ar": "من المتوقع صدور فيلم Solo Leveling في عام 2027، لذا ينبغي على المعجبين المتحمسين مشاهدة هذه الأنميات في الوقت الحالي."
     },
     {
       "id": "42c5ca752546e5875f968bb88f2714c3",
@@ -370,8 +562,8 @@
       "image": "https://static.animecorner.me/2026/12/1796693287-e05b0a8be677b1817ae7fbf664417d9e.png",
       "title_original": "Gachiakuta Season 2 Reveals New Trailer and 2027 Release Date",
       "summary_original": "Gachiakuta Season 2 has revealed its second trailer, showing new footage from the upcoming sequel along with a 2027 release date.",
-      "title_ar": "Gachiakuta Season 2 Reveals New Trailer and 2027 Release Date",
-      "summary_ar": "Gachiakuta Season 2 has revealed its second trailer, showing new footage from the upcoming sequel along with a 2027 release date."
+      "title_ar": "الموسم الثاني من Gachiakuta يكشف عن عرض ترويجي جديد وتاريخ الإصدار 2027",
+      "summary_ar": "كشف الموسم الثاني من Gachiakuta عن عرضه الترويجي الثاني، الذي يعرض لقطات جديدة من الجزء القادم مع تحديد تاريخ الإصدار في عام 2027."
     },
     {
       "id": "be9e16df413da071a7db0a4c0a770c8d",
@@ -382,8 +574,8 @@
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI5/cms/news.10/244571/87e95a509bd40b9e8dd0a5235b1d.jpg",
       "title_original": "Maya Miyazaki's Not a Serious Relationship Manga Gets Live-Action Series",
       "summary_original": "Kanna Takeuchi, EXILE's Naoto star in January 6 show about woman dating man who is actually scum",
-      "title_ar": "Maya Miyazaki's Not a Serious Relationship Manga Gets Live-Action Series",
-      "summary_ar": "Kanna Takeuchi, EXILE's Naoto star in January 6 show about woman dating man who is actually scum"
+      "title_ar": "مانجا \"ليس علاقة جدية\" للكاتبة مايا ميازاكي يتحول إلى مسلسل بث حي",
+      "summary_ar": "كانا تاكيتشي، وناوتو من فرقة EXILE يتألقان في عرض يُبث في 6 يناير حول امرأة تواعد رجلاً يتضح أنه نصاب"
     },
     {
       "id": "ec434af679dd7bbfa5f81479e3ccf189",
@@ -394,8 +586,8 @@
       "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/10/27-years-later-this-poke-mon-line-is-still-the-most-iconic-video-game-quote-of-all-time.jpg",
       "title_original": "Pokémon Leak Reveals Ash’s Father Was Set to Appear in Scrapped Anime",
       "summary_original": "A Pokémon leak has revealed that Ash Ketchum's father was set to be revealed in a scrapped anime adaptation of Let's Go Pikachu & Eevee.",
-      "title_ar": "Pokémon Leak Reveals Ash’s Father Was Set to Appear in Scrapped Anime",
-      "summary_ar": "A Pokémon leak has revealed that Ash Ketchum's father was set to be revealed in a scrapped anime adaptation of Let's Go Pikachu & Eevee."
+      "title_ar": "تسريب عن بوكيمون يكشف أن والد آش كان من المقرر أن يظهر في أنمي تم إلغاؤه",
+      "summary_ar": "كشف تسريب عن بوكيمون أن والد آش كيتشوم كان من المقرر أن يُكشف عنه في نسخة أنمي ملغاة من سلسلة «لنذهب يا بيكاتشو وإيفي»."
     },
     {
       "id": "ecb8465677d750b0f1eec798db842a97",
@@ -406,8 +598,8 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "title_original": "Gachiakuta Season 2 Anime Announces 2027 Premiere in New Trailer - Crunchyroll",
       "summary_original": "Gachiakuta Season 2 Anime Announces 2027 Premiere in New Trailer Crunchyroll",
-      "title_ar": "Gachiakuta Season 2 Anime Announces 2027 Premiere in New Trailer - Crunchyroll",
-      "summary_ar": "Gachiakuta Season 2 Anime Announces 2027 Premiere in New Trailer Crunchyroll"
+      "title_ar": "أنمي «غاتشيأكوتا» الموسم الثاني يعلن عن عرضه في 2027 عبر المقطع الدعائي الجديد - كرانشي رول",
+      "summary_ar": "أعلن أنمي «غاتشيأكوتا» الموسم الثاني عن موعد عرضه في عام 2027 في المقطع الدعائي الجديد، وفقًا لكرانشي رول."
     },
     {
       "id": "e4cc9a8d1a9c799bedc332e873809358",
@@ -418,8 +610,8 @@
       "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796691304-a25ad35774995a4d9202afd00c837704.jpeg",
       "title_original": "'Wanpaku! Touken Ranbu' Unveils Cast Members, First Promo",
       "summary_original": "The official X account for the Wanpaku! Touken Ranbu television anime unveiled the cast members, a key visual (pictured), and the first promotional video on Monday. The anime series, based on the character project designed and produced...",
-      "title_ar": "'Wanpaku! Touken Ranbu' Unveils Cast Members, First Promo",
-      "summary_ar": "The official X account for the Wanpaku! Touken Ranbu television anime unveiled the cast members, a key visual (pictured), and the first promotional video on Monday. The anime series, based on the character project designed and produced..."
+      "title_ar": "«وانباكو! توكين رانبو» يكشف عن طاقم التمثيل والعرض الترويجي الأول",
+      "summary_ar": "كشفت الحساب الرسمي على منصة X للأنمي التلفزيوني «وانباكو! توكين رانبو» عن طاقم التمثيل، وصورة رئيسية (المرفقة)، والفيديو الترويجي الأول يوم الاثنين. السلسلة مستوحاة من مشروع الشخصيات المصمم والمنتج..."
     },
     {
       "id": "182a6835c0c288181e55fa24546abfd5",
@@ -430,8 +622,8 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "title_original": "BLESS Anime Previews tuki. Opening Theme Song in New Trailer - Crunchyroll",
       "summary_original": "BLESS Anime Previews tuki. Opening Theme Song in New Trailer Crunchyroll",
-      "title_ar": "BLESS Anime Previews tuki. Opening Theme Song in New Trailer - Crunchyroll",
-      "summary_ar": "BLESS Anime Previews tuki. Opening Theme Song in New Trailer Crunchyroll"
+      "title_ar": "أنمي «BLESS» يعرض مقدمة «tuki.» في المقطع الدعائي الجديد - كرانشي رول",
+      "summary_ar": "قدّم أنمي «BLESS» مقدمة الأغنية الافتتاحية «tuki.» في المقطع الدعائي الجديد، وفقًا لكرانشي رول."
     },
     {
       "id": "0a303c25a012ef58d98b3db27cf57e72",
@@ -442,8 +634,32 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "title_original": "Japan Box Office: Godzilla Minus Zero Moves to No. 3 in 5th Weekend - Crunchyroll",
       "summary_original": "Japan Box Office: Godzilla Minus Zero Moves to No. 3 in 5th Weekend Crunchyroll",
-      "title_ar": "Japan Box Office: Godzilla Minus Zero Moves to No. 3 in 5th Weekend - Crunchyroll",
-      "summary_ar": "Japan Box Office: Godzilla Minus Zero Moves to No. 3 in 5th Weekend Crunchyroll"
+      "title_ar": "شباك التذاكر في اليابان: «غودزيلا ماينس زيرو» ينتقل إلى المركز الثالث في الأسبوع الخامس - كرانشي رول",
+      "summary_ar": "أظهر شباك التذاكر الياباني أن فيلم «غودزيلا ماينس زيرو» ارتقى إلى المركز الثالث في عطلة الأسبوع الخامسة، بحسب كرانشي رول."
+    },
+    {
+      "id": "d6f8e6fdb3fcc29e366c5ff934fec4b8",
+      "url": "https://gamerant.com/dragon-ball-super-beerus-goku-vegeta-unlock-super-saiyan-blue/",
+      "source": "GameRant Anime",
+      "category": "anime",
+      "published_at": "2026-12-08T00:10:14Z",
+      "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/7f2e6e20-09ee-4942-93b4-7c93a07e8f20.jpg",
+      "title_original": "After 11 Years, Dragon Ball Reveals How Goku Unlocked Super Saiyan Blue",
+      "summary_original": "Dragon Ball Super: Beerus Episode 8 has finally revealed how Goku and Vegeta actually unlocked Super Saiyan Blue.",
+      "title_ar": "بعد 11 عامًا، يكشف «دراغون بول» عن طريقة تحول غوكو إلى السوبر سايان الأزرق",
+      "summary_ar": "كشفت الحلقة الثامنة من «دراغون بول سوبر: بيرس» أخيرًا عن الطريقة التي تمكن بها غوكو وفيجيتا من الحصول على السوبر سايان الأزرق."
+    },
+    {
+      "id": "cf3fd6b09da001b69de87b2e401b6e9c",
+      "url": "https://comicbook.com/anime/feature/dragon-balls-purest-android-still-stands-out-after-34-years/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T23:36:00Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Android-16.jpg?w=1056",
+      "title_original": "Dragon Ball’s Purest Android Still Stands Out After 34 Years",
+      "summary_original": "Image Courtesy of Toei Animation The catalyst that led to Cell’s destruction in Dragon Ball Z deserved a better end, but Android 16 is still remembered for his big heart and encouraging final message to Gohan all these years later. Dr....",
+      "title_ar": "أندرويد دراغون بول الأصوف لا يزال يبرز بعد 34 عامًا",
+      "summary_ar": "الصورة من توئي أنيميشن. العامل الذي أدى إلى تدمير سيل في «دراغون بول زد» كان يستحق خاتمة أفضل، إلا أن الأندرويد 16 لا يزال يُذكر بقلبه الكبير ورسالته المشجعة الأخيرة إلى جوهان بعد كل هذه السنوات."
     },
     {
       "id": "e0fe309b61146010e7d793d3b045bb85",
@@ -454,8 +670,20 @@
       "image": "https://mangabookshelf.com/wp-content/uploads/2026/12/twevekingdoms7.avif",
       "title_original": "Pick of the Week: Twelve Kingdoms – Again",
       "summary_original": "SEAN: My pick this week, as the digital version came out a week earlier and I’ve read it, is the new Twelve Kingdoms. It’s a short story collection, but rest assured, it’s still as well-written and mostly depressing as the main series....",
-      "title_ar": "Pick of the Week: Twelve Kingdoms – Again",
-      "summary_ar": "SEAN: My pick this week, as the digital version came out a week earlier and I’ve read it, is the new Twelve Kingdoms. It’s a short story collection, but rest assured, it’s still as well-written and mostly depressing as the main series...."
+      "title_ar": "اختيار الأسبوع: «الممالك الاثني عشر» مرة أخرى",
+      "summary_ar": "شون: اختياري لهذا الأسبوع، بعد صدور النسخة الرقمية قبل أسبوع وقراءتي لها، هو «الممالك الاثني عشر» الجديد. هو مجموعة قصص قصيرة، لكن تأكدوا أنه لا يزال مكتوبًا بإتقان ومليئًا بالحزن كما هو الحال في السلسلة الرئيسية...."
+    },
+    {
+      "id": "4c456234c85e7b05291b7f98e6408318",
+      "url": "https://gamerant.com/boruto-best-ships-ranked/",
+      "source": "GameRant Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T23:30:14Z",
+      "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/boruto-best-ships-ranked.jpg",
+      "title_original": "Boruto: 7 Best Ships, Ranked",
+      "summary_original": "Among the many romantic pairings in Boruto, these ships stand out as fan favorites that many hope will become official.",
+      "title_ar": "Boruto: 7 Best Ships, Ranked",
+      "summary_ar": "Among the many romantic pairings in Boruto, these ships stand out as fan favorites that many hope will become official."
     },
     {
       "id": "cca625f1e61c7b279a669f02b797b045",
@@ -494,6 +722,18 @@
       "summary_ar": "Game launches on January 15 for Xbox Series X|S, PlayStation 5, PC via Steam"
     },
     {
+      "id": "8d45667e5bfc275ef48203a918a33d48",
+      "url": "https://comicbook.com/anime/list/5-new-anime-guaranteed-to-make-you-cry/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T22:11:00Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Look-Back-Movie.jpg?w=1056",
+      "title_original": "5 New Anime Guaranteed to Make You Cry",
+      "summary_original": "Image Courtesy of Studio Durian While the anime industry offers a ton of exciting Shonen series with thrilling battles and comedy moments, some stories can easily stir up your emotions. A lot of anime embrace sadness to explore the...",
+      "title_ar": "5 New Anime Guaranteed to Make You Cry",
+      "summary_ar": "Image Courtesy of Studio Durian While the anime industry offers a ton of exciting Shonen series with thrilling battles and comedy moments, some stories can easily stir up your emotions. A lot of anime embrace sadness to explore the..."
+    },
+    {
       "id": "8606bdb71048dee554ead65c8e594766",
       "url": "https://www.animenewsnetwork.com/news/2026-12-07/mapollo-3-launches-new-romantic-comedy-manga-on-december-14/.244562",
       "source": "Anime News Network",
@@ -504,6 +744,42 @@
       "summary_original": "Series to debut on Shonen Jump+",
       "title_ar": "Mapollo 3 Launches New Romantic Comedy Manga on December 14",
       "summary_ar": "Series to debut on Shonen Jump+"
+    },
+    {
+      "id": "965441ab20e4dc654ccaf69c972d8335",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9UQW5aX0ktZnhsNG9nMnFWc3F6UnN6WXp1SWMwM0hteGxMd2Fhc2Z6cGlNWDQ4N3JuUk5nLWFYcUVfbElYVk5zcnpSQzUtTHhBa1o2b05wZURNcjF6SWhPRVhOY3hnbFpRaERFMGJZWHRRRWZUS3lV?oc=5",
+      "source": "VIZ Media News",
+      "category": "anime",
+      "published_at": "2026-12-07T21:37:37Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Blog / Wrap Up Your Holiday Arc With Savings - VIZ",
+      "summary_original": "Blog / Wrap Up Your Holiday Arc With Savings VIZ",
+      "title_ar": "Blog / Wrap Up Your Holiday Arc With Savings - VIZ",
+      "summary_ar": "Blog / Wrap Up Your Holiday Arc With Savings VIZ"
+    },
+    {
+      "id": "9f03d704bda282352fe65fa9fb18827f",
+      "url": "https://gamerant.com/solo-leveling-ragnarok-season-3-sung-jinwoo-chapter-75/",
+      "source": "GameRant Anime",
+      "category": "manhwa",
+      "published_at": "2026-12-07T21:30:15Z",
+      "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/sung-jinwoo-new-appearance-in-solo-leveling-ragnarok-chapter-75.JPEG",
+      "title_original": "Solo Leveling: Ragnarok Season 3 Gives New Look At Sung Jinwoo",
+      "summary_original": "Sung Jinwoo makes a brief appearance in the latest chapter of Solo Leveling: Ragnarok.",
+      "title_ar": "Solo Leveling: Ragnarok Season 3 Gives New Look At Sung Jinwoo",
+      "summary_ar": "Sung Jinwoo makes a brief appearance in the latest chapter of Solo Leveling: Ragnarok."
+    },
+    {
+      "id": "acc3a71ac018cd309ceb3fcd2877c57b",
+      "url": "https://comicbook.com/anime/news/new-shonen-jump-movie-brings-3-surprise-stories-to-life-in-2027-watch-trailer/",
+      "source": "ComicBook Anime",
+      "category": "manga",
+      "published_at": "2026-12-07T21:03:00Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/New-Shonen-Jump-Movie-Brings-3-Surprise-Stories.jpg?w=1056",
+      "title_original": "New Shonen Jump Movie Brings 3 Surprise Stories to Life in 2027 – Watch Trailer",
+      "summary_original": "2027 is shaping up to be a big year for anime films, and Shonen Jump has just made its lineup even more exciting with an intriguing confirmation about its upcoming film. In celebration of Shueisha’s manga app, Shonen Jump+’s 10th...",
+      "title_ar": "New Shonen Jump Movie Brings 3 Surprise Stories to Life in 2027 – Watch Trailer",
+      "summary_ar": "2027 is shaping up to be a big year for anime films, and Shonen Jump has just made its lineup even more exciting with an intriguing confirmation about its upcoming film. In celebration of Shueisha’s manga app, Shonen Jump+’s 10th..."
     },
     {
       "id": "ae19edf564890ec8ad01566eba67d621",
@@ -554,6 +830,30 @@
       "summary_ar": "Cultured fans unite in joy, for the purple-haired goddess Shampoo has returned!"
     },
     {
+      "id": "5dde8504ac811d5f827c16432cbe42ce",
+      "url": "https://comicbook.com/anime/news/new-2027-crunchyroll-anime-gives-a-fairy-tale-classic-a-murderous-twist-watch-trailer/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T20:16:00Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/New-2027-Crunchyroll-Anime-Gives-a-Fairy-Tale-Classic-a-Murderous.jpg?w=1056",
+      "title_original": "New 2027 Crunchyroll Anime Gives a Fairy Tale Classic a Murderous Twist – Watch Trailer",
+      "summary_original": "Image courtesy of BENTEN Film Crunchyroll has a very interesting anime lined up for Winter 2027, adapting a classic fairy tale with a mysterious twist. Little Red Riding Hood is one of the classic tales that pop culture has embraced as...",
+      "title_ar": "New 2027 Crunchyroll Anime Gives a Fairy Tale Classic a Murderous Twist – Watch Trailer",
+      "summary_ar": "Image courtesy of BENTEN Film Crunchyroll has a very interesting anime lined up for Winter 2027, adapting a classic fairy tale with a mysterious twist. Little Red Riding Hood is one of the classic tales that pop culture has embraced as..."
+    },
+    {
+      "id": "5868d2dd97eb762ce969050056f35d9d",
+      "url": "https://gamerant.com/black-clover-strongest-versions-yami/",
+      "source": "GameRant Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T20:00:14Z",
+      "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/07/black-clover-new-magic-knight-captain-stronger-yami.jpeg",
+      "title_original": "Black Clover: 7 Strongest Versions of Yami, Ranked",
+      "summary_original": "Yami has developed tremendously as a fighter in Black Clover, going from a simple boy from Hino to one of Clover's strongest.",
+      "title_ar": "Black Clover: 7 Strongest Versions of Yami, Ranked",
+      "summary_ar": "Yami has developed tremendously as a fighter in Black Clover, going from a simple boy from Hino to one of Clover's strongest."
+    },
+    {
       "id": "f441090d54ef29bbe83f4cca712f1325",
       "url": "https://www.animenewsnetwork.com/review/from-far-away/episode-10/.244555",
       "source": "Anime News Network",
@@ -564,6 +864,18 @@
       "summary_original": "Without Gaya, Izark really might have killed Noriko back in the forest.",
       "title_ar": "From Far Away ‒ Episode 10",
       "summary_ar": "Without Gaya, Izark really might have killed Noriko back in the forest."
+    },
+    {
+      "id": "a56da06ad3802885bd46ef8784abea9f",
+      "url": "https://comicbook.com/anime/news/avatar-the-last-airbender-creator-defends-korra-from-hate-maybe-avatar-is-not-for-you/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T19:22:11Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2025/12/The-Legend-of-Korra-Avatar-Nickelodeon-Shows.jpg?w=1056",
+      "title_original": "Avatar: The Last Airbender Creator Defends Korra From Hate: “Maybe Avatar Is Not For You”",
+      "summary_original": "Courtesy of Nickelodeon Korra has been at the center of a storm of negative reactions pretty much from her debut, and one of the creators behind the Avatar: The Last Airbender recently opened up about that response. The Legend of Korra...",
+      "title_ar": "Avatar: The Last Airbender Creator Defends Korra From Hate: “Maybe Avatar Is Not For You”",
+      "summary_ar": "Courtesy of Nickelodeon Korra has been at the center of a storm of negative reactions pretty much from her debut, and one of the creators behind the Avatar: The Last Airbender recently opened up about that response. The Legend of Korra..."
     },
     {
       "id": "cf1c922a52842cacf9de1c7115883daa",
@@ -578,6 +890,30 @@
       "summary_ar": "No anime nominated for Golden Globes this year"
     },
     {
+      "id": "61d66b44daa550bbb1cbd756a85b19b4",
+      "url": "https://gamerant.com/best-isekai-anime-mc-commands-army/",
+      "source": "GameRant Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T19:01:17Z",
+      "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/best-isekai-anime-where-mc-commands-an-army.jpg",
+      "title_original": "6 Isekai Anime Where the MC Commands an Army",
+      "summary_original": "These isekai anime revolves around protagonists who prove their leadership by taking powerful armies into battle against monsters and humans.",
+      "title_ar": "6 Isekai Anime Where the MC Commands an Army",
+      "summary_ar": "These isekai anime revolves around protagonists who prove their leadership by taking powerful armies into battle against monsters and humans."
+    },
+    {
+      "id": "c723376dc210e6ba90d1c35d5d2e276e",
+      "url": "https://gamerant.com/jujutsu-kaisen-strongest-abilities-adult-yuji-itadori/",
+      "source": "GameRant Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T19:01:17Z",
+      "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/08/yuji-itadori-s-full-power-in-jujutsu-kaisen.jpg",
+      "title_original": "Jujutsu Kaisen: 6 Strongest Abilities Of Adult Yuji Itadori, Ranked",
+      "summary_original": "Yuji has grown tremendously in strength by adulthood and massively upgraded his cursed techniques.",
+      "title_ar": "Jujutsu Kaisen: 6 Strongest Abilities Of Adult Yuji Itadori, Ranked",
+      "summary_ar": "Yuji has grown tremendously in strength by adulthood and massively upgraded his cursed techniques."
+    },
+    {
       "id": "71d038a4f234ce683174446f374c0bda",
       "url": "https://www.cbr.com/miraculous-ladybug-season-7-disney-plus-2027-return/",
       "source": "CBR Anime",
@@ -588,6 +924,18 @@
       "summary_original": "Miraculous: Tales of Ladybug & Cat Noir is closing out its latest chapter on Disney+, although fans won't have to wait long for the next to begin.",
       "title_ar": "Disney+'s Miraculous Ladybug Officially Sets Its Return for Early 2027",
       "summary_ar": "Miraculous: Tales of Ladybug & Cat Noir is closing out its latest chapter on Disney+, although fans won't have to wait long for the next to begin."
+    },
+    {
+      "id": "73bb001ffe3b6863829484e09b89c51c",
+      "url": "https://comicbook.com/anime/news/cancelled-pokemon-anime-wouldve-debuted-ashs-father-in-surprise-prequel-report/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T18:43:49Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/06/Pokemon-Ash-Shocked-Anime.jpg?w=1056",
+      "title_original": "Cancelled Pokemon Anime Would’ve Debuted Ash’s Father in Surprise Prequel: Report",
+      "summary_original": "Courtesy of The Pokemon Company A recently surfaced batch of documents are alleging that the Pokémon anime franchise almost had a surprise sequel that would have introduced Ash’s father before it was scrapped. The Pokémon anime will be...",
+      "title_ar": "Cancelled Pokemon Anime Would’ve Debuted Ash’s Father in Surprise Prequel: Report",
+      "summary_ar": "Courtesy of The Pokemon Company A recently surfaced batch of documents are alleging that the Pokémon anime franchise almost had a surprise sequel that would have introduced Ash’s father before it was scrapped. The Pokémon anime will be..."
     },
     {
       "id": "8468f235ab2438315bf7ce23e24587cb",
@@ -626,6 +974,30 @@
       "summary_ar": "Kana Ichinose, Karin Nanao, Seiichiro Yamashita star in April 2027 anime"
     },
     {
+      "id": "81f8dd190e732f258fba923e0df3fa07",
+      "url": "https://comicbook.com/movies/news/the-simpsons-movie-sequel-confirms-title-time-travel-with-first-story-details/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T18:10:49Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/The-Simpsons-vs-The-Future-The-Movie-Avengers-Doomsday-Bart.png?w=1056",
+      "title_original": "The Simpsons Movie Sequel Confirms Title & Time Travel With First Story Details",
+      "summary_original": "Image Courtesy of 20th Century Studios The Simpsons is finally coming back to theaters with a new movie over 20 years after the release of the first film, and the first story details revealed for the new sequel reveal it’s going to be...",
+      "title_ar": "The Simpsons Movie Sequel Confirms Title & Time Travel With First Story Details",
+      "summary_ar": "Image Courtesy of 20th Century Studios The Simpsons is finally coming back to theaters with a new movie over 20 years after the release of the first film, and the first story details revealed for the new sequel reveal it’s going to be..."
+    },
+    {
+      "id": "428a10b6f9313a50694f21e3454d7c04",
+      "url": "https://gamerant.com/boruto-sarada-next-power-up-after-mangekyo-sharingan/",
+      "source": "GameRant Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T17:30:15Z",
+      "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/sarada-uchiha-mangekyo-sharingan-next-power.jpg",
+      "title_original": "Boruto's New Arc Sets Up Sarada's Next Power-Up After Mangekyo Sharingan",
+      "summary_original": "Sarada has to grow stronger to tackle the enemies ahead in Boruto, and the new post-Mamushi arc gives her the platform to achieve that.",
+      "title_ar": "Boruto's New Arc Sets Up Sarada's Next Power-Up After Mangekyo Sharingan",
+      "summary_ar": "Sarada has to grow stronger to tackle the enemies ahead in Boruto, and the new post-Mamushi arc gives her the platform to achieve that."
+    },
+    {
       "id": "4963de854db96e5f75a31c91563a16d3",
       "url": "https://www.animenewsnetwork.com/review/overgeared/episode-11/.244537",
       "source": "Anime News Network",
@@ -638,6 +1010,18 @@
       "summary_ar": "Despite how fun “Grid Fights a Pope” sounds on paper, this is probably Overgeared 's dullest episode to date."
     },
     {
+      "id": "e514bc44beb774ff0440210397cc266d",
+      "url": "https://comicbook.com/movies/news/the-simpsons-join-the-avengers-in-first-trailer-for-new-simpsons-movie-watch-now/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T17:16:32Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/The-Simpsons-vs-The-Future-The-Movie-Avengers-Trailer.png?w=1056",
+      "title_original": "The Simpsons Join The Avengers in First Trailer for New Simpsons Movie – Watch Now",
+      "summary_original": "Image Courtesy of 20th Century Studios The Simpsons family has joined The Avengers in the first teaser trailer for The Simpsons Movie’s big sequel after 20 years, and with it has confirmed the title for the new endeavor too. The...",
+      "title_ar": "The Simpsons Join The Avengers in First Trailer for New Simpsons Movie – Watch Now",
+      "summary_ar": "Image Courtesy of 20th Century Studios The Simpsons family has joined The Avengers in the first teaser trailer for The Simpsons Movie’s big sequel after 20 years, and with it has confirmed the title for the new endeavor too. The..."
+    },
+    {
       "id": "4c24e4d633921ffb14c08a3947d8ab59",
       "url": "https://www.animenewsnetwork.com/news/2026-12-07/toho-international-acquires-strangely-compelling-multimedia-localization-company/.244538",
       "source": "Anime News Network",
@@ -648,6 +1032,18 @@
       "summary_original": "Company has worked on localization for numerous media companies in both Japan, U.S.",
       "title_ar": "Toho International Acquires Strangely Compelling Multimedia Localization Company",
       "summary_ar": "Company has worked on localization for numerous media companies in both Japan, U.S."
+    },
+    {
+      "id": "ad7a744324688c639ccd9a395859dcf5",
+      "url": "https://comicbook.com/anime/news/crunchyroll-confirms-major-isekai-return-for-season-2-after-4-years-watch-trailer/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T17:01:48Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/I-Got-a-Cheat-Skill-in-Another-World-Season-2-January-2027-Crunchyroll-Anime.png?w=1056",
+      "title_original": "Crunchyroll Confirms Major Isekai Return for Season 2 After 4 Years – Watch Trailer",
+      "summary_original": "Image Courtesy of Kadokawa Crunchyroll has revealed they have locked down the streaming rights for a major Isekai anime returning for Season 2 after four long years, and has dropped a new trailer showing off what to expect. There’s a...",
+      "title_ar": "Crunchyroll Confirms Major Isekai Return for Season 2 After 4 Years – Watch Trailer",
+      "summary_ar": "Image Courtesy of Kadokawa Crunchyroll has revealed they have locked down the streaming rights for a major Isekai anime returning for Season 2 after four long years, and has dropped a new trailer showing off what to expect. There’s a..."
     },
     {
       "id": "db376be256441c7bc710ecf739da2cd7",
@@ -674,6 +1070,18 @@
       "summary_ar": "This series feels like the anime equivalent of a B-movie in ways not every viewer will appreciate, but some will find it charming."
     },
     {
+      "id": "5d2359bf8c0d5a1f50aad7ed3f383b5d",
+      "url": "https://comicbook.com/anime/news/one-piece-creator-breaks-silence-on-new-movies-with-first-look-design/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T16:35:19Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/One-Piece-Film-God-Valley-2027-Movie-Logo.png?w=1056",
+      "title_original": "One Piece Creator Breaks Silence on New Movies With First Look Design",
+      "summary_original": "Image Courtesy of Toei Animation One Piece‘s creator has dropped a major tease for the anime’s two new movies now in the works with the first look at how Gol D. Roger is going to be in the next big movie. One Piece has a lot in the...",
+      "title_ar": "One Piece Creator Breaks Silence on New Movies With First Look Design",
+      "summary_ar": "Image Courtesy of Toei Animation One Piece‘s creator has dropped a major tease for the anime’s two new movies now in the works with the first look at how Gol D. Roger is going to be in the next big movie. One Piece has a lot in the..."
+    },
+    {
       "id": "a736517836685a344b971c9d9254a977",
       "url": "https://www.animenewsnetwork.com/review/blue-box-season-2/episode-9/.244532",
       "source": "Anime News Network",
@@ -696,6 +1104,30 @@
       "summary_original": "The Apothecary Diaries season 3 earns 3.9% rating, The Vermilion Mask earns 3.1% rating",
       "title_ar": "Japanese Animation TV Ranking, November 23-29",
       "summary_ar": "The Apothecary Diaries season 3 earns 3.9% rating, The Vermilion Mask earns 3.1% rating"
+    },
+    {
+      "id": "755df4097c79f179ebb3adb7d5700639",
+      "url": "https://comicbook.com/anime/news/black-clover-season-2-preview-teases-luciferos-terrifying-power/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T16:10:08Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Black-Clover-Season-2-Episode-11-Lucifero.png?w=1056",
+      "title_original": "Black Clover Season 2 Preview Teases Lucifero’s Terrifying Power",
+      "summary_original": "Image Courtesy of Pierrot Black Clover Season 2 is nearing the end of its run for the year, and the first look preview for the penultimate episode of the season is setting the stage for Lucifero’s terrifying power. Black Clover Season...",
+      "title_ar": "Black Clover Season 2 Preview Teases Lucifero’s Terrifying Power",
+      "summary_ar": "Image Courtesy of Pierrot Black Clover Season 2 is nearing the end of its run for the year, and the first look preview for the penultimate episode of the season is setting the stage for Lucifero’s terrifying power. Black Clover Season..."
+    },
+    {
+      "id": "0cec653c477df641bf7430520fb8fb32",
+      "url": "https://comicbook.com/anime/news/attack-on-titan-shares-first-look-at-mappas-anime-return-watch/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T15:41:40Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Attack-on-Titan-3-MAPPA-Anime-Opening-Eren.png?w=1056",
+      "title_original": "Attack on Titan Shares First Look at MAPPA’s Anime Return – Watch",
+      "summary_original": "Image Courtesy of MAPPA Attack on Titan is hitting shelves with a new video game entry, and the studio behind the anime’s grand finale has returned with a new opening that fans have gotten a new sneak peek at in action. Attack on Titan...",
+      "title_ar": "Attack on Titan Shares First Look at MAPPA’s Anime Return – Watch",
+      "summary_ar": "Image Courtesy of MAPPA Attack on Titan is hitting shelves with a new video game entry, and the studio behind the anime’s grand finale has returned with a new opening that fans have gotten a new sneak peek at in action. Attack on Titan..."
     },
     {
       "id": "ae0622ad0442851114c306e6ae490f0a",
@@ -962,6 +1394,18 @@
       "summary_ar": "Service to also stream new anime Make It an Eternity , Tenkaichi: The Greatest Warrior Under the Rising Sun"
     },
     {
+      "id": "128d5661636740f96273250ff263c56c",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM1hRWUV0TGN1N3Q0TDBUZ19hN3oyWWpvbUlya253TTRWbVpnM0hLcG1DbFBIRzRWSlM3emM5My1rUVdtcWwxZWM2aFNEOGRWSlNkZlRtNlMtNTBQR0JMWVZEcThtX1ltcDBBcU9TZXVhS1JQcGtkOU85TWhXenpyTEZNQVgtaGNkOXpXX3NZMmc4YXQ3UnZCTWkwNFp4OWpWd01STzBCWU1qanphSXd3ZzI2VFRoeWgzTHpQUXRidm5Edw?oc=5",
+      "source": "Anime Trending",
+      "category": "anime",
+      "published_at": "2026-12-07T10:19:34Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Because I, the True Saint, was Banished, that Country is Done For! Begins January 10, 2027 - Anime Trending",
+      "summary_original": "Because I, the True Saint, was Banished, that Country is Done For! Begins January 10, 2027 Anime Trending",
+      "title_ar": "Because I, the True Saint, was Banished, that Country is Done For! Begins January 10, 2027 - Anime Trending",
+      "summary_ar": "Because I, the True Saint, was Banished, that Country is Done For! Begins January 10, 2027 Anime Trending"
+    },
+    {
       "id": "6f8e3308c4acae9a6801e685629de485",
       "url": "https://animecorner.me/because-i-the-true-saint-was-banished-that-country-is-done-for-anime-reveals-key-visual-main-trailer-additional-cast-theme-songs/",
       "source": "Anime Corner",
@@ -1106,6 +1550,18 @@
       "summary_ar": "Zoids: Chaotic Century , Zoids New Century /Zero available in U.S., Canada, Mexico, Australia, New Zealand"
     },
     {
+      "id": "84081b776c941b863dc1f9f776d0257c",
+      "url": "https://comicbook.com/anime/feature/21-years-ago-bleach-changed-forever-with-one-of-the-biggest-plot-twists-in-shonen/",
+      "source": "ComicBook Anime",
+      "category": "manga",
+      "published_at": "2026-12-07T03:21:27Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Aizen-Bleach.jpg?w=1056",
+      "title_original": "21 Years Ago, Bleach Changed Forever With One of the Biggest Plot Twists in Shonen",
+      "summary_original": "Image Courtesy of Studio Pierrot Even 21 years later, the shocking plot twist in Bleach remains one of the most iconic moments in history. The beloved Weekly Shonen Jump manga by Tite Kubo earned the unofficial title of one of the...",
+      "title_ar": "21 Years Ago, Bleach Changed Forever With One of the Biggest Plot Twists in Shonen",
+      "summary_ar": "Image Courtesy of Studio Pierrot Even 21 years later, the shocking plot twist in Bleach remains one of the most iconic moments in history. The beloved Weekly Shonen Jump manga by Tite Kubo earned the unofficial title of one of the..."
+    },
+    {
       "id": "f072ce5b7b418c1b30f39d65818b7a98",
       "url": "https://animecorner.me/captains-join-the-fight-in-black-clover-season-2-episode-11-preview/",
       "source": "Anime Corner",
@@ -1116,6 +1572,18 @@
       "summary_original": "Black Clover Season 2 has released preview images and synopsis for Episode 11 (Episode 181 overall) ahead of its December 12 premiere.",
       "title_ar": "Captains Join the Fight in Black Clover Season 2 Episode 11 Preview",
       "summary_ar": "Black Clover Season 2 has released preview images and synopsis for Episode 11 (Episode 181 overall) ahead of its December 12 premiere."
+    },
+    {
+      "id": "2fe1ef6072344dddb2fdd06c81a57922",
+      "url": "https://comicbook.com/anime/list/10-great-anime-to-binge-on-crunchyroll-in-december-2026/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T03:07:07Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Crunchyroll-Anime-December-2026.jpg?w=1056",
+      "title_original": "10 Great Anime to Binge on Crunchyroll in December 2026",
+      "summary_original": "Image Courtesy of MAPPA / Brain's Base The Fall 2026 anime season kicked off in October 2026, and all major platforms, especially Crunchyroll, have released exciting new shows for fans across the globe. Crunchyroll had the biggest...",
+      "title_ar": "10 Great Anime to Binge on Crunchyroll in December 2026",
+      "summary_ar": "Image Courtesy of MAPPA / Brain's Base The Fall 2026 anime season kicked off in October 2026, and all major platforms, especially Crunchyroll, have released exciting new shows for fans across the globe. Crunchyroll had the biggest..."
     },
     {
       "id": "13a8b7a2e9f821d1af2712260fcf0fdc",
@@ -1164,6 +1632,18 @@
       "summary_original": "Umetarō Aoi's story of betrothed knight & eccentric princess who build fairy homes together",
       "title_ar": "The Cynical Knight and Gentle Princess Fantasy Romance Manga Gets TV Anime",
       "summary_ar": "Umetarō Aoi's story of betrothed knight & eccentric princess who build fairy homes together"
+    },
+    {
+      "id": "452abb36e5956564f2a2086f2c88b278",
+      "url": "https://comicbook.com/anime/news/the-apothecary-diaries-season-3-sets-up-2026-finale-with-special-promo/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T02:47:21Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/The-Apothecary-Diaries-Maomao.jpg?w=1056",
+      "title_original": "The Apothecary Diaries Season 3 Sets Up 2026 Finale With Special Promo",
+      "summary_original": "Image Courtesy of Toho Animation Now that 2026 is finally approaching its end, The Apothecary Diaries is getting ready for the finale of Season 3 Cour 1. Fall 2026 was another exciting anime season of the year with The Apothecary...",
+      "title_ar": "The Apothecary Diaries Season 3 Sets Up 2026 Finale With Special Promo",
+      "summary_ar": "Image Courtesy of Toho Animation Now that 2026 is finally approaching its end, The Apothecary Diaries is getting ready for the finale of Season 3 Cour 1. Fall 2026 was another exciting anime season of the year with The Apothecary..."
     },
     {
       "id": "93af55c031d640661d18452f9d28b78c",
@@ -1226,6 +1706,18 @@
       "summary_ar": "Netflix's best steampunk series delivers an fresh perspective on a familiar period of human history through the eyes of two young outsiders."
     },
     {
+      "id": "ed8a168ec4bbc01e1ef565dcc2a15157",
+      "url": "https://comicbook.com/anime/news/one-piece-just-revealed-a-secret-about-luffy-that-fans-never-saw-coming/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T00:16:00Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/One-Piece-Just-Revealed-a-Secret-About-Luffy-That-Fans-Never-Saw-Coming.jpg?w=1056",
+      "title_original": "One Piece Just Revealed a Secret About Luffy That Fans Never Saw Coming",
+      "summary_original": "The creator of One Piece, Eiichiro Oda, has answered a very intriguing question about Luffy’s past that no one expected him to address. Luffy is arguably the shonen protagonist with the strongest free will. Shonen heroes often have...",
+      "title_ar": "One Piece Just Revealed a Secret About Luffy That Fans Never Saw Coming",
+      "summary_ar": "The creator of One Piece, Eiichiro Oda, has answered a very intriguing question about Luffy’s past that no one expected him to address. Luffy is arguably the shonen protagonist with the strongest free will. Shonen heroes often have..."
+    },
+    {
       "id": "34406ef02667deb9750a36d7d74f42df",
       "url": "https://www.animenewsnetwork.com/news/2026-12-06/dead-account-manga-enters-hiatus-due-to-parental-leave/.244526",
       "source": "Anime News Network",
@@ -1274,6 +1766,18 @@
       "summary_ar": "New season airs in 2027"
     },
     {
+      "id": "d32063ea99cd5bc34ef3161d85c4d8ce",
+      "url": "https://comicbook.com/anime/news/hidives-biggest-new-anime-drops-new-trailer-ahead-of-2027-release-watch-now/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-06T21:10:00Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/HIDIVEs-Biggest-New-Anime.jpg?w=1056",
+      "title_original": "HIDIVE’s Biggest New Anime Drops New Trailer Ahead of 2027 Release – Watch Now",
+      "summary_original": "Image Credit: ©Nikumura-Q/Shogakukan/Fujido Group Media Communications Department HIDIVE is gearing up for Winter 2027 with exclusive content, and this anime is arguably the biggest series the platform has ever offered. Even though...",
+      "title_ar": "HIDIVE’s Biggest New Anime Drops New Trailer Ahead of 2027 Release – Watch Now",
+      "summary_ar": "Image Credit: ©Nikumura-Q/Shogakukan/Fujido Group Media Communications Department HIDIVE is gearing up for Winter 2027 with exclusive content, and this anime is arguably the biggest series the platform has ever offered. Even though..."
+    },
+    {
       "id": "cb6ed05bb4c570108d5a51ba48b67d38",
       "url": "https://screenrant.com/prime-video-answer-kpop-demon-hunters-oshi-no-ko/",
       "source": "ScreenRant",
@@ -1284,6 +1788,18 @@
       "summary_original": "With KPop Demon Hunters 2 years away, Prime Video has a dark three-season idol thriller featuring its own billion-stream hit.",
       "title_ar": "Prime Video Has Found Its Answer To KPop Demon Hunters",
       "summary_ar": "With KPop Demon Hunters 2 years away, Prime Video has a dark three-season idol thriller featuring its own billion-stream hit."
+    },
+    {
+      "id": "f035e9e49d1604b58ac69457050bbd59",
+      "url": "https://comicbook.com/anime/feature/dragon-ball-supers-new-remake-is-totally-unnecessary/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-06T20:32:00Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/04/Dragon-Ball-Super-Beerus-Remake-Goku-Anime.jpg?w=1056",
+      "title_original": "Dragon Ball Super’s New Remake Is Totally Unnecessary",
+      "summary_original": "Courtesy of Toei Animation Dragon Ball Super: Beerus had many fans excited as there hasn’t been much in the way of Dragon Ball media since the original Dragon Ball Super finished airing in 2018 and Dragon Ball DAIMA finished its one...",
+      "title_ar": "Dragon Ball Super’s New Remake Is Totally Unnecessary",
+      "summary_ar": "Courtesy of Toei Animation Dragon Ball Super: Beerus had many fans excited as there hasn’t been much in the way of Dragon Ball media since the original Dragon Ball Super finished airing in 2018 and Dragon Ball DAIMA finished its one..."
     },
     {
       "id": "567d5501b49d61569f92961c347a09d4",
@@ -1346,6 +1862,18 @@
       "summary_ar": "Demon Slayer Infinity Castle I is set to receive Deluxe and Standard Edition Blu-ray releases on February 23, 2027, in North America."
     },
     {
+      "id": "d3353da632056f8ed4d6c7d9d7c0e675",
+      "url": "https://comicbook.com/anime/news/spy-x-family-season-4-confirms-2027-crunchyroll-return-watch-trailer/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-06T19:28:00Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Spy-x-Family-Season-4-2027-Anime.jpg?w=1056",
+      "title_original": "Spy x Family Season 4 Confirms 2027 Crunchyroll Return – Watch Trailer",
+      "summary_original": "Image Courtesy of TOHO Animation Spy x Family is coming back for Season 4 of the anime next year, and now Crunchyroll has confirmed that they will be streaming the new episodes as they hit for fans outside of Japan. Spy x Family...",
+      "title_ar": "Spy x Family Season 4 Confirms 2027 Crunchyroll Return – Watch Trailer",
+      "summary_ar": "Image Courtesy of TOHO Animation Spy x Family is coming back for Season 4 of the anime next year, and now Crunchyroll has confirmed that they will be streaming the new episodes as they hit for fans outside of Japan. Spy x Family..."
+    },
+    {
       "id": "fb2ed65fee6eba0d015c7887e6ef33de",
       "url": "https://screenrant.com/greatest-manga-debate-one-piece-not-dragon-ball/",
       "source": "ScreenRant",
@@ -1356,6 +1884,18 @@
       "summary_original": "Dragon Ball ruled manga for decades, yet another Shonen Jump legend just set a 2026 sales record no series has ever matched.",
       "title_ar": "Sorry Dragon Ball, Another Legend Just Ended The Greatest Manga Debate With New Record",
       "summary_ar": "Dragon Ball ruled manga for decades, yet another Shonen Jump legend just set a 2026 sales record no series has ever matched."
+    },
+    {
+      "id": "596a81a470de7d74fb2804b5c458443d",
+      "url": "https://comicbook.com/tv-shows/news/bobs-burgers-creator-is-launching-a-new-hulu-animated-series-with-marvel-stars-more/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-06T18:50:09Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2025/07/Bobs-Burgers-Belcher-Family.jpg?w=1056",
+      "title_original": "Bob’s Burgers Creator Is Launching a New Hulu Animated Series With Marvel Stars & More",
+      "summary_original": "20th Television Animation The creator behind notable adult animated hits like Bob’s Burgers, Home Movies and more has now been confirmed to be launching a new animated series with Hulu with some major stars already joining the voice...",
+      "title_ar": "Bob’s Burgers Creator Is Launching a New Hulu Animated Series With Marvel Stars & More",
+      "summary_ar": "20th Television Animation The creator behind notable adult animated hits like Bob’s Burgers, Home Movies and more has now been confirmed to be launching a new animated series with Hulu with some major stars already joining the voice..."
     },
     {
       "id": "d45b72cefc9c8129405bed3a3149c89c",
@@ -1370,6 +1910,18 @@
       "summary_ar": "Crunchyroll has confirmed that SPY x FAMILY Season 4 will stream on its platform in 2027, releasing an official teaser trailer alongside the announcement."
     },
     {
+      "id": "234c660b059feafead67572bd0a628bc",
+      "url": "https://comicbook.com/anime/feature/dragon-ball-super-remake-just-gave-super-saiyan-blue-gokus-debut-a-major-upgrade/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-06T18:23:49Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/SSB-Goku-Dragon-Ball-Super-Beerus.png?w=1056",
+      "title_original": "Dragon Ball Super Remake Just Gave Super Saiyan Blue Goku’s Debut a Major Upgrade",
+      "summary_original": "©BIRD STUDIO/SHUEISHA, TOEI ANIMATION Dragon Ball Super: Beerus has kicked off the Resurrection F arc in full, and the remake series has really gone all out with the debut of Super Saiyan God Super Saiyan Goku in the latest episode....",
+      "title_ar": "Dragon Ball Super Remake Just Gave Super Saiyan Blue Goku’s Debut a Major Upgrade",
+      "summary_ar": "©BIRD STUDIO/SHUEISHA, TOEI ANIMATION Dragon Ball Super: Beerus has kicked off the Resurrection F arc in full, and the remake series has really gone all out with the debut of Super Saiyan God Super Saiyan Goku in the latest episode...."
+    },
+    {
       "id": "e91d83ff8480f69a5566d6d12b890a7e",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZUt5MTNockZfMGVLaTRxbk1Oc1BkUHhTa3FYNHRHQXhsZ28xZmllb1RXR0NPUlp4YnU0WmFtTFVRZGJzX1lXRTFnWnFWakhvcG9Qbnl4WmFPZHhHTGJFTUVaaU1SNUdTZURvdzQtNlNOVk5uVHdCRzBXbkdLU2lRMVJsb19VQ0R2RTk1NGdMQ3YxejRGbzRqLUJ6UDByZWRDODdCVUtDZ0Zvc0U1YnEwRExvc3p2ZXpzMjJDMFVydUp2TmxJOUF3MTNqamNtbURheXZSQjB4aGlHYW8?oc=5",
       "source": "Crunchyroll News",
@@ -1380,6 +1932,18 @@
       "summary_original": "Anime News, Top Stories & In-Depth Anime Insights Crunchyroll",
       "title_ar": "Anime News, Top Stories & In-Depth Anime Insights - Crunchyroll",
       "summary_ar": "Anime News, Top Stories & In-Depth Anime Insights Crunchyroll"
+    },
+    {
+      "id": "b0b6a6ff95d5c13593abf960916f2a92",
+      "url": "https://comicbook.com/anime/news/fairy-tails-classic-episodes-surprisingly-disappear-after-crunchyroll-removal/",
+      "source": "ComicBook Anime",
+      "category": "manga",
+      "published_at": "2026-12-06T17:42:32Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/06/Fairy-Tail-Natsu-Anime.jpg?w=1056",
+      "title_original": "Fairy Tail’s Classic Episodes Surprisingly Disappear After Crunchyroll Removal",
+      "summary_original": "Courtesy of Kodansha It turns out that Fairy Tail’s most classic episodes have surprisingly disappeared, and are now harder to find online than ever after it had been suddenly removed from Crunchyroll. Hiro Mashima’s Fairy Tail has had...",
+      "title_ar": "Fairy Tail’s Classic Episodes Surprisingly Disappear After Crunchyroll Removal",
+      "summary_ar": "Courtesy of Kodansha It turns out that Fairy Tail’s most classic episodes have surprisingly disappeared, and are now harder to find online than ever after it had been suddenly removed from Crunchyroll. Hiro Mashima’s Fairy Tail has had..."
     },
     {
       "id": "edf9082052ed348e841f046d1e9da589",
@@ -1394,6 +1958,18 @@
       "summary_ar": "New Galaxy Express 999 Anime Film Reveals Teaser Visual Crunchyroll"
     },
     {
+      "id": "8c20663f427f8a0db89676c6febaf798",
+      "url": "https://comicbook.com/anime/news/major-shonen-jump-anime-confirms-season-2-return-after-4-years-first-look-revealed/",
+      "source": "ComicBook Anime",
+      "category": "manga",
+      "published_at": "2026-12-06T17:13:11Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Undead-Unluck-Season-2-2028-Anime.png?w=1056",
+      "title_original": "Major Shonen Jump Anime Confirms Season 2 Return After 4 Years (First Look Revealed)",
+      "summary_original": "Image Courtesy of TMS Entertainment A major Shonen Jump anime series has now confirmed it’s coming back for Season 2, but it’s going to be a four year gap in between the seasons. The anime adaptation for Yoshifumi Tozuka’s Undead...",
+      "title_ar": "Major Shonen Jump Anime Confirms Season 2 Return After 4 Years (First Look Revealed)",
+      "summary_ar": "Image Courtesy of TMS Entertainment A major Shonen Jump anime series has now confirmed it’s coming back for Season 2, but it’s going to be a four year gap in between the seasons. The anime adaptation for Yoshifumi Tozuka’s Undead..."
+    },
+    {
       "id": "199da4e34b3a3f4b850cccd5d64ca41a",
       "url": "https://www.animenewsnetwork.com/review/because-i-the-true-saint-was-banished-that-country-is-done-for/volumes-1-6/.244409",
       "source": "Anime News Network",
@@ -1406,6 +1982,18 @@
       "summary_ar": "It probably won’t charm jaded fans who have had it up to here with saints and their storylines, but it’s a remarkably comfortable story."
     },
     {
+      "id": "aca00f9a762e90004fe9d295be392300",
+      "url": "https://comicbook.com/anime/news/netflixs-one-piece-season-3-gets-major-tease-from-original-creator-a-true-masterpiece/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-06T16:44:20Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/09/One-Piece-Netflix-Live-Action-Season-3-Straw-Hats.png?w=1056",
+      "title_original": "Netflix’s One Piece Season 3 Gets Major Tease From Original Creator “A True Masterpiece”",
+      "summary_original": "Courtesy of Netflix One Piece is now in the works on returning to Netflix next year with the third season of its live-action series, and the creator behind it all has given it his seal of approval by teasing it as “a true masterpiece.”...",
+      "title_ar": "Netflix’s One Piece Season 3 Gets Major Tease From Original Creator “A True Masterpiece”",
+      "summary_ar": "Courtesy of Netflix One Piece is now in the works on returning to Netflix next year with the third season of its live-action series, and the creator behind it all has given it his seal of approval by teasing it as “a true masterpiece.”..."
+    },
+    {
       "id": "cb1205d468fdcfa46b581a0e5ee654f4",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeUx5M3lELXg2VmROeVgzTHV0UDZrcEhBNFd3eUptWHFDdC1sVFA5ZmJHUEpvZjRUZ29scjJHdkxZcG5nWExpNHdGdThQelBBLXpfT1MyakVfNUpuWHJnQkpMX3liOUJRczUxajRMako0OFRCd09laEdmWHEyZk9aNXZyU0J1OGtYeGF0bkhxdjJoWkgwMDFjWTFBNU9JZTdSVG5tY3ZjYnFLY3hTOURpTjV3?oc=5",
       "source": "Crunchyroll News",
@@ -1416,6 +2004,18 @@
       "summary_original": "Undead Unluck Season 2 Anime Confirms 2028 Premiere with Super Teaser Visual Crunchyroll",
       "title_ar": "Undead Unluck Season 2 Anime Confirms 2028 Premiere with Super Teaser Visual - Crunchyroll",
       "summary_ar": "Undead Unluck Season 2 Anime Confirms 2028 Premiere with Super Teaser Visual Crunchyroll"
+    },
+    {
+      "id": "b301bc50dd5d8a2159f33adc7fff2b8d",
+      "url": "https://comicbook.com/anime/news/demon-slayer-infinity-castle-confirms-u-s-blu-ray-release-date-with-first-look/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-06T16:14:11Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2025/07/Demon-Slayer-Infinity-Castle-Movie-Tanjiro-Fight.jpg?w=1056",
+      "title_original": "Demon Slayer: Infinity Castle Confirms U.S. Blu-ray Release Date With First Look",
+      "summary_original": "©Koyoharu Gotoge / SHUEISHA, Aniplex, ufotable It’s been well over a year since Demon Slayer: Kimetsu no Yaiba Infinity Castle made its original debut across theaters in Japan, and now it’s finally set a date for its official Blu-ray...",
+      "title_ar": "Demon Slayer: Infinity Castle Confirms U.S. Blu-ray Release Date With First Look",
+      "summary_ar": "©Koyoharu Gotoge / SHUEISHA, Aniplex, ufotable It’s been well over a year since Demon Slayer: Kimetsu no Yaiba Infinity Castle made its original debut across theaters in Japan, and now it’s finally set a date for its official Blu-ray..."
     },
     {
       "id": "764032e3f9a03780cb566c56465c061a",
@@ -1440,6 +2040,18 @@
       "summary_original": "How Well Do You Know Beerus, the God of Destruction? Crunchyroll",
       "title_ar": "How Well Do You Know Beerus, the God of Destruction? - Crunchyroll",
       "summary_ar": "How Well Do You Know Beerus, the God of Destruction? Crunchyroll"
+    },
+    {
+      "id": "9ae440668b97d8ca3d20976bce4d34ef",
+      "url": "https://comicbook.com/anime/news/crunchyrolls-most-viral-anime-of-2027-drops-new-trailer-ahead-of-release-watch/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-06T15:45:45Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/The-Guy-She-Was-Interested-in-Wasnt-a-Guy-at-All-Crunchyroll-January-2027-Anime.jpg?w=1056",
+      "title_original": "Crunchyroll’s Most Viral Anime of 2027 Drops New Trailer Ahead of Release – Watch",
+      "summary_original": "Image Courtesy of Aniplex There’s a new anime coming to Crunchyroll next year that has gone viral with each of its promotional materials thus far, and it’s no mystery as to why thanks to a rocking new trailer ahead of its full premiere...",
+      "title_ar": "Crunchyroll’s Most Viral Anime of 2027 Drops New Trailer Ahead of Release – Watch",
+      "summary_ar": "Image Courtesy of Aniplex There’s a new anime coming to Crunchyroll next year that has gone viral with each of its promotional materials thus far, and it’s no mystery as to why thanks to a rocking new trailer ahead of its full premiere..."
     },
     {
       "id": "a5b2d7eb8623436f8913a8acc9681337",
@@ -1658,6 +2270,18 @@
       "summary_ar": "It's time to “moon prism power makeup!”"
     },
     {
+      "id": "c4bf766f5f86d3b16d7a88661de03f1b",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOGJDb0N0ODRCY1gxQ0NGSFI2cXpoeFZGLWxKVm9OeGJHZUhFUURqVXRYWlFlU3l1c25fQjVzclp4R3BjLU9ZZ0xPbUt3dFFIdk9RZ2xvaWs2NWQxU1JYZURzb2FMLUxaaTdUdVhmWmstWHNhalIzdFk2RmZQNlpqWlk5N3g5U0w0R2JtSjd4TFdVWmFOTHp6RHRmdTJLdlAwckxiQVBLMEN4TFk?oc=5",
+      "source": "Anime Trending",
+      "category": "anime",
+      "published_at": "2026-12-06T04:39:20Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Original Anime Maiden Blood Gets Bloody 1st Trailer, April 2027 Start - Anime Trending",
+      "summary_original": "Original Anime Maiden Blood Gets Bloody 1st Trailer, April 2027 Start Anime Trending",
+      "title_ar": "Original Anime Maiden Blood Gets Bloody 1st Trailer, April 2027 Start - Anime Trending",
+      "summary_ar": "Original Anime Maiden Blood Gets Bloody 1st Trailer, April 2027 Start Anime Trending"
+    },
+    {
       "id": "3ed369a232fa557be1d6a30194b32e7c",
       "url": "https://www.animenewsnetwork.com/news/2026-12-05/free-fire-daybreak-anime-will-stream-worldwide-for-free-on-youtube/.244516",
       "source": "Anime News Network",
@@ -1694,6 +2318,18 @@
       "summary_ar": "Hina Kino, Ami Koshimizu, Kenta Miyake join cast"
     },
     {
+      "id": "f3b0d6e20ea77e0ba1e2ac7273d3c1d4",
+      "url": "https://comicbook.com/anime/feature/dragon-ball-super-really-dropped-the-ball-with-beerus/",
+      "source": "ComicBook Anime",
+      "category": "manga",
+      "published_at": "2026-12-06T03:59:16Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Beerus-Dragon-Ball-Anime.jpg?w=1056",
+      "title_original": "Dragon Ball Super Really Dropped the Ball With Beerus",
+      "summary_original": "©BIRD STUDIO/SHUEISHA, TOEI ANIMATION Warning: This article contains spoilers from the Dragon Ball Super manga! One of the best things about Akira Toriyama’s Dragon Ball is that it has endless possibilities for the story to expand...",
+      "title_ar": "Dragon Ball Super Really Dropped the Ball With Beerus",
+      "summary_ar": "©BIRD STUDIO/SHUEISHA, TOEI ANIMATION Warning: This article contains spoilers from the Dragon Ball Super manga! One of the best things about Akira Toriyama’s Dragon Ball is that it has endless possibilities for the story to expand..."
+    },
+    {
       "id": "6bbe37bb8c04612fcc4042b8d0d6b614",
       "url": "https://animecorner.me/original-anime-maiden-blood-reveals-first-trailer-key-visual-additional-cast-and-april-2027-premiere/",
       "source": "Anime Corner",
@@ -1728,6 +2364,30 @@
       "summary_original": "Toilet-Bound Hanako-kun creator AidaIro drew a special Maomao & Jinshi illustration for The Apothecary Diaries: The Late Lady’s Treasure.",
       "title_ar": "Toilet-Bound Hanako-kun Creator Draws Maomao and Jinshi Illustration for The Apothecary Diaries Movie",
       "summary_ar": "Toilet-Bound Hanako-kun creator AidaIro drew a special Maomao & Jinshi illustration for The Apothecary Diaries: The Late Lady’s Treasure."
+    },
+    {
+      "id": "96cd81a5ff73611b2f91b0ff74b374dc",
+      "url": "https://comicbook.com/anime/list/5-2000s-anime-classics-that-still-hit-today/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-06T03:04:28Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Monster-Johan.jpg?w=1056",
+      "title_original": "5 2000s Anime Classics That Still Hit Today",
+      "summary_original": "Image Courtesy of Madhouse When it comes to anime classics, the 1990s is appreciated more than any other decade. It was the most revolutionary time for the industry since the medium broke into the global mainstream. It was also when...",
+      "title_ar": "5 2000s Anime Classics That Still Hit Today",
+      "summary_ar": "Image Courtesy of Madhouse When it comes to anime classics, the 1990s is appreciated more than any other decade. It was the most revolutionary time for the industry since the medium broke into the global mainstream. It was also when..."
+    },
+    {
+      "id": "151ca002e0c87d2afa40e9d3512e57a3",
+      "url": "https://comicbook.com/anime/news/dragon-ball-super-star-shares-support-for-dragon-ball-heroes-dub-release/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-06T02:00:43Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Dragon-Ball-Heroes.jpg?w=1056",
+      "title_original": "Dragon Ball Super Star Shares Support for Dragon Ball Heroes Dub Release",
+      "summary_original": "Image Courtesy of Toei Animation One of the VAs in Dragon Ball Super expresses his thoughts on wanting the English dub release of the most controversial series of the franchise yet. For over four decades, Dragon Ball has remained one...",
+      "title_ar": "Dragon Ball Super Star Shares Support for Dragon Ball Heroes Dub Release",
+      "summary_ar": "Image Courtesy of Toei Animation One of the VAs in Dragon Ball Super expresses his thoughts on wanting the English dub release of the most controversial series of the franchise yet. For over four decades, Dragon Ball has remained one..."
     },
     {
       "id": "97a9f622a5685756ed94d98e26fe8f9f",
@@ -1776,6 +2436,18 @@
       "summary_original": "Film opens in theaters in Japan on Friday",
       "title_ar": "The Apothecary Diaries Film Streams Final Trailer",
       "summary_ar": "Film opens in theaters in Japan on Friday"
+    },
+    {
+      "id": "dbd3bc53b2ae88a83eee75b95d7745ce",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GMHRnQ1VqMUlKamwzenpxNzZDZFdfNFEzVEh3cVl3QUNYcHNpM25abS1QSnBXSWFDY0Q3am9wa2RGTDR1LUQxQlhzU0V6X0t1QUV0YTZYQ1hPX0RMS2NzdHdOMUFzb0QwbUEw?oc=5",
+      "source": "Korean Webtoon News",
+      "category": "manhwa",
+      "published_at": "2026-12-05T23:00:00Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Naver Webtoon Enters AGF for the First Time Amid Revenue Limits of 'Preview' Model - 머니투데이",
+      "summary_original": "Naver Webtoon Enters AGF for the First Time Amid Revenue Limits of 'Preview' Model 머니투데이",
+      "title_ar": "Naver Webtoon Enters AGF for the First Time Amid Revenue Limits of 'Preview' Model - 머니투데이",
+      "summary_ar": "Naver Webtoon Enters AGF for the First Time Amid Revenue Limits of 'Preview' Model 머니투데이"
     },
     {
       "id": "3c5714a8b925e2fcbe3c4a359dce6060",
@@ -1850,6 +2522,18 @@
       "summary_ar": "With no active anime and a monthly schedule, Boruto just pulled off a stunning 2026 Shonen Jump record rivaling weekly giants."
     },
     {
+      "id": "939fcce34b11d034e64576f69da367c8",
+      "url": "https://comicbook.com/anime/news/major-shonen-jump-series-ends-after-14-years-with-final-release/",
+      "source": "ComicBook Anime",
+      "category": "manga",
+      "published_at": "2026-12-05T19:43:41Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Seraph-of-the-End-Shonen-Jump-Manga-Logo.jpg?w=1056",
+      "title_original": "Major Shonen Jump Series Ends After 14 Years With Final Release",
+      "summary_original": "Image Courtesy of Shueisha A major series from Shueisha’s Shonen Jump library has now come to an end after 14 years with the release of its final chapter. It’s been a wild year for Shonen Jump on a whole as 15 titles in the main...",
+      "title_ar": "Major Shonen Jump Series Ends After 14 Years With Final Release",
+      "summary_ar": "Image Courtesy of Shueisha A major series from Shueisha’s Shonen Jump library has now come to an end after 14 years with the release of its final chapter. It’s been a wild year for Shonen Jump on a whole as 15 titles in the main..."
+    },
+    {
       "id": "03207c50bb11d9e9ae74942d72e78817",
       "url": "https://animecorner.me/black-clover-season-2-brings-back-black-catcher-by-vicke-blanka-in-episode-10-releases-special-video/",
       "source": "Anime Corner",
@@ -1860,6 +2544,18 @@
       "summary_original": "Black Clover Season 2 brought back another one of the original anime’s opening theme songs, “Black Catcher” by Vickeblanka, as an insert song in Episode 10.",
       "title_ar": "Black Clover Season 2 Brings Back “Black Catcher” by Vicke Blanka in Episode 10, Releases Special Video",
       "summary_ar": "Black Clover Season 2 brought back another one of the original anime’s opening theme songs, “Black Catcher” by Vickeblanka, as an insert song in Episode 10."
+    },
+    {
+      "id": "1f08350dc0f091fe41f6ffd1903d99d6",
+      "url": "https://comicbook.com/anime/news/blue-eye-samurai-season-2-hypes-mizus-revenge-with-new-trailers-watch-now/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-05T19:07:04Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Blue-Eye-Samurai-Season-2-Netflix-Mizu.jpg?w=1056",
+      "title_original": "Blue Eye Samurai Season 2 Hypes Mizu’s Revenge With New Trailers – Watch Now",
+      "summary_original": "Image Courtesy of Netflix Blue Eye Samurai is taking Mizu further down the path of revenge with Season 2 next year, and Netflix is getting ready for what’s next with some special new trailers highlighting her comeback. Blue Eye...",
+      "title_ar": "Blue Eye Samurai Season 2 Hypes Mizu’s Revenge With New Trailers – Watch Now",
+      "summary_ar": "Image Courtesy of Netflix Blue Eye Samurai is taking Mizu further down the path of revenge with Season 2 next year, and Netflix is getting ready for what’s next with some special new trailers highlighting her comeback. Blue Eye..."
     },
     {
       "id": "7b6dc501b34be57063fd97572fe07ae0",
@@ -1874,6 +2570,18 @@
       "summary_ar": "MURCIÉLAGO has revealed its main trailer and key visual, along with two additional voice cast members and the opening theme song by ALI."
     },
     {
+      "id": "8f9267004e84fe2bfbae7224a65545cb",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOGNmWXN5NmlPQVpVdk1uNlkzUjZpd0pLYjN2STlVc2RKMTAtMmVKcmsxeHE1dUtXbEV5RWwwQWRsXzZPYzRxWkRNU2tJRnZWT3Vtd19UQ3hQREtfcVcyTi1EdUtIQnh4SDM4QWw4MzU1VExsYThUMmYzZWpzT0lVV1VrUUtJbExMaXBGdlZXMnhUWDh4UlNaOTJpdW5ZZWxGZzlRLU5VTE9uWGJLVm1lWmYtQmtCRGg0WkJ0Wl9DN0c5VktFTS1tbQ?oc=5",
+      "source": "Anime Trending",
+      "category": "anime",
+      "published_at": "2026-12-05T18:46:35Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Red Riding Hood: A Detective Story Reveals New Visual, Trailer, Theme Songs & More Cast Members - Anime Trending",
+      "summary_original": "Red Riding Hood: A Detective Story Reveals New Visual, Trailer, Theme Songs & More Cast Members Anime Trending",
+      "title_ar": "Red Riding Hood: A Detective Story Reveals New Visual, Trailer, Theme Songs & More Cast Members - Anime Trending",
+      "summary_ar": "Red Riding Hood: A Detective Story Reveals New Visual, Trailer, Theme Songs & More Cast Members Anime Trending"
+    },
+    {
       "id": "3a5b13fa51ef227e17d43b410edeae26",
       "url": "https://www.animenewsnetwork.com/news/2026-12-05/murcielago-anime-new-video-unveils-more-cast-theme-songs-january-9-debut/.244502",
       "source": "Anime News Network",
@@ -1884,6 +2592,18 @@
       "summary_original": "Nichika Ōmori, Yō Taichi join cast",
       "title_ar": "Murciélago Anime's New Video Unveils More Cast, Theme Songs, January 9 Debut",
       "summary_ar": "Nichika Ōmori, Yō Taichi join cast"
+    },
+    {
+      "id": "bf718f5b7b574b7e9b54ff492a31afb6",
+      "url": "https://comicbook.com/anime/news/jujutsu-kaisen-just-won-tiktoks-anime-of-the-year-ahead-of-season-4/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-05T18:32:34Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/01/Jujutsu-Kaisen-Season-3-Opening-Yuji.jpg?w=1056",
+      "title_original": "Jujutsu Kaisen Just Won TikTok’s Anime of the Year Ahead of Season 4",
+      "summary_original": "Courtesy of TOHO Animation Jujutsu Kaisen is now in the works on Season 4 of the anime, and the franchise is wrapping up the year with a major award to go out on. Jujutsu Kaisen really dominated the start of the year with the premiere...",
+      "title_ar": "Jujutsu Kaisen Just Won TikTok’s Anime of the Year Ahead of Season 4",
+      "summary_ar": "Courtesy of TOHO Animation Jujutsu Kaisen is now in the works on Season 4 of the anime, and the franchise is wrapping up the year with a major award to go out on. Jujutsu Kaisen really dominated the start of the year with the premiere..."
     },
     {
       "id": "afbc83bcc43d2b320cf461496a26f555",
@@ -1910,6 +2630,42 @@
       "summary_ar": "I'm not against Koyuki and Minato getting together at all, but I can't be the only one that thinks it's way too soon for this to happen right?"
     },
     {
+      "id": "f81178a1cd16334f42036c5475680800",
+      "url": "https://comicbook.com/tv-shows/news/the-amazing-digital-circus-confirms-return-with-new-series-watch-first-look-trailer/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-05T18:03:16Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/The-Amazing-Digital-Circus-Sideshow.jpg?w=1056",
+      "title_original": "The Amazing Digital Circus Confirms Return With New Series – Watch First Look Trailer",
+      "summary_original": "Image Courtesy of GLITCH The Amazing Digital Circus is officially coming back with a new series filled with new episodes exploring more of the characters and story from the fan favorite series. The Amazing Digital Circus has been one...",
+      "title_ar": "The Amazing Digital Circus Confirms Return With New Series – Watch First Look Trailer",
+      "summary_ar": "Image Courtesy of GLITCH The Amazing Digital Circus is officially coming back with a new series filled with new episodes exploring more of the characters and story from the fan favorite series. The Amazing Digital Circus has been one..."
+    },
+    {
+      "id": "02c8cf856702c0df128debe4b3afa813",
+      "url": "https://comicbook.com/anime/feature/dragon-balls-evil-saiyan-is-the-key-to-the-next-ultra-transformation/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-05T17:40:00Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2025/11/Dragon-Ball-Cumber.jpeg?w=1056",
+      "title_original": "Dragon Ball’s Evil Saiyan Is the Key to the Next Ultra Transformation",
+      "summary_original": "Image Courtesy of Toei Animation Canon characters got first dibs on the ultra transformations, but it’s time to add the first ultra transformation to a non-canon character with Cumber. The Evil Saiyan, as he’s known in Super Dragon...",
+      "title_ar": "Dragon Ball’s Evil Saiyan Is the Key to the Next Ultra Transformation",
+      "summary_ar": "Image Courtesy of Toei Animation Canon characters got first dibs on the ultra transformations, but it’s time to add the first ultra transformation to a non-canon character with Cumber. The Evil Saiyan, as he’s known in Super Dragon..."
+    },
+    {
+      "id": "2265073ce1371c70a5f19556a3499f7f",
+      "url": "https://comicbook.com/anime/news/hidive-confirms-major-2027-returning-anime-for-season-3-after-3-years-watch-trailer/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-05T17:17:44Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/The-Dangers-in-My-Heart-Season-3-HIDIVE-2027-Anime.jpg?w=1056",
+      "title_original": "HIDIVE Confirms Major 2027 Returning Anime for Season 3 After 3 Years – Watch Trailer",
+      "summary_original": "©Norio Sakurai(AKITASHOTEN)/The Dangers in My Heart Committee HIDIVE has locked down a major returning anime franchise coming back for its third season next year, and has dropped the first look trailer at what’s coming in the new...",
+      "title_ar": "HIDIVE Confirms Major 2027 Returning Anime for Season 3 After 3 Years – Watch Trailer",
+      "summary_ar": "©Norio Sakurai(AKITASHOTEN)/The Dangers in My Heart Committee HIDIVE has locked down a major returning anime franchise coming back for its third season next year, and has dropped the first look trailer at what’s coming in the new..."
+    },
+    {
       "id": "1792df26797162d2dd1c1f111ed62110",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRHRMQlcyZ0N2NHBCUkE0cS1EYTZBdWc2R01HQ1Rvdl96ZnVoT2FDOU02VTU4OVpzVDdqOVRBZllqcm5qYjR5T1l2NmNaUlJkRUJzaldMTUlfQldKVTh1dlN6Yy12VzhiNnRraG1ZWTBnbWJLSXU0UmM3M3ZhV1VZRTdtSjhDbGxiNzd0NnZXRWZvWkdSSmx6VVhGY01FbEVqOFA1WjUxUQ?oc=5",
       "source": "Crunchyroll News",
@@ -1932,6 +2688,54 @@
       "summary_original": "Not only is this the best arc of the series so far, but it also makes many of the weaker arcs better in retrospect.",
       "title_ar": "That Time I Got Reincarnated as a Slime Season 4 Episodes 85-96 Anime Review",
       "summary_ar": "Not only is this the best arc of the series so far, but it also makes many of the weaker arcs better in retrospect."
+    },
+    {
+      "id": "ababa83d4c1d5fc0f2049fc14ba5cc13",
+      "url": "https://comicbook.com/anime/news/shonen-jumps-best-new-anime-confirms-streaming-date-platform-ahead-of-2027-premiere/",
+      "source": "ComicBook Anime",
+      "category": "manga",
+      "published_at": "2026-12-05T16:53:06Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Akane-banashi-Season-2-Shonen-Jump-2027-Anime.jpg?w=1056",
+      "title_original": "Shonen Jump’s Best New Anime Confirms Streaming Date & Platform Ahead of 2027 Premiere",
+      "summary_original": "©Yuki Suenaga, Takamasa Moue / SHUEISHA, Akane-banashi Committee One of the major anime adaptation breakouts from Shueisha’s Weekly Shonen Jump magazine is coming back with its second season this January, and has now confirmed its...",
+      "title_ar": "Shonen Jump’s Best New Anime Confirms Streaming Date & Platform Ahead of 2027 Premiere",
+      "summary_ar": "©Yuki Suenaga, Takamasa Moue / SHUEISHA, Akane-banashi Committee One of the major anime adaptation breakouts from Shueisha’s Weekly Shonen Jump magazine is coming back with its second season this January, and has now confirmed its..."
+    },
+    {
+      "id": "cc88aed74029fc18aadf1bf7425f5834",
+      "url": "https://comicbook.com/anime/news/the-apothecary-diaries-drops-final-movie-trailer-ahead-of-release-watch-now/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-05T16:28:26Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Maomao-The-Apothecary-Diaries-Movie-The-Late-Ladys-Treasure.jpg?w=1056",
+      "title_original": "The Apothecary Diaries Drops Final Movie Trailer Ahead of Release – Watch Now",
+      "summary_original": "Image Courtesy of TOHO Animation The Apothecary Diaries is coming to the big screen with its first feature film effort, and now fans have gotten a new look at what to expect with its final trailer ahead of its big premiere in Japan....",
+      "title_ar": "The Apothecary Diaries Drops Final Movie Trailer Ahead of Release – Watch Now",
+      "summary_ar": "Image Courtesy of TOHO Animation The Apothecary Diaries is coming to the big screen with its first feature film effort, and now fans have gotten a new look at what to expect with its final trailer ahead of its big premiere in Japan...."
+    },
+    {
+      "id": "a53d9b160d55f70b168483eba5084913",
+      "url": "https://comicbook.com/anime/news/netflix-confirms-jojos-bizarre-adventure-steel-ball-run-2027-return-date-watch-trailer/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-05T15:56:45Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/JoJos-Bizarre-Adventure-Steel-Ball-Run-4th-Stage-Netflix-2027.jpg?w=1056",
+      "title_original": "Netflix Confirms JoJo’s Bizarre Adventure: Steel Ball Run 2027 Return Date – Watch Trailer",
+      "summary_original": "Image Courtesy of Warner Bros. Japan JoJo’s Bizarre Adventure: Steel Ball Run has wrapped up its run of episodes for the year with Netflix, and has already confirmed a release date for its next big season coming next year. JoJo’s...",
+      "title_ar": "Netflix Confirms JoJo’s Bizarre Adventure: Steel Ball Run 2027 Return Date – Watch Trailer",
+      "summary_ar": "Image Courtesy of Warner Bros. Japan JoJo’s Bizarre Adventure: Steel Ball Run has wrapped up its run of episodes for the year with Netflix, and has already confirmed a release date for its next big season coming next year. JoJo’s..."
+    },
+    {
+      "id": "36b6be1e02e232072e06fd7f2bd1c59b",
+      "url": "https://comicbook.com/anime/news/new-killer-shark-isekai-has-to-be-the-wildest-anime-yet-watch-trailer/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-05T15:31:00Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Killer-Shark-in-Another-World.jpg?w=1056",
+      "title_original": "New Killer Shark Isekai Has to Be the Wildest Anime Yet – Watch Trailer",
+      "summary_original": "Image courtesy of Studio Rings Just when you thought isekai anime couldn’t get any more different, Killer Shark in Another World proves that the genre still has plenty of variety. Isekai has become one of the most popular genres in the...",
+      "title_ar": "New Killer Shark Isekai Has to Be the Wildest Anime Yet – Watch Trailer",
+      "summary_ar": "Image courtesy of Studio Rings Just when you thought isekai anime couldn’t get any more different, Killer Shark in Another World proves that the genre still has plenty of variety. Isekai has become one of the most popular genres in the..."
     },
     {
       "id": "2e79ca454cdbfcd0eebbb6b5a42c8662",
@@ -2196,210 +3000,6 @@
       "summary_original": "Cure Answer had her turn. Now it's time for her partner",
       "title_ar": "Star Detective Precure's Cure Mystique Joins Street Fighter 6 Posing",
       "summary_ar": "Cure Answer had her turn. Now it's time for her partner"
-    },
-    {
-      "id": "9b1f5de84058cdcd82880917443c7d6d",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUkltcl84ckRVOXVHMUVhUXBrcWhOTmxoY2NWMUJ6akhXMFhpaUtweDQ1bjQzdmFsdXBZcWllNS1TSms3TDBNbEdlV3l4c1RDNUVuQVRTeDQ3R3VXMWhJTnVNOGdrLTVDVkQ2ZmtkcjdXOTRsY0dsUTM1QjlvMFZKS3o5OWtJQWVzQU5mcHVaQlR1REdOQkpCWUJkd2E3QU9weXVTTWY4d3l0RFdVYnRVZVItNFh2Zk9reHYwLXpn?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-05T03:00:00Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "The Apothecary Diaries: The Late Lady’s Treasure Anime Film Releases Final Trailer - Crunchyroll",
-      "summary_original": "The Apothecary Diaries: The Late Lady’s Treasure Anime Film Releases Final Trailer Crunchyroll",
-      "title_ar": "The Apothecary Diaries: The Late Lady’s Treasure Anime Film Releases Final Trailer - Crunchyroll",
-      "summary_ar": "The Apothecary Diaries: The Late Lady’s Treasure Anime Film Releases Final Trailer Crunchyroll"
-    },
-    {
-      "id": "d7b98a6f50f62218460ea6e3df00988f",
-      "url": "https://www.animenewsnetwork.com/review/suikoden-the-anime/episodes-8-9/.244458",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-05T01:30:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHF/cms/episode-review.5/244458/suikoden89.png.jpg",
-      "title_original": "Suikoden: The Anime ‒ Episodes 8-9",
-      "summary_original": "I certainly did not have “Riliu befriends a fantasy-alt Doggie Kruger voice by Takaya Kuroda aka Mister Kazuma Kiryu himself” on my 2026 bingo card.",
-      "title_ar": "Suikoden: The Anime ‒ Episodes 8-9",
-      "summary_ar": "I certainly did not have “Riliu befriends a fantasy-alt Doggie Kruger voice by Takaya Kuroda aka Mister Kazuma Kiryu himself” on my 2026 bingo card."
-    },
-    {
-      "id": "07b901143ae9f97dfbde9c6f588daae0",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-04/street-fighter-duel-smartphone-rpg-to-end-global-service-on-march-1/.244344",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-05T01:21:45Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gA0/cms/news.10/244344/hycltudasaa0ueu.jpg",
-      "title_original": "Street Fighter: Duel Smartphone RPG to End Global Service on March 1",
-      "summary_original": "Game launched in November 2020",
-      "title_ar": "Street Fighter: Duel Smartphone RPG to End Global Service on March 1",
-      "summary_ar": "Game launched in November 2020"
-    },
-    {
-      "id": "dca39b9f88020ebc5ffd59a6c8ca9fa1",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-04/midori-tayama-k-pop-themed-manga-girl-crush-resumes-serialization/.244301",
-      "source": "Anime News Network",
-      "category": "manga",
-      "published_at": "2026-12-05T00:57:58Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY8/cms/news.10/244301/81xnb-scmcl.sl1500.jpg",
-      "title_original": "Midori Tayama's K-Pop-Themed Manga Girl Crush Resumes Serialization",
-      "summary_original": "Series enters irregular schedule with a break after every two chapters",
-      "title_ar": "Midori Tayama's K-Pop-Themed Manga Girl Crush Resumes Serialization",
-      "summary_ar": "Series enters irregular schedule with a break after every two chapters"
-    },
-    {
-      "id": "0b116015abe08fa6c33a64eddbaed498",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNWtYeEhsVm82UmFLUU9LcGlLTjY4Vk9Yb3I0Y0NMV3Vwb0Z0YmVETEJGS0hlQjliRTFTTEprVFkzQmo2MGF5eGtaVVFvZkJ6Q045dW54RFlpSDJUM3pVb1h2Tjcta21ubDMwRDlBODNoeXhUNWF1Y1c2eXhRYThuV2lQdHdHdmU2bDBRbHJ5UVdnaER2UmRoNFlRUTdaTVpfVC1PQk5kVzhaWU93NFc3dExIRzY4ekpJVWRIUnBIVkk?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-05T00:56:00Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "Witch on the Holy Night Anime Film Releases New Trailer Featuring Original Game's Ending Theme - Crunchyroll",
-      "summary_original": "Witch on the Holy Night Anime Film Releases New Trailer Featuring Original Game's Ending Theme Crunchyroll",
-      "title_ar": "Witch on the Holy Night Anime Film Releases New Trailer Featuring Original Game's Ending Theme - Crunchyroll",
-      "summary_ar": "Witch on the Holy Night Anime Film Releases New Trailer Featuring Original Game's Ending Theme Crunchyroll"
-    },
-    {
-      "id": "f0e38b6c4d3fee513bfedc800b64ec54",
-      "url": "https://www.animenewsnetwork.com/review/suikoden-the-anime/episode-7/.244457",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-05T00:30:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEJ/cms/episode-review.5/244457/suikoden7.png.jpeg",
-      "title_original": "Suikoden: The Anime ‒ Episode 7",
-      "summary_original": "I understand the intent behind these game-style stylizations, but they didn't look good and robbed the battle of any sense of scale.",
-      "title_ar": "Suikoden: The Anime ‒ Episode 7",
-      "summary_ar": "I understand the intent behind these game-style stylizations, but they didn't look good and robbed the battle of any sense of scale."
-    },
-    {
-      "id": "ea1d513d74f8eb63fd267d8f63009f64",
-      "url": "https://www.animenewsnetwork.com/review/steel-ball-run-jojo-bizarre-adventure/episode-12/.244481",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-04T23:26:50Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gED/cms/episode-review.5/244481/sbr-ep-12-review-image.png.jpg",
-      "title_original": "STEEL BALL RUN JoJo's Bizarre Adventure ‒ Episode 12",
-      "summary_original": "While this finish was far from climactic, this season clearly marked the start of what’s set to be a new high-water mark for battle shonen anime.",
-      "title_ar": "STEEL BALL RUN JoJo's Bizarre Adventure ‒ Episode 12",
-      "summary_ar": "While this finish was far from climactic, this season clearly marked the start of what’s set to be a new high-water mark for battle shonen anime."
-    },
-    {
-      "id": "54e8ffcccfb964a1f7f16a1a1442d411",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-04/webtoon-based-live-action-series-nameless-lantern-to-debut-in-2027/.244467",
-      "source": "Anime News Network",
-      "category": "manga",
-      "published_at": "2026-12-04T22:15:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/news.10/244467/kakaotalk-20250908-173000909-02.jpg",
-      "title_original": "Webtoon-Based Live-Action Series Nameless Lantern to Debut in 2027",
-      "summary_original": "Actor Jong-hyeop Chae will star in series as king's second son who is known for his handsome appearance, abilities in both literary & martial arts",
-      "title_ar": "Webtoon-Based Live-Action Series Nameless Lantern to Debut in 2027",
-      "summary_ar": "Actor Jong-hyeop Chae will star in series as king's second son who is known for his handsome appearance, abilities in both literary & martial arts"
-    },
-    {
-      "id": "9474eb8c4ef0e3e880b3484887c57405",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-04/omniscient-reader-wins-grand-prize-at-2026-world-webtoon-awards/.244466",
-      "source": "Anime News Network",
-      "category": "manga",
-      "published_at": "2026-12-04T20:15:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g81/encyc/A32905-1863106313.1720336141.jpg",
-      "title_original": "Omniscient Reader Wins Grand Prize at 2026 World Webtoon Awards",
-      "summary_original": "Other winners included: A Man's Man , Formula for Romance , Savior of Divine Blood , Yumi's Cells",
-      "title_ar": "Omniscient Reader Wins Grand Prize at 2026 World Webtoon Awards",
-      "summary_ar": "Other winners included: A Man's Man , Formula for Romance , Savior of Divine Blood , Yumi's Cells"
-    },
-    {
-      "id": "d5a5e24c6df6a2a3bb3f0f853e2c5c69",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-04/new-live-action-hana-kimi-series-casts-manahiro-ishikawa/.244347",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-04T18:15:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ1/cms/news.10/244347/manahiro-ishikawa.jpg",
-      "title_original": "New Live-Action Hana-Kimi Series Casts Manahiro Ishikawa",
-      "summary_original": "Ishikawa plays Takeshi Kitahanada",
-      "title_ar": "New Live-Action Hana-Kimi Series Casts Manahiro Ishikawa",
-      "summary_ar": "Ishikawa plays Takeshi Kitahanada"
-    },
-    {
-      "id": "0f385c941f21e7d098def68db4793eeb",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY00tQU9yTDdNYjRwN3BpODRWTDdWNUdVNmM4eks5TUtqMm9VQTRYNlZjOW5sS2o4dDZRSVU0bE1qM2ZORVNBdE5zdXBqcTJIX29kZm80ejc3OF9uSnBzaGxZQXVzUWRaZ3NSQ0RnRlY1Rk1PNmN0WlhRQTQ3RlBNVUE2Z1hCTGplVHpJY2dQRHFHYVZjQ2I0YWpTTUhCOV9WUE5PX3o0T1JMRGh2a251N1JLZnlhU0lBMVQzbkxscHAtYlhGaWlN?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-04T17:41:00Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "The Apothecary Diaries Season 3 Anime Releases Collab Music Video Featuring Yorushika Opening Song - Crunchyroll",
-      "summary_original": "The Apothecary Diaries Season 3 Anime Releases Collab Music Video Featuring Yorushika Opening Song Crunchyroll",
-      "title_ar": "The Apothecary Diaries Season 3 Anime Releases Collab Music Video Featuring Yorushika Opening Song - Crunchyroll",
-      "summary_ar": "The Apothecary Diaries Season 3 Anime Releases Collab Music Video Featuring Yorushika Opening Song Crunchyroll"
-    },
-    {
-      "id": "5a69cb5aeabdc8e81212299ce45f5a1d",
-      "url": "https://www.animenewsnetwork.com/review/mashle/magic-and-muscles/volumes-1-9/.244081",
-      "source": "Anime News Network",
-      "category": "manga",
-      "published_at": "2026-12-04T17:00:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIG/cms/review.2/244081/mashle1-cover.png.jpg",
-      "title_original": "Mashle: Magic and Muscles Volumes 1-9 Manga Review",
-      "summary_original": "Mash Burnedead has absolutely no magical ability, but he does have something else: muscles. Are muscles and a love for cream puffs enough to survive in an increasingly hostile world?",
-      "title_ar": "Mashle: Magic and Muscles Volumes 1-9 Manga Review",
-      "summary_ar": "Mash Burnedead has absolutely no magical ability, but he does have something else: muscles. Are muscles and a love for cream puffs enough to survive in an increasingly hostile world?"
-    },
-    {
-      "id": "0172a38e497b73ce3343cd24a858c57a",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPam56VTNrMXJWbHZfVGI3dW9EUkxydE1fMERsWFJoLXlzMEx0Qk5Ibmk4NXRvY3Y0QzBBcmlaUUk2SmJrU0QtMmpyU1ZXN05SQ2xTMW1OZ0FJN3pCcXlHYzUwZXdNNTVSdkxJY3ZGOWVmZjBNemxNb0lmM253ZldjdDZn?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-04T17:00:00Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "10 Historical Romance Anime That’ll Make You Swoon - Crunchyroll",
-      "summary_original": "10 Historical Romance Anime That’ll Make You Swoon Crunchyroll",
-      "title_ar": "10 Historical Romance Anime That’ll Make You Swoon - Crunchyroll",
-      "summary_ar": "10 Historical Romance Anime That’ll Make You Swoon Crunchyroll"
-    },
-    {
-      "id": "274eb8fbb46396a5e9e89378a12fff73",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-04/ai-okaue-roar-a-star-in-the-abyss-manga-resumes-after-almost-2-years/.244358",
-      "source": "Anime News Network",
-      "category": "manga",
-      "published_at": "2026-12-04T16:15:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGB/cms/news.10/244358/roar.jpg",
-      "title_original": "Ai Okaue's Roar: A Star in the Abyss Manga Resumes After Almost 2 Years",
-      "summary_original": "Manga went on hiatus in 2025 for Okaue to focus on son's college exams, her injured hand's rehabilitation",
-      "title_ar": "Ai Okaue's Roar: A Star in the Abyss Manga Resumes After Almost 2 Years",
-      "summary_ar": "Manga went on hiatus in 2025 for Okaue to focus on son's college exams, her injured hand's rehabilitation"
-    },
-    {
-      "id": "c0f3137f0372471d1b746218a3022ba4",
-      "url": "https://www.animenewsnetwork.com/this-week-in-games/2026-12-04/generating-problems/.244351",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-04T15:00:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gII/cms/this-week-in-games/244351/satsuki-thumbnail.png.jpg",
-      "title_original": "This Week in Games - Generating Problems",
-      "summary_original": "Generative AI may be ruining everything for everyone, but at least we know why American Kirby is so angry.",
-      "title_ar": "This Week in Games - Generating Problems",
-      "summary_ar": "Generative AI may be ruining everything for everyone, but at least we know why American Kirby is so angry."
-    },
-    {
-      "id": "e96dbb37b150169a4aafe7dde3088b06",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZnBsWmxkQnhkX2M3Zm16VllXLUNsSWFsa0g3VzJyS1RxdGF0bFppUUtucUY4VHdkblRQZTdFY00tdHZXTWF6R282VTNia0VhR2tRMjdqdmc3b2tlLWFfSVBoUXpnNExhNjBTeE80ZG1nLXlnajZFOUVtQkdhY3dCT3c3dTNtbmVXVGJNRVZoZHkxY1NqaXJTaE5WQnlXM1VWOU9vMFdPUVE1QQ?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-04T14:25:00Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "Sotsugyo Album no Kanojo-tachi Anime Adaptation Announced - Crunchyroll",
-      "summary_original": "Sotsugyo Album no Kanojo-tachi Anime Adaptation Announced Crunchyroll",
-      "title_ar": "Sotsugyo Album no Kanojo-tachi Anime Adaptation Announced - Crunchyroll",
-      "summary_ar": "Sotsugyo Album no Kanojo-tachi Anime Adaptation Announced Crunchyroll"
-    },
-    {
-      "id": "8121a0aea14315962efbd3a5556553ed",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-04/panzer-dragoon-ii-zwei-remake-game-launches-january-21/.244419",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-04T14:15:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gM4/youtube/HMdg9Q3O2j0.jpg",
-      "title_original": "Panzer Dragoon II Zwei: Remake Game Launches January 21",
-      "summary_original": "Remake will be available for PS5, Switch 2, Xbox Series X|S, PC",
-      "title_ar": "Panzer Dragoon II Zwei: Remake Game Launches January 21",
-      "summary_ar": "Remake will be available for PS5, Switch 2, Xbox Series X|S, PC"
     }
   ]
 }
