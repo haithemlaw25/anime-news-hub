@@ -1,6 +1,44 @@
 {
-  "last_updated": "2026-12-08T13:41:00Z",
+  "last_updated": "2026-12-08T13:56:00Z",
   "articles": [
+    {
+      "id": "a3410a064ada1bcd21ff7c6b3b9e7184",
+      "url": "https://anilist.co/manga/220782",
+      "source": "AniList",
+      "category": "manhwa",
+      "published_at": "2026-12-08T13:52:51Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx220782-q6WMyr3wTXXT.jpg",
+      "title_original": "New Manhwa Announcement: kiDnap GAME",
+      "summary_original": "New Manhwa Announcement on AniList.",
+      "title_ar": "إعلان مانهوا جديد: kiDnap GAME",
+      "summary_ar": "إعلان مانهوا جديد على AniList.",
+      "youtube_id": null,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "score": null
+    },
+    {
+      "id": "075d13316547e5f1bf0ed93ebfa947f1",
+      "url": "https://anilist.co/manga/220780",
+      "source": "AniList",
+      "category": "manhwa",
+      "published_at": "2026-12-08T13:52:51Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx220780-kCE0NzmzYG8G.jpg",
+      "title_original": "New Manhwa Announcement: Choeaewa Gangadi",
+      "summary_original": "My hobby is fangirling over idols with \"puppy-like\" features, and my job is a dog trainer, I just love every single dog in the world! This is a healing romance about \"Jayeon,\" a protagonist who only has eyes for idols with puppy-like...",
+      "title_ar": "إعلان مانهوا جديد: Choeaewa Gangadi",
+      "summary_ar": "هوايتي هي الإعجاب المفرط بالآيدول الذين يمتلكون ملامح \"شبيهة بالجراء\"، وعملِي هو مدرب كلاب، فأنا أحب كل كلب في العالم! هذه قصة رومانسية شافية عن \"Jayeon\"، البطل الذي لا يملك سوى عيون للآيدول الذين يمتلكون ملامح شبيهة بالجراء.",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "score": null
+    },
     {
       "id": "c8d9646ef403323aaf31d087c2c77390",
       "url": "https://anilist.co/anime/220665",
@@ -1217,8 +1255,8 @@
       "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/12/spy_x_family_movie_anya.jpg",
       "title_original": "Crunchyroll Officially Confirms Spy x Family Season 4 and 4 More Anime Releases for 2027",
       "summary_original": "Spy x Family and four more of the most hotly-anticipated anime of 2027 just got a major update from Crunchyroll, and fans will love it.",
-      "title_ar": "Crunchyroll Officially Confirms Spy x Family Season 4 and 4 More Anime Releases for 2027",
-      "summary_ar": "Spy x Family and four more of the most hotly-anticipated anime of 2027 just got a major update from Crunchyroll, and fans will love it."
+      "title_ar": "Crunchyroll تؤكد رسميًا موسم Spy x Family 4 وأربعة إصدارات أنمي أخرى لعام 2027",
+      "summary_ar": "حصل Spy x Family وأربعة أنميات أخرى من أكثر الأعمال المنتظرة لعام 2027 على تحديث كبير من Crunchyroll، وسيفرح المعجبون بذلك."
     },
     {
       "id": "29fb058e379f4763f2f9ef81b937d818",
@@ -1229,8 +1267,8 @@
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY6/youtube/9aCpYTMD5Xw.jpg",
       "title_original": "Stranger Than Heaven Game Reveals Final Story Trailer, Teases Major Announcement on December 17",
       "summary_original": "Game launches on January 15 for Xbox Series X|S, PlayStation 5, PC via Steam",
-      "title_ar": "Stranger Than Heaven Game Reveals Final Story Trailer, Teases Major Announcement on December 17",
-      "summary_ar": "Game launches on January 15 for Xbox Series X|S, PlayStation 5, PC via Steam"
+      "title_ar": "لعبة Stranger Than Heaven تكشف العرض التشويقي للقصة النهائية، وتلمّح إلى إعلان كبير في 17 ديسمبر",
+      "summary_ar": "تُطلق اللعبة في 15 يناير لأجهزة Xbox Series X|S، PlayStation 5، والكمبيوتر عبر Steam."
     },
     {
       "id": "8d45667e5bfc275ef48203a918a33d48",
@@ -1241,8 +1279,8 @@
       "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Look-Back-Movie.jpg?w=1056",
       "title_original": "5 New Anime Guaranteed to Make You Cry",
       "summary_original": "Image Courtesy of Studio Durian While the anime industry offers a ton of exciting Shonen series with thrilling battles and comedy moments, some stories can easily stir up your emotions. A lot of anime embrace sadness to explore the...",
-      "title_ar": "5 New Anime Guaranteed to Make You Cry",
-      "summary_ar": "Image Courtesy of Studio Durian While the anime industry offers a ton of exciting Shonen series with thrilling battles and comedy moments, some stories can easily stir up your emotions. A lot of anime embrace sadness to explore the..."
+      "title_ar": "خمسة أنميات جديدة مضمونة لتجعلك تبكي",
+      "summary_ar": "الصورة من استوديو Durian. بينما يقدم قطاع الأنمي الكثير من سلاسل الشونن المثيرة التي تحتوي على معارك مشوقة ولحظات كوميدية، فإن بعض القصص يمكنها بسهولة أن تثير مشاعرك. العديد من الأنمي يتبنى الحزن لاستكشاف."
     },
     {
       "id": "96831eb7b8a5ebb4158a27f5d76770f3",
@@ -1253,8 +1291,8 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "title_original": "The Simpsons Officially Returns to Movie Theaters in 2027 to Battle The Simpsons - Polygon.com",
       "summary_original": "The Simpsons Officially Returns to Movie Theaters in 2027 to Battle The Simpsons Polygon.com",
-      "title_ar": "The Simpsons Officially Returns to Movie Theaters in 2027 to Battle The Simpsons - Polygon.com",
-      "summary_ar": "The Simpsons Officially Returns to Movie Theaters in 2027 to Battle The Simpsons Polygon.com",
+      "title_ar": "The Simpsons تعود رسميًا إلى دور السينما في عام 2027 لتواجه The Simpsons - Polygon.com",
+      "summary_ar": "The Simpsons تعود رسميًا إلى دور السينما في عام 2027 لتواجه The Simpsons Polygon.com.",
       "youtube_id": null,
       "genres": [],
       "score": null
@@ -1268,8 +1306,8 @@
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH9/cms/news.10/244562/hy7h2nvboaatca0.jpg",
       "title_original": "Mapollo 3 Launches New Romantic Comedy Manga on December 14",
       "summary_original": "Series to debut on Shonen Jump+",
-      "title_ar": "Mapollo 3 Launches New Romantic Comedy Manga on December 14",
-      "summary_ar": "Series to debut on Shonen Jump+"
+      "title_ar": "Mapollo 3 يطلق مانجا كوميديا رومانسية جديدة في 14 ديسمبر",
+      "summary_ar": "السلسلة ستظهر لأول مرة على Shonen Jump+."
     },
     {
       "id": "965441ab20e4dc654ccaf69c972d8335",
@@ -1280,8 +1318,8 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "title_original": "Blog / Wrap Up Your Holiday Arc With Savings - VIZ",
       "summary_original": "Blog / Wrap Up Your Holiday Arc With Savings VIZ",
-      "title_ar": "Blog / Wrap Up Your Holiday Arc With Savings - VIZ",
-      "summary_ar": "Blog / Wrap Up Your Holiday Arc With Savings VIZ"
+      "title_ar": "مدونة / اختتم قوس عطلتك مع توفير - VIZ",
+      "summary_ar": "مدونة / اختتم قوس عطلتك مع توفير VIZ."
     },
     {
       "id": "9f03d704bda282352fe65fa9fb18827f",
@@ -1292,8 +1330,8 @@
       "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/sung-jinwoo-new-appearance-in-solo-leveling-ragnarok-chapter-75.JPEG",
       "title_original": "Solo Leveling: Ragnarok Season 3 Gives New Look At Sung Jinwoo",
       "summary_original": "Sung Jinwoo makes a brief appearance in the latest chapter of Solo Leveling: Ragnarok.",
-      "title_ar": "Solo Leveling: Ragnarok Season 3 Gives New Look At Sung Jinwoo",
-      "summary_ar": "Sung Jinwoo makes a brief appearance in the latest chapter of Solo Leveling: Ragnarok."
+      "title_ar": "Solo Leveling: Ragnarok الموسم 3 يقدم نظرة جديدة على سونغ جينوو",
+      "summary_ar": "يظهر سونغ جينوو في ظهور قصير في الفصل الأخير من Solo Leveling: Ragnarok."
     },
     {
       "id": "e01bc8a5dbb62284691109140d13ebfa",
@@ -1304,8 +1342,8 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "title_original": "5 Years Later, D&D’s Best Magic: The Gathering Crossover Deserves a Second Look - Polygon.com",
       "summary_original": "5 Years Later, D&D’s Best Magic: The Gathering Crossover Deserves a Second Look Polygon.com",
-      "title_ar": "5 Years Later, D&D’s Best Magic: The Gathering Crossover Deserves a Second Look - Polygon.com",
-      "summary_ar": "5 Years Later, D&D’s Best Magic: The Gathering Crossover Deserves a Second Look Polygon.com",
+      "title_ar": "بعد خمس سنوات، أفضل تقاطع بين D&D و Magic: The Gathering يستحق إعادة النظر - Polygon.com",
+      "summary_ar": "بعد خمس سنوات، أفضل تقاطع بين D&D و Magic: The Gathering يستحق إعادة النظر Polygon.com",
       "youtube_id": null,
       "genres": [],
       "score": null
@@ -1319,8 +1357,8 @@
       "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/New-Shonen-Jump-Movie-Brings-3-Surprise-Stories.jpg?w=1056",
       "title_original": "New Shonen Jump Movie Brings 3 Surprise Stories to Life in 2027 – Watch Trailer",
       "summary_original": "2027 is shaping up to be a big year for anime films, and Shonen Jump has just made its lineup even more exciting with an intriguing confirmation about its upcoming film. In celebration of Shueisha’s manga app, Shonen Jump+’s 10th...",
-      "title_ar": "New Shonen Jump Movie Brings 3 Surprise Stories to Life in 2027 – Watch Trailer",
-      "summary_ar": "2027 is shaping up to be a big year for anime films, and Shonen Jump has just made its lineup even more exciting with an intriguing confirmation about its upcoming film. In celebration of Shueisha’s manga app, Shonen Jump+’s 10th..."
+      "title_ar": "فيلم شونن جومب الجديد يجسد ثلاث قصص مفاجئة في عام 2027 – شاهد العرض التشويقي",
+      "summary_ar": "من المتوقع أن يكون عام 2027 عاماً كبيراً لأفلام الأنمي، وقد جعلت شونن جومب جدولها أكثر إثارة بتأكيد مثير حول فيلمها القادم. احتفالاً بتطبيق المانجا الخاص بشوئشا، Shonen Jump+ يحيي الذكرى العاشرة"
     },
     {
       "id": "ae19edf564890ec8ad01566eba67d621",
@@ -1331,8 +1369,8 @@
       "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/black-clover-s-asta-and-yuno.jpg",
       "title_original": "Black Clover Season 2 Finally Reunites Asta and Yuno for Their Biggest Battle Yet",
       "summary_original": "Black Clover Season 2, Episode 11 sets the stage for Asta and Yuno's ultimate team-up against the overwhelmingly powerful Lucifero.",
-      "title_ar": "Black Clover Season 2 Finally Reunites Asta and Yuno for Their Biggest Battle Yet",
-      "summary_ar": "Black Clover Season 2, Episode 11 sets the stage for Asta and Yuno's ultimate team-up against the overwhelmingly powerful Lucifero."
+      "title_ar": "Black Clover الموسم 2 يجمع أخيراً أستا ويونو لأكبر معركة لهما حتى الآن",
+      "summary_ar": "الحلقة 11 من Black Clover الموسم 2 تمهّد للاندماج النهائي بين أستا ويونو ضد لوسيفيرو القوي بشكل هائل."
     },
     {
       "id": "087ae26d5a5f6ad8747779aa6e49b48a",
@@ -1343,8 +1381,8 @@
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKA/cms/news/68683/img_01.png.jpg",
       "title_original": "Japan Times: Japanese Government Confirms Dissolution of Cool Japan Fund by 2028",
       "summary_original": "Fund to promote Japanese culture abroad amassed 54 billion yen in losses since 2013",
-      "title_ar": "Japan Times: Japanese Government Confirms Dissolution of Cool Japan Fund by 2028",
-      "summary_ar": "Fund to promote Japanese culture abroad amassed 54 billion yen in losses since 2013"
+      "title_ar": "Japan Times: الحكومة اليابانية تؤكد حل صندوق Cool Japan Fund بحلول عام 2028",
+      "summary_ar": "الصندوق المخصص للترويج للثقافة اليابانية في الخارج تكبد خسائر بلغت 54 مليار ين منذ عام 2013"
     },
     {
       "id": "0bc5ab19c7924544b255416436798437",
@@ -1355,8 +1393,8 @@
       "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/boruto-anime-filler-arcs-1.jpg",
       "title_original": "Boruto Filler List: Every Episode You Can Skip",
       "summary_original": "Just like its predecessor Naruto Shippuden, Boruto is filled with many filler episodes that deviate from the main story.",
-      "title_ar": "Boruto Filler List: Every Episode You Can Skip",
-      "summary_ar": "Just like its predecessor Naruto Shippuden, Boruto is filled with many filler episodes that deviate from the main story."
+      "title_ar": "قائمة حلقات الفيلر في بوروتو: كل حلقة يمكنك تخطيها",
+      "summary_ar": "مثل سلفه ناروتو شيبودن، يحتوي بوروتو على العديد من حلقات الفيلر التي تنحرف عن القصة الرئيسية."
     },
     {
       "id": "9094490c485153bf2f38751e459b1237",
@@ -1367,8 +1405,8 @@
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g6A/cms/episode-review.5/244557/ranma-10.1.png.jpg",
       "title_original": "Ranma ½ Season 3 ‒ Episode 10",
       "summary_original": "Cultured fans unite in joy, for the purple-haired goddess Shampoo has returned!",
-      "title_ar": "Ranma ½ Season 3 ‒ Episode 10",
-      "summary_ar": "Cultured fans unite in joy, for the purple-haired goddess Shampoo has returned!"
+      "title_ar": "Ranma ½ الموسم 3 – الحلقة 10",
+      "summary_ar": "يتحد المعجبون المثقفون بفرح، لأن إلهة الشعر الأرجواني شامبو عادت!"
     },
     {
       "id": "5dde8504ac811d5f827c16432cbe42ce",
@@ -1379,8 +1417,8 @@
       "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/New-2027-Crunchyroll-Anime-Gives-a-Fairy-Tale-Classic-a-Murderous.jpg?w=1056",
       "title_original": "New 2027 Crunchyroll Anime Gives a Fairy Tale Classic a Murderous Twist – Watch Trailer",
       "summary_original": "Image courtesy of BENTEN Film Crunchyroll has a very interesting anime lined up for Winter 2027, adapting a classic fairy tale with a mysterious twist. Little Red Riding Hood is one of the classic tales that pop culture has embraced as...",
-      "title_ar": "New 2027 Crunchyroll Anime Gives a Fairy Tale Classic a Murderous Twist – Watch Trailer",
-      "summary_ar": "Image courtesy of BENTEN Film Crunchyroll has a very interesting anime lined up for Winter 2027, adapting a classic fairy tale with a mysterious twist. Little Red Riding Hood is one of the classic tales that pop culture has embraced as..."
+      "title_ar": "أنمي Crunchyroll الجديد لعام 2027 يضيف لمسة قاتلة إلى قصة خيالية كلاسيكية – شاهد العرض التشويقي",
+      "summary_ar": "الصورة مقدمة من BENTEN Film. لدى Crunchyroll أنمي مثير للغاية مبرمج لشتاء 2027، يقتبس قصة خيالية كلاسيكية مع لمسة غامضة. حكاية ذات الرداء الأحمر هي إحدى القصص الكلاسيكية التي احتضنتها الثقافة الشعبية."
     },
     {
       "id": "5868d2dd97eb762ce969050056f35d9d",
@@ -1391,8 +1429,8 @@
       "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/07/black-clover-new-magic-knight-captain-stronger-yami.jpeg",
       "title_original": "Black Clover: 7 Strongest Versions of Yami, Ranked",
       "summary_original": "Yami has developed tremendously as a fighter in Black Clover, going from a simple boy from Hino to one of Clover's strongest.",
-      "title_ar": "Black Clover: 7 Strongest Versions of Yami, Ranked",
-      "summary_ar": "Yami has developed tremendously as a fighter in Black Clover, going from a simple boy from Hino to one of Clover's strongest."
+      "title_ar": "بلاك كلوفر: أقوى 7 أشكال ليايمي، مرتبة",
+      "summary_ar": "تطور يامي بشكل هائل كمقاتل في بلاك كلوفر، حيث انتقل من فتى بسيط من هينو إلى أحد أقوى شخصيات كلوفر."
     },
     {
       "id": "0dba882d9019d8811d74c583afcae0d6",
@@ -1403,8 +1441,8 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "title_original": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet - Polygon.com",
       "summary_original": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet Polygon.com",
-      "title_ar": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet - Polygon.com",
-      "summary_ar": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet Polygon.com",
+      "title_ar": "قد يكون المحقق الأب هادسون في أوفرواتش أكثر الأبطال أناقةً حتى الآن - Polygon.com",
+      "summary_ar": "قد يكون المحقق الأب هادسون في أوفرواتش أكثر الأبطال أناقةً حتى الآن Polygon.com.",
       "youtube_id": null,
       "genres": [],
       "score": null
@@ -1418,8 +1456,8 @@
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKK/cms/episode-review.5/244555/far-away-10.png.jpg",
       "title_original": "From Far Away ‒ Episode 10",
       "summary_original": "Without Gaya, Izark really might have killed Noriko back in the forest.",
-      "title_ar": "From Far Away ‒ Episode 10",
-      "summary_ar": "Without Gaya, Izark really might have killed Noriko back in the forest."
+      "title_ar": "من بعيد ‒ الحلقة 10",
+      "summary_ar": "بدون جايا، ربما كان إيزارك قد قتل نوريكو في الغابة."
     },
     {
       "id": "a56da06ad3802885bd46ef8784abea9f",
@@ -1430,8 +1468,8 @@
       "image": "https://comicbook.com/wp-content/uploads/sites/4/2025/12/The-Legend-of-Korra-Avatar-Nickelodeon-Shows.jpg?w=1056",
       "title_original": "Avatar: The Last Airbender Creator Defends Korra From Hate: “Maybe Avatar Is Not For You”",
       "summary_original": "Courtesy of Nickelodeon Korra has been at the center of a storm of negative reactions pretty much from her debut, and one of the creators behind the Avatar: The Last Airbender recently opened up about that response. The Legend of Korra...",
-      "title_ar": "Avatar: The Last Airbender Creator Defends Korra From Hate: “Maybe Avatar Is Not For You”",
-      "summary_ar": "Courtesy of Nickelodeon Korra has been at the center of a storm of negative reactions pretty much from her debut, and one of the creators behind the Avatar: The Last Airbender recently opened up about that response. The Legend of Korra..."
+      "title_ar": "مبدع أفاتار: آخر هوائي يدافع عن كورّا من الكراهية: “ربما لا يناسبك أفاتار”",
+      "summary_ar": "بفضل نيكلوديون، كانت كورّا في صميم عاصفة من الردود السلبية منذ ظهورها، وقد تحدث أحد المبدعين وراء أفاتار: آخر هوائي مؤخرًا عن هذا الرد. أسطورة كورّا..."
     },
     {
       "id": "cf1c922a52842cacf9de1c7115883daa",
@@ -1442,8 +1480,8 @@
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g82/cms/news.9/239467/bafkreieus7mvngxcunaow4evfcbc7skdfjw4wy5w4mmtqdxj6alchyvpie.webp",
       "title_original": "Godzilla Minus Zero, All of a Sudden Films Receive Golden Globes Nominations",
       "summary_original": "No anime nominated for Golden Globes this year",
-      "title_ar": "Godzilla Minus Zero, All of a Sudden Films Receive Golden Globes Nominations",
-      "summary_ar": "No anime nominated for Golden Globes this year"
+      "title_ar": "غودزيلا ماينس زيرو، وفجأةً تحصل الأفلام على ترشيحات جوائز الغولدن غلوب",
+      "summary_ar": "لم يتم ترشيح أي أنمي لجائزة الغولدن غلوب هذا العام."
     },
     {
       "id": "61d66b44daa550bbb1cbd756a85b19b4",
@@ -1454,8 +1492,8 @@
       "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/best-isekai-anime-where-mc-commands-an-army.jpg",
       "title_original": "6 Isekai Anime Where the MC Commands an Army",
       "summary_original": "These isekai anime revolves around protagonists who prove their leadership by taking powerful armies into battle against monsters and humans.",
-      "title_ar": "6 Isekai Anime Where the MC Commands an Army",
-      "summary_ar": "These isekai anime revolves around protagonists who prove their leadership by taking powerful armies into battle against monsters and humans."
+      "title_ar": "ستة أنميات إيسيكاي حيث يقود البطل جيشًا",
+      "summary_ar": "تدور هذه الأنميات الإيسيكاي حول أبطال يثبتون قيادتهم من خلال قيادة جيوش قوية في معارك ضد الوحوش والبشر."
     },
     {
       "id": "c723376dc210e6ba90d1c35d5d2e276e",
@@ -1466,8 +1504,8 @@
       "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/08/yuji-itadori-s-full-power-in-jujutsu-kaisen.jpg",
       "title_original": "Jujutsu Kaisen: 6 Strongest Abilities Of Adult Yuji Itadori, Ranked",
       "summary_original": "Yuji has grown tremendously in strength by adulthood and massively upgraded his cursed techniques.",
-      "title_ar": "Jujutsu Kaisen: 6 Strongest Abilities Of Adult Yuji Itadori, Ranked",
-      "summary_ar": "Yuji has grown tremendously in strength by adulthood and massively upgraded his cursed techniques."
+      "title_ar": "جوجوتسو كايسن: أقوى 6 قدرات ليوجي إيتادوري البالغ، مرتبة",
+      "summary_ar": "نمت قوة يوغي بشكل هائل مع بلوغه سن الرشد، وقام بترقية تقنياته الملعونة بشكل كبير."
     },
     {
       "id": "71d038a4f234ce683174446f374c0bda",
@@ -1478,8 +1516,8 @@
       "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/miraculous-ladybug-season-7-poster-custom.jpg",
       "title_original": "Disney+'s Miraculous Ladybug Officially Sets Its Return for Early 2027",
       "summary_original": "Miraculous: Tales of Ladybug & Cat Noir is closing out its latest chapter on Disney+, although fans won't have to wait long for the next to begin.",
-      "title_ar": "Disney+'s Miraculous Ladybug Officially Sets Its Return for Early 2027",
-      "summary_ar": "Miraculous: Tales of Ladybug & Cat Noir is closing out its latest chapter on Disney+, although fans won't have to wait long for the next to begin."
+      "title_ar": "ديزني+ تُعلن رسميًا عودة ميراكيولس لايدي بَغ لتبدأ في أوائل 2027",
+      "summary_ar": "تنهي سلسلة ميراكيولس: حكايات لايدي بَغ والقط الأسود فصلها الأخير على ديزني+، لكن المعجبين لن يضطروا للانتظار طويلاً لبدء الجزء التالي."
     },
     {
       "id": "9e185be09ef6f1b2b037ee4015f4c865",
@@ -1490,8 +1528,8 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "title_original": "Death Note Apple Stand Looks Like Ryuk’s Hand - Siliconera",
       "summary_original": "Death Note Apple Stand Looks Like Ryuk’s Hand Siliconera",
-      "title_ar": "Death Note Apple Stand Looks Like Ryuk’s Hand - Siliconera",
-      "summary_ar": "Death Note Apple Stand Looks Like Ryuk’s Hand Siliconera",
+      "title_ar": "حامل تفاح من ديث نوت يشبه يد ريوك - Siliconera",
+      "summary_ar": "حامل تفاح من ديث نوت يشبه يد ريوك Siliconera",
       "youtube_id": null,
       "genres": [],
       "score": null
@@ -1505,8 +1543,8 @@
       "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/06/Pokemon-Ash-Shocked-Anime.jpg?w=1056",
       "title_original": "Cancelled Pokemon Anime Would’ve Debuted Ash’s Father in Surprise Prequel: Report",
       "summary_original": "Courtesy of The Pokemon Company A recently surfaced batch of documents are alleging that the Pokémon anime franchise almost had a surprise sequel that would have introduced Ash’s father before it was scrapped. The Pokémon anime will be...",
-      "title_ar": "Cancelled Pokemon Anime Would’ve Debuted Ash’s Father in Surprise Prequel: Report",
-      "summary_ar": "Courtesy of The Pokemon Company A recently surfaced batch of documents are alleging that the Pokémon anime franchise almost had a surprise sequel that would have introduced Ash’s father before it was scrapped. The Pokémon anime will be..."
+      "title_ar": "الأنمي الملغى للبوكيمون كان سيُقدِّم والد آش في مقدمة مفاجئة: تقرير",
+      "summary_ar": "بإذن من شركة بوكيمون، تدعي مجموعة من الوثائق التي ظهرت مؤخرًا أن سلسلة أنمي البوكيمون كادت أن تحصل على مقدمة مفاجئة كانت ستُقدِّم والد آش قبل أن تُلغى. تم إلغاء الأنمي."
     },
     {
       "id": "01ecb52aa255686bbd1c57b5214466ff",
@@ -1517,8 +1555,8 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "title_original": "Baldur's Gate 3 is the 'perfect' D&D experience, WOTC boss says. He's completely wrong - Polygon.com",
       "summary_original": "Baldur's Gate 3 is the 'perfect' D&D experience, WOTC boss says. He's completely wrong Polygon.com",
-      "title_ar": "Baldur's Gate 3 is the 'perfect' D&D experience, WOTC boss says. He's completely wrong - Polygon.com",
-      "summary_ar": "Baldur's Gate 3 is the 'perfect' D&D experience, WOTC boss says. He's completely wrong Polygon.com",
+      "title_ar": "بالباب الثالث من بالدر هو التجربة 'المثالية' للعبة D&D، يقول رئيس WOTC. إنه مخطئ تمامًا - Polygon.com",
+      "summary_ar": "بالباب الثالث من بالدر هو التجربة 'المثالية' للعبة D&D، يقول رئيس WOTC. إنه مخطئ تمامًا Polygon.com",
       "youtube_id": null,
       "genres": [],
       "score": null
@@ -1532,8 +1570,8 @@
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHC/cms/episode-review.5/244540/dark-item-08-09.jpg",
       "title_original": "A Certain Dark Item ‒ Episodes 8-9",
       "summary_original": "Just like with Mugino, Enemy ITEM underestimates Choubi—and it's a mistake that may cost them everything.",
-      "title_ar": "A Certain Dark Item ‒ Episodes 8-9",
-      "summary_ar": "Just like with Mugino, Enemy ITEM underestimates Choubi—and it's a mistake that may cost them everything."
+      "title_ar": "عنصر مظلم معين ‒ الحلقات 8-9",
+      "summary_ar": "تمامًا كما هو الحال مع موجينو، العنصر العدو يستهين بشوبي—وهو خطأ قد يكلفهم كل شيء."
     },
     {
       "id": "d08394768d630c9750f037dce4abdbd3",
@@ -1544,8 +1582,8 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
       "title_original": "All meditation spot locations in GTA 6 - Polygon.com",
       "summary_original": "All meditation spot locations in GTA 6 Polygon.com",
-      "title_ar": "All meditation spot locations in GTA 6 - Polygon.com",
-      "summary_ar": "All meditation spot locations in GTA 6 Polygon.com",
+      "title_ar": "جميع مواقع أماكن التأمل في GTA 6 - Polygon.com",
+      "summary_ar": "جميع مواقع أماكن التأمل في GTA 6 Polygon.com",
       "youtube_id": null,
       "genres": [],
       "score": null
@@ -1559,8 +1597,8 @@
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gS6/cms/news.10/244528/hyl3urrakaamusi.jpg",
       "title_original": "K Manga Adds The Academy's Strongest Healer Manga",
       "summary_original": "Series launched on April 18",
-      "title_ar": "K Manga Adds The Academy's Strongest Healer Manga",
-      "summary_ar": "Series launched on April 18"
+      "title_ar": "K Manga يضيف مانغا أقوى معالج في الأكاديمية",
+      "summary_ar": "تم إطلاق السلسلة في 18 أبريل"
     },
     {
       "id": "3b61ec2f53fb4530cbdd8ca7fca4ec92",
@@ -1571,8 +1609,8 @@
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKC/cms/news.9/239972/free-fire-daybreak.jfif.jpeg",
       "title_original": "Free Fire: Daybreak Anime Reveals Main Cast",
       "summary_original": "Kana Ichinose, Karin Nanao, Seiichiro Yamashita star in April 2027 anime",
-      "title_ar": "Free Fire: Daybreak Anime Reveals Main Cast",
-      "summary_ar": "Kana Ichinose, Karin Nanao, Seiichiro Yamashita star in April 2027 anime"
+      "title_ar": "أنمي Free Fire: Daybreak يكشف عن الطاقم الرئيسي",
+      "summary_ar": "كانا إيتشينوسي، كارين ناناو، سييتشيرو ياماشيتا يشاركون في أنمي سيُعرض في أبريل 2027"
     },
     {
       "id": "81f8dd190e732f258fba923e0df3fa07",
@@ -1583,8 +1621,8 @@
       "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/The-Simpsons-vs-The-Future-The-Movie-Avengers-Doomsday-Bart.png?w=1056",
       "title_original": "The Simpsons Movie Sequel Confirms Title & Time Travel With First Story Details",
       "summary_original": "Image Courtesy of 20th Century Studios The Simpsons is finally coming back to theaters with a new movie over 20 years after the release of the first film, and the first story details revealed for the new sequel reveal it’s going to be...",
-      "title_ar": "The Simpsons Movie Sequel Confirms Title & Time Travel With First Story Details",
-      "summary_ar": "Image Courtesy of 20th Century Studios The Simpsons is finally coming back to theaters with a new movie over 20 years after the release of the first film, and the first story details revealed for the new sequel reveal it’s going to be..."
+      "title_ar": "تكملة فيلم عائلة سمبسون تؤكد العنوان والسفر عبر الزمن مع أول تفاصيل القصة",
+      "summary_ar": "الصورة بإذن من 20th Century Studios. عائلة سمبسون تعود أخيرًا إلى دور السينما بفيلم جديد بعد أكثر من عشرين عامًا من إصدار الفيلم الأول، وأول تفاصيل القصة التي تم كشفها للجزء الجديد تُظهر أنه سيكون"
     },
     {
       "id": "e8e0cadf73aa2ca48507edc2c80386a8",
@@ -2484,6 +2522,21 @@
       "summary_ar": "Cartoon Network has aired plenty of thrilling shows, and these impeccable action-packed anime kept viewers glued to their screens from start to finish"
     },
     {
+      "id": "10b9fb7d9674ea8ef0fc28e43c1ab0e4",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Mb3Q1XzAySmE4Rk83d1VfRkcyb3NzWVlMOGtMVFQtYTlLMXppWkVXWjRWQWt0NnByWUVNTTdIcS1teHhOREp0ZGtiX0gzdnQ2cDE4MW01LTJQY3N1eUdEUkllbDBtM0hvSVhjZnRYeGlvOEVS?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T02:15:00Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Pokémon TCG Explores Uncharted Territory with First Official Valentine's Day Set - Polygon.com",
+      "summary_original": "Pokémon TCG Explores Uncharted Territory with First Official Valentine's Day Set Polygon.com",
+      "title_ar": "Pokémon TCG Explores Uncharted Territory with First Official Valentine's Day Set - Polygon.com",
+      "summary_ar": "Pokémon TCG Explores Uncharted Territory with First Official Valentine's Day Set Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
       "id": "af8c560aaec43ed51a10629df02f839f",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ERDBpMkR2dFVkNXFkMmdyZWdoaVFXdjF2TWhRbVRQQ1BuZDBoRlhpd3NGTm1NV21sd1Y0R2NvSFpNZ2RQbmtNa3hCdUdacEpQQjhTTE9KWUlva0FtUkVWbjB5SnJmOUxOYWh0MQ?oc=5",
       "source": "Polygon Anime",
@@ -3214,48 +3267,6 @@
       "summary_original": "The Guy She Was Interested In Wasn’t a Guy At All anime revealed a new trailer and ending theme song by 音羽-otoha-.",
       "title_ar": "The Guy She Was Interested In Wasn't a Guy At All Reveals Trailer and Ending Song",
       "summary_ar": "The Guy She Was Interested In Wasn’t a Guy At All anime revealed a new trailer and ending theme song by 音羽-otoha-."
-    },
-    {
-      "id": "eef96e6167ce245202b529ff9e29634e",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-06/hollywood-reporter-ichi-the-killer-has-ai-animated-adaptation-in-development/.244505",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-06T10:15:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gA7/cms/news.10/244505/ichi-the-killer-1.jpg",
-      "title_original": "Hollywood Reporter: Ichi the Killer Has AI-Animated Adaptation in Development",
-      "summary_original": "Staff plan to use AI tools at every step of production",
-      "title_ar": "Hollywood Reporter: Ichi the Killer Has AI-Animated Adaptation in Development",
-      "summary_ar": "Staff plan to use AI tools at every step of production"
-    },
-    {
-      "id": "aa1c4eaaf147e7d94bc175070aa3c995",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Tc0h1Q2lUczhrVHJGbzFCQlk3a0kwaE45WU41QkhKQzd0NU14NTRRajZwdEpZMklOWkNyVHlENWZ1a3h1YjVVbG5DMlREbXZmVGtnZ2lkZGRicmVSSFFBVWs5NUxHRmJSdjZlRlhpelhaUQ?oc=5",
-      "source": "Polygon Anime",
-      "category": "anime",
-      "published_at": "2026-12-06T10:00:17Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays - Polygon.com",
-      "summary_original": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays Polygon.com",
-      "title_ar": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays - Polygon.com",
-      "summary_ar": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays Polygon.com",
-      "youtube_id": null,
-      "genres": [],
-      "score": null
-    },
-    {
-      "id": "f9e45529c77a3fd5a0d9345ebe106c5c",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBBeDFyWWtBNkFUT2t3Y0w4TFNXZm1HeFBvSUFBYkxTbmZISDdpem9TZGdQTV9MYW9rMmpxNnBNQTVlcHVqOXJmS1JZSE5nQ0NxNWl3UnREdW41VUE2dlJ0ME1QUW5JeF84bTU1T2JaNEZ4WDU3djhNUDNVRTg?oc=5",
-      "source": "Polygon Anime",
-      "category": "anime",
-      "published_at": "2026-12-06T09:00:18Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History - Polygon.com",
-      "summary_original": "Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History Polygon.com",
-      "title_ar": "Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History - Polygon.com",
-      "summary_ar": "Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History Polygon.com",
-      "youtube_id": null,
-      "genres": [],
-      "score": null
     }
   ]
 }
