@@ -27,9 +27,9 @@ NEWS_JSON_PATH = BASE_DIR / "public" / "data" / "news.json"
 
 REQUEST_TIMEOUT = 10
 MAX_WORKERS = 8
-MAX_ARTICLES = 200
+MAX_ARTICLES = 250
 BACKFILL_LIMIT = 25
-MAX_TRANSLATIONS_PER_RUN = 24
+MAX_TRANSLATIONS_PER_RUN = 32
 BATCH_SIZE = 8
 
 GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions".strip()
@@ -56,20 +56,70 @@ HEADERS = {
     "Accept-Language": "en-US,en;q=0.9,ja;q=0.8",
 }
 
-RSS_SOURCES: list[tuple[str, str]] = [
-    ("https://www.animenewsnetwork.com/all/rss.xml?ann-edition=us", "Anime News Network"),
-    ("https://animecorner.me/feed/", "Anime Corner"),
-    ("https://myanimelist.net/rss/news.xml", "MyAnimeList"),
+# (feed_url, source_name, fallback_url)
+RSS_SOURCES: list[tuple[str, str, str | None]] = [
+    ("https://www.animenewsnetwork.com/all/rss.xml?ann-edition=us", "Anime News Network", None),
+    ("https://animecorner.me/feed/", "Anime Corner", None),
+    ("https://myanimelist.net/rss/news.xml", "MyAnimeList", None),
     (
         "https://news.google.com/rss/search?q=site:crunchyroll.com/news&hl=en-US&gl=US&ceid=US:en",
         "Crunchyroll News",
+        None,
     ),
-    ("https://anitrendz.net/news/feed/", "Anime Trending"),
-    ("https://otakuusamagazine.com/feed/", "Otaku USA"),
-    ("https://www.cbr.com/feed/category/anime-news/", "CBR Anime"),
-    ("https://screenrant.com/feed/anime/", "ScreenRant"),
-    ("https://comicbook.com/anime/feed/", "ComicBook Anime"),
-    ("https://mangabookshelf.com/feed/", "Manga Bookshelf"),
+    (
+        "https://anitrendz.net/news/feed/",
+        "Anime Trending",
+        "https://news.google.com/rss/search?q=site:anitrendz.net&hl=en-US&gl=US&ceid=US:en",
+    ),
+    ("https://otakuusamagazine.com/feed/", "Otaku USA", None),
+    ("https://www.cbr.com/feed/category/anime-news/", "CBR Anime", None),
+    ("https://screenrant.com/feed/anime/", "ScreenRant", None),
+    (
+        "https://comicbook.com/category/anime/feed/",
+        "ComicBook Anime",
+        "https://news.google.com/rss/search?q=site:comicbook.com/anime&hl=en-US&gl=US&ceid=US:en",
+    ),
+    ("https://mangabookshelf.com/feed/", "Manga Bookshelf", None),
+    # Anime & Industry
+    ("https://www.animesenpai.net/feed/", "Anime Senpai", None),
+    ("https://animeuknews.net/feed/", "Anime UK News", None),
+    ("https://honeysanime.com/feed/", "Honey's Anime", None),
+    ("https://gamerant.com/feed/anime/", "GameRant Anime", None),
+    ("https://www.siliconera.com/feed/", "Siliconera", None),
+    ("https://www.polygon.com/rss/anime/index.xml", "Polygon Anime", None),
+    # Manga & Light Novels
+    (
+        "https://news.google.com/rss/search?q=site:viz.com/blog+OR+site:viz.com/news&hl=en-US&gl=US&ceid=US:en",
+        "VIZ Media News",
+        None,
+    ),
+    (
+        "https://news.google.com/rss/search?q=site:kodansha.us&hl=en-US&gl=US&ceid=US:en",
+        "Kodansha Manga News",
+        None,
+    ),
+    (
+        "https://news.google.com/rss/search?q=site:yenpress.com/news&hl=en-US&gl=US&ceid=US:en",
+        "Yen Press News",
+        None,
+    ),
+    ("https://mangahelpers.com/news/feed/", "MangaHelpers", None),
+    # Manhwa & Webtoon
+    (
+        "https://news.google.com/rss/search?q=webtoon+manhwa+adaptation+OR+release&hl=en-US&gl=US&ceid=US:en",
+        "Webtoon News",
+        None,
+    ),
+    (
+        "https://news.google.com/rss/search?q=site:tapas.io+OR+manhwa+anime+adaptation&hl=en-US&gl=US&ceid=US:en",
+        "Tapas & Tappytoon News",
+        None,
+    ),
+    (
+        "https://news.google.com/rss/search?q=%22Naver+Webtoon%22+OR+%22Kakao+Webtoon%22+OR+%22manhwa%22&hl=en-US&gl=US&ceid=US:en",
+        "Korean Webtoon News",
+        None,
+    ),
 ]
 
 MANHWA_KEYWORDS = (
@@ -273,54 +323,163 @@ def classify_article(title: str, summary: str) -> str:
     return "anime"
 
 
-def fetch_rss_source(feed_url: str, source_name: str) -> list[dict[str, Any]]:
+def _parse_rss_url(
+    session: requests.Session,
+    feed_url: str,
+    source_name: str,
+) -> list[dict[str, Any]]:
     articles: list[dict[str, Any]] = []
+    logger.info("Fetching RSS feed: %s (%s)", source_name, feed_url)
+    response = session.get(feed_url, headers=HEADERS, timeout=REQUEST_TIMEOUT)
+    response.raise_for_status()
+    parsed = feedparser.parse(response.content)
+    if parsed.bozo and not parsed.entries:
+        raise ValueError(f"Malformed RSS feed: {parsed.bozo_exception}")
+
+    for entry in parsed.entries:
+        url = (entry.get("link") or "").strip()
+        title_original = clean_text(entry.get("title") or "")
+        if not url or not title_original:
+            continue
+
+        raw_summary = entry.get("summary") or ""
+        if not raw_summary and entry.get("content"):
+            first_content = entry["content"][0]
+            if isinstance(first_content, dict):
+                raw_summary = first_content.get("value") or ""
+
+        summary_original = clean_summary(raw_summary)
+        published_at = parse_to_utc_iso(
+            entry.get("published") or entry.get("updated"),
+            entry.get("published_parsed") or entry.get("updated_parsed"),
+        )
+        category = classify_article(title_original, summary_original)
+        image_candidate = extract_entry_image(entry, url)
+
+        articles.append(
+            {
+                "id": compute_article_id(url),
+                "url": url,
+                "source": source_name,
+                "category": category,
+                "published_at": published_at,
+                "image_candidate": image_candidate,
+                "title_original": title_original,
+                "summary_original": summary_original,
+            }
+        )
+    return articles
+
+
+def fetch_rss_source(
+    feed_url: str,
+    source_name: str,
+    fallback_url: str | None = None,
+) -> list[dict[str, Any]]:
     with requests.Session() as session:
         session.headers.update(HEADERS)
         try:
-            logger.info("Fetching RSS feed: %s (%s)", source_name, feed_url)
-            response = session.get(feed_url, timeout=REQUEST_TIMEOUT)
-            response.raise_for_status()
-            parsed = feedparser.parse(response.content)
-            if parsed.bozo and not parsed.entries:
-                logger.warning("Malformed RSS feed for %s: %s", source_name, parsed.bozo_exception)
+            articles = _parse_rss_url(session, feed_url, source_name)
+            if articles:
+                logger.info("Collected %d items from %s", len(articles), source_name)
                 return articles
-
-            for entry in parsed.entries:
-                url = (entry.get("link") or "").strip()
-                title_original = clean_text(entry.get("title") or "")
-                if not url or not title_original:
-                    continue
-
-                raw_summary = entry.get("summary") or ""
-                if not raw_summary and entry.get("content"):
-                    first_content = entry["content"][0]
-                    if isinstance(first_content, dict):
-                        raw_summary = first_content.get("value") or ""
-
-                summary_original = clean_summary(raw_summary)
-                published_at = parse_to_utc_iso(
-                    entry.get("published") or entry.get("updated"),
-                    entry.get("published_parsed") or entry.get("updated_parsed"),
-                )
-                category = classify_article(title_original, summary_original)
-                image_candidate = extract_entry_image(entry, url)
-
-                articles.append(
-                    {
-                        "id": compute_article_id(url),
-                        "url": url,
-                        "source": source_name,
-                        "category": category,
-                        "published_at": published_at,
-                        "image_candidate": image_candidate,
-                        "title_original": title_original,
-                        "summary_original": summary_original,
-                    }
-                )
-            logger.info("Collected %d items from %s", len(articles), source_name)
+            raise ValueError("Feed returned 0 entries")
         except Exception as exc:
             logger.error("Failed to fetch %s (%s): %s", source_name, feed_url, exc)
+            if fallback_url:
+                try:
+                    articles = _parse_rss_url(session, fallback_url, source_name)
+                    logger.info("Collected %d items from %s (fallback)", len(articles), source_name)
+                    return articles
+                except Exception as fb_exc:
+                    logger.error("Fallback failed for %s (%s): %s", source_name, fallback_url, fb_exc)
+    return []
+
+
+def fetch_jikan_upcoming() -> list[dict[str, Any]]:
+    articles: list[dict[str, Any]] = []
+    url = "https://api.jikan.moe/v4/anime?status=upcoming&order_by=popularity&limit=10"
+    try:
+        logger.info("Fetching upcoming anime from Jikan")
+        resp = requests.get(url, headers=HEADERS, timeout=REQUEST_TIMEOUT)
+        resp.raise_for_status()
+        items = resp.json().get("data") or []
+        now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        for item in items:
+            mal_url = (item.get("url") or "").strip()
+            title = clean_text(item.get("title_english") or item.get("title") or "")
+            if not mal_url or not title:
+                continue
+            synopsis = clean_summary(item.get("synopsis") or "Upcoming anime announcement on MyAnimeList.")
+            images = item.get("images") or {}
+            img_url = (images.get("jpg") or {}).get("large_image_url") or (images.get("jpg") or {}).get("image_url")
+            articles.append(
+                {
+                    "id": compute_article_id(mal_url),
+                    "url": mal_url,
+                    "source": "MyAnimeList",
+                    "category": "anime",
+                    "published_at": now_iso,
+                    "image_candidate": img_url if is_valid_image_url(img_url) else None,
+                    "title_original": f"Upcoming Anime: {title}",
+                    "summary_original": synopsis,
+                }
+            )
+        logger.info("Collected %d upcoming items from Jikan", len(articles))
+    except Exception as exc:
+        logger.error("Failed to fetch Jikan upcoming anime: %s", exc)
+    return articles
+
+
+def fetch_anilist_announcements() -> list[dict[str, Any]]:
+    articles: list[dict[str, Any]] = []
+    query = """
+    query {
+      Page(perPage: 10) {
+        media(sort: ID_DESC, type: ANIME) {
+          id
+          siteUrl
+          title { romaji english }
+          description(asHtml: false)
+          coverImage { large }
+        }
+      }
+    }
+    """
+    try:
+        logger.info("Fetching recent anime announcements from AniList")
+        resp = requests.post(
+            "https://graphql.anilist.co",
+            headers={**HEADERS, "Content-Type": "application/json", "Accept": "application/json"},
+            json={"query": query},
+            timeout=REQUEST_TIMEOUT,
+        )
+        resp.raise_for_status()
+        media_list = ((resp.json().get("data") or {}).get("Page") or {}).get("media") or []
+        now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        for media in media_list:
+            site_url = (media.get("siteUrl") or "").strip()
+            title_obj = media.get("title") or {}
+            title = clean_text(title_obj.get("english") or title_obj.get("romaji") or "")
+            if not site_url or not title:
+                continue
+            desc = clean_summary(media.get("description") or "New anime listing on AniList.")
+            img_url = (media.get("coverImage") or {}).get("large")
+            articles.append(
+                {
+                    "id": compute_article_id(site_url),
+                    "url": site_url,
+                    "source": "AniList",
+                    "category": "anime",
+                    "published_at": now_iso,
+                    "image_candidate": img_url if is_valid_image_url(img_url) else None,
+                    "title_original": f"AniList New Entry: {title}",
+                    "summary_original": desc,
+                }
+            )
+        logger.info("Collected %d items from AniList", len(articles))
+    except Exception as exc:
+        logger.error("Failed to fetch AniList announcements: %s", exc)
     return articles
 
 
@@ -328,9 +487,11 @@ def fetch_all_feeds_concurrently() -> list[dict[str, Any]]:
     raw_candidates: list[dict[str, Any]] = []
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
         futures = {
-            executor.submit(fetch_rss_source, feed_url, source_name): source_name
-            for feed_url, source_name in RSS_SOURCES
+            executor.submit(fetch_rss_source, feed_url, source_name, fallback_url): source_name
+            for feed_url, source_name, fallback_url in RSS_SOURCES
         }
+        futures[executor.submit(fetch_jikan_upcoming)] = "Jikan Upcoming"
+        futures[executor.submit(fetch_anilist_announcements)] = "AniList"
         for future in as_completed(futures):
             source_name = futures[future]
             try:
