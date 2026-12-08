@@ -2,8 +2,10 @@ import base64
 import hashlib
 import json
 import logging
+import os
 import re
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -13,7 +15,6 @@ import feedparser
 import requests
 from bs4 import BeautifulSoup
 from dateutil import parser as date_parser
-from deep_translator import GoogleTranslator
 
 logging.basicConfig(
     level=logging.INFO,
@@ -24,9 +25,16 @@ logger = logging.getLogger("anime_news_fetcher")
 BASE_DIR = Path(__file__).resolve().parent.parent
 NEWS_JSON_PATH = BASE_DIR / "public" / "data" / "news.json"
 
-REQUEST_TIMEOUT = 15
-TRANSLATION_DELAY_SECONDS = 0.6
-MAX_ARTICLES = 350
+REQUEST_TIMEOUT = 10
+MAX_WORKERS = 8
+MAX_ARTICLES = 200
+BACKFILL_LIMIT = 40
+
+GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions"
+GROQ_MODEL = "llama-3.3-70b-versatile"
+GROQ_TEMPERATURE = 0.3
+GROQ_MAX_RETRIES = 4
+GROQ_CALL_DELAY = 0.35
 
 HEADERS = {
     "User-Agent": (
@@ -255,57 +263,71 @@ def classify_article(title: str, summary: str) -> str:
     return "anime"
 
 
-def fetch_rss_source(
-    session: requests.Session,
-    feed_url: str,
-    source_name: str,
-) -> list[dict[str, Any]]:
+def fetch_rss_source(feed_url: str, source_name: str) -> list[dict[str, Any]]:
     articles: list[dict[str, Any]] = []
-    try:
-        logger.info("Fetching RSS feed: %s (%s)", source_name, feed_url)
-        response = session.get(feed_url, timeout=REQUEST_TIMEOUT)
-        response.raise_for_status()
-        parsed = feedparser.parse(response.content)
-        if parsed.bozo and not parsed.entries:
-            logger.warning("Malformed RSS feed for %s: %s", source_name, parsed.bozo_exception)
-            return articles
+    with requests.Session() as session:
+        session.headers.update(HEADERS)
+        try:
+            logger.info("Fetching RSS feed: %s (%s)", source_name, feed_url)
+            response = session.get(feed_url, timeout=REQUEST_TIMEOUT)
+            response.raise_for_status()
+            parsed = feedparser.parse(response.content)
+            if parsed.bozo and not parsed.entries:
+                logger.warning("Malformed RSS feed for %s: %s", source_name, parsed.bozo_exception)
+                return articles
 
-        for entry in parsed.entries:
-            url = (entry.get("link") or "").strip()
-            title_original = clean_text(entry.get("title") or "")
-            if not url or not title_original:
-                continue
+            for entry in parsed.entries:
+                url = (entry.get("link") or "").strip()
+                title_original = clean_text(entry.get("title") or "")
+                if not url or not title_original:
+                    continue
 
-            raw_summary = entry.get("summary") or ""
-            if not raw_summary and entry.get("content"):
-                first_content = entry["content"][0]
-                if isinstance(first_content, dict):
-                    raw_summary = first_content.get("value") or ""
+                raw_summary = entry.get("summary") or ""
+                if not raw_summary and entry.get("content"):
+                    first_content = entry["content"][0]
+                    if isinstance(first_content, dict):
+                        raw_summary = first_content.get("value") or ""
 
-            summary_original = clean_summary(raw_summary)
-            published_at = parse_to_utc_iso(
-                entry.get("published") or entry.get("updated"),
-                entry.get("published_parsed") or entry.get("updated_parsed"),
-            )
-            category = classify_article(title_original, summary_original)
-            image_candidate = extract_entry_image(entry, url)
+                summary_original = clean_summary(raw_summary)
+                published_at = parse_to_utc_iso(
+                    entry.get("published") or entry.get("updated"),
+                    entry.get("published_parsed") or entry.get("updated_parsed"),
+                )
+                category = classify_article(title_original, summary_original)
+                image_candidate = extract_entry_image(entry, url)
 
-            articles.append(
-                {
-                    "id": compute_article_id(url),
-                    "url": url,
-                    "source": source_name,
-                    "category": category,
-                    "published_at": published_at,
-                    "image_candidate": image_candidate,
-                    "title_original": title_original,
-                    "summary_original": summary_original,
-                }
-            )
-        logger.info("Collected %d items from %s", len(articles), source_name)
-    except Exception as exc:
-        logger.error("Failed to fetch %s (%s): %s", source_name, feed_url, exc)
+                articles.append(
+                    {
+                        "id": compute_article_id(url),
+                        "url": url,
+                        "source": source_name,
+                        "category": category,
+                        "published_at": published_at,
+                        "image_candidate": image_candidate,
+                        "title_original": title_original,
+                        "summary_original": summary_original,
+                    }
+                )
+            logger.info("Collected %d items from %s", len(articles), source_name)
+        except Exception as exc:
+            logger.error("Failed to fetch %s (%s): %s", source_name, feed_url, exc)
     return articles
+
+
+def fetch_all_feeds_concurrently() -> list[dict[str, Any]]:
+    raw_candidates: list[dict[str, Any]] = []
+    with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
+        futures = {
+            executor.submit(fetch_rss_source, feed_url, source_name): source_name
+            for feed_url, source_name in RSS_SOURCES
+        }
+        for future in as_completed(futures):
+            source_name = futures[future]
+            try:
+                raw_candidates.extend(future.result())
+            except Exception as exc:
+                logger.error("Worker error for %s: %s", source_name, exc)
+    return raw_candidates
 
 
 def load_existing_articles() -> dict[str, dict[str, Any]]:
@@ -326,112 +348,175 @@ def load_existing_articles() -> dict[str, dict[str, Any]]:
         return {}
 
 
-def _translate_via_gtx(session: requests.Session, text: str) -> str | None:
-    try:
-        resp = session.get(
-            "https://translate.googleapis.com/translate_a/single",
-            params={
-                "client": "gtx",
-                "sl": "auto",
-                "tl": "ar",
-                "dt": "t",
-                "q": text,
-            },
-            timeout=REQUEST_TIMEOUT,
-        )
-        resp.raise_for_status()
-        payload = resp.json()
-        if isinstance(payload, list) and payload and isinstance(payload[0], list):
-            chunks = [part[0] for part in payload[0] if isinstance(part, list) and part and part[0]]
-            result = "".join(chunks).strip()
-            if result:
-                return result
-    except Exception as exc:
-        logger.warning("Fallback gtx translation failed: %s", exc)
-    return None
+def needs_translation(article: dict[str, Any]) -> bool:
+    title_orig = (article.get("title_original") or "").strip()
+    title_ar = (article.get("title_ar") or "").strip()
+    if title_orig and (not title_ar or title_ar == title_orig):
+        return True
+
+    summary_orig = (article.get("summary_original") or "").strip()
+    summary_ar = (article.get("summary_ar") or "").strip()
+    if summary_orig and (not summary_ar or summary_ar == summary_orig):
+        return True
+
+    return False
 
 
-def translate_to_arabic(
+def translate_article_with_groq(
     session: requests.Session,
-    translator: GoogleTranslator,
-    text: str,
-) -> str:
-    cleaned = (text or "").strip()
-    if not cleaned:
-        return ""
+    groq_api_key: str,
+    title_original: str,
+    summary_original: str,
+) -> tuple[str, str]:
+    if not groq_api_key or not title_original:
+        return title_original, summary_original
 
-    translated: str | None = None
-    try:
-        candidate = translator.translate(cleaned)
-        if isinstance(candidate, str) and candidate.strip():
-            translated = candidate.strip()
-    except Exception as exc:
-        logger.warning("GoogleTranslator failed (%s); trying gtx fallback.", exc)
+    system_prompt = (
+        "You are an expert Arabic anime, manga, and manhwa news translator. "
+        "Translate the provided title and summary into natural, journalistic Modern Standard Arabic. "
+        "Keep official anime, manga, manhwa, character, and studio proper nouns accurate "
+        "(preserve well-known official titles or studio names cleanly alongside or within the Arabic text). "
+        'Return strictly valid JSON with exactly two string keys: "title_ar" and "summary_ar". '
+        'If summary_original is empty, set "summary_ar" to "".'
+    )
+    user_payload = json.dumps(
+        {
+            "title_original": title_original,
+            "summary_original": summary_original,
+        },
+        ensure_ascii=False,
+    )
 
-    if not translated or translated == cleaned:
-        fallback = _translate_via_gtx(session, cleaned)
-        if fallback:
-            translated = fallback
+    request_body = {
+        "model": GROQ_MODEL,
+        "temperature": GROQ_TEMPERATURE,
+        "response_format": {"type": "json_object"},
+        "messages": [
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": user_payload},
+        ],
+    }
+    headers = {
+        "Authorization": f"Bearer {groq_api_key}",
+        "Content-Type": "application/json",
+    }
 
-    time.sleep(TRANSLATION_DELAY_SECONDS)
-    return translated if translated else cleaned
+    for attempt in range(GROQ_MAX_RETRIES):
+        try:
+            resp = session.post(
+                GROQ_API_URL,
+                headers=headers,
+                json=request_body,
+                timeout=REQUEST_TIMEOUT,
+            )
+            if resp.status_code == 429:
+                retry_after = resp.headers.get("Retry-After")
+                try:
+                    wait_seconds = float(retry_after) if retry_after else 1.5 * (2**attempt)
+                except ValueError:
+                    wait_seconds = 1.5 * (2**attempt)
+                logger.warning("Groq rate limit (429); backing off %.1fs", wait_seconds)
+                time.sleep(wait_seconds)
+                continue
+
+            if resp.status_code >= 500:
+                wait_seconds = 1.5 * (2**attempt)
+                logger.warning("Groq server error (%d); retrying in %.1fs", resp.status_code, wait_seconds)
+                time.sleep(wait_seconds)
+                continue
+
+            resp.raise_for_status()
+            content = resp.json()["choices"][0]["message"]["content"]
+            parsed = json.loads(content)
+
+            title_ar = str(parsed.get("title_ar") or "").strip() or title_original
+            summary_ar = (
+                str(parsed.get("summary_ar") or "").strip() or summary_original
+                if summary_original
+                else ""
+            )
+            time.sleep(GROQ_CALL_DELAY)
+            return title_ar, summary_ar
+        except Exception as exc:
+            if attempt == GROQ_MAX_RETRIES - 1:
+                logger.warning("Groq translation failed after retries (%s); keeping original text.", exc)
+                break
+            wait_seconds = 1.5 * (2**attempt)
+            logger.warning("Groq translation attempt %d error (%s); retrying in %.1fs", attempt + 1, exc, wait_seconds)
+            time.sleep(wait_seconds)
+
+    return title_original, summary_original
 
 
 def main() -> None:
+    groq_api_key = os.environ.get("GROQ_API_KEY", "").strip()
+    if not groq_api_key:
+        logger.warning("GROQ_API_KEY is not set; skipping Arabic translation and using original text.")
+
     existing_by_id = load_existing_articles()
-    session = requests.Session()
-    session.headers.update(HEADERS)
+    raw_candidates = fetch_all_feeds_concurrently()
 
-    raw_candidates: list[dict[str, Any]] = []
-    for feed_url, source_name in RSS_SOURCES:
-        raw_candidates.extend(fetch_rss_source(session, feed_url, source_name))
-
-    translator = GoogleTranslator(source="auto", target="ar")
     merged_by_id: dict[str, dict[str, Any]] = dict(existing_by_id)
 
-    retranslated_count = 0
-    for article in merged_by_id.values():
-        title_orig = (article.get("title_original") or "").strip()
-        title_ar = (article.get("title_ar") or "").strip()
-        if title_orig and title_ar == title_orig:
-            article["title_ar"] = translate_to_arabic(session, translator, title_orig)
-            summary_orig = (article.get("summary_original") or "").strip()
-            summary_ar = (article.get("summary_ar") or "").strip()
-            if summary_orig and summary_ar == summary_orig:
-                article["summary_ar"] = translate_to_arabic(session, translator, summary_orig)
-            retranslated_count += 1
+    with requests.Session() as session:
+        session.headers.update(HEADERS)
 
-    if retranslated_count:
-        logger.info("Re-translated %d existing English-only articles", retranslated_count)
+        backfill_count = 0
+        if groq_api_key:
+            sorted_existing = sorted(
+                merged_by_id.values(),
+                key=lambda a: a.get("published_at", ""),
+                reverse=True,
+            )
+            for article in sorted_existing:
+                if backfill_count >= BACKFILL_LIMIT:
+                    break
+                if needs_translation(article):
+                    title_ar, summary_ar = translate_article_with_groq(
+                        session,
+                        groq_api_key,
+                        (article.get("title_original") or "").strip(),
+                        (article.get("summary_original") or "").strip(),
+                    )
+                    article["title_ar"] = title_ar
+                    article["summary_ar"] = summary_ar
+                    backfill_count += 1
 
-    new_count = 0
-    for item in raw_candidates:
-        article_id = item["id"]
-        if article_id in merged_by_id:
-            continue
+            if backfill_count:
+                logger.info("Backfill-translated %d existing articles via Groq", backfill_count)
 
-        image_url = item.pop("image_candidate", None)
-        if not image_url:
-            image_url = fetch_og_image(session, item["url"])
-        if not image_url:
-            image_url = CATEGORY_PLACEHOLDERS.get(item["category"], CATEGORY_PLACEHOLDERS["anime"])
+        new_count = 0
+        for item in raw_candidates:
+            article_id = item["id"]
+            if article_id in merged_by_id:
+                continue
 
-        title_ar = translate_to_arabic(session, translator, item["title_original"])
-        summary_ar = translate_to_arabic(session, translator, item["summary_original"])
+            image_url = item.pop("image_candidate", None)
+            if not image_url:
+                image_url = fetch_og_image(session, item["url"])
+            if not image_url:
+                image_url = CATEGORY_PLACEHOLDERS.get(item["category"], CATEGORY_PLACEHOLDERS["anime"])
 
-        merged_by_id[article_id] = {
-            "id": article_id,
-            "url": item["url"],
-            "source": item["source"],
-            "category": item["category"],
-            "published_at": item["published_at"],
-            "image": image_url,
-            "title_original": item["title_original"],
-            "summary_original": item["summary_original"],
-            "title_ar": title_ar,
-            "summary_ar": summary_ar,
-        }
-        new_count += 1
+            title_ar, summary_ar = translate_article_with_groq(
+                session,
+                groq_api_key,
+                item["title_original"],
+                item["summary_original"],
+            )
+
+            merged_by_id[article_id] = {
+                "id": article_id,
+                "url": item["url"],
+                "source": item["source"],
+                "category": item["category"],
+                "published_at": item["published_at"],
+                "image": image_url,
+                "title_original": item["title_original"],
+                "summary_original": item["summary_original"],
+                "title_ar": title_ar,
+                "summary_ar": summary_ar,
+            }
+            new_count += 1
 
     sorted_articles = sorted(
         merged_by_id.values(),
@@ -450,10 +535,10 @@ def main() -> None:
         fh.write("\n")
 
     logger.info(
-        "Saved %d total articles (%d new, %d re-translated) to %s",
+        "Saved %d total articles (%d new, %d backfilled) to %s",
         len(sorted_articles),
         new_count,
-        retranslated_count,
+        backfill_count,
         NEWS_JSON_PATH,
     )
 

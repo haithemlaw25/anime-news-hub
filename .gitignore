@@ -1,0 +1,11 @@
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
