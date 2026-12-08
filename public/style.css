@@ -88,6 +88,13 @@ body {
   align-items: center;
   gap: 0.65rem;
   min-width: 0;
+  cursor: pointer;
+  transition: opacity var(--transition), transform var(--transition);
+}
+
+.brand:hover {
+  opacity: 0.88;
+  transform: translateY(-1px);
 }
 
 .brand-logo svg {

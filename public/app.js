@@ -44,6 +44,7 @@
   };
 
   const dom = {
+    brandHomeBtn: document.getElementById("brand-home-btn"),
     lastUpdated: document.getElementById("last-updated"),
     lastUpdatedText: document.getElementById("last-updated-text"),
     globalLangToggle: document.getElementById("global-lang-toggle"),
@@ -918,7 +919,38 @@
     }
   }
 
+  function resetToHome() {
+    state.selectedCategory = "all";
+    state.searchQuery = "";
+    dom.searchInput.value = "";
+    setMobileSearchOpen(false, false);
+
+    state.selectedSource = "all";
+    dom.sourceFilter.value = "all";
+    state.selectedGenre = "all";
+    dom.genreFilter.value = "all";
+
+    state.watchlistOnly = false;
+    updateWatchlistFilterUI();
+    state.visibleCount = PAGE_SIZE;
+
+    closeModalDirect();
+    closeSettingsModalDirect();
+    setFiltersPanelOpen(false, false);
+
+    window.history.replaceState({ view: "home" }, "", window.location.pathname);
+    render();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
   function bindEvents() {
+    dom.brandHomeBtn.addEventListener("click", resetToHome);
+    dom.brandHomeBtn.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        resetToHome();
+      }
+    });
     dom.categoryTabs.addEventListener("click", (event) => {
       const btn = event.target.closest(".tab-btn");
       if (!btn) return;
