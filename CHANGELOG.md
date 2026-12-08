@@ -2,6 +2,12 @@
 
 All notable changes verified from `git log` up to `2026-12-08`.
 
+## [Phase 2 — Pipeline Quality & Translation Coverage] — 2026-12-08
+### Added / Improved
+- Added cross-source near-duplicate story deduplication (`difflib.SequenceMatcher` >= 0.85) in `scraper/fetcher.py`.
+- Parallelized `fetch_og_image()` calls for new articles using `ThreadPoolExecutor(max_workers=8)`.
+- Increased `MAX_TRANSLATIONS_PER_RUN` to `48` (6 batches of 8) to clear the remaining Arabic translation backlog.
+
 ## [Phase 1 — Stabilization & Core Fixes] — 2026-12-08
 ### Fixed
 - Fixed `#article-modal`, `#settings-modal`, and `#filters-panel` close/Escape handlers in `public/app.js` so UI closes synchronously before syncing `window.history.back()`.

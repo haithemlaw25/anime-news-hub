@@ -1,4 +1,5 @@
 import base64
+import difflib
 import hashlib
 import json
 import logging
@@ -28,8 +29,9 @@ NEWS_JSON_PATH = BASE_DIR / "public" / "data" / "news.json"
 REQUEST_TIMEOUT = 10
 MAX_WORKERS = 8
 MAX_ARTICLES = 250
-MAX_TRANSLATIONS_PER_RUN = 32
+MAX_TRANSLATIONS_PER_RUN = 48
 BATCH_SIZE = 8
+TITLE_SIMILARITY_THRESHOLD = 0.85
 
 GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions".strip()
 GROQ_MODELS_URL = "https://api.groq.com/openai/v1/models".strip()
@@ -198,6 +200,20 @@ CATEGORY_PLACEHOLDERS = {
 
 def compute_article_id(url: str) -> str:
     return hashlib.md5(url.encode("utf-8")).hexdigest()
+
+
+def normalize_title_for_dedup(title: str) -> str:
+    return re.sub(r"[^a-z0-9\u0600-\u06ff]+", " ", (title or "").lower()).strip()
+
+
+def is_duplicate_story(candidate_title: str, existing_norm_titles: list[str]) -> bool:
+    norm = normalize_title_for_dedup(candidate_title)
+    if not norm or len(norm) < 12:
+        return False
+    for existing in existing_norm_titles:
+        if difflib.SequenceMatcher(None, norm, existing).ratio() >= TITLE_SIMILARITY_THRESHOLD:
+            return True
+    return False
 
 
 def clean_text(raw_html: str) -> str:
@@ -778,15 +794,46 @@ def main() -> None:
     with requests.Session() as session:
         session.headers.update(HEADERS)
 
-        new_count = 0
+        existing_norm_titles = [
+            normalize_title_for_dedup(art.get("title_original") or "")
+            for art in merged_by_id.values()
+            if art.get("title_original")
+        ]
+
+        new_items: list[dict[str, Any]] = []
+        dedup_skipped = 0
         for item in raw_candidates:
             article_id = item["id"]
             if article_id in merged_by_id:
                 continue
+            if is_duplicate_story(item["title_original"], existing_norm_titles):
+                dedup_skipped += 1
+                continue
+            existing_norm_titles.append(normalize_title_for_dedup(item["title_original"]))
+            new_items.append(item)
 
+        if dedup_skipped:
+            logger.info("Skipped %d cross-source near-duplicate stories", dedup_skipped)
+
+        # Fetch missing og:image concurrently for new items
+        items_needing_og = [item for item in new_items if not item.get("image_candidate")]
+        if items_needing_og:
+            with ThreadPoolExecutor(max_workers=MAX_WORKERS) as og_executor:
+                og_futures = {
+                    og_executor.submit(fetch_og_image, session, item["url"]): item
+                    for item in items_needing_og
+                }
+                for future in as_completed(og_futures):
+                    item = og_futures[future]
+                    try:
+                        item["image_candidate"] = future.result()
+                    except Exception:
+                        item["image_candidate"] = None
+
+        new_count = 0
+        for item in new_items:
+            article_id = item["id"]
             image_url = item.pop("image_candidate", None)
-            if not image_url:
-                image_url = fetch_og_image(session, item["url"])
             if not image_url:
                 image_url = CATEGORY_PLACEHOLDERS.get(item["category"], CATEGORY_PLACEHOLDERS["anime"])
 
