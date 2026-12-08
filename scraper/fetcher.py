@@ -31,14 +31,14 @@ MAX_ARTICLES = 200
 BACKFILL_LIMIT = 25
 
 GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions".strip()
-GROQ_MODELS = (
-    "llama-3.1-8b-instant",
-    "openai/gpt-oss-20b",
+GROQ_MODELS_URL = "https://api.groq.com/openai/v1/models".strip()
+GROQ_PREFERRED_MODELS = (
     "llama-3.3-70b-versatile",
+    "llama-3.1-8b-instant",
 )
 GROQ_TEMPERATURE = 0.3
 GROQ_MAX_RETRIES = 3
-GROQ_CALL_DELAY = 0.35
+GROQ_CALL_DELAY = 0.5
 CIRCUIT_BREAKER_THRESHOLD = 3
 
 HEADERS = {
@@ -388,14 +388,56 @@ class GroqCircuitBreaker:
             )
 
 
+def verify_groq_api(groq_api_key: str) -> str | None:
+    if not groq_api_key:
+        return None
+    logger.info(
+        "Groq pre-flight check: key_len=%d, prefix=%s",
+        len(groq_api_key),
+        groq_api_key[:4],
+    )
+    try:
+        resp = requests.get(
+            GROQ_MODELS_URL,
+            headers={
+                "Authorization": f"Bearer {groq_api_key}",
+                "Accept": "application/json",
+            },
+            timeout=REQUEST_TIMEOUT,
+        )
+        if resp.status_code != 200:
+            logger.error(
+                "Groq pre-flight failed: HTTP %d | Body: %s",
+                resp.status_code,
+                resp.text[:300],
+            )
+            return None
+
+        models_data = resp.json().get("data") or []
+        available_ids = [m.get("id") for m in models_data if isinstance(m, dict) and m.get("id")]
+        if not available_ids:
+            logger.error("Groq pre-flight failed: no models returned.")
+            return None
+
+        chosen_model = next(
+            (m for m in GROQ_PREFERRED_MODELS if m in available_ids),
+            available_ids[0],
+        )
+        logger.info("Groq pre-flight succeeded; using model=%s", chosen_model)
+        return chosen_model
+    except Exception as exc:
+        logger.error("Groq pre-flight exception: %s", exc)
+        return None
+
+
 def translate_article_with_groq(
-    session: requests.Session,
     groq_api_key: str,
+    model_name: str | None,
     circuit_breaker: GroqCircuitBreaker,
     title_original: str,
     summary_original: str,
 ) -> tuple[str, str]:
-    if not groq_api_key or circuit_breaker.is_open or not title_original:
+    if not groq_api_key or not model_name or circuit_breaker.is_open or not title_original:
         return title_original, summary_original
 
     system_prompt = (
@@ -417,90 +459,79 @@ def translate_article_with_groq(
     headers = {
         "Authorization": f"Bearer {groq_api_key}",
         "Content-Type": "application/json",
-        "User-Agent": HEADERS["User-Agent"],
+    }
+    request_body = {
+        "model": model_name,
+        "temperature": GROQ_TEMPERATURE,
+        "response_format": {"type": "json_object"},
+        "messages": [
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": user_payload},
+        ],
     }
 
-    for model_name in GROQ_MODELS:
-        if circuit_breaker.is_open:
-            break
+    for attempt in range(GROQ_MAX_RETRIES):
+        try:
+            resp = requests.post(
+                GROQ_API_URL,
+                headers=headers,
+                json=request_body,
+                timeout=REQUEST_TIMEOUT,
+            )
 
-        request_body = {
-            "model": model_name,
-            "temperature": GROQ_TEMPERATURE,
-            "response_format": {"type": "json_object"},
-            "messages": [
-                {"role": "system", "content": system_prompt},
-                {"role": "user", "content": user_payload},
-            ],
-        }
-
-        for attempt in range(GROQ_MAX_RETRIES):
-            try:
-                resp = session.post(
-                    GROQ_API_URL,
-                    headers=headers,
-                    json=request_body,
-                    timeout=REQUEST_TIMEOUT,
+            if resp.status_code in (400, 401, 403, 404):
+                logger.error(
+                    "Groq non-retryable HTTP %d for model %s; skipping retries.",
+                    resp.status_code,
+                    model_name,
                 )
+                circuit_breaker.record_failure(f"HTTP {resp.status_code}")
+                return title_original, summary_original
 
-                if resp.status_code == 404:
-                    logger.warning("Groq 404 for model %s; trying next fallback model.", model_name)
-                    break
+            if resp.status_code == 429:
+                retry_after = resp.headers.get("Retry-After")
+                try:
+                    wait_seconds = float(retry_after) if retry_after else 1.5 * (2**attempt)
+                except ValueError:
+                    wait_seconds = 1.5 * (2**attempt)
+                if attempt == GROQ_MAX_RETRIES - 1:
+                    circuit_breaker.record_failure("HTTP 429")
+                    return title_original, summary_original
+                logger.warning("Groq rate limit (429); backing off %.1fs", wait_seconds)
+                time.sleep(wait_seconds)
+                continue
 
-                if resp.status_code in (400, 401, 403):
-                    logger.error(
-                        "Groq non-retryable HTTP %d for model %s; skipping retries.",
-                        resp.status_code,
-                        model_name,
-                    )
+            if resp.status_code >= 500:
+                if attempt == GROQ_MAX_RETRIES - 1:
                     circuit_breaker.record_failure(f"HTTP {resp.status_code}")
                     return title_original, summary_original
-
-                if resp.status_code == 429:
-                    retry_after = resp.headers.get("Retry-After")
-                    try:
-                        wait_seconds = float(retry_after) if retry_after else 1.5 * (2**attempt)
-                    except ValueError:
-                        wait_seconds = 1.5 * (2**attempt)
-                    if attempt == GROQ_MAX_RETRIES - 1:
-                        circuit_breaker.record_failure("HTTP 429")
-                        return title_original, summary_original
-                    logger.warning("Groq rate limit (429); backing off %.1fs", wait_seconds)
-                    time.sleep(wait_seconds)
-                    continue
-
-                if resp.status_code >= 500:
-                    if attempt == GROQ_MAX_RETRIES - 1:
-                        circuit_breaker.record_failure(f"HTTP {resp.status_code}")
-                        return title_original, summary_original
-                    wait_seconds = 1.5 * (2**attempt)
-                    logger.warning("Groq server error (%d); retrying in %.1fs", resp.status_code, wait_seconds)
-                    time.sleep(wait_seconds)
-                    continue
-
-                resp.raise_for_status()
-                content = resp.json()["choices"][0]["message"]["content"]
-                parsed = json.loads(content)
-
-                title_ar = str(parsed.get("title_ar") or "").strip() or title_original
-                summary_ar = (
-                    str(parsed.get("summary_ar") or "").strip() or summary_original
-                    if summary_original
-                    else ""
-                )
-                circuit_breaker.record_success()
-                time.sleep(GROQ_CALL_DELAY)
-                return title_ar, summary_ar
-            except Exception as exc:
-                if attempt == GROQ_MAX_RETRIES - 1:
-                    logger.warning("Groq translation failed (%s); keeping original text.", exc)
-                    circuit_breaker.record_failure(type(exc).__name__)
-                    return title_original, summary_original
                 wait_seconds = 1.5 * (2**attempt)
-                logger.warning("Groq attempt %d error (%s); retrying in %.1fs", attempt + 1, exc, wait_seconds)
+                logger.warning("Groq server error (%d); retrying in %.1fs", resp.status_code, wait_seconds)
                 time.sleep(wait_seconds)
+                continue
 
-    circuit_breaker.record_failure("all models returned 404")
+            resp.raise_for_status()
+            content = resp.json()["choices"][0]["message"]["content"]
+            parsed = json.loads(content)
+
+            title_ar = str(parsed.get("title_ar") or "").strip() or title_original
+            summary_ar = (
+                str(parsed.get("summary_ar") or "").strip() or summary_original
+                if summary_original
+                else ""
+            )
+            circuit_breaker.record_success()
+            time.sleep(GROQ_CALL_DELAY)
+            return title_ar, summary_ar
+        except Exception as exc:
+            if attempt == GROQ_MAX_RETRIES - 1:
+                logger.warning("Groq translation failed (%s); keeping original text.", exc)
+                circuit_breaker.record_failure(type(exc).__name__)
+                return title_original, summary_original
+            wait_seconds = 1.5 * (2**attempt)
+            logger.warning("Groq attempt %d error (%s); retrying in %.1fs", attempt + 1, exc, wait_seconds)
+            time.sleep(wait_seconds)
+
     return title_original, summary_original
 
 
@@ -508,6 +539,9 @@ def main() -> None:
     groq_api_key = os.environ.get("GROQ_API_KEY", "").strip()
     if not groq_api_key:
         logger.warning("GROQ_API_KEY is not set; skipping Arabic translation and using original text.")
+        groq_model = None
+    else:
+        groq_model = verify_groq_api(groq_api_key)
 
     existing_by_id = load_existing_articles()
     raw_candidates = fetch_all_feeds_concurrently()
@@ -519,7 +553,7 @@ def main() -> None:
         session.headers.update(HEADERS)
 
         backfill_count = 0
-        if groq_api_key:
+        if groq_model:
             sorted_existing = sorted(
                 merged_by_id.values(),
                 key=lambda a: a.get("published_at", ""),
@@ -530,8 +564,8 @@ def main() -> None:
                     break
                 if needs_translation(article):
                     title_ar, summary_ar = translate_article_with_groq(
-                        session,
                         groq_api_key,
+                        groq_model,
                         circuit_breaker,
                         (article.get("title_original") or "").strip(),
                         (article.get("summary_original") or "").strip(),
@@ -556,8 +590,8 @@ def main() -> None:
                 image_url = CATEGORY_PLACEHOLDERS.get(item["category"], CATEGORY_PLACEHOLDERS["anime"])
 
             title_ar, summary_ar = translate_article_with_groq(
-                session,
                 groq_api_key,
+                groq_model,
                 circuit_breaker,
                 item["title_original"],
                 item["summary_original"],
