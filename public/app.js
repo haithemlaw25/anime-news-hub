@@ -896,9 +896,17 @@
       updateLastUpdatedDisplay();
       populateSourceFilter(state.articles);
       populateGenreFilter(state.articles);
+
+      const urlParams = new URLSearchParams(window.location.search);
+      const searchParam = urlParams.get("q");
+      if (searchParam) {
+        state.searchQuery = searchParam;
+        dom.searchInput.value = searchParam;
+      }
+
       render();
 
-      const deepLinkId = new URLSearchParams(window.location.search).get("news");
+      const deepLinkId = urlParams.get("news");
       if (deepLinkId) {
         const targetArticle = state.articles.find((a) => a.id === deepLinkId);
         if (targetArticle) {

@@ -6,14 +6,16 @@ const STATIC_ASSETS = [
   "/app.js",
   "/firebase-config.js",
   "/manifest.json",
-  "/icon.svg",
+  "/icon.png",
 ];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches
       .open(CACHE_NAME)
-      .then((cache) => cache.addAll(STATIC_ASSETS))
+      .then((cache) =>
+        Promise.allSettled(STATIC_ASSETS.map((asset) => cache.add(asset)))
+      )
       .then(() => self.skipWaiting())
   );
 });

@@ -1,18 +1,19 @@
 {
-  "name": "نبض الأوتاكو | أخبار الأنمي والمانغا",
+  "name": "نبض الأوتاكو | Otaku News - أخبار الأنمي والمانغا",
   "short_name": "نبض الأوتاكو",
-  "description": "مجمع أخبار الأنمي والمانغا والمانهوا المحدث تلقائياً مع ترجمة عربية فورية.",
+  "description": "نبض الأوتاكو (Otaku News) - منصتك الشاملة لمتابعة آخر أخبار الأنمي والمانغا والمانهوا لحظة بلحظة باللغتين العربية والإنجليزية",
   "start_url": "/",
   "display": "standalone",
+  "orientation": "portrait",
   "dir": "rtl",
   "lang": "ar",
   "background_color": "#0b1120",
   "theme_color": "#0b1120",
   "icons": [
     {
-      "src": "/icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
       "purpose": "any maskable"
     }
   ]
