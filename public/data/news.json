@@ -1,6 +1,70 @@
 {
-  "last_updated": "2026-12-08T20:01:46Z",
+  "last_updated": "2026-12-08T20:55:01Z",
   "articles": [
+    {
+      "id": "f9872af0238b2e3d0905aa3c80e617d3",
+      "url": "https://anilist.co/manga/220792",
+      "source": "AniList",
+      "category": "manhwa",
+      "published_at": "2026-12-08T20:50:56Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx220792-3Iy2ItsC2cav.jpg",
+      "title_original": "New Manhwa Announcement: Mullyaksangin",
+      "summary_original": "New Manhwa Announcement on AniList.",
+      "title_ar": "إعلان مانهوا جديد: Mullyaksangin",
+      "summary_ar": "إعلان مانهوا جديد على AniList.",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "score": null
+    },
+    {
+      "id": "5eeede69b046796a09eceadb636be12b",
+      "url": "https://comicbook.com/anime/feature/dragon-balls-smartest-move-was-leaving-this-obsolete-super-saiyan-form-behind/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-08T20:26:00Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Vegeta-SSJ1.5-e1796674347459.jpg?w=1056",
+      "title_original": "Dragon Ball’s Smartest Move Was Leaving This Obsolete Super Saiyan Form Behind",
+      "summary_original": "Image Courtesy of Toei Animation A major change occurred in the power scaling during Dragon Ball Z‘s Cell Saga, and it took place when Vegeta and Future Trunks showed off their progress from the Hyperbolic Time Chamber. In the fight...",
+      "title_ar": "أذكى خطوة في دراغون بول كانت التخلي عن هذا الشكل المتقادم للـ Super Saiyan",
+      "summary_ar": "الصورة مقدمة من Toei Animation. حدث تغيير كبير في مقياس القوة خلال شطر سيل في دراغون بول Z، ووقع ذلك عندما أظهر فيجيتا وترانكس المستقبل تقدّمهما من غرفة الزمن المفرطة. في القتال...",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
+      "id": "cae31d94ce47ac7a1c079a6021347ca1",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-08/strangers-publishing-licenses-hitomoji-tatsumi-dragon-hunters-and-other-stories-manga/.244601",
+      "source": "Anime News Network",
+      "category": "manga",
+      "published_at": "2026-12-08T20:00:00Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIO/cms/news.10/244601/bafkreicpzsbhq5oakfkn47zk56fiejemmuwkgwgu5zchipmkgwxjhpctwq.webp",
+      "title_original": "Strangers Publishing Licenses Hitomoji Tatsumi's Dragon Hunters and Other Stories Manga",
+      "summary_original": "Book with 3 stories launches in English in spring 2027",
+      "title_ar": "دار النشر Strangers Publishing تحصل على ترخيص مانجا صائدي التنين للكاتب Hitomoji Tatsumi وقصص أخرى",
+      "summary_ar": "كتاب يضم 3 قصص سيُطلق بالإنجليزية في ربيع 2027.",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
+      "id": "91f775f87b3a9a35b5ca72fa637d4853",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTUhXNmEyZWFBaEpzTERhNVZwNVFkVU5ZUUlkNkFUeENLTG1ET1pZY3hBTHBONzUxYk8yTDNHaHA5a2VkVlV5bU4yVkRqa2xMUlVmVG9ZVlRXNmRLemFzZHB5c0M2WEROWHc4dGpPNkhBVE9JODl1VERyanJsdHE4R21POHBFWHM?oc=5",
+      "source": "Siliconera",
+      "category": "anime",
+      "published_at": "2026-12-08T20:00:00Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Demon Slayer Mobile Game Will Be Announced Next Week - Siliconera",
+      "summary_original": "Demon Slayer Mobile Game Will Be Announced Next Week Siliconera",
+      "title_ar": "سيتم الإعلان عن لعبة موبايل كيميتسو نو يايبا في الأسبوع القادم - Siliconera",
+      "summary_ar": "سيتم الإعلان عن لعبة موبايل كيميتسو نو يايبا في الأسبوع القادم Siliconera.",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
     {
       "id": "4641d4938b374cab1a39dfacef8e162c",
       "url": "https://anilist.co/manga/220791",
@@ -152,6 +216,21 @@
       "summary_original": "Image Courtesy of C2C A major action anime hit is coming back to Crunchyroll this January with its highly anticipated third season, and now Shangri-La Frontier has dropped a new look at what to expect with a new trailer showing it off....",
       "title_ar": "ضربة أكشن على Crunchyroll تُصدر عرضًا تشويقيًا جديدًا رائعًا لعودة الموسم 3 – شاهد الآن",
       "summary_ar": "الصورة برعاية C2C. ضربة أنمي أكشن كبرى ستعود إلى Crunchyroll في يناير القادم مع موسمها الثالث المرتقب بشدة، والآن قدمت Shangri‑La Frontier نظرة جديدة لما يمكن توقعه عبر عرض تشويقي جديد يُظهر ذلك.",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
+      "id": "657088faf9c34424cb3e946f6ea3d22a",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmX0NQRmlfRk9TOV8tbzVkOVZTRWtRVmpFcFJqSEhFdXJqOWY5Rm9iUXF3Y1MtNUJWWW52UWZkYWw3aUszbVdoYWlTcFRjWTEzOXhmS3B0YTRqRTFWRmlveFdxTVlZd3FkZDEwN0FMRlAyOFp4WkE?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-08T17:58:31Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "The Obamas’ First Video Game Adaptation Officially Targets One of 2025's Most Underrated Games - Polygon.com",
+      "summary_original": "The Obamas’ First Video Game Adaptation Officially Targets One of 2025's Most Underrated Games Polygon.com",
+      "title_ar": "التكييف الأول لألعاب الفيديو لعائلة أوباما يستهدف رسمياً أحد أكثر الألعاب التي لم تُقدّر في 2025 - Polygon.com",
+      "summary_ar": "التكييف الأول لألعاب الفيديو لعائلة أوباما يستهدف رسمياً أحد أكثر الألعاب التي لم تُقدّر في 2025 Polygon.com.",
       "youtube_id": null,
       "genres": [],
       "score": null
@@ -3335,69 +3414,6 @@
       "youtube_id": null,
       "genres": [],
       "score": null
-    },
-    {
-      "id": "177d8b706ce8ea5a68bba7e822857014",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmV2JKdklMM0RDbTdVNERDTUF6Mmw3LW9LYWZGcE9IT2FEcmU4SVdSTVRtekZPRTFFcFFZeVZzMXNPWkU2R09iMGx5RGxRMURrb3ZYU0ZLaDZCUjZqakRyYUVKMWlMaFU3OHNZYlh2X3Y5dw?oc=5",
-      "source": "Polygon Anime",
-      "category": "anime",
-      "published_at": "2026-12-07T02:00:00Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "10 Best Open-World Action Games to Play After GTA 6 - Polygon.com",
-      "summary_original": "10 Best Open-World Action Games to Play After GTA 6 Polygon.com",
-      "title_ar": "أفضل 10 ألعاب أكشن عالم مفتوح للعب بعد GTA 6 - Polygon.com",
-      "summary_ar": "أفضل 10 ألعاب أكشن عالم مفتوح للعب بعد GTA 6 Polygon.com",
-      "youtube_id": null,
-      "genres": [],
-      "score": null
-    },
-    {
-      "id": "4a593131c8733a77cf728bbca18e2e75",
-      "url": "https://myanimelist.net/news/75028247?_location=rss",
-      "source": "MyAnimeList",
-      "category": "manga",
-      "published_at": "2026-12-07T01:06:48Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796605550-61b9e1b6137a20b627c31598b7625157.jpeg",
-      "title_original": "'Hirayasumi' Unveils Additional Staff, First Promo",
-      "summary_original": "The official website for the television anime adaptation of Keigo Shinzou's Hirayasumi manga revealed additional staff members and the main promotional video on Monday. The anime is scheduled to premiere on January 9 at 11:45 p.m. on...",
-      "title_ar": "«هيرايسومي» يكشف عن طاقم إضافي والعرض الترويجي الأول",
-      "summary_ar": "كشف الموقع الرسمي لتكييف الأنمي التلفزيوني من مانجا «هيرايسومي» للكاتب كيغو شينزو عن طاقم إضافي والفيديو الترويجي الرئيسي يوم الاثنين. من المقرر أن يُعرض الأنمي لأول مرة في 9 يناير الساعة 11:45 مساءً على..."
-    },
-    {
-      "id": "8497194e59d8343653c66e0a91074d3c",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-06/hirayasumi-anime-trailer-reveals-gen-hoshino-opening-song-january-9-debut/.244534",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-07T00:49:54Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHH/youtube/asnBHC6MX7U.jpg",
-      "title_original": "Hirayasumi Anime's Trailer Reveals Gen Hoshino's Opening Song, January 9 Debut",
-      "summary_original": "Anime streams on Netflix on same day as Japaense TV debut",
-      "title_ar": "عرض تشويقي لأنمي «هيرايسومي» يكشف عن أغنية جين هوشينو الافتتاحية، عرض أول في 9 يناير",
-      "summary_ar": "يُبث الأنمي على نتفليكس في نفس يوم عرضه التلفزيوني الياباني"
-    },
-    {
-      "id": "2e62709e667288cbff0cae5600ff8a5d",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUWd5TjQ3UUFhaDN5S0xPQ3h2QU5fWXFGWS1jbXdCWGk1OVpBQjBfUVVja2NfUVNGb3k1X2RFQ3dEOWJFaUkwWldiaXJzOXRBektuM0JyRVVCMmJQbm1yeV8yYXhNcVNSa1JaRkRfSHBDazR3Z0FLTGVIOGxaOXctYXlYNG9NZHdIaDh0U0ExYVBjek5RZWs0Y3ZOcGdLTVllUW5DZGRB?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-07T00:39:00Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "Hirayasumi Anime Unveils January 9, 2027 Premiere, Gen Hoshino Opening Song in Main Trailer - Crunchyroll",
-      "summary_original": "Hirayasumi Anime Unveils January 9, 2027 Premiere, Gen Hoshino Opening Song in Main Trailer Crunchyroll",
-      "title_ar": "أنمي «هيرايسومي» يكشف عن عرض أول في 9 يناير 2027، أغنية جين هوشينو الافتتاحية في العرض التشويقي الرئيسي - Crunchyroll",
-      "summary_ar": "أنمي «هيرايسومي» يكشف عن عرض أول في 9 يناير 2027، أغنية جين هوشينو الافتتاحية في العرض التشويقي الرئيسي Crunchyroll"
-    },
-    {
-      "id": "9b7f9a075f0142906e7fe38d99d28b7f",
-      "url": "https://screenrant.com/netflix-sparks-tomorrow-13-episode-steampunk-masterpiece/",
-      "source": "ScreenRant",
-      "category": "anime",
-      "published_at": "2026-12-07T00:30:18Z",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/netflix-s-n-logo-on-a-beautiful-green-forest-background.jpg",
-      "title_original": "Netflix’s 13-Episode Steampunk Masterpiece Is A Streaming Must-Watch",
-      "summary_original": "Netflix's best steampunk series delivers an fresh perspective on a familiar period of human history through the eyes of two young outsiders.",
-      "title_ar": "تحفة ستيم بانك من 13 حلقة على نتفليكس تُعدّ مشاهدة لا غنى عنها",
-      "summary_ar": "تقدّم أفضل سلسلة ستيم بانك على نتفليكس منظورًا جديدًا لفترة مألوفة من تاريخ البشرية عبر عيون شابين منغرضين."
     }
   ]
 }
