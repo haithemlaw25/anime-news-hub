@@ -29,8 +29,8 @@ REQUEST_TIMEOUT = 10
 MAX_WORKERS = 8
 MAX_ARTICLES = 200
 BACKFILL_LIMIT = 25
-MAX_TRANSLATIONS_PER_RUN = 40
-BATCH_SIZE = 20
+MAX_TRANSLATIONS_PER_RUN = 24
+BATCH_SIZE = 8
 
 GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions".strip()
 GROQ_MODELS_URL = "https://api.groq.com/openai/v1/models".strip()
@@ -446,9 +446,9 @@ def translate_batch_with_groq(
         "You are an expert Arabic anime, manga, and manhwa news translator. "
         "Translate each item's 'title' and 'summary' into natural, journalistic Modern Standard Arabic. "
         "Keep official anime, manga, manhwa, character, and studio proper nouns accurate. "
-        'Return strictly valid JSON with a single key "translations" containing an array of objects, '
-        'each with keys "id" (matching the input integer id), "title_ar", and "summary_ar". '
-        'If an item\'s "summary" is empty, set "summary_ar" to "".'
+        "Output raw JSON ONLY (no markdown, no code fences, no extra text) with a single key "
+        '"translations" containing an array of objects, each with keys "id" (matching the input integer id), '
+        '"title_ar", and "summary_ar". If an item\'s "summary" is empty, set "summary_ar" to "".'
     )
     user_payload = json.dumps({"items": batch_items}, ensure_ascii=False)
 
@@ -459,7 +459,7 @@ def translate_batch_with_groq(
     request_body = {
         "model": model_name,
         "temperature": GROQ_TEMPERATURE,
-        "response_format": {"type": "json_object"},
+        "max_tokens": 4096,
         "messages": [
             {"role": "system", "content": system_prompt},
             {"role": "user", "content": user_payload},
@@ -477,9 +477,9 @@ def translate_batch_with_groq(
 
             if resp.status_code in (400, 401, 403, 404):
                 logger.error(
-                    "Groq non-retryable HTTP %d for model %s; skipping retries.",
+                    "Groq batch HTTP %d: %s",
                     resp.status_code,
-                    model_name,
+                    resp.text[:300],
                 )
                 circuit_breaker.record_failure(f"HTTP {resp.status_code}")
                 return {}
@@ -491,6 +491,7 @@ def translate_batch_with_groq(
                 except ValueError:
                     wait_seconds = 2.0 * (2**attempt)
                 if attempt == GROQ_MAX_RETRIES - 1:
+                    logger.error("Groq batch HTTP 429: %s", resp.text[:300])
                     circuit_breaker.record_failure("HTTP 429")
                     return {}
                 logger.warning("Groq rate limit (429); backing off %.1fs", wait_seconds)
@@ -499,6 +500,7 @@ def translate_batch_with_groq(
 
             if resp.status_code >= 500:
                 if attempt == GROQ_MAX_RETRIES - 1:
+                    logger.error("Groq batch HTTP %d: %s", resp.status_code, resp.text[:300])
                     circuit_breaker.record_failure(f"HTTP {resp.status_code}")
                     return {}
                 wait_seconds = 2.0 * (2**attempt)
@@ -507,7 +509,10 @@ def translate_batch_with_groq(
                 continue
 
             resp.raise_for_status()
-            content = resp.json()["choices"][0]["message"]["content"]
+            content = resp.json()["choices"][0]["message"]["content"].strip()
+            if content.startswith("```"):
+                content = re.sub(r"^```(?:json)?\s*", "", content, flags=re.I)
+                content = re.sub(r"\s*```$", "", content)
             parsed = json.loads(content)
             translations_list = parsed.get("translations") or []
 
