@@ -578,8 +578,6 @@ def main() -> None:
         session.headers.update(HEADERS)
 
         new_count = 0
-        to_translate: list[dict[str, Any]] = []
-
         for item in raw_candidates:
             article_id = item["id"]
             if article_id in merged_by_id:
@@ -591,7 +589,7 @@ def main() -> None:
             if not image_url:
                 image_url = CATEGORY_PLACEHOLDERS.get(item["category"], CATEGORY_PLACEHOLDERS["anime"])
 
-            article_obj = {
+            merged_by_id[article_id] = {
                 "id": article_id,
                 "url": item["url"],
                 "source": item["source"],
@@ -603,70 +601,57 @@ def main() -> None:
                 "title_ar": item["title_original"],
                 "summary_ar": item["summary_original"],
             }
-            merged_by_id[article_id] = article_obj
-            to_translate.append(article_obj)
             new_count += 1
-
-        backfill_candidates: list[dict[str, Any]] = []
-        if groq_model:
-            sorted_existing = sorted(
-                existing_by_id.values(),
-                key=lambda a: a.get("published_at", ""),
-                reverse=True,
-            )
-            for article in sorted_existing:
-                if len(backfill_candidates) >= BACKFILL_LIMIT:
-                    break
-                if needs_translation(article):
-                    backfill_candidates.append(merged_by_id[article["id"]])
-
-        translation_queue = (to_translate + backfill_candidates)[:MAX_TRANSLATIONS_PER_RUN]
-        translated_count = 0
-
-        if groq_model and translation_queue:
-            total_chunks = (len(translation_queue) + BATCH_SIZE - 1) // BATCH_SIZE
-            for chunk_idx in range(total_chunks):
-                if circuit_breaker.is_open:
-                    break
-                start = chunk_idx * BATCH_SIZE
-                chunk = translation_queue[start : start + BATCH_SIZE]
-                batch_payload = [
-                    {
-                        "id": idx,
-                        "title": (art.get("title_original") or "").strip(),
-                        "summary": (art.get("summary_original") or "").strip(),
-                    }
-                    for idx, art in enumerate(chunk)
-                ]
-                logger.info(
-                    "Translating batch %d/%d (%d articles) via Groq",
-                    chunk_idx + 1,
-                    total_chunks,
-                    len(chunk),
-                )
-                batch_results = translate_batch_with_groq(
-                    groq_api_key,
-                    groq_model,
-                    circuit_breaker,
-                    batch_payload,
-                )
-                for idx, art in enumerate(chunk):
-                    if idx in batch_results:
-                        t_ar, s_ar = batch_results[idx]
-                        if t_ar and t_ar != art.get("title_original"):
-                            art["title_ar"] = t_ar
-                            translated_count += 1
-                        if art.get("summary_original") and s_ar and s_ar != art.get("summary_original"):
-                            art["summary_ar"] = s_ar
-
-                if chunk_idx < total_chunks - 1 and not circuit_breaker.is_open:
-                    time.sleep(GROQ_BATCH_DELAY)
 
     sorted_articles = sorted(
         merged_by_id.values(),
         key=lambda a: a.get("published_at", ""),
         reverse=True,
     )[:MAX_ARTICLES]
+
+    translation_queue = [
+        art for art in sorted_articles if needs_translation(art)
+    ][:MAX_TRANSLATIONS_PER_RUN]
+    translated_count = 0
+
+    if groq_model and translation_queue:
+        total_chunks = (len(translation_queue) + BATCH_SIZE - 1) // BATCH_SIZE
+        for chunk_idx in range(total_chunks):
+            if circuit_breaker.is_open:
+                break
+            start = chunk_idx * BATCH_SIZE
+            chunk = translation_queue[start : start + BATCH_SIZE]
+            batch_payload = [
+                {
+                    "id": idx,
+                    "title": (art.get("title_original") or "").strip(),
+                    "summary": (art.get("summary_original") or "").strip(),
+                }
+                for idx, art in enumerate(chunk)
+            ]
+            logger.info(
+                "Translating batch %d/%d (%d articles) via Groq",
+                chunk_idx + 1,
+                total_chunks,
+                len(chunk),
+            )
+            batch_results = translate_batch_with_groq(
+                groq_api_key,
+                groq_model,
+                circuit_breaker,
+                batch_payload,
+            )
+            for idx, art in enumerate(chunk):
+                if idx in batch_results:
+                    t_ar, s_ar = batch_results[idx]
+                    if t_ar and t_ar != art.get("title_original"):
+                        art["title_ar"] = t_ar
+                        translated_count += 1
+                    if art.get("summary_original") and s_ar and s_ar != art.get("summary_original"):
+                        art["summary_ar"] = s_ar
+
+            if chunk_idx < total_chunks - 1 and not circuit_breaker.is_open:
+                time.sleep(GROQ_BATCH_DELAY)
 
     output_payload = {
         "last_updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -677,6 +662,18 @@ def main() -> None:
     with NEWS_JSON_PATH.open("w", encoding="utf-8") as fh:
         json.dump(output_payload, fh, indent=2, ensure_ascii=False)
         fh.write("\n")
+
+    with NEWS_JSON_PATH.open("r", encoding="utf-8") as fh:
+        saved_data = json.load(fh)
+    top_24 = saved_data.get("articles", [])[:24]
+    arabic_top_24 = sum(
+        1 for a in top_24 if re.search(r"[\u0600-\u06FF]", a.get("title_ar") or "")
+    )
+    logger.info(
+        "Verified saved %s: %d/24 top articles contain Arabic characters in title_ar.",
+        NEWS_JSON_PATH,
+        arabic_top_24,
+    )
 
     logger.info(
         "Saved %d total articles (%d new, %d translated) to %s",
