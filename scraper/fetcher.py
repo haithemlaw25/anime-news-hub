@@ -28,7 +28,6 @@ NEWS_JSON_PATH = BASE_DIR / "public" / "data" / "news.json"
 REQUEST_TIMEOUT = 10
 MAX_WORKERS = 8
 MAX_ARTICLES = 250
-BACKFILL_LIMIT = 25
 MAX_TRANSLATIONS_PER_RUN = 32
 BATCH_SIZE = 8
 
@@ -492,9 +491,11 @@ def fetch_anilist_announcements() -> list[dict[str, Any]]:
                 desc = clean_summary(media.get("description") or f"{prefix} on AniList.")
                 img_url = (media.get("coverImage") or {}).get("large")
                 trailer = media.get("trailer") or {}
+                raw_yt_id = str(trailer.get("id") or "").strip()
                 youtube_id = (
-                    trailer.get("id")
-                    if str(trailer.get("site") or "").lower() == "youtube" and trailer.get("id")
+                    raw_yt_id
+                    if str(trailer.get("site") or "").lower() == "youtube"
+                    and re.fullmatch(r"[A-Za-z0-9_-]{11}", raw_yt_id)
                     else None
                 )
                 articles.append(

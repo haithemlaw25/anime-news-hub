@@ -79,6 +79,8 @@
     authUserChip: document.getElementById("auth-user-chip"),
     authUserAvatar: document.getElementById("auth-user-avatar"),
     authUserName: document.getElementById("auth-user-name"),
+    syncStatusBadge: document.getElementById("sync-status-badge"),
+    authErrorMsg: document.getElementById("auth-error-msg"),
     authLogoutBtn: document.getElementById("auth-logout-btn"),
     statusBanner: document.getElementById("status-banner"),
     newsGrid: document.getElementById("news-grid"),
@@ -164,11 +166,35 @@
     }
   }
 
+  function sanitizeHttpUrl(rawUrl) {
+    if (!rawUrl || typeof rawUrl !== "string") return "#";
+    try {
+      const parsed = new URL(rawUrl.trim(), window.location.origin);
+      if (parsed.protocol === "https:" || parsed.protocol === "http:") {
+        return parsed.href;
+      }
+    } catch {
+      // Invalid URL
+    }
+    return "#";
+  }
+
+  function isValidYouTubeId(id) {
+    return typeof id === "string" && /^[A-Za-z0-9_-]{11}$/.test(id.trim());
+  }
+
+  function safeCssEscape(value) {
+    if (window.CSS && typeof window.CSS.escape === "function") {
+      return window.CSS.escape(value);
+    }
+    return String(value).replace(/["\\]/g, "\\$&");
+  }
+
   function markAsRead(articleId) {
     if (!articleId || state.readIds.has(articleId)) return;
     state.readIds.add(articleId);
     saveReadIds();
-    const cardEl = dom.newsGrid.querySelector(`[data-article-id="${CSS.escape(articleId)}"]`);
+    const cardEl = dom.newsGrid.querySelector(`[data-article-id="${safeCssEscape(articleId)}"]`);
     if (cardEl) {
       cardEl.classList.add("is-read");
     }
@@ -179,6 +205,7 @@
   }
 
   function toBookmarkRecord(article) {
+    const safeUrl = sanitizeHttpUrl(article.url);
     return {
       id: article.id,
       title_ar: article.title_ar || "",
@@ -186,11 +213,11 @@
       summary_ar: article.summary_ar || "",
       summary_original: article.summary_original || "",
       image: article.image || "",
-      url: article.url || "",
+      url: safeUrl === "#" ? "" : safeUrl,
       source: article.source || "",
       category: article.category || "anime",
       published_at: article.published_at || "",
-      youtube_id: article.youtube_id || null,
+      youtube_id: isValidYouTubeId(article.youtube_id) ? article.youtube_id.trim() : null,
       score: article.score ?? null,
       genres: Array.isArray(article.genres) ? article.genres : [],
     };
@@ -199,7 +226,7 @@
   function updateBookmarkButtons(articleId) {
     const saved = isBookmarked(articleId);
     const cardBtn = dom.newsGrid.querySelector(
-      `[data-article-id="${CSS.escape(articleId)}"] .btn-bookmark`
+      `[data-article-id="${safeCssEscape(articleId)}"] .btn-bookmark`
     );
     if (cardBtn) {
       cardBtn.classList.toggle("is-saved", saved);
@@ -538,7 +565,7 @@
       badges.appendChild(newBadge);
     }
 
-    if (article.youtube_id) {
+    if (isValidYouTubeId(article.youtube_id)) {
       const pvBadge = document.createElement("span");
       pvBadge.className = "pv-badge";
       pvBadge.textContent = "🎬 عرض تشويقي";
@@ -759,8 +786,8 @@
       dom.modalGenres.classList.add("hidden");
     }
 
-    if (article.youtube_id) {
-      dom.modalVideoFrame.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(article.youtube_id)}`;
+    if (isValidYouTubeId(article.youtube_id)) {
+      dom.modalVideoFrame.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(article.youtube_id.trim())}`;
       dom.modalVideoWrap.classList.remove("hidden");
     } else {
       dom.modalVideoFrame.src = "";
@@ -779,7 +806,7 @@
       article.summary_original || "No summary available.";
     dom.modalSummaryOriginal.dir = "auto";
 
-    dom.modalSourceLink.href = article.url || "#";
+    dom.modalSourceLink.href = sanitizeHttpUrl(article.url);
     updateBookmarkButtons(article.id);
 
     dom.modal.classList.remove("hidden");
@@ -805,10 +832,10 @@
   }
 
   function requestCloseModal() {
-    if (window.history.state && window.history.state.view === "article") {
+    const hadArticleState = window.history.state && window.history.state.view === "article";
+    closeModalDirect();
+    if (hadArticleState) {
       window.history.back();
-    } else {
-      closeModalDirect();
     }
   }
 
@@ -830,10 +857,10 @@
   }
 
   function requestCloseSettingsModal() {
-    if (window.history.state && window.history.state.view === "settings") {
+    const hadSettingsState = window.history.state && window.history.state.view === "settings";
+    closeSettingsModalDirect();
+    if (hadSettingsState) {
       window.history.back();
-    } else {
-      closeSettingsModalDirect();
     }
   }
 
@@ -846,10 +873,10 @@
   }
 
   function requestCloseFiltersPanel() {
-    if (window.history.state && window.history.state.view === "filters") {
+    const hadFiltersState = window.history.state && window.history.state.view === "filters";
+    setFiltersPanelOpen(false, false);
+    if (hadFiltersState) {
       window.history.back();
-    } else {
-      setFiltersPanelOpen(false, false);
     }
   }
 
@@ -1170,6 +1197,23 @@
     setInterval(refreshRelativeTimes, 30000);
   }
 
+  function setAuthError(message) {
+    if (!dom.authErrorMsg) return;
+    if (message) {
+      dom.authErrorMsg.textContent = message;
+      dom.authErrorMsg.classList.remove("hidden");
+    } else {
+      dom.authErrorMsg.textContent = "";
+      dom.authErrorMsg.classList.add("hidden");
+    }
+  }
+
+  function setSyncStatus(text, isError = false) {
+    if (!dom.syncStatusBadge) return;
+    dom.syncStatusBadge.textContent = text;
+    dom.syncStatusBadge.classList.toggle("is-error", isError);
+  }
+
   async function initFirebase() {
     if (state.fb || !window.FIREBASE_CONFIG) return state.fb;
     try {
@@ -1185,6 +1229,7 @@
 
       authMod.onAuthStateChanged(auth, async (user) => {
         state.currentUser = user || null;
+        setAuthError("");
         updateAuthUI(user);
         if (user) {
           await mergeLocalAndCloudData(user);
@@ -1192,6 +1237,7 @@
       });
       return state.fb;
     } catch {
+      setAuthError("تعذّر تحميل خدمة Firebase. يعمل التطبيق في الوضع المحلي.");
       return null;
     }
   }
@@ -1202,7 +1248,7 @@
       dom.authUserChip.classList.remove("hidden");
       dom.authUserName.textContent = user.displayName || user.email || "مستخدم";
       if (user.photoURL) {
-        dom.authUserAvatar.src = user.photoURL;
+        dom.authUserAvatar.src = sanitizeHttpUrl(user.photoURL);
         dom.authUserAvatar.classList.remove("hidden");
       } else {
         dom.authUserAvatar.classList.add("hidden");
@@ -1215,6 +1261,7 @@
 
   async function mergeLocalAndCloudData(user) {
     if (!state.fb || !user) return;
+    setSyncStatus("جاري المزامنة...");
     try {
       const { db, fsMod } = state.fb;
       const userRef = fsMod.doc(db, "users", user.uid);
@@ -1250,13 +1297,15 @@
         },
         { merge: true }
       );
+      setSyncStatus("متزامن مع السحابة");
     } catch {
-      // Ignore Firestore sync errors when offline
+      setSyncStatus("تعذرت المزامنة (محفوظ محلياً)", true);
     }
   }
 
   async function syncUserDataToFirestore() {
     if (!state.fb || !state.currentUser) return;
+    setSyncStatus("جاري المزامنة...");
     try {
       const { db, fsMod } = state.fb;
       const userRef = fsMod.doc(db, "users", state.currentUser.uid);
@@ -1269,28 +1318,40 @@
         },
         { merge: true }
       );
+      setSyncStatus("متزامن مع السحابة");
     } catch {
-      // Ignore Firestore sync errors
+      setSyncStatus("تعذرت المزامنة (محفوظ محلياً)", true);
     }
   }
 
   async function handleGoogleSignIn() {
+    setAuthError("");
     const fb = await initFirebase();
-    if (!fb) return;
+    if (!fb) {
+      setAuthError("تعذّر الاتصال بخدمة تسجيل الدخول حالياً.");
+      return;
+    }
     try {
       const provider = new fb.authMod.GoogleAuthProvider();
       await fb.authMod.signInWithPopup(fb.auth, provider);
-    } catch {
-      // Ignore user-cancelled popup
+    } catch (err) {
+      const code = err && err.code ? String(err.code) : "";
+      if (code === "auth/popup-closed-by-user") return;
+      if (code === "auth/popup-blocked") {
+        setAuthError("المتصفح منع النافذة المنبثقة. يرجى السماح بالنوافذ المنبثقة ثم المحاولة مجدداً.");
+      } else {
+        setAuthError("فشل تسجيل الدخول بغوغل. يرجى المحاولة لاحقاً.");
+      }
     }
   }
 
   async function handleGoogleSignOut() {
     if (!state.fb) return;
+    setAuthError("");
     try {
       await state.fb.authMod.signOut(state.fb.auth);
     } catch {
-      // Ignore sign-out errors
+      setAuthError("تعذّر تسجيل الخروج. حاول مرة أخرى.");
     }
   }
 

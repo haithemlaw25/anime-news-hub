@@ -1,4 +1,4 @@
-const CACHE_NAME = "nabd-otaku-v1";
+const CACHE_NAME = "nabd-otaku-v2";
 const STATIC_ASSETS = [
   "/",
   "/index.html",
@@ -37,7 +37,17 @@ self.addEventListener("fetch", (event) => {
   const { request } = event;
   if (request.method !== "GET") return;
 
-  const url = new URL(request.url);
+  let url;
+  try {
+    url = new URL(request.url);
+  } catch {
+    return;
+  }
+
+  if (url.protocol !== "http:" && url.protocol !== "https:") {
+    return;
+  }
+
   if (url.origin !== self.location.origin) {
     return;
   }
@@ -49,7 +59,10 @@ self.addEventListener("fetch", (event) => {
         .then((response) => {
           if (response && response.ok) {
             const copy = response.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put("/data/news.json", copy));
+            caches
+              .open(CACHE_NAME)
+              .then((cache) => cache.put("/data/news.json", copy))
+              .catch(() => {});
           }
           return response;
         })
@@ -65,7 +78,10 @@ self.addEventListener("fetch", (event) => {
         .then((response) => {
           if (response && response.ok) {
             const copy = response.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+            caches
+              .open(CACHE_NAME)
+              .then((cache) => cache.put(request, copy))
+              .catch(() => {});
           }
           return response;
         })
