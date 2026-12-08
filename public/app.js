@@ -8,10 +8,14 @@
   const WATCHLIST_STORAGE_KEY = "otaku_watchlist_v1";
 
   const CATEGORY_LABELS = {
-    anime: "أنمي",
-    manga: "مانغا",
-    manhwa: "مانهوا",
+    ar: { anime: "أنمي", manga: "مانغا", manhwa: "مانهوا" },
+    original: { anime: "Anime", manga: "Manga", manhwa: "Manhwa" },
   };
+
+  function getCategoryLabel(category, lang = state.globalLang) {
+    const map = CATEGORY_LABELS[lang] || CATEGORY_LABELS.ar;
+    return map[category] || map.anime;
+  }
 
   function buildPlaceholderSvg(label, accent, secondary) {
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0b1120"/><stop offset="55%" stop-color="#162032"/><stop offset="100%" stop-color="${secondary}"/></linearGradient></defs><rect width="800" height="450" fill="url(#g)"/><circle cx="680" cy="95" r="120" fill="${accent}" fill-opacity="0.12"/><circle cx="130" cy="370" r="150" fill="${accent}" fill-opacity="0.08"/><rect x="330" y="160" width="140" height="8" rx="4" fill="${accent}" fill-opacity="0.7"/><text x="400" y="235" text-anchor="middle" fill="#e2e8f0" font-family="sans-serif" font-size="42" font-weight="700" letter-spacing="4">${label}</text><text x="400" y="278" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="18" letter-spacing="2">OTAKU NEWS HUB</text></svg>`;
@@ -45,10 +49,17 @@
 
   const dom = {
     brandHomeBtn: document.getElementById("brand-home-btn"),
+    brandTitle: document.getElementById("brand-title"),
+    brandSubtitle: document.getElementById("brand-subtitle"),
+    filtersBtnLabel: document.getElementById("filters-btn-label"),
+    settingsBtnLabel: document.getElementById("settings-btn-label"),
+    loadMoreLabel: document.getElementById("load-more-label"),
     lastUpdated: document.getElementById("last-updated"),
     lastUpdatedText: document.getElementById("last-updated-text"),
     globalLangToggle: document.getElementById("global-lang-toggle"),
     globalLangLabel: document.getElementById("global-lang-label"),
+    headerLangBtn: document.getElementById("header-lang-btn"),
+    headerLangLabel: document.getElementById("header-lang-label"),
     categoryTabs: document.getElementById("category-tabs"),
     countAll: document.getElementById("count-all"),
     countAnime: document.getElementById("count-anime"),
@@ -83,6 +94,15 @@
     authErrorMsg: document.getElementById("auth-error-msg"),
     authLogoutBtn: document.getElementById("auth-logout-btn"),
     statusBanner: document.getElementById("status-banner"),
+    heroSpotlight: document.getElementById("hero-spotlight"),
+    trailersSection: document.getElementById("trailers-section"),
+    trailersSectionTitle: document.getElementById("trailers-section-title"),
+    trailersGrid: document.getElementById("trailers-grid"),
+    mangaManhwaSection: document.getElementById("manga-manhwa-section"),
+    mangaManhwaSectionTitle: document.getElementById("manga-manhwa-section-title"),
+    mangaManhwaGrid: document.getElementById("manga-manhwa-grid"),
+    latestSectionHeader: document.getElementById("latest-section-header"),
+    latestSectionTitle: document.getElementById("latest-section-title"),
     newsGrid: document.getElementById("news-grid"),
     paginationWrap: document.getElementById("pagination-wrap"),
     loadMoreBtn: document.getElementById("load-more-btn"),
@@ -303,15 +323,23 @@
   }
 
   function formatArabicRelativeTime(isoString) {
-    if (!isoString) return "غير معروف";
+    const isEn = state.globalLang === "original";
+    if (!isoString) return isEn ? "Unknown" : "غير معروف";
     const timestamp = Date.parse(isoString);
-    if (Number.isNaN(timestamp)) return "غير معروف";
+    if (Number.isNaN(timestamp)) return isEn ? "Unknown" : "غير معروف";
 
     const diffMs = Date.now() - timestamp;
-    if (diffMs < 0) return "الآن";
+    if (diffMs < 0) return isEn ? "Just now" : "الآن";
 
     const minutes = Math.floor(diffMs / 60000);
-    if (minutes < 1) return "الآن";
+    if (minutes < 1) return isEn ? "Just now" : "الآن";
+    if (isEn) {
+      if (minutes < 60) return `${minutes}m ago`;
+      const hours = Math.floor(minutes / 60);
+      if (hours < 24) return `${hours}h ago`;
+      const days = Math.floor(hours / 24);
+      return `${days}d ago`;
+    }
     if (minutes === 1) return "منذ دقيقة";
     if (minutes === 2) return "منذ دقيقتين";
     if (minutes <= 10) return `منذ ${minutes} دقائق`;
@@ -498,6 +526,14 @@
     dom.countManga.textContent = String(counts.manga);
     dom.countManhwa.textContent = String(counts.manhwa);
     dom.countSaved.textContent = String(state.bookmarks.length);
+
+    for (const cat of ["anime", "manga", "manhwa"]) {
+      const tab = dom.categoryTabs.querySelector(`[data-category="${cat}"]`);
+      if (tab) {
+        const isEmpty = counts[cat] === 0 && state.selectedCategory !== cat;
+        tab.classList.toggle("hidden", isEmpty);
+      }
+    }
   }
 
   function updateLastUpdatedDisplay() {
@@ -553,22 +589,24 @@
     badges.className = "card-badges";
 
     const categoryPill = document.createElement("span");
-    const categoryKey = CATEGORY_LABELS[article.category] ? article.category : "anime";
+    const categoryKey = ["anime", "manga", "manhwa"].includes(article.category)
+      ? article.category
+      : "anime";
     categoryPill.className = `category-pill category-${categoryKey}`;
-    categoryPill.textContent = CATEGORY_LABELS[categoryKey];
+    categoryPill.textContent = getCategoryLabel(categoryKey);
     badges.appendChild(categoryPill);
 
     if (isNewArticle(article.published_at)) {
       const newBadge = document.createElement("span");
       newBadge.className = "new-badge";
-      newBadge.textContent = "جديد";
+      newBadge.textContent = state.globalLang === "original" ? "New" : "جديد";
       badges.appendChild(newBadge);
     }
 
     if (isValidYouTubeId(article.youtube_id)) {
       const pvBadge = document.createElement("span");
       pvBadge.className = "pv-badge";
-      pvBadge.textContent = "🎬 عرض تشويقي";
+      pvBadge.textContent = state.globalLang === "original" ? "🎬 Trailer" : "🎬 عرض تشويقي";
       badges.appendChild(pvBadge);
     }
     media.appendChild(badges);
@@ -623,8 +661,15 @@
     const bookmarkBtn = document.createElement("button");
     bookmarkBtn.type = "button";
     const saved = isBookmarked(article.id);
+    const isEn = state.globalLang === "original";
     bookmarkBtn.className = `btn-bookmark${saved ? " is-saved" : ""}`;
-    bookmarkBtn.textContent = saved ? "✅ محفوظ" : "🔖 حفظ";
+    bookmarkBtn.textContent = saved
+      ? isEn
+        ? "✅ Saved"
+        : "✅ محفوظ"
+      : isEn
+        ? "🔖 Save"
+        : "🔖 حفظ";
     bookmarkBtn.addEventListener("click", (event) => {
       event.stopPropagation();
       toggleBookmark(article);
@@ -633,7 +678,7 @@
     const copyBtn = document.createElement("button");
     copyBtn.type = "button";
     copyBtn.className = "btn-copy-share";
-    copyBtn.textContent = "📋 مشاركة";
+    copyBtn.textContent = isEn ? "📋 Share" : "📋 مشاركة";
     copyBtn.addEventListener("click", (event) => {
       event.stopPropagation();
       copySocialPost(article, copyBtn);
@@ -666,6 +711,161 @@
     }
   }
 
+  function renderHeroSpotlight(items) {
+    if (!items || items.length === 0) {
+      dom.heroSpotlight.classList.add("hidden");
+      dom.heroSpotlight.replaceChildren();
+      return 0;
+    }
+
+    const heroArticle = items[0];
+    const sideArticles = items.slice(1, 4);
+
+    const mainCard = document.createElement("article");
+    mainCard.className = "hero-main-card";
+    mainCard.tabIndex = 0;
+
+    const media = document.createElement("div");
+    media.className = "card-media";
+    const img = document.createElement("img");
+    img.loading = "eager";
+    img.decoding = "async";
+    img.alt =
+      state.globalLang === "original"
+        ? heroArticle.title_original || heroArticle.title_ar || "Featured article"
+        : heroArticle.title_ar || heroArticle.title_original || "خبر بارز";
+    attachImageFallback(img, heroArticle.category);
+    img.src = heroArticle.image || getFallbackImage(heroArticle.category);
+    media.appendChild(img);
+
+    const badges = document.createElement("div");
+    badges.className = "card-badges";
+    const catKey = ["anime", "manga", "manhwa"].includes(heroArticle.category)
+      ? heroArticle.category
+      : "anime";
+    const catPill = document.createElement("span");
+    catPill.className = `category-pill category-${catKey}`;
+    catPill.textContent = getCategoryLabel(catKey);
+    badges.appendChild(catPill);
+
+    if (isValidYouTubeId(heroArticle.youtube_id)) {
+      const pv = document.createElement("span");
+      pv.className = "pv-badge";
+      pv.textContent = state.globalLang === "original" ? "🎬 Trailer" : "🎬 عرض تشويقي";
+      badges.appendChild(pv);
+    }
+    media.appendChild(badges);
+
+    const body = document.createElement("div");
+    body.className = "card-body";
+    const meta = document.createElement("div");
+    meta.className = "card-meta";
+    const src = document.createElement("span");
+    src.className = "source-badge";
+    src.textContent = heroArticle.source || "مصدر";
+    const tm = document.createElement("span");
+    tm.className = "time-text";
+    tm.textContent = formatArabicRelativeTime(heroArticle.published_at);
+    meta.append(src, tm);
+
+    const title = document.createElement("h2");
+    title.className = "card-title";
+    title.dir = "auto";
+    title.textContent =
+      state.globalLang === "original"
+        ? heroArticle.title_original || heroArticle.title_ar || ""
+        : heroArticle.title_ar || heroArticle.title_original || "";
+
+    const summary = document.createElement("p");
+    summary.className = "card-summary";
+    summary.dir = "auto";
+    summary.textContent =
+      state.globalLang === "original"
+        ? heroArticle.summary_original || heroArticle.summary_ar || ""
+        : heroArticle.summary_ar || heroArticle.summary_original || "";
+
+    body.append(meta, title, summary);
+    mainCard.append(media, body);
+    mainCard.addEventListener("click", () => openModal(heroArticle, true));
+    mainCard.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        openModal(heroArticle, true);
+      }
+    });
+
+    dom.heroSpotlight.replaceChildren(mainCard);
+
+    if (sideArticles.length > 0) {
+      const sideList = document.createElement("div");
+      sideList.className = "hero-side-list";
+      for (const art of sideArticles) {
+        const sideCard = document.createElement("article");
+        sideCard.className = "hero-side-card";
+        sideCard.tabIndex = 0;
+
+        const thumb = document.createElement("div");
+        thumb.className = "hero-side-thumb";
+        const sImg = document.createElement("img");
+        sImg.loading = "lazy";
+        sImg.alt =
+          state.globalLang === "original"
+            ? art.title_original || art.title_ar || "Spotlight"
+            : art.title_ar || art.title_original || "خبر";
+        attachImageFallback(sImg, art.category);
+        sImg.src = art.image || getFallbackImage(art.category);
+        thumb.appendChild(sImg);
+
+        const info = document.createElement("div");
+        info.className = "hero-side-info";
+        const sTitle = document.createElement("h3");
+        sTitle.dir = "auto";
+        sTitle.textContent =
+          state.globalLang === "original"
+            ? art.title_original || art.title_ar || ""
+            : art.title_ar || art.title_original || "";
+
+        const sMeta = document.createElement("div");
+        sMeta.className = "hero-side-meta";
+        const sCat = document.createElement("span");
+        const cKey = ["anime", "manga", "manhwa"].includes(art.category) ? art.category : "anime";
+        sCat.textContent = getCategoryLabel(cKey);
+        const sTime = document.createElement("span");
+        sTime.textContent = formatArabicRelativeTime(art.published_at);
+        sMeta.append(sCat, "•", sTime);
+
+        info.append(sTitle, sMeta);
+        sideCard.append(thumb, info);
+        sideCard.addEventListener("click", () => openModal(art, true));
+        sideCard.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            openModal(art, true);
+          }
+        });
+        sideList.appendChild(sideCard);
+      }
+      dom.heroSpotlight.appendChild(sideList);
+    }
+
+    dom.heroSpotlight.classList.remove("hidden");
+    return 1 + sideArticles.length;
+  }
+
+  function renderEditorialSection(sectionEl, gridEl, items) {
+    if (!items || items.length === 0) {
+      sectionEl.classList.add("hidden");
+      gridEl.replaceChildren();
+      return;
+    }
+    const frag = document.createDocumentFragment();
+    for (const art of items) {
+      frag.appendChild(createArticleCard(art));
+    }
+    gridEl.replaceChildren(frag);
+    sectionEl.classList.remove("hidden");
+  }
+
   function render() {
     syncCategoryTabUI();
     updateActiveFiltersBadge();
@@ -682,7 +882,18 @@
       filtered = baseFiltered.filter((a) => a.category === state.selectedCategory);
     }
 
+    const isDefaultHomeView =
+      state.selectedCategory === "all" &&
+      state.selectedSource === "all" &&
+      state.selectedGenre === "all" &&
+      !state.watchlistOnly &&
+      !state.searchQuery.trim();
+
     if (state.selectedCategory === "saved" && state.bookmarks.length === 0) {
+      dom.heroSpotlight.classList.add("hidden");
+      dom.trailersSection.classList.add("hidden");
+      dom.mangaManhwaSection.classList.add("hidden");
+      dom.latestSectionHeader.classList.add("hidden");
       dom.newsGrid.replaceChildren();
       dom.paginationWrap.classList.add("hidden");
       showStatusBanner(
@@ -693,6 +904,10 @@
     }
 
     if (state.selectedCategory !== "saved" && state.articles.length === 0) {
+      dom.heroSpotlight.classList.add("hidden");
+      dom.trailersSection.classList.add("hidden");
+      dom.mangaManhwaSection.classList.add("hidden");
+      dom.latestSectionHeader.classList.add("hidden");
       dom.newsGrid.replaceChildren();
       dom.paginationWrap.classList.add("hidden");
       showStatusBanner(
@@ -703,6 +918,10 @@
     }
 
     if (filtered.length === 0) {
+      dom.heroSpotlight.classList.add("hidden");
+      dom.trailersSection.classList.add("hidden");
+      dom.mangaManhwaSection.classList.add("hidden");
+      dom.latestSectionHeader.classList.add("hidden");
       dom.newsGrid.replaceChildren();
       dom.paginationWrap.classList.add("hidden");
       showStatusBanner(
@@ -713,14 +932,41 @@
     }
 
     dom.statusBanner.classList.add("hidden");
-    const visibleItems = filtered.slice(0, state.visibleCount);
+
+    let gridStartIndex = 0;
+    if (isDefaultHomeView) {
+      gridStartIndex = renderHeroSpotlight(filtered);
+      const trailerItems = filtered
+        .slice(gridStartIndex)
+        .filter((a) => isValidYouTubeId(a.youtube_id))
+        .slice(0, 4);
+      const mangaManhwaItems = filtered
+        .slice(gridStartIndex)
+        .filter((a) => a.category === "manga" || a.category === "manhwa")
+        .slice(0, 4);
+
+      renderEditorialSection(dom.trailersSection, dom.trailersGrid, trailerItems);
+      renderEditorialSection(dom.mangaManhwaSection, dom.mangaManhwaGrid, mangaManhwaItems);
+      dom.latestSectionHeader.classList.remove("hidden");
+    } else {
+      dom.heroSpotlight.classList.add("hidden");
+      dom.heroSpotlight.replaceChildren();
+      dom.trailersSection.classList.add("hidden");
+      dom.trailersGrid.replaceChildren();
+      dom.mangaManhwaSection.classList.add("hidden");
+      dom.mangaManhwaGrid.replaceChildren();
+      dom.latestSectionHeader.classList.add("hidden");
+    }
+
+    const gridItems = filtered.slice(gridStartIndex);
+    const visibleItems = gridItems.slice(0, state.visibleCount);
     const fragment = document.createDocumentFragment();
     for (const article of visibleItems) {
       fragment.appendChild(createArticleCard(article));
     }
     dom.newsGrid.replaceChildren(fragment);
 
-    const remaining = filtered.length - visibleItems.length;
+    const remaining = gridItems.length - visibleItems.length;
     if (remaining > 0) {
       dom.paginationWrap.classList.remove("hidden");
       dom.remainingCount.textContent = `(${remaining})`;
@@ -752,9 +998,11 @@
     state.activeModalArticle = article;
     markAsRead(article.id);
 
-    const categoryKey = CATEGORY_LABELS[article.category] ? article.category : "anime";
+    const categoryKey = ["anime", "manga", "manhwa"].includes(article.category)
+      ? article.category
+      : "anime";
     dom.modalCategory.className = `category-pill category-${categoryKey}`;
-    dom.modalCategory.textContent = CATEGORY_LABELS[categoryKey];
+    dom.modalCategory.textContent = getCategoryLabel(categoryKey);
 
     dom.modalNewBadge.classList.toggle("hidden", !isNewArticle(article.published_at));
 
@@ -1049,23 +1297,55 @@
     dom.settingsClose.addEventListener("click", requestCloseSettingsModal);
     dom.settingsBackdrop.addEventListener("click", requestCloseSettingsModal);
 
-    dom.globalLangToggle.addEventListener("click", () => {
+    const toggleGlobalLanguage = () => {
       state.globalLang = state.globalLang === "ar" ? "original" : "ar";
       const isOriginal = state.globalLang === "original";
+
+      document.documentElement.dir = isOriginal ? "ltr" : "rtl";
+      document.documentElement.lang = isOriginal ? "en" : "ar";
+
+      dom.brandTitle.textContent = isOriginal ? "Otaku News" : "نبض الأوتاكو";
+      dom.brandSubtitle.textContent = isOriginal
+        ? "Anime, Manga & Manhwa News"
+        : "أخبار الأنمي والمانغا والمانهوا";
+      dom.filtersBtnLabel.textContent = isOriginal ? "Filters" : "الفلاتر";
+      dom.settingsBtnLabel.textContent = isOriginal ? "Settings" : "الإعدادات";
+      dom.loadMoreLabel.textContent = isOriginal ? "Load more" : "عرض المزيد";
+
+      const tabLabels = isOriginal
+        ? { all: "All", anime: "Anime", manga: "Manga", manhwa: "Manhwa", saved: "🔖 Saved" }
+        : { all: "الكل", anime: "أنمي", manga: "مانغا", manhwa: "مانهوا", saved: "🔖 المحفوظات" };
+      for (const tab of dom.categoryTabs.querySelectorAll(".tab-btn")) {
+        const labelEl = tab.querySelector(".tab-label");
+        const cat = tab.dataset.category;
+        if (labelEl && tabLabels[cat]) {
+          labelEl.textContent = tabLabels[cat];
+        }
+      }
+
       dom.globalLangToggle.setAttribute("aria-pressed", String(isOriginal));
       dom.globalLangLabel.textContent = isOriginal
         ? "مفعّل (النص الأصلي)"
         : "معطّل (العربية)";
+      dom.headerLangBtn.setAttribute("aria-pressed", String(isOriginal));
+      dom.headerLangLabel.textContent = isOriginal ? "AR" : "EN";
 
-      const renderedCards = dom.newsGrid.querySelectorAll(".news-card");
-      const allMap = new Map([...state.articles, ...state.bookmarks].map((a) => [a.id, a]));
-      for (const cardEl of renderedCards) {
-        const article = allMap.get(cardEl.dataset.articleId);
-        if (article) {
-          applyCardLanguage(cardEl, article, state.globalLang);
-        }
-      }
-    });
+      dom.trailersSectionTitle.textContent = isOriginal
+        ? "🎬 Latest Trailers"
+        : "🎬 أحدث العروض التشويقية";
+      dom.mangaManhwaSectionTitle.textContent = isOriginal
+        ? "📖 Manga & Manhwa Highlights"
+        : "📖 مختارات المانغا والمانهوا";
+      dom.latestSectionTitle.textContent = isOriginal ? "📰 Latest News" : "📰 أحدث الأخبار";
+      dom.searchInput.placeholder = isOriginal
+        ? "Search anime, manga, or manhwa..."
+        : "ابحث بالعربية أو الإنجليزية...";
+
+      render();
+    };
+
+    dom.globalLangToggle.addEventListener("click", toggleGlobalLanguage);
+    dom.headerLangBtn.addEventListener("click", toggleGlobalLanguage);
 
     dom.loadMoreBtn.addEventListener("click", () => {
       state.visibleCount += PAGE_SIZE;

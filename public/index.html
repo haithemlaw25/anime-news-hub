@@ -81,8 +81,8 @@
             </svg>
           </div>
           <div class="brand-text">
-            <h1>نبض الأوتاكو</h1>
-            <p class="brand-subtitle">أخبار الأنمي والمانغا والمانهوا</p>
+            <h1 id="brand-title">نبض الأوتاكو</h1>
+            <p class="brand-subtitle" id="brand-subtitle">أخبار الأنمي والمانغا والمانهوا</p>
           </div>
         </div>
 
@@ -107,15 +107,20 @@
             <span aria-hidden="true">🔍</span>
           </button>
 
-          <button type="button" id="filters-toggle-btn" class="btn-header-action" aria-expanded="false">
+          <button type="button" id="filters-toggle-btn" class="btn-header-action" aria-expanded="false" aria-label="الفلاتر">
             <span aria-hidden="true">🎛️</span>
-            <span>الفلاتر</span>
+            <span class="hide-xs" id="filters-btn-label">الفلاتر</span>
             <span id="active-filters-count" class="badge-count hidden">0</span>
           </button>
 
-          <button type="button" id="settings-toggle-btn" class="btn-header-action" aria-expanded="false">
+          <button type="button" id="header-lang-btn" class="btn-header-action" aria-pressed="false" title="Switch Arabic / English">
+            <span aria-hidden="true">🌐</span>
+            <span id="header-lang-label">EN</span>
+          </button>
+
+          <button type="button" id="settings-toggle-btn" class="btn-header-action" aria-expanded="false" aria-label="الإعدادات">
             <span aria-hidden="true">⚙️</span>
-            <span class="hide-xs">الإعدادات</span>
+            <span class="hide-xs" id="settings-btn-label">الإعدادات</span>
           </button>
         </div>
       </div>
@@ -147,23 +152,23 @@
       <!-- Row 2: Single-Line Horizontal Category Bar -->
       <nav class="category-tabs" aria-label="تصنيف الأخبار" id="category-tabs">
         <button type="button" class="tab-btn active" data-category="all">
-          <span>الكل</span>
+          <span class="tab-label">الكل</span>
           <span class="tab-count" id="count-all">0</span>
         </button>
         <button type="button" class="tab-btn" data-category="anime">
-          <span>أنمي</span>
+          <span class="tab-label">أنمي</span>
           <span class="tab-count" id="count-anime">0</span>
         </button>
         <button type="button" class="tab-btn" data-category="manga">
-          <span>مانغا</span>
+          <span class="tab-label">مانغا</span>
           <span class="tab-count" id="count-manga">0</span>
         </button>
         <button type="button" class="tab-btn" data-category="manhwa">
-          <span>مانهوا</span>
+          <span class="tab-label">مانهوا</span>
           <span class="tab-count" id="count-manhwa">0</span>
         </button>
         <button type="button" class="tab-btn" data-category="saved">
-          <span>🔖 المحفوظات</span>
+          <span class="tab-label">🔖 المحفوظات</span>
           <span class="tab-count" id="count-saved">0</span>
         </button>
       </nav>
@@ -176,11 +181,34 @@
 
     <section id="status-banner" class="status-banner hidden" aria-live="polite"></section>
 
+    <!-- Featured Hero Spotlight (conditionally rendered from real news.json) -->
+    <section id="hero-spotlight" class="hero-spotlight hidden" aria-label="أبرز الأخبار"></section>
+
+    <!-- Conditional Trailers Showcase (hidden if 0 items with youtube_id) -->
+    <section id="trailers-section" class="editorial-section hidden" aria-label="أحدث العروض التشويقية">
+      <div class="section-header">
+        <h2 id="trailers-section-title">🎬 أحدث العروض التشويقية</h2>
+      </div>
+      <div id="trailers-grid" class="editorial-grid"></div>
+    </section>
+
+    <!-- Conditional Manga & Manhwa Highlights (hidden if 0 manga/manhwa items) -->
+    <section id="manga-manhwa-section" class="editorial-section hidden" aria-label="أخبار المانغا والمانهوا">
+      <div class="section-header">
+        <h2 id="manga-manhwa-section-title">📖 مختارات المانغا والمانهوا</h2>
+      </div>
+      <div id="manga-manhwa-grid" class="editorial-grid"></div>
+    </section>
+
+    <div id="latest-section-header" class="section-header hidden">
+      <h2 id="latest-section-title">📰 أحدث الأخبار</h2>
+    </div>
+
     <section id="news-grid" class="news-grid" aria-live="polite"></section>
 
     <div id="pagination-wrap" class="pagination-wrap hidden">
       <button type="button" id="load-more-btn" class="btn-load-more">
-        <span>عرض المزيد</span>
+        <span id="load-more-label">عرض المزيد</span>
         <span id="remaining-count" class="remaining-count"></span>
       </button>
     </div>

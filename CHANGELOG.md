@@ -2,6 +2,13 @@
 
 All notable changes verified from `git log` up to `2026-12-08`.
 
+## [Phase 4 — Homepage & UX Upgrade] — 2026-12-08
+### Added / Improved
+- Added `#hero-spotlight` (featured hero + up to 3 side cards), conditional `#trailers-section`, and conditional `#manga-manhwa-section` strictly bound to real `public/data/news.json` items (omitted when 0 match).
+- Added `#header-lang-btn` in the header and full bilingual RTL (`ar`) / LTR (`en`) switching across `<html dir/lang>`, brand text, tabs, section headings, relative timestamps, and card actions.
+- Fixed mobile header overlap at `375x812` (`flex-shrink: 0` on `.brand`, compact mobile action buttons) and added `:focus-visible` keyboard focus styles.
+- Added `HOMEPAGE_DESIGN_REPORT.md` with multi-viewport browser QA results.
+
 ## [Phase 2 — Pipeline Quality & Translation Coverage] — 2026-12-08
 ### Added / Improved
 - Added cross-source near-duplicate story deduplication (`difflib.SequenceMatcher` >= 0.85) in `scraper/fetcher.py`.
