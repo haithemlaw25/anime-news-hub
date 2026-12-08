@@ -1,6 +1,66 @@
 {
-  "last_updated": "2026-12-08T20:55:01Z",
+  "last_updated": "2026-12-08T21:49:16Z",
   "articles": [
+    {
+      "id": "81d1f7a91f7e4f8a2f91de4e117aa36f",
+      "url": "https://comicbook.com/anime/news/hidive-confirms-2027-release-for-attack-on-titan-studios-next-big-anime/",
+      "source": "ComicBook Anime",
+      "category": "anime",
+      "published_at": "2026-12-08T21:03:00Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/HIDIVE-Confirms-2027-Release-for-Attack-on-Titan-Studios-Next-Big-Anime.jpg?w=1056",
+      "title_original": "HIDIVE Confirms 2027 Release for Attack on Titan Studio’s Next Big Anime",
+      "summary_original": "The most ambitious original anime series of 2027 from the acclaimed Attack on Titan studio has just been confirmed to arrive exclusively on HIDIVE. WIT Studio, which has earned praise for producing several acclaimed anime, including...",
+      "title_ar": "HIDIVE تؤكد إصدار عام 2027 للأنمي الضخم القادم من استوديو Attack on Titan",
+      "summary_ar": "تم الآن تأكيد أن أكثر سلسلة أنمي أصلية طموحة لعام 2027 من استوديو Attack on Titan المرموق ستصل حصريًا إلى HIDIVE. استوديو WIT، الذي حظي بالثناء لإنتاجه عدة أنميات مشهورة، بما في ذلك...",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
+      "id": "a4b40117428dd24f5f5fe01d9be502eb",
+      "url": "https://screenrant.com/apothecary-diaries-secret-treasure-movie-release-date-trailer/",
+      "source": "ScreenRant",
+      "category": "anime",
+      "published_at": "2026-12-08T21:00:19Z",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/the-apothecary-diaries-the-secret-treasure-of-the-deceased-consort-anime.png",
+      "title_original": "The Wait Is Over: The Apothecary Diaries Lands Movie Release Date With New Trailer",
+      "summary_original": "The Apothecary Diaries upcoming December movie reveals release date, official first trailer, and title! Here is everything you need to know.",
+      "title_ar": "انتهى الانتظار: مذكرات الصيدلي تحصد تاريخ إصدار الفيلم وعرض تشويقي جديد",
+      "summary_ar": "يكشف فيلم مذكرات الصيدلي القادم في ديسمبر عن تاريخ الإصدار والعرض التشويقي الأول الرسمي والعنوان! إليكم كل ما تحتاجون معرفته.",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
+      "id": "99e91421a2b92ba7fd459bcd63e48ee5",
+      "url": "https://www.cbr.com/demon-slayer-rilakkuma-new-collection/",
+      "source": "CBR Anime",
+      "category": "anime",
+      "published_at": "2026-12-08T21:00:12Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/09/demon-slayer_-infinity-castle-s-biggest-power-up-isn-t-that-great-after-all.jpg",
+      "title_original": "Demon Slayer Officially Brings Back Tanjiro, Nezuko and More With 8 New Designs",
+      "summary_original": "Demon Slayer: Kimetsu no Yaiba fans' favorite characters are officially colliding with Japan's laziest mascot character for an adorable new collection",
+      "title_ar": "Demon Slayer تعيد رسميًا تانجيرو، نيزوكو وغيرهم مع 8 تصاميم جديدة",
+      "summary_ar": "تلتقي شخصيات المفضلة لدى معجبي Demon Slayer: Kimetsu no Yaiba رسميًا مع أكثر شخصية تميمة يابانية كسولة لتشكيلة جديدة جذابة.",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
+      "id": "c0dd19b0fc46d6b79cd02606ea4c2f76",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-08/ghost-of-tsushima-legends-anime-reveals-teaser-trailer-new-cast-member/.244584",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-08T21:00:00Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gMH/youtube/89kQ5xHDfhM.jpg",
+      "title_original": "Ghost of Tsushima: Legends Anime Reveals Teaser Trailer, New Cast Member",
+      "summary_original": "Kappei Yamaguchi joins cast of 2028 anime",
+      "title_ar": "أنمي Ghost of Tsushima: Legends يكشف عن عرض تشويقي تمهيدي وعضو جديد في طاقم التمثيل",
+      "summary_ar": "Kappei Yamaguchi ينضم إلى طاقم تمثيل الأنمي لعام 2028.",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
     {
       "id": "f9872af0238b2e3d0905aa3c80e617d3",
       "url": "https://anilist.co/manga/220792",
@@ -18,6 +78,21 @@
         "Comedy",
         "Fantasy"
       ],
+      "score": null
+    },
+    {
+      "id": "735cb560d125e06d949d5f77a9bf3141",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-08/godzilla-x-kong-supernova-film-unveils-teaser-trailer/.244605",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-08T20:45:00Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gQ5/youtube/7-H5jiGZeTM.jpg",
+      "title_original": "Godzilla x Kong: Supernova Film Unveils Teaser Trailer",
+      "summary_original": "Film opens on March 26, 2027",
+      "title_ar": "فيلم Godzilla x Kong: Supernova يكشف عن عرض تشويقي تمهيدي",
+      "summary_ar": "يفتح الفيلم في 26 مارس 2027.",
+      "youtube_id": null,
+      "genres": [],
       "score": null
     },
     {
@@ -83,6 +158,21 @@
         "Fantasy",
         "Romance"
       ],
+      "score": null
+    },
+    {
+      "id": "c00808e562401ac1020655c7991131cd",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSURvSFlHNWVZNnpEV0t5V0Y3MTB2Y1gwWC1ReEhlWHhKaGRXOFM3NHF4LUg1MGRsbGtRV1dubVpZSm9WNk5sTWQ3NGQzT0gwVXZ2NHI4d1Bad3Jqd0F4bEFlNlVOZ0xlWElEdlNQMzFnR1c2emNHVHMyQXVKZUVBQ2F2UTJXYVN4ZDE5azE4RzZ1OWVkM2tDNjNYcw?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-08T19:55:18Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Ridley Scott’s Sci-Fi Flop Is Suddenly a Certified Streaming Hit on Disney Plus - Polygon.com",
+      "summary_original": "Ridley Scott’s Sci-Fi Flop Is Suddenly a Certified Streaming Hit on Disney Plus Polygon.com",
+      "title_ar": "فشل خيال علمي لريدلي سكوت يتحول فجأة إلى نجاح بث معتمد على Disney Plus - Polygon.com",
+      "summary_ar": "فشل خيال علمي لريدلي سكوت يتحول فجأة إلى نجاح بث معتمد على Disney Plus - Polygon.com",
+      "youtube_id": null,
+      "genres": [],
       "score": null
     },
     {
@@ -176,6 +266,21 @@
       "score": null
     },
     {
+      "id": "f1301fddda9c36c22ea549d274ec1dca",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZDhWWUltbmdRc3lvak1tdTYxSGlYcGc1SEZGT08wSlNzYjB5NV9pdW1vSkt3MnJvRDRzVjcyUW1XV1RKZG5lanFoUnFBc2lzOE1HZnpXNHFWY0FLM0plYUdXY05MdGttODRxOF9sc2o2WGdpWEY3X2t5WXViM0NjUUZpY1R2UFd4WVk4X0ln?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-08T18:34:48Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Avengers: Doomsday brings Cyclops' best costume and Steve Rogers' worst to Marvel Rivals - Polygon.com",
+      "summary_original": "Avengers: Doomsday brings Cyclops' best costume and Steve Rogers' worst to Marvel Rivals Polygon.com",
+      "title_ar": "Avengers: Doomsday يقدم أفضل زي لسايكلوب وأسوأ زي لستيف روجرز في Marvel Rivals - Polygon.com",
+      "summary_ar": "Avengers: Doomsday يقدم أفضل زي لسايكلوب وأسوأ زي لستيف روجرز في Marvel Rivals - Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
       "id": "556c2134c4a2ab880396e17a798e06b0",
       "url": "https://www.animenewsnetwork.com/news/2026-12-08/gkids-acquires-ghost-end-of-night-anime-film/.244599",
       "source": "Anime News Network",
@@ -231,6 +336,21 @@
       "summary_original": "The Obamas’ First Video Game Adaptation Officially Targets One of 2025's Most Underrated Games Polygon.com",
       "title_ar": "التكييف الأول لألعاب الفيديو لعائلة أوباما يستهدف رسمياً أحد أكثر الألعاب التي لم تُقدّر في 2025 - Polygon.com",
       "summary_ar": "التكييف الأول لألعاب الفيديو لعائلة أوباما يستهدف رسمياً أحد أكثر الألعاب التي لم تُقدّر في 2025 Polygon.com.",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
+      "id": "a31ed09d8da7baf135e32893d7ab1e57",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45djJxMkUwV2p3RnltZDlsWTRQY0ZPZ25WNS1nMDRJZVBSa1FEaldqY09nbHZaeWFURFVuZ19Rd290dURkT3V2ZmFqRjh6aXNlNGRfYnJSRGJCc2lvdGZzLUg3bXlRMkJaR1J2bFdyLTcxUQ?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-08T17:44:57Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Netflix’s No. 1 Thriller Has 'Doctor Who' Fans Debating the Show’s Future - Polygon.com",
+      "summary_original": "Netflix’s No. 1 Thriller Has 'Doctor Who' Fans Debating the Show’s Future Polygon.com",
+      "title_ar": "الإثارة رقم 1 على Netflix تجعل معجبي 'Doctor Who' يناقشون مستقبل المسلسل - Polygon.com",
+      "summary_ar": "الإثارة رقم 1 على Netflix تجعل معجبي 'Doctor Who' يناقشون مستقبل المسلسل - Polygon.com",
       "youtube_id": null,
       "genres": [],
       "score": null
@@ -1985,6 +2105,21 @@
       "summary_ar": "أعلن أنمي «غاتشيأكوتا» الموسم الثاني عن موعد عرضه في عام 2027 في المقطع الدعائي الجديد، وفقًا لكرانشي رول."
     },
     {
+      "id": "a3a755df7604dc43b12e1d59ae586185",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uS29uRi1mN2FzNUFSRDFGbWZ3MXg2dk5LR2M3TkhldHJlWmZadVZTMjNmR25UY1lsT24zS0Q1bDRYNVBTYnkyQUtabmtrV2hFNFdzaXlZQjg4YjZLeDdNRGlLOV93aDdGeHNab3NmUzJJTTIt?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-08T01:00:00Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Animal Crossing Alternative Officially Releases in January 2027 - Polygon.com",
+      "summary_original": "Animal Crossing Alternative Officially Releases in January 2027 Polygon.com",
+      "title_ar": "إصدار رسمي للعبة Animal Crossing Alternative في يناير 2027 - Polygon.com",
+      "summary_ar": "إصدار رسمي للعبة Animal Crossing Alternative في يناير 2027 Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
       "id": "e4cc9a8d1a9c799bedc332e873809358",
       "url": "https://myanimelist.net/news/75032533?_location=rss",
       "source": "MyAnimeList",
@@ -3297,123 +3432,6 @@
       "summary_original": "Image Courtesy of MAPPA / Brain's Base The Fall 2026 anime season kicked off in October 2026, and all major platforms, especially Crunchyroll, have released exciting new shows for fans across the globe. Crunchyroll had the biggest...",
       "title_ar": "10 أنميات رائعة لمشاهدتها على Crunchyroll في ديسمبر 2026",
       "summary_ar": "الصورة من MAPPA / Brain's Base. انطلق موسم الأنمي لخريف 2026 في أكتوبر 2026، وأطلقت جميع المنصات الكبرى، وخاصة Crunchyroll، عروضًا جديدة مثيرة للجماهير حول العالم. كان لدى Crunchyroll الأكبر"
-    },
-    {
-      "id": "13a8b7a2e9f821d1af2712260fcf0fdc",
-      "url": "https://animecorner.me/frieren-manga-creator-draws-maomao-illustration-for-the-apothecary-diaries-film-ahead-of-premiere/",
-      "source": "Anime Corner",
-      "category": "manga",
-      "published_at": "2026-12-07T03:04:01Z",
-      "image": "https://static.animecorner.me/2026/12/1796611743-f341dc20c3f2fd2dea67365cabb10568-1024x576.png",
-      "title_original": "Frieren Manga Creator Draws Maomao Illustration for The Apothecary Diaries Film Ahead of Premiere",
-      "summary_original": "Frieren: Beyond the Journey's End creator Tsukasa Abe drew a special support illustration of Maomao for The Apothecary Diaries: The Late Lady’s Treasure.",
-      "title_ar": "مبدع مانجا Frieren يرسم توضيحًا لـ Maomao لفيلم The Apothecary Diaries قبيل العرض الأول",
-      "summary_ar": "قام صانع Frieren: Beyond the Journey's End، تسوكاسا أبي، برسم توضيح دعم خاص لـ Maomao لفيلم The Apothecary Diaries: كنز السيدة المتأخرة"
-    },
-    {
-      "id": "cb619618ceb387329c064cd127beb3c1",
-      "url": "https://www.cbr.com/detective-conan-sherlock-project-mystery-event/",
-      "source": "CBR Anime",
-      "category": "anime",
-      "published_at": "2026-12-07T03:00:21Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2023/01/case-closed-detective-conan-the-bride-of-halloween.jpg",
-      "title_original": "Legendary '90s Detective Anime Challenges Fans to Solve a Brand-New Mystery",
-      "summary_original": "Anime's favorite detective is getting his 30th movie, and a new commemorative event is now inviting fans to test out their own mystery-solving skills.",
-      "title_ar": "أنمي المحقق الأسطوري من التسعينيات يتحدى المعجبين لحل لغز جديد كليًا",
-      "summary_ar": "المحقق المفضل في عالم الأنمي يحصل على فيلمه الثلاثين، وتدعو فعالية إحياء جديدة الآن المعجبين لاختبار مهاراتهم في حل الألغاز."
-    },
-    {
-      "id": "14901185f55a204d84aa9f936c934ee5",
-      "url": "https://myanimelist.net/news/75028454?_location=rss",
-      "source": "MyAnimeList",
-      "category": "manga",
-      "published_at": "2026-12-07T03:00:03Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796609587-f345a570b676e478cbb2693afca93e74.jpeg",
-      "title_original": "Manga 'Hinekure Kishi to Fuwafuwa Himesama' Receives TV Anime Adaptation",
-      "summary_original": "Publishing company Kadokawa announced a television anime adaptation of Umetarou Aoi's Hinekure Kishi to Fuwafuwa Himesama: Kojougurashi to Chiisana Ouchi (The Cynical Knight and Gentle Princess: Building Fairy Homes and a Life...",
-      "title_ar": "مانجا \"Hinekure Kishi to Fuwafuwa Himesama\" تحصل على تحويل إلى أنمي تلفزيوني",
-      "summary_ar": "أعلنت شركة النشر كادوكاوا عن تحويل تلفزيوني للأنمي لمانجا أوميتارو آوي \"Hinekure Kishi to Fuwafuwa Himesama: Kojougurashi to Chiisana Ouchi\" (الفارس المتشائم والأميرة الرقيقة: بناء منازل الجنيات وحياة)."
-    },
-    {
-      "id": "609c09b8013b4a8aa209dbda3f05ab45",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-06/the-cynical-knight-and-gentle-princess-fantasy-romance-manga-gets-tv-anime/.244536",
-      "source": "Anime News Network",
-      "category": "manga",
-      "published_at": "2026-12-07T03:00:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJC/cms/news.10/244536/umetaroaoi-illust.jpg",
-      "title_original": "The Cynical Knight and Gentle Princess Fantasy Romance Manga Gets TV Anime",
-      "summary_original": "Umetarō Aoi's story of betrothed knight & eccentric princess who build fairy homes together",
-      "title_ar": "مانجا الرومانسية الخيالية \"الفارس المتشائم والأميرة الرقيقة\" تحصل على أنمي تلفزيوني",
-      "summary_ar": "قصة أوميتارو آوي عن الفارس المخطوب والأميرة الغريبة اللذان يبنيان منازل الجنيات معًا."
-    },
-    {
-      "id": "8319a6148e1f63225896eebf390a6093",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pRzNidzZnRmZMZW5aSXBQdmZNb2hiSEpGMm1mbXJFYVlmaHJ0OFJ6dVRyd1J3Q3QtTGFGVk80cmJNNEFkSGFFUUVSb19qQlBlMTJDUjY0a2E5TERfY0lwY1h3?oc=5",
-      "source": "Polygon Anime",
-      "category": "anime",
-      "published_at": "2026-12-07T03:00:00Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "5 Most Unwatchable Episodes of 'The X-Files' - Polygon.com",
-      "summary_original": "5 Most Unwatchable Episodes of 'The X-Files' Polygon.com",
-      "title_ar": "خمسة حلقات لا تُشاهد من \"The X-Files\" - Polygon.com",
-      "summary_ar": "خمسة حلقات لا تُشاهد من \"The X-Files\" - Polygon.com",
-      "youtube_id": null,
-      "genres": [],
-      "score": null
-    },
-    {
-      "id": "452abb36e5956564f2a2086f2c88b278",
-      "url": "https://comicbook.com/anime/news/the-apothecary-diaries-season-3-sets-up-2026-finale-with-special-promo/",
-      "source": "ComicBook Anime",
-      "category": "anime",
-      "published_at": "2026-12-07T02:47:21Z",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/The-Apothecary-Diaries-Maomao.jpg?w=1056",
-      "title_original": "The Apothecary Diaries Season 3 Sets Up 2026 Finale With Special Promo",
-      "summary_original": "Image Courtesy of Toho Animation Now that 2026 is finally approaching its end, The Apothecary Diaries is getting ready for the finale of Season 3 Cour 1. Fall 2026 was another exciting anime season of the year with The Apothecary...",
-      "title_ar": "موسم 3 من \"The Apothecary Diaries\" يهيئ نهائي 2026 بعرض تشويقي خاص",
-      "summary_ar": "الصورة من توهو أنيميشن. الآن بعد أن يقترب عام 2026 من نهايته، تستعد سلسلة \"The Apothecary Diaries\" للنهائي من الموسم الثالث شطر 1. كان خريف 2026 موسم أنمي آخر مثير للعام مع \"The Apothecary Diaries\"."
-    },
-    {
-      "id": "93af55c031d640661d18452f9d28b78c",
-      "url": "https://screenrant.com/amazing-cartoon-network-anime-non-stop-action/",
-      "source": "ScreenRant",
-      "category": "anime",
-      "published_at": "2026-12-07T02:28:54Z",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/05/soul-eater.png",
-      "title_original": "10 Amazing Cartoon Network Anime That Featured Nonstop Action",
-      "summary_original": "Cartoon Network has aired plenty of thrilling shows, and these impeccable action-packed anime kept viewers glued to their screens from start to finish",
-      "title_ar": "عشرة أنميات مذهلة من Cartoon Network تميزت بالحركة المتواصلة",
-      "summary_ar": "قامت Cartoon Network ببث العديد من البرامج المشوقة، وهذه الأنميات المليئة بالحركة لم تُفلت المشاهدين من شاشاتهم من البداية حتى النهاية."
-    },
-    {
-      "id": "10b9fb7d9674ea8ef0fc28e43c1ab0e4",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Mb3Q1XzAySmE4Rk83d1VfRkcyb3NzWVlMOGtMVFQtYTlLMXppWkVXWjRWQWt0NnByWUVNTTdIcS1teHhOREp0ZGtiX0gzdnQ2cDE4MW01LTJQY3N1eUdEUkllbDBtM0hvSVhjZnRYeGlvOEVS?oc=5",
-      "source": "Polygon Anime",
-      "category": "anime",
-      "published_at": "2026-12-07T02:15:00Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "Pokémon TCG Explores Uncharted Territory with First Official Valentine's Day Set - Polygon.com",
-      "summary_original": "Pokémon TCG Explores Uncharted Territory with First Official Valentine's Day Set Polygon.com",
-      "title_ar": "بطاقة تداول بوكيمون (Pokémon TCG) تستكشف مجالًا غير مألوف مع أول مجموعة رسمية لعيد الحب - Polygon.com",
-      "summary_ar": "بطاقة تداول بوكيمون (Pokémon TCG) تستكشف مجالًا غير مألوف مع أول مجموعة رسمية لعيد الحب - Polygon.com",
-      "youtube_id": null,
-      "genres": [],
-      "score": null
-    },
-    {
-      "id": "af8c560aaec43ed51a10629df02f839f",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ERDBpMkR2dFVkNXFkMmdyZWdoaVFXdjF2TWhRbVRQQ1BuZDBoRlhpd3NGTm1NV21sd1Y0R2NvSFpNZ2RQbmtNa3hCdUdacEpQQjhTTE9KWUlva0FtUkVWbjB5SnJmOUxOYWh0MQ?oc=5",
-      "source": "Polygon Anime",
-      "category": "anime",
-      "published_at": "2026-12-07T02:08:00Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "28 Years Later, Ocarina of Time’s Saddest Line Is Still the Best in Zelda History - Polygon.com",
-      "summary_original": "28 Years Later, Ocarina of Time’s Saddest Line Is Still the Best in Zelda History Polygon.com",
-      "title_ar": "بعد 28 سنة، لا تزال العبارة الأكثر حزنًا في \"Ocarina of Time\" هي الأفضل في تاريخ زيلدا - Polygon.com",
-      "summary_ar": "بعد 28 سنة، لا تزال العبارة الأكثر حزنًا في \"Ocarina of Time\" هي الأفضل في تاريخ زيلدا - Polygon.com",
-      "youtube_id": null,
-      "genres": [],
-      "score": null
     }
   ]
 }
