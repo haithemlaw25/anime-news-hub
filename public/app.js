@@ -33,7 +33,6 @@
     searchQuery: "",
     watchlistOnly: false,
     globalLang: "ar",
-    cardLangOverrides: new Map(),
     visibleCount: PAGE_SIZE,
     readIds: loadReadIds(),
     bookmarks: loadBookmarks(),
@@ -41,6 +40,7 @@
     activeModalArticle: null,
     currentUser: null,
     fb: null,
+    deferredInstallPrompt: null,
   };
 
   const dom = {
@@ -55,15 +55,25 @@
     countManhwa: document.getElementById("count-manhwa"),
     countSaved: document.getElementById("count-saved"),
     countWatchlist: document.getElementById("count-watchlist"),
+    searchBarPanel: document.getElementById("search-bar-panel"),
+    searchToggleBtn: document.getElementById("search-toggle-btn"),
     searchInput: document.getElementById("search-input"),
+    filtersToggleBtn: document.getElementById("filters-toggle-btn"),
+    filtersPanel: document.getElementById("filters-panel"),
+    filtersCloseBtn: document.getElementById("filters-close-btn"),
+    activeFiltersCount: document.getElementById("active-filters-count"),
     sourceFilter: document.getElementById("source-filter"),
     genreFilter: document.getElementById("genre-filter"),
-    watchlistToggleBtn: document.getElementById("watchlist-toggle-btn"),
-    watchlistDrawer: document.getElementById("watchlist-drawer"),
+    watchlistFilterBtn: document.getElementById("watchlist-filter-btn"),
+    settingsWatchlistFilterBtn: document.getElementById("settings-watchlist-filter-btn"),
     watchlistForm: document.getElementById("watchlist-form"),
     watchlistInput: document.getElementById("watchlist-input"),
-    watchlistFilterBtn: document.getElementById("watchlist-filter-btn"),
     watchlistTags: document.getElementById("watchlist-tags"),
+    settingsToggleBtn: document.getElementById("settings-toggle-btn"),
+    settingsModal: document.getElementById("settings-modal"),
+    settingsBackdrop: document.getElementById("settings-backdrop"),
+    settingsClose: document.getElementById("settings-close"),
+    pwaInstallBtn: document.getElementById("pwa-install-btn"),
     authLoginBtn: document.getElementById("auth-login-btn"),
     authUserChip: document.getElementById("auth-user-chip"),
     authUserAvatar: document.getElementById("auth-user-avatar"),
@@ -106,6 +116,15 @@
     }
   }
 
+  function saveReadIds() {
+    try {
+      const items = Array.from(state.readIds).slice(-500);
+      localStorage.setItem(READ_STORAGE_KEY, JSON.stringify(items));
+    } catch {
+      // Ignore storage errors
+    }
+  }
+
   function loadBookmarks() {
     try {
       const raw = localStorage.getItem(BOOKMARKS_STORAGE_KEY);
@@ -141,6 +160,16 @@
       localStorage.setItem(WATCHLIST_STORAGE_KEY, JSON.stringify(state.watchlist));
     } catch {
       // Ignore storage errors
+    }
+  }
+
+  function markAsRead(articleId) {
+    if (!articleId || state.readIds.has(articleId)) return;
+    state.readIds.add(articleId);
+    saveReadIds();
+    const cardEl = dom.newsGrid.querySelector(`[data-article-id="${CSS.escape(articleId)}"]`);
+    if (cardEl) {
+      cardEl.classList.add("is-read");
     }
   }
 
@@ -197,6 +226,22 @@
     syncUserDataToFirestore();
   }
 
+  function updateWatchlistFilterUI() {
+    const active = state.watchlistOnly;
+    dom.watchlistFilterBtn.setAttribute("aria-pressed", String(active));
+    dom.settingsWatchlistFilterBtn.setAttribute("aria-pressed", String(active));
+    updateActiveFiltersBadge();
+  }
+
+  function updateActiveFiltersBadge() {
+    let count = 0;
+    if (state.selectedSource !== "all") count += 1;
+    if (state.selectedGenre !== "all") count += 1;
+    if (state.watchlistOnly) count += 1;
+    dom.activeFiltersCount.textContent = String(count);
+    dom.activeFiltersCount.classList.toggle("hidden", count === 0);
+  }
+
   function renderWatchlistTags() {
     dom.countWatchlist.textContent = String(state.watchlist.length);
     dom.watchlistTags.replaceChildren();
@@ -226,25 +271,6 @@
       });
       tag.append(label, removeBtn);
       dom.watchlistTags.appendChild(tag);
-    }
-  }
-
-  function saveReadIds() {
-    try {
-      const items = Array.from(state.readIds).slice(-500);
-      localStorage.setItem(READ_STORAGE_KEY, JSON.stringify(items));
-    } catch {
-      // Ignore storage quota or privacy mode errors
-    }
-  }
-
-  function markAsRead(articleId) {
-    if (!articleId || state.readIds.has(articleId)) return;
-    state.readIds.add(articleId);
-    saveReadIds();
-    const cardEl = dom.newsGrid.querySelector(`[data-article-id="${CSS.escape(articleId)}"]`);
-    if (cardEl) {
-      cardEl.classList.add("is-read");
     }
   }
 
@@ -281,10 +307,6 @@
     if (Number.isNaN(timestamp)) return false;
     const age = Date.now() - timestamp;
     return age >= 0 && age < NEW_THRESHOLD_MS;
-  }
-
-  function getCardLang(articleId) {
-    return state.cardLangOverrides.get(articleId) || state.globalLang;
   }
 
   function getFallbackImage(category) {
@@ -463,7 +485,6 @@
   function applyCardLanguage(cardEl, article, lang) {
     const titleEl = cardEl.querySelector(".card-title");
     const summaryEl = cardEl.querySelector(".card-summary");
-    const toggleBtn = cardEl.querySelector(".btn-card-lang");
 
     const showOriginal = lang === "original";
     const titleText = showOriginal
@@ -478,9 +499,6 @@
 
     summaryEl.textContent = summaryText || "لا يوجد ملخص متاح لهذا الخبر.";
     summaryEl.dir = "auto";
-
-    toggleBtn.classList.toggle("is-original", showOriginal);
-    toggleBtn.textContent = showOriginal ? "عرض بالعربية" : "عربي / الأصل";
   }
 
   function createArticleCard(article) {
@@ -574,17 +592,6 @@
     const footer = document.createElement("div");
     footer.className = "card-footer";
 
-    const cardLangBtn = document.createElement("button");
-    cardLangBtn.type = "button";
-    cardLangBtn.className = "btn-card-lang";
-    cardLangBtn.addEventListener("click", (event) => {
-      event.stopPropagation();
-      const current = getCardLang(article.id);
-      const next = current === "ar" ? "original" : "ar";
-      state.cardLangOverrides.set(article.id, next);
-      applyCardLanguage(card, article, next);
-    });
-
     const bookmarkBtn = document.createElement("button");
     bookmarkBtn.type = "button";
     const saved = isBookmarked(article.id);
@@ -598,24 +605,13 @@
     const copyBtn = document.createElement("button");
     copyBtn.type = "button";
     copyBtn.className = "btn-copy-share";
-    copyBtn.textContent = "📋 نسخ للنشر";
+    copyBtn.textContent = "📋 مشاركة";
     copyBtn.addEventListener("click", (event) => {
       event.stopPropagation();
       copySocialPost(article, copyBtn);
     });
 
-    const sourceLink = document.createElement("a");
-    sourceLink.className = "card-source-link";
-    sourceLink.href = article.url || "#";
-    sourceLink.target = "_blank";
-    sourceLink.rel = "noopener noreferrer";
-    sourceLink.textContent = "المصدر الأصلي ↗";
-    sourceLink.addEventListener("click", (event) => {
-      event.stopPropagation();
-      markAsRead(article.id);
-    });
-
-    footer.append(cardLangBtn, bookmarkBtn, copyBtn, sourceLink);
+    footer.append(bookmarkBtn, copyBtn);
     if (genresWrap) {
       body.append(meta, titleEl, summaryEl, genresWrap, footer);
     } else {
@@ -623,20 +619,29 @@
     }
     card.append(media, body);
 
-    applyCardLanguage(card, article, getCardLang(article.id));
+    applyCardLanguage(card, article, state.globalLang);
 
-    card.addEventListener("click", () => openModal(article));
+    card.addEventListener("click", () => openModal(article, true));
     card.addEventListener("keydown", (event) => {
       if (event.key === "Enter" || event.key === " ") {
         event.preventDefault();
-        openModal(article);
+        openModal(article, true);
       }
     });
 
     return card;
   }
 
+  function syncCategoryTabUI() {
+    for (const tab of dom.categoryTabs.querySelectorAll(".tab-btn")) {
+      tab.classList.toggle("active", tab.dataset.category === state.selectedCategory);
+    }
+  }
+
   function render() {
+    syncCategoryTabUI();
+    updateActiveFiltersBadge();
+
     const baseFiltered = getBaseFilteredArticles();
     updateCategoryCounts(baseFiltered);
 
@@ -703,7 +708,7 @@
     const postText = `🔥 ${title}\n\n${summary}\n\n📰 اقرأ التفاصيل والمزيد عبر نبض الأوتاكو:\n${shareUrl}`;
     try {
       await navigator.clipboard.writeText(postText);
-      const originalLabel = "📋 نسخ للنشر";
+      const originalLabel = "📋 مشاركة";
       btnEl.textContent = "✓ تم النسخ";
       btnEl.classList.add("is-copied");
       setTimeout(() => {
@@ -715,7 +720,7 @@
     }
   }
 
-  function openModal(article) {
+  function openModal(article, pushHistory = true) {
     state.activeModalArticle = article;
     markAsRead(article.id);
 
@@ -778,10 +783,15 @@
 
     dom.modal.classList.remove("hidden");
     document.body.style.overflow = "hidden";
+
+    if (pushHistory) {
+      const targetUrl = `${window.location.pathname}?news=${encodeURIComponent(article.id)}`;
+      window.history.pushState({ view: "article", articleId: article.id }, "", targetUrl);
+    }
     dom.modalClose.focus();
   }
 
-  function closeModal() {
+  function closeModalDirect() {
     if (dom.modal.classList.contains("hidden")) return;
     dom.modalVideoFrame.src = "";
     dom.modalVideoWrap.classList.add("hidden");
@@ -789,7 +799,67 @@
     dom.modal.classList.add("hidden");
     document.body.style.overflow = "";
     if (new URLSearchParams(window.location.search).has("news")) {
-      window.history.replaceState({}, "", window.location.pathname);
+      window.history.replaceState({ view: "home" }, "", window.location.pathname);
+    }
+  }
+
+  function requestCloseModal() {
+    if (window.history.state && window.history.state.view === "article") {
+      window.history.back();
+    } else {
+      closeModalDirect();
+    }
+  }
+
+  function openSettingsModal(pushHistory = true) {
+    dom.settingsModal.classList.remove("hidden");
+    dom.settingsToggleBtn.setAttribute("aria-expanded", "true");
+    document.body.style.overflow = "hidden";
+    if (pushHistory) {
+      window.history.pushState({ view: "settings" }, "", window.location.href);
+    }
+    dom.settingsClose.focus();
+  }
+
+  function closeSettingsModalDirect() {
+    if (dom.settingsModal.classList.contains("hidden")) return;
+    dom.settingsModal.classList.add("hidden");
+    dom.settingsToggleBtn.setAttribute("aria-expanded", "false");
+    document.body.style.overflow = "";
+  }
+
+  function requestCloseSettingsModal() {
+    if (window.history.state && window.history.state.view === "settings") {
+      window.history.back();
+    } else {
+      closeSettingsModalDirect();
+    }
+  }
+
+  function setFiltersPanelOpen(open, pushHistory = true) {
+    dom.filtersPanel.classList.toggle("hidden", !open);
+    dom.filtersToggleBtn.setAttribute("aria-expanded", String(open));
+    if (open && pushHistory) {
+      window.history.pushState({ view: "filters" }, "", window.location.href);
+    }
+  }
+
+  function requestCloseFiltersPanel() {
+    if (window.history.state && window.history.state.view === "filters") {
+      window.history.back();
+    } else {
+      setFiltersPanelOpen(false, false);
+    }
+  }
+
+  function setMobileSearchOpen(open, pushHistory = true) {
+    dom.searchBarPanel.classList.toggle("is-open", open);
+    dom.searchToggleBtn.setAttribute("aria-expanded", String(open));
+    if (open) {
+      if (pushHistory && window.innerWidth < 769) {
+        window.history.pushState({ view: "search" }, "", window.location.href);
+      }
+      dom.searchInput.focus();
     }
   }
 
@@ -831,8 +901,11 @@
       if (deepLinkId) {
         const targetArticle = state.articles.find((a) => a.id === deepLinkId);
         if (targetArticle) {
-          openModal(targetArticle);
+          window.history.replaceState({ view: "home" }, "", window.location.pathname);
+          openModal(targetArticle, true);
         }
+      } else if (!window.history.state) {
+        window.history.replaceState({ view: "home" }, "", window.location.href);
       }
     } catch (error) {
       dom.newsGrid.replaceChildren();
@@ -854,9 +927,8 @@
 
       state.selectedCategory = category;
       state.visibleCount = PAGE_SIZE;
-
-      for (const tab of dom.categoryTabs.querySelectorAll(".tab-btn")) {
-        tab.classList.toggle("active", tab === btn);
+      if (category !== "all") {
+        window.history.pushState({ view: "category", category }, "", window.location.href);
       }
       render();
     });
@@ -873,6 +945,69 @@
       render();
     });
 
+    dom.searchInput.addEventListener("input", () => {
+      state.searchQuery = dom.searchInput.value;
+      state.visibleCount = PAGE_SIZE;
+      render();
+    });
+
+    dom.searchToggleBtn.addEventListener("click", () => {
+      const isOpen = dom.searchBarPanel.classList.contains("is-open");
+      if (isOpen && window.history.state && window.history.state.view === "search") {
+        window.history.back();
+      } else {
+        setMobileSearchOpen(!isOpen, true);
+      }
+    });
+
+    dom.filtersToggleBtn.addEventListener("click", () => {
+      const isOpen = !dom.filtersPanel.classList.contains("hidden");
+      if (isOpen) {
+        requestCloseFiltersPanel();
+      } else {
+        setFiltersPanelOpen(true, true);
+      }
+    });
+
+    dom.filtersCloseBtn.addEventListener("click", requestCloseFiltersPanel);
+
+    dom.settingsToggleBtn.addEventListener("click", () => {
+      if (dom.settingsModal.classList.contains("hidden")) {
+        openSettingsModal(true);
+      } else {
+        requestCloseSettingsModal();
+      }
+    });
+
+    dom.settingsClose.addEventListener("click", requestCloseSettingsModal);
+    dom.settingsBackdrop.addEventListener("click", requestCloseSettingsModal);
+
+    dom.globalLangToggle.addEventListener("click", () => {
+      state.globalLang = state.globalLang === "ar" ? "original" : "ar";
+      const isOriginal = state.globalLang === "original";
+      dom.globalLangToggle.setAttribute("aria-pressed", String(isOriginal));
+      dom.globalLangLabel.textContent = isOriginal
+        ? "مفعّل (النص الأصلي)"
+        : "معطّل (العربية)";
+
+      const renderedCards = dom.newsGrid.querySelectorAll(".news-card");
+      const allMap = new Map([...state.articles, ...state.bookmarks].map((a) => [a.id, a]));
+      for (const cardEl of renderedCards) {
+        const article = allMap.get(cardEl.dataset.articleId);
+        if (article) {
+          applyCardLanguage(cardEl, article, state.globalLang);
+        }
+      }
+    });
+
+    dom.loadMoreBtn.addEventListener("click", () => {
+      state.visibleCount += PAGE_SIZE;
+      render();
+    });
+
+    dom.modalClose.addEventListener("click", requestCloseModal);
+    dom.modalBackdrop.addEventListener("click", requestCloseModal);
+
     dom.modalCopyBtn.addEventListener("click", () => {
       if (state.activeModalArticle) {
         copySocialPost(state.activeModalArticle, dom.modalCopyBtn);
@@ -885,11 +1020,18 @@
       }
     });
 
-    dom.watchlistToggleBtn.addEventListener("click", () => {
-      const isOpen = !dom.watchlistDrawer.classList.contains("hidden");
-      dom.watchlistDrawer.classList.toggle("hidden", isOpen);
-      dom.watchlistToggleBtn.setAttribute("aria-expanded", String(!isOpen));
-    });
+    const toggleWatchlistFilter = () => {
+      state.watchlistOnly = !state.watchlistOnly;
+      updateWatchlistFilterUI();
+      state.visibleCount = PAGE_SIZE;
+      if (state.watchlistOnly) {
+        window.history.pushState({ view: "watchlist" }, "", window.location.href);
+      }
+      render();
+    };
+
+    dom.watchlistFilterBtn.addEventListener("click", toggleWatchlistFilter);
+    dom.settingsWatchlistFilterBtn.addEventListener("click", toggleWatchlistFilter);
 
     dom.watchlistForm.addEventListener("submit", (event) => {
       event.preventDefault();
@@ -905,52 +1047,83 @@
       dom.watchlistInput.value = "";
     });
 
-    dom.watchlistFilterBtn.addEventListener("click", () => {
-      state.watchlistOnly = !state.watchlistOnly;
-      dom.watchlistFilterBtn.setAttribute("aria-pressed", String(state.watchlistOnly));
-      state.visibleCount = PAGE_SIZE;
-      render();
-    });
-
     dom.authLoginBtn.addEventListener("click", handleGoogleSignIn);
     dom.authLogoutBtn.addEventListener("click", handleGoogleSignOut);
 
-    dom.searchInput.addEventListener("input", () => {
-      state.searchQuery = dom.searchInput.value;
-      state.visibleCount = PAGE_SIZE;
-      render();
+    window.addEventListener("beforeinstallprompt", (event) => {
+      event.preventDefault();
+      state.deferredInstallPrompt = event;
+      dom.pwaInstallBtn.classList.remove("hidden");
     });
 
-    dom.globalLangToggle.addEventListener("click", () => {
-      state.globalLang = state.globalLang === "ar" ? "original" : "ar";
-      state.cardLangOverrides.clear();
+    dom.pwaInstallBtn.addEventListener("click", async () => {
+      if (!state.deferredInstallPrompt) return;
+      state.deferredInstallPrompt.prompt();
+      await state.deferredInstallPrompt.userChoice;
+      state.deferredInstallPrompt = null;
+      dom.pwaInstallBtn.classList.add("hidden");
+    });
 
-      const isOriginal = state.globalLang === "original";
-      dom.globalLangToggle.setAttribute("aria-pressed", String(isOriginal));
-      dom.globalLangLabel.textContent = isOriginal
-        ? "عرض الترجمة العربية"
-        : "عرض النص الأصلي";
-
-      const renderedCards = dom.newsGrid.querySelectorAll(".news-card");
-      const articleMap = new Map(state.articles.map((a) => [a.id, a]));
-      for (const cardEl of renderedCards) {
-        const article = articleMap.get(cardEl.dataset.articleId);
-        if (article) {
-          applyCardLanguage(cardEl, article, state.globalLang);
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") {
+        if (!dom.modal.classList.contains("hidden")) {
+          requestCloseModal();
+        } else if (!dom.settingsModal.classList.contains("hidden")) {
+          requestCloseSettingsModal();
         }
       }
     });
 
-    dom.loadMoreBtn.addEventListener("click", () => {
-      state.visibleCount += PAGE_SIZE;
-      render();
-    });
+    window.addEventListener("popstate", (event) => {
+      const s = event.state || { view: "home" };
 
-    dom.modalClose.addEventListener("click", closeModal);
-    dom.modalBackdrop.addEventListener("click", closeModal);
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") {
-        closeModal();
+      if (s.view !== "article" && !dom.modal.classList.contains("hidden")) {
+        closeModalDirect();
+      }
+      if (s.view !== "settings" && !dom.settingsModal.classList.contains("hidden")) {
+        closeSettingsModalDirect();
+      }
+      if (s.view !== "filters" && !dom.filtersPanel.classList.contains("hidden")) {
+        setFiltersPanelOpen(false, false);
+      }
+      if (s.view !== "search" && dom.searchBarPanel.classList.contains("is-open")) {
+        setMobileSearchOpen(false, false);
+      }
+
+      if (s.view === "article" && s.articleId) {
+        const target = [...state.articles, ...state.bookmarks].find((a) => a.id === s.articleId);
+        if (target) openModal(target, false);
+        return;
+      }
+      if (s.view === "settings") {
+        openSettingsModal(false);
+        return;
+      }
+      if (s.view === "filters") {
+        setFiltersPanelOpen(true, false);
+        return;
+      }
+      if (s.view === "search") {
+        setMobileSearchOpen(true, false);
+        return;
+      }
+      if (s.view === "category" && s.category) {
+        state.selectedCategory = s.category;
+        render();
+        return;
+      }
+      if (s.view === "watchlist") {
+        state.watchlistOnly = true;
+        updateWatchlistFilterUI();
+        render();
+        return;
+      }
+
+      if (state.selectedCategory !== "all" || state.watchlistOnly) {
+        state.selectedCategory = "all";
+        state.watchlistOnly = false;
+        updateWatchlistFilterUI();
+        render();
       }
     });
 
@@ -1018,7 +1191,9 @@
       state.bookmarks = Array.from(mergedMap.values());
 
       const cloudWatchlist = Array.isArray(cloudData.watchlist) ? cloudData.watchlist : [];
-      const kwSet = new Set([...state.watchlist, ...cloudWatchlist].map((k) => String(k).trim()).filter(Boolean));
+      const kwSet = new Set(
+        [...state.watchlist, ...cloudWatchlist].map((k) => String(k).trim()).filter(Boolean)
+      );
       state.watchlist = Array.from(kwSet);
 
       saveBookmarks();
@@ -1080,6 +1255,7 @@
   }
 
   renderWatchlistTags();
+  updateWatchlistFilterUI();
   bindEvents();
   initFirebase();
   loadNews();

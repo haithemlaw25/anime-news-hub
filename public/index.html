@@ -13,6 +13,7 @@
 <body>
   <header class="site-header" id="site-header">
     <div class="container header-inner">
+      <!-- Row 1: Compact Main Header -->
       <div class="header-top">
         <div class="brand">
           <div class="brand-logo" aria-hidden="true">
@@ -33,68 +34,43 @@
           </div>
         </div>
 
-        <div class="header-meta">
-          <div class="last-updated" id="last-updated" title="">
-            <span class="pulse-dot" aria-hidden="true"></span>
-            <span>آخر تحديث:</span>
-            <strong id="last-updated-text">جاري التحميل...</strong>
+        <div class="header-actions">
+          <div id="search-bar-panel" class="search-bar-panel">
+            <div class="search-box">
+              <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+              <input
+                type="search"
+                id="search-input"
+                placeholder="ابحث بالعربية أو الإنجليزية..."
+                aria-label="ابحث في الأخبار"
+                autocomplete="off"
+              />
+            </div>
           </div>
-          <button type="button" id="global-lang-toggle" class="btn-lang-toggle" aria-pressed="false">
-            <span class="lang-icon" aria-hidden="true">🌐</span>
-            <span id="global-lang-label">عرض النص الأصلي</span>
+
+          <button type="button" id="search-toggle-btn" class="btn-header-icon mobile-only" aria-expanded="false" aria-label="بحث">
+            <span aria-hidden="true">🔍</span>
           </button>
 
-          <button type="button" id="auth-login-btn" class="btn-auth-login">
-            <span>تسجيل الدخول بغوغل</span>
+          <button type="button" id="filters-toggle-btn" class="btn-header-action" aria-expanded="false">
+            <span aria-hidden="true">🎛️</span>
+            <span>الفلاتر</span>
+            <span id="active-filters-count" class="badge-count hidden">0</span>
           </button>
 
-          <div id="auth-user-chip" class="auth-user-chip hidden">
-            <img id="auth-user-avatar" src="" alt="" class="auth-avatar" />
-            <span id="auth-user-name" class="auth-name"></span>
-            <button type="button" id="auth-logout-btn" class="btn-auth-logout">تسجيل الخروج</button>
-          </div>
+          <button type="button" id="settings-toggle-btn" class="btn-header-action" aria-expanded="false">
+            <span aria-hidden="true">⚙️</span>
+            <span class="hide-xs">الإعدادات</span>
+          </button>
         </div>
       </div>
 
-      <div class="header-controls">
-        <nav class="category-tabs" aria-label="تصنيف الأخبار" id="category-tabs">
-          <button type="button" class="tab-btn active" data-category="all">
-            <span>الكل</span>
-            <span class="tab-count" id="count-all">0</span>
-          </button>
-          <button type="button" class="tab-btn" data-category="anime">
-            <span>أنمي</span>
-            <span class="tab-count" id="count-anime">0</span>
-          </button>
-          <button type="button" class="tab-btn" data-category="manga">
-            <span>مانغا</span>
-            <span class="tab-count" id="count-manga">0</span>
-          </button>
-          <button type="button" class="tab-btn" data-category="manhwa">
-            <span>مانهوا</span>
-            <span class="tab-count" id="count-manhwa">0</span>
-          </button>
-          <button type="button" class="tab-btn" data-category="saved">
-            <span>🔖 المحفوظات</span>
-            <span class="tab-count" id="count-saved">0</span>
-          </button>
-        </nav>
-
-        <div class="filter-inputs">
-          <div class="search-box">
-            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <circle cx="11" cy="11" r="8" />
-              <line x1="21" y1="21" x2="16.65" y2="16.65" />
-            </svg>
-            <input
-              type="search"
-              id="search-input"
-              placeholder="ابحث بالعربية أو الإنجليزية..."
-              aria-label="ابحث في الأخبار"
-              autocomplete="off"
-            />
-          </div>
-
+      <!-- Collapsible Filters Panel -->
+      <div id="filters-panel" class="filters-panel hidden">
+        <div class="filters-panel-inner">
           <div class="source-select-wrap">
             <select id="source-filter" aria-label="تصفية حسب المصدر">
               <option value="all">كل المصادر</option>
@@ -107,31 +83,38 @@
             </select>
           </div>
 
-          <button type="button" id="watchlist-toggle-btn" class="btn-watchlist-toggle" aria-expanded="false">
-            <span>⭐ أنمياتي</span>
+          <button type="button" id="watchlist-filter-btn" class="btn-watchlist-filter" aria-pressed="false">
+            <span>⭐ تصفية حسب أنمياتي</span>
             <span class="tab-count" id="count-watchlist">0</span>
           </button>
+
+          <button type="button" id="filters-close-btn" class="btn-panel-close" aria-label="إغلاق الفلاتر">✕</button>
         </div>
       </div>
 
-      <div id="watchlist-drawer" class="watchlist-drawer hidden">
-        <div class="watchlist-row">
-          <form id="watchlist-form" class="watchlist-form">
-            <input
-              type="text"
-              id="watchlist-input"
-              placeholder="أضف اسم أنمي أو مانغا (مثل: Conan, Solo Leveling)..."
-              aria-label="إضافة كلمة مفتاحية لقائمة المتابعة"
-              autocomplete="off"
-            />
-            <button type="submit" class="btn-watchlist-add">إضافة</button>
-          </form>
-          <button type="button" id="watchlist-filter-btn" class="btn-watchlist-filter" aria-pressed="false">
-            تصفية حسب أنمياتي
-          </button>
-        </div>
-        <div id="watchlist-tags" class="watchlist-tags"></div>
-      </div>
+      <!-- Row 2: Single-Line Horizontal Category Bar -->
+      <nav class="category-tabs" aria-label="تصنيف الأخبار" id="category-tabs">
+        <button type="button" class="tab-btn active" data-category="all">
+          <span>الكل</span>
+          <span class="tab-count" id="count-all">0</span>
+        </button>
+        <button type="button" class="tab-btn" data-category="anime">
+          <span>أنمي</span>
+          <span class="tab-count" id="count-anime">0</span>
+        </button>
+        <button type="button" class="tab-btn" data-category="manga">
+          <span>مانغا</span>
+          <span class="tab-count" id="count-manga">0</span>
+        </button>
+        <button type="button" class="tab-btn" data-category="manhwa">
+          <span>مانهوا</span>
+          <span class="tab-count" id="count-manhwa">0</span>
+        </button>
+        <button type="button" class="tab-btn" data-category="saved">
+          <span>🔖 المحفوظات</span>
+          <span class="tab-count" id="count-saved">0</span>
+        </button>
+      </nav>
     </div>
   </header>
 
@@ -148,10 +131,11 @@
     </div>
   </main>
 
+  <!-- Article Details Modal -->
   <div id="article-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title-ar">
     <div class="modal-backdrop" id="modal-backdrop"></div>
     <div class="modal-dialog" role="document">
-      <button type="button" class="modal-close" id="modal-close" aria-label="إغلاق النافذة">×</button>
+      <button type="button" class="modal-close" id="modal-close" aria-label="إغلاق النافذة">✕</button>
       <div class="modal-media">
         <img id="modal-image" src="" alt="" />
         <div class="modal-badges">
@@ -180,8 +164,8 @@
 
         <div class="modal-lang-block modal-ar-block">
           <span class="lang-tag">الترجمة العربية</span>
-          <h2 id="modal-title-ar" dir="rtl"></h2>
-          <p id="modal-summary-ar" dir="rtl"></p>
+          <h2 id="modal-title-ar" dir="auto"></h2>
+          <p id="modal-summary-ar" dir="auto"></p>
         </div>
 
         <div class="modal-lang-block modal-orig-block">
@@ -192,11 +176,93 @@
 
         <div class="modal-actions">
           <button type="button" id="modal-bookmark-btn" class="btn-bookmark">🔖 حفظ</button>
-          <button type="button" id="modal-copy-btn" class="btn-copy-share">📋 نسخ للنشر</button>
+          <button type="button" id="modal-copy-btn" class="btn-copy-share">📋 مشاركة</button>
           <a id="modal-source-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-source-primary">
             المصدر الأصلي ↗
           </a>
         </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Settings & Account Modal -->
+  <div id="settings-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="settings-modal-title">
+    <div class="modal-backdrop" id="settings-backdrop"></div>
+    <div class="modal-dialog settings-dialog" role="document">
+      <div class="settings-header">
+        <h2 id="settings-modal-title">⚙️ الإعدادات والحساب</h2>
+        <button type="button" class="modal-close settings-close" id="settings-close" aria-label="إغلاق الإعدادات">✕</button>
+      </div>
+
+      <div class="settings-body">
+        <!-- Section 1: Account & Sync -->
+        <section class="settings-section">
+          <h3>الحساب والمزامنة</h3>
+          <div class="account-box">
+            <button type="button" id="auth-login-btn" class="btn-auth-login">
+              <span>تسجيل الدخول بغوغل</span>
+            </button>
+
+            <div id="auth-user-chip" class="auth-user-chip hidden">
+              <img id="auth-user-avatar" src="" alt="" class="auth-avatar" />
+              <div class="auth-user-info">
+                <span id="auth-user-name" class="auth-name"></span>
+                <span id="sync-status-badge" class="sync-status-badge">متزامن مع السحابة</span>
+              </div>
+              <button type="button" id="auth-logout-btn" class="btn-auth-logout">تسجيل الخروج</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 2: Preferences & App -->
+        <section class="settings-section">
+          <h3>تفضيلات العرض والتطبيق</h3>
+          <div class="pref-list">
+            <div class="pref-item">
+              <div class="pref-label">
+                <span>عرض النص الأصلي تلقائياً</span>
+                <small>تبديل لغة عرض الأخبار في البطاقات</small>
+              </div>
+              <button type="button" id="global-lang-toggle" class="btn-lang-toggle" aria-pressed="false">
+                <span id="global-lang-label">معطّل (العربية)</span>
+              </button>
+            </div>
+
+            <div class="pref-item">
+              <div class="pref-label">
+                <span>آخر تحديث للبيانات</span>
+                <small id="last-updated" title="">
+                  <span class="pulse-dot" aria-hidden="true"></span>
+                  <strong id="last-updated-text">جاري التحميل...</strong>
+                </small>
+              </div>
+              <button type="button" id="pwa-install-btn" class="btn-pwa-install hidden">
+                📲 تثبيت التطبيق
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 3: Watchlist Keywords -->
+        <section class="settings-section">
+          <h3>قائمة أنمياتي المتابَعة</h3>
+          <form id="watchlist-form" class="watchlist-form">
+            <input
+              type="text"
+              id="watchlist-input"
+              placeholder="أضف اسم أنمي أو مانغا (مثل: Conan, Solo Leveling)..."
+              aria-label="إضافة كلمة مفتاحية لقائمة المتابعة"
+              autocomplete="off"
+            />
+            <button type="submit" class="btn-watchlist-add">إضافة</button>
+          </form>
+          <div class="watchlist-actions-row">
+            <button type="button" id="settings-watchlist-filter-btn" class="btn-watchlist-filter" aria-pressed="false">
+              تصفية الأخبار حسب أنمياتي
+            </button>
+          </div>
+          <div id="watchlist-tags" class="watchlist-tags"></div>
+        </section>
       </div>
     </div>
   </div>
