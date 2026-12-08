@@ -1,6 +1,427 @@
 {
-  "last_updated": "2026-12-08T13:31:08Z",
+  "last_updated": "2026-12-08T13:41:00Z",
   "articles": [
+    {
+      "id": "c8d9646ef403323aaf31d087c2c77390",
+      "url": "https://anilist.co/anime/220665",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-08T13:37:57Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220665-rqGaZabDnIp0.jpg",
+      "title_original": "New Anime Announcement: Onegai AiPri 2",
+      "summary_original": "Second season of Onegai AiPri , announced at the Pretty Series Crossing Live 2026.",
+      "title_ar": "إعلان جديد للأنمي: Onegai AiPri 2",
+      "summary_ar": "الموسم الثاني من Onegai AiPri، أعلن عنه في حدث Pretty Series Crossing Live 2026.",
+      "youtube_id": "-l5ICqh3cc0",
+      "genres": [
+        "Music"
+      ],
+      "score": null
+    },
+    {
+      "id": "d1d7159abb3fe822e974e4456261fd4f",
+      "url": "https://anilist.co/anime/220625",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-08T13:37:57Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220625-UBuQ7v0v48mS.jpg",
+      "title_original": "New Anime Announcement: Sotsugyou Album no Kanojotachi",
+      "summary_original": "Movie otaku Meguru Kanae had potential love interests in elementary, junior high, and high school, but he never made a move due to his lack of experience in love. Disillusioned by his past experience, he vows to devote all his energy...",
+      "title_ar": "إعلان جديد للأنمي: Sotsugyou Album no Kanojotachi",
+      "summary_ar": "كان للمتأنق السينمائي ميغورو كاناي علاقات حب محتملة في المرحلة الابتدائية والمتوسطة والثانوية، لكنه لم يتخذ أي خطوة بسبب نقص خبرته في الحب. وبعد أن خاب أمله من تجاربه السابقة، تعهد بأن يكرس كل طاقته.",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "score": null
+    },
+    {
+      "id": "351460193a7cd51b9b0a3abc95a07c2f",
+      "url": "https://anilist.co/anime/220622",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-08T13:37:57Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220622-hndO4F9uiIRV.jpg",
+      "title_original": "New Anime Announcement: STEEL BALL RUN JoJo's Bizarre Adventure 4th - 6th STAGE",
+      "summary_original": "In the 4th STAGE, as they race toward Kansas City, Johnny Joestar and Gyro Zeppeli come face to face with a mysterious man who tells them, \"If you kill me, you can leave this place\"... Who is this man, and can they escape? (Source...",
+      "title_ar": "إعلان جديد للأنمي: STEEL BALL RUN JoJo's Bizarre Adventure 4th - 6th STAGE",
+      "summary_ar": "في المرحلة الرابعة، بينما يركضون نحو كانساس سيتي، يواجه جوني جوستار وجيرو زيبلي رجلاً غامضًا يقول لهما: «إذا قتلتموني، يمكنكم مغادرة هذا المكان». من هو هذا الرجل، وهل يستطيعان الهرب؟ (المصدر",
+      "youtube_id": "13wjnh_3gx8",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Mystery",
+        "Supernatural"
+      ],
+      "score": null
+    },
+    {
+      "id": "13b4e5c7843d52bf659fe44960a2db3b",
+      "url": "https://anilist.co/anime/220599",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-08T13:37:57Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220599-4VpQYfxUmCSr.jpg",
+      "title_original": "New Anime Announcement: Detective Conan: The Two Great Detectives",
+      "summary_original": "The thirtieth movie of Detective Conan.",
+      "title_ar": "إعلان جديد للأنمي: Detective Conan: The Two Great Detectives",
+      "summary_ar": "الفيلم الثلاثون لسلسلة المحقق كونان.",
+      "youtube_id": "bP2Y0Be6WS8",
+      "genres": [
+        "Mystery"
+      ],
+      "score": null
+    },
+    {
+      "id": "6a143f68d8e2abc612276f7593681b0c",
+      "url": "https://anilist.co/anime/220597",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-08T13:37:57Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220597-hbecjlNuojRt.jpg",
+      "title_original": "New Anime Announcement: Jump+ SHORTS",
+      "summary_original": "\"One-Shot Stories\" Go Beyond— \"Shonen Jump+\" x Talented Animation Studios: A New Era Film Collection is Born! In 2024, \"Shonen Jump+\", celebrating its 10th anniversary, moves from the forefront of manga to theatrical animation....",
+      "title_ar": "إعلان جديد للأنمي: Jump+ SHORTS",
+      "summary_ar": "«فصل ون-شوت» يتجاوز الحدود — «Shonen Jump+» بالتعاون مع استوديوهات الرسوم المتحركة الموهوبة: ولادة مجموعة أفلام لعصر جديد! في عام 2024، تحتفل «Shonen Jump+» بالذكرى العاشرة لها، وتنتقل من صدارة المانجا إلى الرسوم المتحركة السينمائية.",
+      "youtube_id": "i_WGYqh4GiY",
+      "genres": [],
+      "score": null
+    },
+    {
+      "id": "9cbab94bcd0cdd93888f07315a70816c",
+      "url": "https://anilist.co/anime/220559",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-08T13:37:57Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220559-1kBYUPG0uDhm.jpg",
+      "title_original": "New Anime Announcement: Esper Mami (2027)",
+      "summary_original": "The story centers on Mami, a junior high schooler whose ordinary life changes when she finds out she can use psychic powers. Curious by nature and quick to lend a hand, she gets pulled into a string of incidents involving people who...",
+      "title_ar": "إعلان جديد للأنمي: Esper Mami (2027)",
+      "summary_ar": "تدور القصة حول مامي، طالبة إعدادية تتغير حياتها العادية عندما تكتشف أنها تستطيع استخدام القوى النفسية. بطبيعتها الفضولية وسرعتها في المساعدة، تُسحب إلى سلسلة من الحوادث التي تشمل أشخاصًا.",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Supernatural"
+      ],
+      "score": null
+    },
+    {
+      "id": "db46cdc6a5013f0b6d7fe939180a56c5",
+      "url": "https://anilist.co/anime/220558",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-08T13:37:57Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220558-j1SrlolWqhQD.jpg",
+      "title_original": "New Anime Announcement: Koudo ni Hattatsu Shita Igaku wa Mahou to Kubetsu ga Tsukanai",
+      "summary_original": "Amami is a kind doctor who always puts other people first. Struck by lightning and knocked unconscious, he woke up to find himself in a parallel world peopled by beast folk, with a chimera stalking around to boot! How will Amami fare...",
+      "title_ar": "إعلان جديد للأنمي: Koudo ni Hattatsu Shita Igaku wa Mahou to Kubetsu ga Tsukanai",
+      "summary_ar": "أمامي طبيب طيب يضع دائمًا الآخرين أولاً. تعرض للبرق وفقد الوعي، واستفاق ليجد نفسه في عالم موازٍ يملؤه سكان من الكائنات الوحشية، مع وجود كيميرا يطاردهم! كيف سيتصرف أمامي.",
+      "youtube_id": "A56IZoncTik",
+      "genres": [
+        "Fantasy"
+      ],
+      "score": null
+    },
+    {
+      "id": "5531dda135062cb5cfb6abb50aa46a85",
+      "url": "https://anilist.co/anime/220470",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-08T13:37:57Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220470-jeBtrJY1BjRO.jpg",
+      "title_original": "New Anime Announcement: Make It An Eternity",
+      "summary_original": "Towako is a shut-in who lives a quiet life together with her older brother. But one day, her world is turned upside down when a gaggle of drop-dead handsome hosts suddenly stop by all claiming to be her brother’s friends! Then clothes...",
+      "title_ar": "إعلان جديد للأنمي: Make It An Eternity",
+      "summary_ar": "توواكو منعزلة تعيش حياة هادئة مع شقيقها الأكبر. لكن في يوم من الأيام، تقلب حياتها رأسًا على عقب عندما يزورها مجموعة من المضيفين الوسيمين الذين يدّعون أنهم أصدقاء شقيقها! ثم الملابس.",
+      "youtube_id": "iFhmBQFDoK4",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "score": null
+    },
+    {
+      "id": "aaf3221f1a0116d12ef23b504a7a6dd7",
+      "url": "https://anilist.co/anime/220469",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-08T13:37:57Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220469-AqZHLSykkUWu.png",
+      "title_original": "New Anime Announcement: Koe ga Dasenai Shoujo wa \"Kanojo ga Yasashi Sugiru\" to Omotteiru",
+      "summary_original": "This is a heartwarming coming-of-age story about a girl named Oto Mashiro who cannot speak due to aphonia, and a gruff girl named Kikuno Kokosaki who can read minds, and how they communicate through unspoken understanding. (Source...",
+      "title_ar": "إعلان جديد عن أنمي: Koe ga Dasenai Shoujo wa \"Kanojo ga Yasashi Sugiru\" to Omotteiru",
+      "summary_ar": "هذه قصة مؤثرة عن مرحلة النمو تتناول فتاة تُدعى أوتو ماشيرو لا تستطيع الكلام بسبب فقدان الصوت، وفتاة صلبة تُدعى كيكونو كوكوساكي تستطيع قراءة الأفكار، وكيف يتواصلان عبر الفهم غير اللفظي.",
+      "youtube_id": "t8N-ifjVHug",
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "score": null
+    },
+    {
+      "id": "70a96ba71aa392078c6360308850989e",
+      "url": "https://anilist.co/anime/220426",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-08T13:37:57Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220426-P3wXCS5g8WXR.jpg",
+      "title_original": "New Anime Announcement: Shiguang Dailiren III Part Two",
+      "summary_original": "Part two of the third season of Shiguang Dailiren .",
+      "title_ar": "إعلان جديد عن أنمي: Shiguang Dailiren III الجزء الثاني",
+      "summary_ar": "الجزء الثاني من الموسم الثالث من Shiguang Dailiren.",
+      "youtube_id": null,
+      "genres": [
+        "Mystery",
+        "Supernatural",
+        "Thriller"
+      ],
+      "score": null
+    },
+    {
+      "id": "d988fa49146477c3fbcfaf8fe8172428",
+      "url": "https://anilist.co/anime/220422",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-08T13:37:57Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220422-82UpI3c4CIPS.jpg",
+      "title_original": "New Anime Announcement: Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita noni Doushite Kou Natta",
+      "summary_original": "The romantic comedy manga centers on a girl who in her previous life was a high school girl with a very unremarkable face. She ends up reincarnated into the world of her beloved otome game \"Tokimeki Mahou Gakuen\" (Heart-Pounding Magic...",
+      "title_ar": "إعلان جديد عن أنمي: Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita noni Doushite Kou Natta",
+      "summary_ar": "تدور مانجا الرومانسية الكوميدية حول فتاة كانت في حياتها السابقة طالبة ثانوية ذات ملامح عادية للغاية. تُعاد تجسيدها في عالم لعبتها المفضلة \"توكيماكي ماهو غاكوين\" (سحر يرفع نبض القلب).",
+      "youtube_id": "7FeqpsQzIEA",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "score": null
+    },
+    {
+      "id": "223ebe4ffd2111154fd61b7ec773e033",
+      "url": "https://anilist.co/anime/220346",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-08T13:37:57Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220346-a7z9jhs0mHrW.png",
+      "title_original": "New Anime Announcement: Otaku Tomodachi to no Sex wa Saikou ni Kimochi Ii THE ANIMATION",
+      "summary_original": "He shares similar interests with Miyoshi—a fellow female otaku—and, best of all, they both love dirty talk. That day, too, she was having a lively, ribald conversation with his male friend Maeda—but the mood shifted the moment he...",
+      "title_ar": "إعلان جديد عن أنمي: Otaku Tomodachi to no Sex wa Saikou ni Kimochi Ii THE ANIMATION",
+      "summary_ar": "هو يشارك ميياشي، وهي أوتكو أنثى أخرى، اهتمامات مماثلة، والأفضل من ذلك أنهما يحبان الحديث الفاحش. في ذلك اليوم، كانت هي تجري محادثة صاخبة وفاحشة مع صديقها الذكر مايدا، لكن الأجواء تغيرت.",
+      "youtube_id": null,
+      "genres": [
+        "Hentai"
+      ],
+      "score": null
+    },
+    {
+      "id": "049d793cf78504e5807b374c9bd337a5",
+      "url": "https://anilist.co/manga/220775",
+      "source": "AniList",
+      "category": "manhwa",
+      "published_at": "2026-12-08T13:37:57Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx220775-b4UY5ruE0bZv.jpg",
+      "title_original": "New Manhwa Announcement: Black and Grey",
+      "summary_original": "Impulsively deciding to get a tattoo, Yoochan ends up meeting Joongeol, a reserved but highly skilled tattoo artist. Yoochan has the money, the time, and the enthusiasm, but for some reason, getting a tattoo from the meticulous...",
+      "title_ar": "إعلان جديد عن مانهوا: Black and Grey",
+      "summary_ar": "بقراره المفاجئ بالحصول على وشم، يلتقي يوچان بجونغول، فنان وشم متحفظ لكنه ماهر للغاية. يمتلك يوچان المال والوقت والحماس، لكن لسبب ما، الحصول على وشم من الفنان الدقيق يواجه صعوبة.",
+      "youtube_id": null,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "score": null
+    },
+    {
+      "id": "c961b35bbf5a5f2b8c2044ac59d4b183",
+      "url": "https://anilist.co/manga/220772",
+      "source": "AniList",
+      "category": "manhwa",
+      "published_at": "2026-12-08T13:37:57Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b220772-nLb8NOPvz4hw.jpg",
+      "title_original": "New Manhwa Announcement: Geu Danjiui Yubunyeodeul",
+      "summary_original": "New Manhwa Announcement on AniList.",
+      "title_ar": "إعلان جديد عن مانهوا: Geu Danjiui Yubunyeodeul",
+      "summary_ar": "إعلان جديد عن مانهوا على AniList.",
+      "youtube_id": null,
+      "genres": [
+        "Hentai"
+      ],
+      "score": null
+    },
+    {
+      "id": "9c06395ca57b4d4052fc46c8c74fd13e",
+      "url": "https://anilist.co/manga/220765",
+      "source": "AniList",
+      "category": "manhwa",
+      "published_at": "2026-12-08T13:37:57Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx220765-Rmn5p0cJXm2r.png",
+      "title_original": "New Manhwa Announcement: Neoege Ganeun, Gil",
+      "summary_original": "That winter, when she was thirty-two years old, her husband's mistress became pregnant. Overwhelmed by the shock, Heejae suffered a miscarriage—losing the child she had finally conceived after ten years of marriage to a husband who was...",
+      "title_ar": "إعلان جديد عن مانهوا: Neoege Ganeun, Gil",
+      "summary_ar": "في ذلك الشتاء، عندما بلغت ثلاثين وثلاثين عاماً، حملت عشيقة زوجها. صُدم هيجيه بشدة، فتسبب ذلك في إجهاضها—فقدت الطفل الذي حملته أخيراً بعد عشر سنوات من الزواج من زوجها.",
+      "youtube_id": null,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "score": null
+    },
+    {
+      "id": "609fbee2606bad202f48551264860dc8",
+      "url": "https://anilist.co/manga/220761",
+      "source": "AniList",
+      "category": "manhwa",
+      "published_at": "2026-12-08T13:37:57Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx220761-lydztTUbA2Rq.jpg",
+      "title_original": "New Manhwa Announcement: I Mangnanido Siryeoniramyeon",
+      "summary_original": "Sylvere, Tasha’s notorious maniac alchemist. When a prophecy declares that he will awaken as a hero, Yvor Hussman, a priest of the Grand Temple, is sent to take him to the capital. Without a priest, a hero is bound to lose control. At...",
+      "title_ar": "إعلان جديد عن مانهوا: I Mangnanido Siryeoniramyeon",
+      "summary_ar": "سيلفير، الكيميائي المهووس المشهور لتاشا. عندما تنبأت نبوءة بأنه سيستيقظ كبطل، يُرسل إيفور هوسمان، كاهن المعبد العظيم، لأخذه إلى العاصمة. بدون كاهن، سيفقد البطل السيطرة.",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "score": null
+    },
+    {
+      "id": "c4c452368c843a148bc63b5c4fc221fd",
+      "url": "https://anilist.co/manga/220758",
+      "source": "AniList",
+      "category": "manhwa",
+      "published_at": "2026-12-08T13:37:57Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx220758-934O5RlNF7Ea.png",
+      "title_original": "New Manhwa Announcement: Mamul Dochuksawa Mollang Yeongae",
+      "summary_original": "New Manhwa Announcement on AniList.",
+      "title_ar": "إعلان مانهوا جديد: Mamul Dochuksawa Mollang Yeongae",
+      "summary_ar": "إعلان مانهوا جديد على AniList.",
+      "youtube_id": null,
+      "genres": [
+        "Romance"
+      ],
+      "score": null
+    },
+    {
+      "id": "f0116bd644aca89e502a0a9e34eeba99",
+      "url": "https://anilist.co/manga/220757",
+      "source": "AniList",
+      "category": "manhwa",
+      "published_at": "2026-12-08T13:37:57Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx220757-4HN4u4SqDhMT.png",
+      "title_original": "New Manhwa Announcement: Daerinim Salligi",
+      "summary_original": "New Manhwa Announcement on AniList.",
+      "title_ar": "إعلان مانهوا جديد: Daerinim Salligi",
+      "summary_ar": "إعلان مانهوا جديد على AniList.",
+      "youtube_id": null,
+      "genres": [
+        "Romance"
+      ],
+      "score": null
+    },
+    {
+      "id": "dcc2f4cd6ac62aab2a739b3f3fbb20da",
+      "url": "https://anilist.co/manga/220756",
+      "source": "AniList",
+      "category": "manhwa",
+      "published_at": "2026-12-08T13:37:57Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx220756-XCyQv1vQm7A2.jpg",
+      "title_original": "New Manhwa Announcement: Majimang Gu-Won",
+      "summary_original": "On a day when the rain is pouring down in sheets, the face of a crying boy surfaces in An Gu-Won’s memory. At a bar he visits to shake off his melancholy, an unknown man approaches him. Gu-Won, hoping the man will beat and trample him...",
+      "title_ar": "إعلان مانهوا جديد: Majimang Gu-Won",
+      "summary_ar": "في يوم تهطل فيه الأمطار بغزارة، يظهر وجه صبي يبكي في ذاكرة أن غو-ون. في حانة يزورها لتخفيف كآبته، يقترب منه رجل غامض. غو-ون يأمل أن يضربه الرجل ويدوسه.",
+      "youtube_id": null,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "score": null
+    },
+    {
+      "id": "842433422122624f15874cc4231e8de9",
+      "url": "https://anilist.co/manga/220755",
+      "source": "AniList",
+      "category": "manhwa",
+      "published_at": "2026-12-08T13:37:57Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx220755-Yc7FYyF4ySSZ.jpg",
+      "title_original": "New Manhwa Announcement: Posikjaui Jjak",
+      "summary_original": "Ru-A, who had been abused since childhood and was sold to a Beta male with the promise of marriage, had lived her entire life unaware of the “Heat Cycle.” Ru-A suffers terribly every time the Heat Cycle strikes, but her Beta husband...",
+      "title_ar": "إعلان مانهوا جديد: Posikjaui Jjak",
+      "summary_ar": "رو-آ، التي تعرضت للإساءة منذ الطفولة وتم بيعها إلى رجل بيتا بوعد الزواج، عاشت طوال حياتها دون معرفة «دورة الحرارة». تعاني رو-آ بشدة في كل مرة تضرب فيها دورة الحرارة، لكن زوجها بيتا...",
+      "youtube_id": null,
+      "genres": [
+        "Drama",
+        "Hentai",
+        "Romance"
+      ],
+      "score": null
+    },
+    {
+      "id": "0ce32b10b5ecd236968225212001a04b",
+      "url": "https://anilist.co/manga/220754",
+      "source": "AniList",
+      "category": "manhwa",
+      "published_at": "2026-12-08T13:37:57Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx220754-jRibxmqXTbLJ.jpg",
+      "title_original": "New Manhwa Announcement: Jeonsong Hanyeoui Jeonsong Juin",
+      "summary_original": "Viscount Adrian is a perfectionist. He wants his first time with his lover to be ecstatic and successful. However, having heard from his friends that a first time isn’t easy, he comes up with a clever plan. That plan is to ask for help...",
+      "title_ar": "إعلان مانهوا جديد: Jeonsong Hanyeoui Jeonsong Juin",
+      "summary_ar": "الفارس أدريان هو شخص مثالي. يريد أن تكون ليلته الأولى مع حبيبته مبهجة وناجحة. ومع ذلك، بعد أن سمع من أصدقائه أن الليلة الأولى ليست سهلة، ابتكر خطة ذكية. الخطة هي طلب المساعدة...",
+      "youtube_id": null,
+      "genres": [
+        "Romance"
+      ],
+      "score": null
+    },
+    {
+      "id": "1f23ef46fe5263535ab950d75ece466e",
+      "url": "https://anilist.co/manga/220753",
+      "source": "AniList",
+      "category": "manhwa",
+      "published_at": "2026-12-08T13:37:57Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx220753-HRe6xr3f72cz.jpg",
+      "title_original": "New Manhwa Announcement: A Dareugo Eo Dareun Sai",
+      "summary_original": "The sex education I-Seung received from Ji-Ha when he was ten became a guiding principle for him. He thought it would be wonderful if, after growing into a mature adult who took good care of his body and mind, he could be with Ji-Ha...",
+      "title_ar": "إعلان مانهوا جديد: A Dareugo Eo Dareun Sai",
+      "summary_ar": "التثقيف الجنسي الذي تلقاه إي-سونغ من جي-ها عندما كان في العاشرة من عمره أصبح مبدئًا إرشاديًا له. كان يعتقد أنه سيكون رائعًا إذا، بعد أن كبر ليصبح بالغًا ناضجًا يعتني بجسده وعقله، يستطيع أن يكون مع جي-ها...",
+      "youtube_id": null,
+      "genres": [
+        "Romance"
+      ],
+      "score": null
+    },
+    {
+      "id": "42e3c3abe6b00faea0df914cdcc432dc",
+      "url": "https://gamerant.com/one-piece-luffy-nika-elbaf-villain/",
+      "source": "GameRant Anime",
+      "category": "anime",
+      "published_at": "2026-12-08T13:30:14Z",
+      "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/one-piece-luffy-elbaf-villain-role.jpg",
+      "title_original": "One Piece Is Giving Luffy A Villain Role In The Latest Elbaf Arc Release",
+      "summary_original": "Luffy has lost control over his powers and started attacking his own allies, assuming a villainous role in Elbaf.",
+      "title_ar": "ون بيس يمنح لوفي دورًا شريرًا في أحدث إصدار من قوس إلباف",
+      "summary_ar": "فقد لوفي السيطرة على قواه وبدأ يهاجم حلفاءه، متخذًا دورًا شريرًا في إلباف.",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
+      "id": "db71b62c2ced50d33e724de7ae22382d",
+      "url": "https://www.animenewsnetwork.com/review/im-looking-for-a-zombie/episode-9/.244567",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-08T13:30:00Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK9/cms/episode-review.5/244567/vlcsnap-2026-12-07-15h35m08s452.png.jpg",
+      "title_original": "#I'm Looking For a Zombie ‒ Episode 9",
+      "summary_original": "Despite the fact that this is an episode that is finally moving the plot along, I'm still ultimately unimpressed with how the show is telling its story.",
+      "title_ar": "#أنا أبحث عن زومبي ‒ الحلقة 9",
+      "summary_ar": "على الرغم من أن هذه الحلقة هي التي تدفع القصة قدمًا أخيرًا، إلا أنني ما زلت غير منبهر بطريقة سرد البرنامج.",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
     {
       "id": "dc3b58e8799cd316bcdb7e759b74dbe7",
       "url": "https://anilist.co/anime/220760",
@@ -230,6 +651,21 @@
       "summary_ar": "تؤدي فرقة Porno Graffitti الأغنية الافتتاحية، وتؤدي فرقة HALVES الأغنية الختامية للأنيمي الذي سيُعرض في 10 يناير."
     },
     {
+      "id": "93d10465b50ada53d5ec292a5fde2e22",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vOUxGXzlNSmlKVE50Z3psRndPc2xUYlVfQjFJSl9rYVJvUFhxYTVlQ0hKc041UHdJMXN5NjNDeTZuUlY1R3otWEthdGotSkNjdHd2YXdvUzE3eTJ6S0JjOTE2U2Ezck0?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-08T10:41:00Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Marvel Studios Boss Officially Comments on the Use of AI in MCU Films - Polygon.com",
+      "summary_original": "Marvel Studios Boss Officially Comments on the Use of AI in MCU Films Polygon.com",
+      "title_ar": "رئيس مارفل ستوديوز يعلّق رسميًا على استخدام الذكاء الاصطناعي في أفلام عالم مارفل السينمائي - Polygon.com",
+      "summary_ar": "رئيس مارفل ستوديوز يعلّق رسميًا على استخدام الذكاء الاصطناعي في أفلام عالم مارفل السينمائي Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
       "id": "023a7b22ddd9c86620a8b66e7b21e4dd",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS1gxaUJFanhlWTc0TF9ac1NhQ0ZuN1cyd29oYjkyTGpCajFkWlU0TGdnT2gxNmVON0Uxa2xiSVdnN2ZkQlhBRXhKY0VPUXBVNWJfOHphMnlRRzh0b0dqU2pGdkJ1Yk9DOWN0UVhTZlQ4WHdwaHR0OFNmeC1sUGZ6UVZDV2J4akUyMUN0WWhCcXZ3Yzc2bVQ3bmpUMnU4UXAxVlFER1RLcDJWSmpkcGc?oc=5",
       "source": "Crunchyroll News",
@@ -338,6 +774,21 @@
       "summary_ar": "انضم إلى طاقم الأنمي كل من هيرومو مينيتا، شومارو زوزا، كانا أسومي، رينا هونيزومي."
     },
     {
+      "id": "019fac2fbd8dfee6472c4c41350ee9d9",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRzdHaU9oeE1VYWZiUDA0ZlA1M3pUNzhBcEJzMWxvUFhzTE42WC1wdGVGRWU5UnluZE9RWmtRVWZRbDZxVTJwN25tSUVZVWF0ZmRUM0wxY1R5VUZ0cGdfX3VpZ1VNS1REN2RoZU0yZ3owZ3A4UWppNmFQNGFkX1BHbzMzRUk5bXVzTHZTc0M5TU9QNkF6?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-08T09:04:18Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "The R-Rated Batman Movie That Gets Bane Right Is Now Streaming on HBO Max - Polygon.com",
+      "summary_original": "The R-Rated Batman Movie That Gets Bane Right Is Now Streaming on HBO Max Polygon.com",
+      "title_ar": "فيلم باتمان المصنف للبالغين والذي يُجسّد شخصية باين بدقة الآن متاح للبث على HBO Max - Polygon.com",
+      "summary_ar": "فيلم باتمان المصنف للبالغين والذي يُجسّد شخصية باين بدقة الآن متاح للبث على HBO Max Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
       "id": "ce317c4d4fc9af906f5ca49f09ca7e95",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJQTVBGaG5BMzZob1dJU19nbVdvQ3B2b01TU3hURmNpOG55MlREZU5mYUZfdDVvTWdZRm9GZFFtVlBERTBWR0pURDNaVGFKOFpwbkZ2UjRRZ1B2cUdSWXY5MUkyNmFkSHk5a291akQ0bUZldFgyVXJ6Q1RiMFVrT3ZabmlmZnpQWW01VXo5T3Y0WUM4alZnWFRxQUZzaENDOTdqM0h6OVduUXJjV3RuaFZUYlBUR0VIN2VYTmkzTHV4dw?oc=5",
       "source": "Crunchyroll News",
@@ -372,6 +823,21 @@
       "summary_original": "Novel about boy with missing limbs who turns to a powerful mage launched in 2021",
       "title_ar": "روايات \"الساحر أحادي العين، أحادي الذراع، أحادي الساق\" للكاتب سوزوسوكي تشهد تحضير أنمي",
       "summary_ar": "رواية تحكي قصة صبي فقد أطرافه وتحول إلى ساحر قوي أُطلقت في عام 2021"
+    },
+    {
+      "id": "426d7efb8d3090f2be841fc132b04278",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5KREwzbVJrU3Z4eElrb2wtQ1dWRDl6cUQ3MmVWVGpHaUczYV9tcUhLa1dDTDNQMG82eGhuMThXeTA?oc=5",
+      "source": "Siliconera",
+      "category": "anime",
+      "published_at": "2026-12-08T05:07:25Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Welcome to the Unseen Side of Video Games! | Siliconera - Siliconera",
+      "summary_original": "Welcome to the Unseen Side of Video Games! | Siliconera Siliconera",
+      "title_ar": "مرحبًا بكم في الجانب غير المرئي من ألعاب الفيديو! | Siliconera - Siliconera",
+      "summary_ar": "مرحبًا بكم في الجانب غير المرئي من ألعاب الفيديو! Siliconera",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
     },
     {
       "id": "b86f7424934d7b782117aa21af63ded9",
@@ -530,6 +996,21 @@
       "summary_ar": "أفصحت الموقع الرسمي لأنمي Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made (Magical Buffs: The Support Caster Is Stronger Than He Realized!) عن طاقم إضافي، وفريق العمل، وموسيقى النهاية، والعرض الترويجي الثالث."
     },
     {
+      "id": "71d06304c1e067500f7c445dba0e8b7b",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQlJtQ1Z0Vk1EYUVGdE50UGF3QlNicUlsMUUwTGVFdVpGWEY5aU14b3FJMXp0amd1WmRLcFNrbVRESTRodDh0bDMwbkdhTW5heE1kWEd1WEtXTDBVN2djT2ItUkN1YmY4WnFsX3N1YzJpU2hlbDZJdEVIc0lYUDdEVQ?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-08T02:18:00Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Nintendo Switch Officially Lets You Keep 11 Free Games If You Act Immediately - Polygon.com",
+      "summary_original": "Nintendo Switch Officially Lets You Keep 11 Free Games If You Act Immediately Polygon.com",
+      "title_ar": "ننتندو سويتش يتيح لك رسميًا الاحتفاظ بـ 11 لعبة مجانية إذا تصرفت فورًا - Polygon.com",
+      "summary_ar": "ننتندو سويتش يتيح لك رسميًا الاحتفاظ بـ 11 لعبة مجانية إذا تصرفت فورًا Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
       "id": "79b18e82cce8b30be8c3deee86ac3619",
       "url": "https://www.animenewsnetwork.com/interest/2026-12-07/musicians-hiroyuki-sawano-kohta-yamamoto-to-play-greatest-hits-from-attack-on-titan-live-on-youtube/.244554",
       "source": "Anime News Network",
@@ -638,6 +1119,21 @@
       "summary_ar": "أظهر شباك التذاكر الياباني أن فيلم «غودزيلا ماينس زيرو» ارتقى إلى المركز الثالث في عطلة الأسبوع الخامسة، بحسب كرانشي رول."
     },
     {
+      "id": "9ed326157b63cd74b657a599ba1f7aaa",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15emlRWFRGUjZObVdGRXBvNFI0Q01UQnVsVHFYSHA3a1VLZEh5V2xSd2pjeEtOQld2OHZQaDVlMktlT0tCLVJkWEttVTBTRURPcXFUaUhONzRWWkh4SGc?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-08T00:30:00Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "GTA 6’s Capri Is a Perfect Parody of Snooty Boomer Enclaves - Polygon.com",
+      "summary_original": "GTA 6’s Capri Is a Perfect Parody of Snooty Boomer Enclaves Polygon.com",
+      "title_ar": "كابري في GTA 6 هو محاكاة ساخرة مثالية لأحياء البومرز المتعجرفة - Polygon.com",
+      "summary_ar": "كابري في GTA 6 هو محاكاة ساخرة مثالية لأحياء البومرز المتعجرفة Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
       "id": "d6f8e6fdb3fcc29e366c5ff934fec4b8",
       "url": "https://gamerant.com/dragon-ball-super-beerus-goku-vegeta-unlock-super-saiyan-blue/",
       "source": "GameRant Anime",
@@ -648,6 +1144,21 @@
       "summary_original": "Dragon Ball Super: Beerus Episode 8 has finally revealed how Goku and Vegeta actually unlocked Super Saiyan Blue.",
       "title_ar": "بعد 11 عامًا، يكشف «دراغون بول» عن طريقة تحول غوكو إلى السوبر سايان الأزرق",
       "summary_ar": "كشفت الحلقة الثامنة من «دراغون بول سوبر: بيرس» أخيرًا عن الطريقة التي تمكن بها غوكو وفيجيتا من الحصول على السوبر سايان الأزرق."
+    },
+    {
+      "id": "860d883588f364a9939d9d3a5a9d4f6a",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tS3BWS2V5dkJyV3Nlbzk2YXVLVTQ2N1hXVFVDMHhWaWFHVlMzZU9qRHc2djlDODItVjRHOVFjTncwMDYxeHE1cjlqYzg3c0prTDUzallwMm5TN09UOWt2Rk9QTTVJNDMwbDQyMkJfYTZuaFFIWEZuOUtMYnV1UQ?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T23:45:16Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Ubisoft Gets Called Out Inside New Rayman Game With Hidden Anti-AI Screed - Polygon.com",
+      "summary_original": "Ubisoft Gets Called Out Inside New Rayman Game With Hidden Anti-AI Screed Polygon.com",
+      "title_ar": "يوبيسوفت يتعرض للانتقاد داخل لعبة رايمان الجديدة بسبب رسالة مخفية ضد الذكاء الاصطناعي - Polygon.com",
+      "summary_ar": "يوبيسوفت يتعرض للانتقاد داخل لعبة رايمان الجديدة بسبب رسالة مخفية ضد الذكاء الاصطناعي Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
     },
     {
       "id": "cf3fd6b09da001b69de87b2e401b6e9c",
@@ -682,8 +1193,8 @@
       "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/boruto-best-ships-ranked.jpg",
       "title_original": "Boruto: 7 Best Ships, Ranked",
       "summary_original": "Among the many romantic pairings in Boruto, these ships stand out as fan favorites that many hope will become official.",
-      "title_ar": "Boruto: 7 Best Ships, Ranked",
-      "summary_ar": "Among the many romantic pairings in Boruto, these ships stand out as fan favorites that many hope will become official."
+      "title_ar": "بوروتو: أفضل 7 أزواج رومانسيين مُصنّفة",
+      "summary_ar": "من بين العديد من الأزواج الرومانسيين في بوروتو، تبرز هذه العلاقات كالمفضلة لدى المعجبين الذين يأمل الكثيرون أن تُصبح رسمية."
     },
     {
       "id": "cca625f1e61c7b279a669f02b797b045",
@@ -694,8 +1205,8 @@
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g9C/cms/news.9/241697/bless-kv.jfif.jpeg",
       "title_original": "Bless TV Anime's 2nd Promo Video Reveals Opening Theme Song by tuki.",
       "summary_original": "Anime premieres on January 8",
-      "title_ar": "Bless TV Anime's 2nd Promo Video Reveals Opening Theme Song by tuki.",
-      "summary_ar": "Anime premieres on January 8"
+      "title_ar": "الفيديو الترويجي الثاني لأنيمي Bless يكشف عن الأغنية الافتتاحية التي أداها tuki.",
+      "summary_ar": "سيُعرض الأنيمي لأول مرة في 8 يناير."
     },
     {
       "id": "248cd24a2141ea029727e87131a6e98d",
@@ -734,6 +1245,21 @@
       "summary_ar": "Image Courtesy of Studio Durian While the anime industry offers a ton of exciting Shonen series with thrilling battles and comedy moments, some stories can easily stir up your emotions. A lot of anime embrace sadness to explore the..."
     },
     {
+      "id": "96831eb7b8a5ebb4158a27f5d76770f3",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40OHh5YXd5aENzRVpRLXR3Yi11WEU5ajVXV29YcXBkRHBEc3hTMDhQdHVaVDlLZjhGWURIX3plQVFIdlhsZ1o4TDhMcXpQVVpwY0Uzdl9ZS2xhakdwLUI1S0RqdmdrcVI4cHRuUHExTFpEdw?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T22:02:52Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "The Simpsons Officially Returns to Movie Theaters in 2027 to Battle The Simpsons - Polygon.com",
+      "summary_original": "The Simpsons Officially Returns to Movie Theaters in 2027 to Battle The Simpsons Polygon.com",
+      "title_ar": "The Simpsons Officially Returns to Movie Theaters in 2027 to Battle The Simpsons - Polygon.com",
+      "summary_ar": "The Simpsons Officially Returns to Movie Theaters in 2027 to Battle The Simpsons Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
       "id": "8606bdb71048dee554ead65c8e594766",
       "url": "https://www.animenewsnetwork.com/news/2026-12-07/mapollo-3-launches-new-romantic-comedy-manga-on-december-14/.244562",
       "source": "Anime News Network",
@@ -768,6 +1294,21 @@
       "summary_original": "Sung Jinwoo makes a brief appearance in the latest chapter of Solo Leveling: Ragnarok.",
       "title_ar": "Solo Leveling: Ragnarok Season 3 Gives New Look At Sung Jinwoo",
       "summary_ar": "Sung Jinwoo makes a brief appearance in the latest chapter of Solo Leveling: Ragnarok."
+    },
+    {
+      "id": "e01bc8a5dbb62284691109140d13ebfa",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTl9ybHZGXzgzNXNXR3RlVjYzNzV6enA4Vlhod3dQTUhUYXI0WURYaEFXdUVWMUdUSTBva3RERWZRVUpTbDhQTHROV3MwZENJX0pmRkhSTTRZRFNqRnExazIyRjZpMUs4MHhvOVVtZnU0aW5TMVJkVDR3Z29odUNxNjlTWlYzN2hnLUVGSDZnaVE2cGdNcXk0?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T21:04:18Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "5 Years Later, D&D’s Best Magic: The Gathering Crossover Deserves a Second Look - Polygon.com",
+      "summary_original": "5 Years Later, D&D’s Best Magic: The Gathering Crossover Deserves a Second Look Polygon.com",
+      "title_ar": "5 Years Later, D&D’s Best Magic: The Gathering Crossover Deserves a Second Look - Polygon.com",
+      "summary_ar": "5 Years Later, D&D’s Best Magic: The Gathering Crossover Deserves a Second Look Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
     },
     {
       "id": "acc3a71ac018cd309ceb3fcd2877c57b",
@@ -854,6 +1395,21 @@
       "summary_ar": "Yami has developed tremendously as a fighter in Black Clover, going from a simple boy from Hino to one of Clover's strongest."
     },
     {
+      "id": "0dba882d9019d8811d74c583afcae0d6",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NbjFCSDJOdUdoWjUwd01qbWJqaEFVMjhuRzdjcTVGSjlsQW1wVW5BNkJRVG0yaEFUM19hT2pST2w1ME45WHl6TEZWbTFFSTl6dUFFRklqRW9HLXRtelE?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T19:38:08Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet - Polygon.com",
+      "summary_original": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet Polygon.com",
+      "title_ar": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet - Polygon.com",
+      "summary_ar": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
       "id": "f441090d54ef29bbe83f4cca712f1325",
       "url": "https://www.animenewsnetwork.com/review/from-far-away/episode-10/.244555",
       "source": "Anime News Network",
@@ -926,6 +1482,21 @@
       "summary_ar": "Miraculous: Tales of Ladybug & Cat Noir is closing out its latest chapter on Disney+, although fans won't have to wait long for the next to begin."
     },
     {
+      "id": "9e185be09ef6f1b2b037ee4015f4c865",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kSE1LNXYxZTA3NkwxaEpnZ0ZqV2Q3a1Rramg0dndfOWxTNFJ2RlJNeGo2bmZROUNxbjZCM1BCa1RvbXNYd2E3WlM5em5EdmtHd3o0SXhrSG40TWh2OHMwWmRLY25GNmt2ZHVOY0hsaDE4MFZmeXlId2l0dmg?oc=5",
+      "source": "Siliconera",
+      "category": "anime",
+      "published_at": "2026-12-07T19:00:00Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Death Note Apple Stand Looks Like Ryuk’s Hand - Siliconera",
+      "summary_original": "Death Note Apple Stand Looks Like Ryuk’s Hand Siliconera",
+      "title_ar": "Death Note Apple Stand Looks Like Ryuk’s Hand - Siliconera",
+      "summary_ar": "Death Note Apple Stand Looks Like Ryuk’s Hand Siliconera",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
       "id": "73bb001ffe3b6863829484e09b89c51c",
       "url": "https://comicbook.com/anime/news/cancelled-pokemon-anime-wouldve-debuted-ashs-father-in-surprise-prequel-report/",
       "source": "ComicBook Anime",
@@ -938,6 +1509,21 @@
       "summary_ar": "Courtesy of The Pokemon Company A recently surfaced batch of documents are alleging that the Pokémon anime franchise almost had a surprise sequel that would have introduced Ash’s father before it was scrapped. The Pokémon anime will be..."
     },
     {
+      "id": "01ecb52aa255686bbd1c57b5214466ff",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZzFIdDNMbGxBY1FlbXNBUG1wU2JxTEtwOTF3OXRQMTBTYld0UlhYNEU5LVl0cTFGQVVmWFFDc255NFdocS1rempYcEdUX1hfc3hEb1dPMnFRdG1vajdoZEZ4dF83R3ZybWUyVDlmUDIyUnVyMXVmeGFYeGJxQ2NDWnRLQnRCSERMRUdiVA?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T18:30:18Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Baldur's Gate 3 is the 'perfect' D&D experience, WOTC boss says. He's completely wrong - Polygon.com",
+      "summary_original": "Baldur's Gate 3 is the 'perfect' D&D experience, WOTC boss says. He's completely wrong Polygon.com",
+      "title_ar": "Baldur's Gate 3 is the 'perfect' D&D experience, WOTC boss says. He's completely wrong - Polygon.com",
+      "summary_ar": "Baldur's Gate 3 is the 'perfect' D&D experience, WOTC boss says. He's completely wrong Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
       "id": "8468f235ab2438315bf7ce23e24587cb",
       "url": "https://www.animenewsnetwork.com/review/a-certain-dark-item/episodes-8-9/.244540",
       "source": "Anime News Network",
@@ -948,6 +1534,21 @@
       "summary_original": "Just like with Mugino, Enemy ITEM underestimates Choubi—and it's a mistake that may cost them everything.",
       "title_ar": "A Certain Dark Item ‒ Episodes 8-9",
       "summary_ar": "Just like with Mugino, Enemy ITEM underestimates Choubi—and it's a mistake that may cost them everything."
+    },
+    {
+      "id": "d08394768d630c9750f037dce4abdbd3",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iTnBSSUxGWVVyOWdkSVgtZWZzcHA1MkRFZXZ1cnVnUTFfcWVoS0ZYMDc1eUNyMDlsMzRPVGNneWE2MC1pRHdUbXhvNENmYm1XZWRicmozcTNianFDNEZfaUJia0NoRGVua3NB?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T18:22:11Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "All meditation spot locations in GTA 6 - Polygon.com",
+      "summary_original": "All meditation spot locations in GTA 6 Polygon.com",
+      "title_ar": "All meditation spot locations in GTA 6 - Polygon.com",
+      "summary_ar": "All meditation spot locations in GTA 6 Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
     },
     {
       "id": "4a7878fc423493c5be903a4730791724",
@@ -986,6 +1587,36 @@
       "summary_ar": "Image Courtesy of 20th Century Studios The Simpsons is finally coming back to theaters with a new movie over 20 years after the release of the first film, and the first story details revealed for the new sequel reveal it’s going to be..."
     },
     {
+      "id": "e8e0cadf73aa2ca48507edc2c80386a8",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlUUd1UDZXYjkxYTNsWDlidmpGS21sRnJ2cW03UkJBM1dfQ3lTdGI1SnZ5amh0Ym1NRkxXaGJZTUlEa3BLQ3FBa19WdVhJanprSF9EMWFpZWFFbUtYTHk0d2xOUk1GS0xQTWduVG5wMVdxZUR3LWc?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T18:02:31Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "BlizzCon Officially Returns in 2028, Blizzard Confirms - Polygon.com",
+      "summary_original": "BlizzCon Officially Returns in 2028, Blizzard Confirms Polygon.com",
+      "title_ar": "BlizzCon Officially Returns in 2028, Blizzard Confirms - Polygon.com",
+      "summary_ar": "BlizzCon Officially Returns in 2028, Blizzard Confirms Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
+      "id": "7265b517f229cddb9753590f66538b18",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KTzJMQl9OUGFfZGhNQTVkWXlwWDAyeFFrZG1kenFjcHFqUENhcTJpRGxwNjBqZnN3SHhOUWZTYnlyekVpT21lWHdnSHNtdWNaaUp5cU5tZFBLTkhHY2N1Y2RnSk5Hdw?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T17:59:34Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Nintendo’s Most Neglected Game of 2026 Just Became a Must-Play - Polygon.com",
+      "summary_original": "Nintendo’s Most Neglected Game of 2026 Just Became a Must-Play Polygon.com",
+      "title_ar": "Nintendo’s Most Neglected Game of 2026 Just Became a Must-Play - Polygon.com",
+      "summary_ar": "Nintendo’s Most Neglected Game of 2026 Just Became a Must-Play Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
       "id": "428a10b6f9313a50694f21e3454d7c04",
       "url": "https://gamerant.com/boruto-sarada-next-power-up-after-mangekyo-sharingan/",
       "source": "GameRant Anime",
@@ -1008,6 +1639,21 @@
       "summary_original": "Despite how fun “Grid Fights a Pope” sounds on paper, this is probably Overgeared 's dullest episode to date.",
       "title_ar": "Overgeared ‒ Episode 11",
       "summary_ar": "Despite how fun “Grid Fights a Pope” sounds on paper, this is probably Overgeared 's dullest episode to date."
+    },
+    {
+      "id": "98ba78e86d528f35033a03449d795c47",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd2pwemdjT3RZQUxuOWcwVDd0OFljNkZkVVRqeFBpR040VmhOMm5tMHVQamFLXzBPSnFaOXNKLXEzdVFhZ2w2cHpKWHlGNXJkTTRVaEtJVkFCOHo2TVd2ZldFNXVVRHpsa2hkaVBZckRBeUtNVWo4aF9LR0l4emMzWVEzUHhla28zSlFWRS02dW9oRUIxNlJlRjl4UFM?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T17:29:17Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Where to find the Bravado Gauntlet Hellfire in GTA 6 - Polygon.com",
+      "summary_original": "Where to find the Bravado Gauntlet Hellfire in GTA 6 Polygon.com",
+      "title_ar": "Where to find the Bravado Gauntlet Hellfire in GTA 6 - Polygon.com",
+      "summary_ar": "Where to find the Bravado Gauntlet Hellfire in GTA 6 Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
     },
     {
       "id": "e514bc44beb774ff0440210397cc266d",
@@ -1178,6 +1824,21 @@
       "summary_ar": "Grand Theft Auto VI stays at #1 for 2nd week; Expelled From Paradise: The Stellar Angel for Switch debuts at #6"
     },
     {
+      "id": "48b269781ef2d5e265ae9169c67cf444",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tUmpRYnhzbWpjZzNZajl3UnRhOGZXX0pXZXRDUXRFZk9vRmM1Q3IyaGVwekduZDZOUlJpVVR2eHVSOWhldDQxMTd2bndzNEE1WXdGVmJFTWJDX0pQRXg2dXNXQVVMdXJPMW0zcDhsRS1fbENKT19hMG1B?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T15:13:24Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Persona 1 and 2 Remakes Are Officially on the Table, Atlus Says - Polygon.com",
+      "summary_original": "Persona 1 and 2 Remakes Are Officially on the Table, Atlus Says Polygon.com",
+      "title_ar": "Persona 1 and 2 Remakes Are Officially on the Table, Atlus Says - Polygon.com",
+      "summary_ar": "Persona 1 and 2 Remakes Are Officially on the Table, Atlus Says Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
       "id": "e6b22505b0c9a48a23c89e95545139f2",
       "url": "https://screenrant.com/dragon-ball-super-beerus-fixed-gohan/",
       "source": "ScreenRant",
@@ -1188,6 +1849,36 @@
       "summary_original": "The re-cut Dragon Ball anime fixes a major moment for one of its most important characters, and it's impossible not to notice.",
       "title_ar": "Dragon Ball Super Beerus Finally Redeems The One Saiyan Akira Toriyama Called The Strongest",
       "summary_ar": "The re-cut Dragon Ball anime fixes a major moment for one of its most important characters, and it's impossible not to notice."
+    },
+    {
+      "id": "01fe9e652b020acd1c11521c24c30f2f",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1RakhfN3ZjR3R0TzBTQ0hjWUNVaE9XSlloVjV2LVlScTdRdl9Nc01VWktqSmVhMDYwV1ZHODJjaXRXbklCVXBSRXVkbUswcm5pckxEVXdBZGdzQThPd3ZHQnJXRlBCXzl0NFJmQ2hISjFxVVJDaXFLSGtR?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T15:05:06Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Every Movie Nerd’s Favorite Website Just Got Bought by the New York Times - Polygon.com",
+      "summary_original": "Every Movie Nerd’s Favorite Website Just Got Bought by the New York Times Polygon.com",
+      "title_ar": "Every Movie Nerd’s Favorite Website Just Got Bought by the New York Times - Polygon.com",
+      "summary_ar": "Every Movie Nerd’s Favorite Website Just Got Bought by the New York Times Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
+      "id": "ea137b25c8431cb67727eba4e6e79cc3",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zaTNMMkgtRTI5Si1TSVpfNzU0dVdETG0xdXctaEhkcWZGNkt5eGZqXzB5ZmZ4aGNjeGRjMmdhSTBuRkVhS0F6R2hXc2QtNV9TZXBlSHR0cTktblBfUGFMeDhZZFRBVjlfdnJ3emVTZ0s5SlE?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T15:01:00Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Spider-Verse inspired Sony’s next big Marvel movie, and it sounds ‘mind-blowing’ - Polygon.com",
+      "summary_original": "Spider-Verse inspired Sony’s next big Marvel movie, and it sounds ‘mind-blowing’ Polygon.com",
+      "title_ar": "Spider-Verse inspired Sony’s next big Marvel movie, and it sounds ‘mind-blowing’ - Polygon.com",
+      "summary_ar": "Spider-Verse inspired Sony’s next big Marvel movie, and it sounds ‘mind-blowing’ Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
     },
     {
       "id": "b39d13cb8b70047f4dfd4ab2c8d45b6a",
@@ -1238,6 +1929,21 @@
       "summary_ar": "My Arcade announced on December 7 that its Atari Gamestation Go handheld gaming console…"
     },
     {
+      "id": "4570510ceab542ba40c590461a190f5d",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVXJOZVY0TVROY0xIeEtTcmVhT3hCUHJSUUd0THF1NUNSZzkxcWtaTEplU19jQ2I5Ykpzd2lWdmVjQXp6QVh4S2tSSzNIM1JPM2llQkVuaTlxb2ZiMGFBUnNCcjdHMnhWVmdDanVKOTFsd2xqNk1kZ3JKRElDSG9PWg?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T14:40:27Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "WoW: Forever’s First Big Balancing Pass Hugely Nerfs One Class and Buffs Another - Polygon.com",
+      "summary_original": "WoW: Forever’s First Big Balancing Pass Hugely Nerfs One Class and Buffs Another Polygon.com",
+      "title_ar": "WoW: Forever’s First Big Balancing Pass Hugely Nerfs One Class and Buffs Another - Polygon.com",
+      "summary_ar": "WoW: Forever’s First Big Balancing Pass Hugely Nerfs One Class and Buffs Another Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
       "id": "f330eed9ba262bc33401c608828f345c",
       "url": "https://www.animenewsnetwork.com/review/romelia-war-chronicle/episode-10/.244531",
       "source": "Anime News Network",
@@ -1272,6 +1978,21 @@
       "summary_original": "His recommendations included Before Sunrise , Punch-Drunk Love , When Harry Met Sally , and Chasing Amy .",
       "title_ar": "Cherry & Virgin Anime Director Is Inspired by Classic American Rom-Coms",
       "summary_ar": "His recommendations included Before Sunrise , Punch-Drunk Love , When Harry Met Sally , and Chasing Amy ."
+    },
+    {
+      "id": "786527a549a915224dd729074dc8061c",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1ZV9rV3VGdDJSZnFPN1V5a3N3SWd0NEl1TldYRVZOZGxqaEIxN29MVkUtM25saW53Z1pBQzJMMHdTbHJBVlh3Ukl2d0w0eXVaTnJRcFF1M1dGeDRBRTFzOXdFTHFnSkxNSURnVlZDWVF5SlJxWHhZ?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T13:50:53Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Henry Cavill's Highlander reboot officially confirms the release is still far away - Polygon.com",
+      "summary_original": "Henry Cavill's Highlander reboot officially confirms the release is still far away Polygon.com",
+      "title_ar": "Henry Cavill's Highlander reboot officially confirms the release is still far away - Polygon.com",
+      "summary_ar": "Henry Cavill's Highlander reboot officially confirms the release is still far away Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
     },
     {
       "id": "5503c2b8d8d8f3e1a5788a672c789e42",
@@ -1346,6 +2067,21 @@
       "summary_ar": "Daisuke Ono, Yō Taichi, Makoto Furukawa, more join anime's cast"
     },
     {
+      "id": "07d6556179b542231b81ba7942e7f363",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQelZfWVo3U0ZYOG1XT2dIY3pBZl93YnlZdTJmYXRma2FUY0RlSUZYR3YzdmRWa3plSjNsa2hESWgxXzFVcVBiSE9nd2pDQzJOak53aDMtS0JXZkVMbWZ5VFUzWE53TGFlQWVoREotQlE1enkyaHpMUjU4S2E0VU5ZajJDV18?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T11:46:45Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "David Corenswet doesn’t know whether he’ll play Superman again after Man of Tomorrow - Polygon.com",
+      "summary_original": "David Corenswet doesn’t know whether he’ll play Superman again after Man of Tomorrow Polygon.com",
+      "title_ar": "David Corenswet doesn’t know whether he’ll play Superman again after Man of Tomorrow - Polygon.com",
+      "summary_ar": "David Corenswet doesn’t know whether he’ll play Superman again after Man of Tomorrow Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
       "id": "1817d19c20042dbc510ccb2eafbccb51",
       "url": "https://myanimelist.net/news/75029998?_location=rss",
       "source": "MyAnimeList",
@@ -1370,6 +2106,36 @@
       "summary_ar": "Attack on Titan 3 game revealed a sneak peek preview of its newly produced opening animation by studio MAPPA ahead of its December 10 launch."
     },
     {
+      "id": "8bdfce661a4cee5eb97f8bdefdb1a57a",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdzJBbDdZM0dQaG03a2VvWnVncjI5SVl4MlJYS0hLT1lDLS15X1N6N2RDamRMaTNNcFp1Tnd0aTdGa3NJTGNTMWdxVEhRQzZaaG1nYkdDdFhXVVlXUHE2bkY0QmE2ZmFsb21aYjdHczZ0cUw3MEpIWENPdV9oMk5JZmVB?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T11:29:17Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Fire Emblem: Fortune’s Weave Free DLC Quietly Fixes Its Most Important Omission - Polygon.com",
+      "summary_original": "Fire Emblem: Fortune’s Weave Free DLC Quietly Fixes Its Most Important Omission Polygon.com",
+      "title_ar": "Fire Emblem: Fortune’s Weave Free DLC Quietly Fixes Its Most Important Omission - Polygon.com",
+      "summary_ar": "Fire Emblem: Fortune’s Weave Free DLC Quietly Fixes Its Most Important Omission Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
+      "id": "f440abd78403efff364fa7285102a972",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92WWFhTUE4RlhjV1JWVlZ0emkxelhNWTQxN010LWtBUUx2OW9JRDdLZk5icjhfY1RJdWFvNTJQeDNlOHA3Y1pvV24tMnNnZE1HRklRcVJ6NjlpT1RNenpaVmF1c19XamNtNWduUmpB?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T11:00:19Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Jason Statham’s New Action Thriller Brings John Wick Mayhem to Prime Video - Polygon.com",
+      "summary_original": "Jason Statham’s New Action Thriller Brings John Wick Mayhem to Prime Video Polygon.com",
+      "title_ar": "Jason Statham’s New Action Thriller Brings John Wick Mayhem to Prime Video - Polygon.com",
+      "summary_ar": "Jason Statham’s New Action Thriller Brings John Wick Mayhem to Prime Video Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
       "id": "13345e73cdc4439f56524d1dce51e94c",
       "url": "https://www.animenewsnetwork.com/news/2026-12-07/2027-doraemon-film-reveals-back-number-theme-song-in-trailer/.244550",
       "source": "Anime News Network",
@@ -1380,6 +2146,21 @@
       "summary_original": "New poster visual also revealed",
       "title_ar": "2027 Doraemon Film Reveals back number's Theme Song in Trailer",
       "summary_ar": "New poster visual also revealed"
+    },
+    {
+      "id": "9640a62451d860aea940e91ff60cdba8",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa1pmS2VETFo1NGlvNjJrc0g4VVZMbnJNQjZLVzk1b2JRaVQzYjNQR0MxQzJKZm1NTmRaNFBDVnhHTkhaVU1memdtcDNNUTZEMHI3Qkd5cGZ6TVVNMUdZdkZBM256dndVdVd4QkV2TWhNOTdSUkVpUFZYdTlGTjhFQ3VLcmN6QVdPYVFib1ZZSTZLVTdWaUsyUmg3S0lqQQ?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T10:26:43Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "The Further Mis-Adventures of Cliff Booth's Director Admits Rush to Hit Cinema Release - Polygon.com",
+      "summary_original": "The Further Mis-Adventures of Cliff Booth's Director Admits Rush to Hit Cinema Release Polygon.com",
+      "title_ar": "The Further Mis-Adventures of Cliff Booth's Director Admits Rush to Hit Cinema Release - Polygon.com",
+      "summary_ar": "The Further Mis-Adventures of Cliff Booth's Director Admits Rush to Hit Cinema Release Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
     },
     {
       "id": "e875c33a6120de03f6255e5e96cc3d7b",
@@ -1440,6 +2221,21 @@
       "summary_original": "Because I, the True Saint, was Banished, that Country is Done For! Anime Reveals Premiere Date, Theme Songs in New Trailer Crunchyroll",
       "title_ar": "Because I, the True Saint, was Banished, that Country is Done For! Anime Reveals Premiere Date, Theme Songs in New Trailer - Crunchyroll",
       "summary_ar": "Because I, the True Saint, was Banished, that Country is Done For! Anime Reveals Premiere Date, Theme Songs in New Trailer Crunchyroll"
+    },
+    {
+      "id": "a967d33313f910d0ce3ffc2a149c343e",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tYWh2b0hjR0dyd0VVcDBYeFUyVkxwd19Ma2NGdUItMjFxNHhkXzVubWtEZGpSM3BlSUlyRWcxQ083cnVESzBjRmRobWhuNTg0VzlVLVdmblMtT0V1a1Jxbk1GbktzdHQteC1hUVZJbVUwZGdwM2c?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T09:00:18Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "3 Elite Series to Binge Watch on Netflix This Week (December 7 - 11) - Polygon.com",
+      "summary_original": "3 Elite Series to Binge Watch on Netflix This Week (December 7 - 11) Polygon.com",
+      "title_ar": "3 Elite Series to Binge Watch on Netflix This Week (December 7 - 11) - Polygon.com",
+      "summary_ar": "3 Elite Series to Binge Watch on Netflix This Week (December 7 - 11) Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
     },
     {
       "id": "49befa630f203f12fce1dcb1e851a117",
@@ -1512,6 +2308,21 @@
       "summary_original": "From the original PlayStation to PlayStation 5, the brand has sold a whopping 561,470,000 units",
       "title_ar": "PlayStation Maintains Guinness Record for 'Best-Selling Videogame Home Console Brand'",
       "summary_ar": "From the original PlayStation to PlayStation 5, the brand has sold a whopping 561,470,000 units"
+    },
+    {
+      "id": "5830f76bed9818e72b586f2cc569de83",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOSFJqNjFnT0NaeUhNRkFHT0xqUFI4WXNGMDJWZUYwWXFvWTc2Vmd1Nl9yMEI5SjhzNGJ3YkluWkM1SGs2UW1SdnZWNGhuaWo3UjNHWHRiem82MzJGOVpYZkVqUlJrV3pzWHltSEpGWGE?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T04:57:00Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "The 8 Best Action War Movies of All Time, Ranked - Polygon.com",
+      "summary_original": "The 8 Best Action War Movies of All Time, Ranked Polygon.com",
+      "title_ar": "The 8 Best Action War Movies of All Time, Ranked - Polygon.com",
+      "summary_ar": "The 8 Best Action War Movies of All Time, Ranked Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
     },
     {
       "id": "acf991dbcd3c970a48c4a7bdf56a440f",
@@ -1634,6 +2445,21 @@
       "summary_ar": "Umetarō Aoi's story of betrothed knight & eccentric princess who build fairy homes together"
     },
     {
+      "id": "8319a6148e1f63225896eebf390a6093",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pRzNidzZnRmZMZW5aSXBQdmZNb2hiSEpGMm1mbXJFYVlmaHJ0OFJ6dVRyd1J3Q3QtTGFGVk80cmJNNEFkSGFFUUVSb19qQlBlMTJDUjY0a2E5TERfY0lwY1h3?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T03:00:00Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "5 Most Unwatchable Episodes of 'The X-Files' - Polygon.com",
+      "summary_original": "5 Most Unwatchable Episodes of 'The X-Files' Polygon.com",
+      "title_ar": "5 Most Unwatchable Episodes of 'The X-Files' - Polygon.com",
+      "summary_ar": "5 Most Unwatchable Episodes of 'The X-Files' Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
       "id": "452abb36e5956564f2a2086f2c88b278",
       "url": "https://comicbook.com/anime/news/the-apothecary-diaries-season-3-sets-up-2026-finale-with-special-promo/",
       "source": "ComicBook Anime",
@@ -1656,6 +2482,36 @@
       "summary_original": "Cartoon Network has aired plenty of thrilling shows, and these impeccable action-packed anime kept viewers glued to their screens from start to finish",
       "title_ar": "10 Amazing Cartoon Network Anime That Featured Nonstop Action",
       "summary_ar": "Cartoon Network has aired plenty of thrilling shows, and these impeccable action-packed anime kept viewers glued to their screens from start to finish"
+    },
+    {
+      "id": "af8c560aaec43ed51a10629df02f839f",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ERDBpMkR2dFVkNXFkMmdyZWdoaVFXdjF2TWhRbVRQQ1BuZDBoRlhpd3NGTm1NV21sd1Y0R2NvSFpNZ2RQbmtNa3hCdUdacEpQQjhTTE9KWUlva0FtUkVWbjB5SnJmOUxOYWh0MQ?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T02:08:00Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "28 Years Later, Ocarina of Time’s Saddest Line Is Still the Best in Zelda History - Polygon.com",
+      "summary_original": "28 Years Later, Ocarina of Time’s Saddest Line Is Still the Best in Zelda History Polygon.com",
+      "title_ar": "28 Years Later, Ocarina of Time’s Saddest Line Is Still the Best in Zelda History - Polygon.com",
+      "summary_ar": "28 Years Later, Ocarina of Time’s Saddest Line Is Still the Best in Zelda History Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
+      "id": "177d8b706ce8ea5a68bba7e822857014",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmV2JKdklMM0RDbTdVNERDTUF6Mmw3LW9LYWZGcE9IT2FEcmU4SVdSTVRtekZPRTFFcFFZeVZzMXNPWkU2R09iMGx5RGxRMURrb3ZYU0ZLaDZCUjZqakRyYUVKMWlMaFU3OHNZYlh2X3Y5dw?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T02:00:00Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "10 Best Open-World Action Games to Play After GTA 6 - Polygon.com",
+      "summary_original": "10 Best Open-World Action Games to Play After GTA 6 Polygon.com",
+      "title_ar": "10 Best Open-World Action Games to Play After GTA 6 - Polygon.com",
+      "summary_ar": "10 Best Open-World Action Games to Play After GTA 6 Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
     },
     {
       "id": "4a593131c8733a77cf728bbca18e2e75",
@@ -1742,6 +2598,36 @@
       "summary_ar": "By Hanako Arashi and Wan Hachipisu. Released in Japan as “Kitai no Akujo, Sandome no Jinsei de “Musai Munou” wo Tanoshimu” by Kadokawa Books. Released in North America by J-Novel Heart. Translated by Mac B. Gill. This book has..."
     },
     {
+      "id": "dcfc3d59cf8221f46ac3d64bb58489fd",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03T2lMTkFtRzd6TlRuUVNHOXV6T2V5dFdYWG1wTHFzTzFGN1ZRNzFHWWNGYnBWRTRldWo4LWNvUkw3UlQzZ1FTMTVoTV80NGJRcW1iRk84TTlkTEtFcEpoMmJR?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-07T00:00:00Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "GTA 6 Alternative Officially Releases in 2027 - Polygon.com",
+      "summary_original": "GTA 6 Alternative Officially Releases in 2027 Polygon.com",
+      "title_ar": "GTA 6 Alternative Officially Releases in 2027 - Polygon.com",
+      "summary_ar": "GTA 6 Alternative Officially Releases in 2027 Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
+      "id": "170fcae9c4de63ac9aafad1ba2f4e9e0",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IVXhVZUJDWTJaOTVkM2FnREprcGpNdWJwMWpwTHlHYkF1VU1YaV9tU1BGX3BiblU3LUhWWUpRbnM4RkpOUWhzb1dXdWhfbzNtMDdYSnJDeHREcFRQQ2k1WURSeTIxQkxTOG4zV2pwVUhVQ2VL?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-06T23:55:12Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Netflix's 30-Episode Sci-Fi Thriller Officially Hits 4.5 Billion Views in Just 3 Weeks - Polygon.com",
+      "summary_original": "Netflix's 30-Episode Sci-Fi Thriller Officially Hits 4.5 Billion Views in Just 3 Weeks Polygon.com",
+      "title_ar": "Netflix's 30-Episode Sci-Fi Thriller Officially Hits 4.5 Billion Views in Just 3 Weeks - Polygon.com",
+      "summary_ar": "Netflix's 30-Episode Sci-Fi Thriller Officially Hits 4.5 Billion Views in Just 3 Weeks Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
       "id": "ef16a2ae99aac024c7f0fb3a1e056b8d",
       "url": "https://www.animenewsnetwork.com/news/2026-12-06/super-psychic-policeman-chojo-anime-casts-jun-fukuyama/.244525",
       "source": "Anime News Network",
@@ -1788,6 +2674,21 @@
       "summary_original": "With KPop Demon Hunters 2 years away, Prime Video has a dark three-season idol thriller featuring its own billion-stream hit.",
       "title_ar": "Prime Video Has Found Its Answer To KPop Demon Hunters",
       "summary_ar": "With KPop Demon Hunters 2 years away, Prime Video has a dark three-season idol thriller featuring its own billion-stream hit."
+    },
+    {
+      "id": "d23793cd645d9e330763a61cc8358368",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vblhtbkNiRlRNLUE2YUQ1NTJGSkRCVnhDa1I2dDR5NFprV2xmaTlEQVRyaFhzYXlNVFNGRUNGdnNvZ1J3dHhGNmljRVFjdXlxY01GdkNiMmRoNURucTVBcTh5aEw3MFpQSGZFQ1E2LWxiVVhnQmNz?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-06T21:00:18Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Apple’s satire series is so good, even its worst episode is a masterpiece - Polygon.com",
+      "summary_original": "Apple’s satire series is so good, even its worst episode is a masterpiece Polygon.com",
+      "title_ar": "Apple’s satire series is so good, even its worst episode is a masterpiece - Polygon.com",
+      "summary_ar": "Apple’s satire series is so good, even its worst episode is a masterpiece Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
     },
     {
       "id": "f035e9e49d1604b58ac69457050bbd59",
@@ -1886,6 +2787,21 @@
       "summary_ar": "Dragon Ball ruled manga for decades, yet another Shonen Jump legend just set a 2026 sales record no series has ever matched."
     },
     {
+      "id": "4b0041564d495490206858bfe8920b59",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTY0FTQTAxcDc5WkFXNkRCdTNxRkVzc1NjR193REZPRVByTXVNNk80ZUl0SUZlRExSRncyZUltc1JNYnRhTTFuU1JfYTlUYVNoUTd1QVJJVXQxaUZnWXRoT3JDSFRJTUU?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-06T19:01:21Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "New Switch 2 Game Finally Puts the Console’s Most Overlooked Feature to Use - Polygon.com",
+      "summary_original": "New Switch 2 Game Finally Puts the Console’s Most Overlooked Feature to Use Polygon.com",
+      "title_ar": "New Switch 2 Game Finally Puts the Console’s Most Overlooked Feature to Use - Polygon.com",
+      "summary_ar": "New Switch 2 Game Finally Puts the Console’s Most Overlooked Feature to Use Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
       "id": "596a81a470de7d74fb2804b5c458443d",
       "url": "https://comicbook.com/tv-shows/news/bobs-burgers-creator-is-launching-a-new-hulu-animated-series-with-marvel-stars-more/",
       "source": "ComicBook Anime",
@@ -1920,6 +2836,21 @@
       "summary_original": "©BIRD STUDIO/SHUEISHA, TOEI ANIMATION Dragon Ball Super: Beerus has kicked off the Resurrection F arc in full, and the remake series has really gone all out with the debut of Super Saiyan God Super Saiyan Goku in the latest episode....",
       "title_ar": "Dragon Ball Super Remake Just Gave Super Saiyan Blue Goku’s Debut a Major Upgrade",
       "summary_ar": "©BIRD STUDIO/SHUEISHA, TOEI ANIMATION Dragon Ball Super: Beerus has kicked off the Resurrection F arc in full, and the remake series has really gone all out with the debut of Super Saiyan God Super Saiyan Goku in the latest episode...."
+    },
+    {
+      "id": "99b6af68894463492a4cd5a48a2bc1d5",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSjVNZHdpQjd1dllHQVpOTHNvLUlWYkJxYTdwaF82OExleUFselcxWU96QzBkTHJNdEtaTGFfNm1FSE5jX21qQUoyeTI3ZzZBSVRESy1PRm9lNjFmdnpuXzhpTWlSM3U2cDg4WGg1bDhYejBWcDNsU3huUWJVMWRQOE1jdHVRNjQ?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-06T18:00:19Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "28 Years Later, Paramount's Near-Perfect Sci-Fi Classic is Officially Free on Streaming - Polygon.com",
+      "summary_original": "28 Years Later, Paramount's Near-Perfect Sci-Fi Classic is Officially Free on Streaming Polygon.com",
+      "title_ar": "28 Years Later, Paramount's Near-Perfect Sci-Fi Classic is Officially Free on Streaming - Polygon.com",
+      "summary_ar": "28 Years Later, Paramount's Near-Perfect Sci-Fi Classic is Officially Free on Streaming Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
     },
     {
       "id": "e91d83ff8480f69a5566d6d12b890a7e",
@@ -1994,6 +2925,21 @@
       "summary_ar": "Courtesy of Netflix One Piece is now in the works on returning to Netflix next year with the third season of its live-action series, and the creator behind it all has given it his seal of approval by teasing it as “a true masterpiece.”..."
     },
     {
+      "id": "33fcde009602a67141bef6c8fa7d6c43",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kSDFpSlVPYVh1WlZPaWhOOVVFRUgtdmhYX0FJbE1OYUVLX1pkMHRCOTIzLTNvRUVVellOWGpHNmRJYW9SQU41ZGg0aHUxUnhidUIxaWJrTEc2T1hQQXcw?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-06T16:31:38Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Disney's Latest Flop Had A Troubled Final Year Of Production - Polygon.com",
+      "summary_original": "Disney's Latest Flop Had A Troubled Final Year Of Production Polygon.com",
+      "title_ar": "Disney's Latest Flop Had A Troubled Final Year Of Production - Polygon.com",
+      "summary_ar": "Disney's Latest Flop Had A Troubled Final Year Of Production Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
       "id": "cb1205d468fdcfa46b581a0e5ee654f4",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeUx5M3lELXg2VmROeVgzTHV0UDZrcEhBNFd3eUptWHFDdC1sVFA5ZmJHUEpvZjRUZ29scjJHdkxZcG5nWExpNHdGdThQelBBLXpfT1MyakVfNUpuWHJnQkpMX3liOUJRczUxajRMako0OFRCd09laEdmWHEyZk9aNXZyU0J1OGtYeGF0bkhxdjJoWkgwMDFjWTFBNU9JZTdSVG5tY3ZjYnFLY3hTOURpTjV3?oc=5",
       "source": "Crunchyroll News",
@@ -2052,6 +2998,21 @@
       "summary_original": "Image Courtesy of Aniplex There’s a new anime coming to Crunchyroll next year that has gone viral with each of its promotional materials thus far, and it’s no mystery as to why thanks to a rocking new trailer ahead of its full premiere...",
       "title_ar": "Crunchyroll’s Most Viral Anime of 2027 Drops New Trailer Ahead of Release – Watch",
       "summary_ar": "Image Courtesy of Aniplex There’s a new anime coming to Crunchyroll next year that has gone viral with each of its promotional materials thus far, and it’s no mystery as to why thanks to a rocking new trailer ahead of its full premiere..."
+    },
+    {
+      "id": "8fcb78f4361a71406bc62e849da7bcaf",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzNHpvR1dfcnJHSWgwNG1sRjdCbU5jaElpNlRjS0tDeF9wR0puejkxSUtWeXlOSHpzREwwTmVtblZPTXd2ajEwRGVoYW4zOGxOQS1BRUFkNlF0VlJhdmZsR2xQSmlFSjA?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-06T15:44:42Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Crusader Kings 3 Is At The Center Of One Of Gaming's Most Embarrassing AI Controversies Yet - Polygon.com",
+      "summary_original": "Crusader Kings 3 Is At The Center Of One Of Gaming's Most Embarrassing AI Controversies Yet Polygon.com",
+      "title_ar": "Crusader Kings 3 Is At The Center Of One Of Gaming's Most Embarrassing AI Controversies Yet - Polygon.com",
+      "summary_ar": "Crusader Kings 3 Is At The Center Of One Of Gaming's Most Embarrassing AI Controversies Yet Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
     },
     {
       "id": "a5b2d7eb8623436f8913a8acc9681337",
@@ -2126,6 +3087,21 @@
       "summary_ar": "Bride of the Barrier Master Anime Publishes Shikigami Character Trailer Crunchyroll"
     },
     {
+      "id": "26f0ed3f41cbc6852c012872e32f08d4",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ3VjZEFpRU5wVG9qQTlvMDZfUFhydU5jZDhCZ1puZ1k3aVE1dzNwemVPa2duWjR0TGxCOWZZOGQ5Q1E4OG9GN050cGZ6MWk2eG5JMHNmeDBQUmJaY2NlWkVlQlVPTGwyOXZRQzVJUk9ZdElWbWkzLVdZU0tPd2llekZsUFNqam5pZEk1NVg4ZTA0QQ?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-06T13:08:18Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "All 8 Dungeon Crawler Carl Books Ranked (by Their Goodreads Score) - Polygon.com",
+      "summary_original": "All 8 Dungeon Crawler Carl Books Ranked (by Their Goodreads Score) Polygon.com",
+      "title_ar": "All 8 Dungeon Crawler Carl Books Ranked (by Their Goodreads Score) - Polygon.com",
+      "summary_ar": "All 8 Dungeon Crawler Carl Books Ranked (by Their Goodreads Score) Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
       "id": "dbce54c134605d2ab6bdddd3960dff08",
       "url": "https://www.animenewsnetwork.com/news/2026-12-06/the-fledgling-demon-lord-starter-shop-anime-reveals-more-cast-theme-songs-january-4-debut/.244523",
       "source": "Anime News Network",
@@ -2148,6 +3124,21 @@
       "summary_original": "Film adaptation of Makoto Isshiki's manga premiered in Japan in 2007",
       "title_ar": "Darkroom Streams The Piano Forest Anime Film",
       "summary_ar": "Film adaptation of Makoto Isshiki's manga premiered in Japan in 2007"
+    },
+    {
+      "id": "79af57f1e423aa807336a02396b07c2c",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQUJhWFlYMU1xYUlZdi0tdTZfRTRleUNwVlRicENSZkdrVVZrT29oR0EwWHBzXzZfRVBpQW1UcVo2dFlnOGM4bzhYaWc1TnRaNjJmVk9pSFpOdlN1bTNCaFhnSEdMczlldVVDT2RtWWNDOFd4X05vUnNPZ0lHSUNDUDQ3NmxFTWttckFvb212NEh0UER3Y0ViNmtWcU1KWmM?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-06T12:00:18Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Forgotten Realms Creator’s New D&D Book Is a Return to Form - Polygon.com",
+      "summary_original": "Forgotten Realms Creator’s New D&D Book Is a Return to Form Polygon.com",
+      "title_ar": "Forgotten Realms Creator’s New D&D Book Is a Return to Form - Polygon.com",
+      "summary_ar": "Forgotten Realms Creator’s New D&D Book Is a Return to Form Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
     },
     {
       "id": "2edd3e5ad41f0a0e00979b47f43bba1f",
@@ -2186,6 +3177,21 @@
       "summary_ar": "The livestream event for the television anime adaptation of Sumiko Arai's Kininatteru Hito ga Otoko ja Nakatta (The Guy She Was Interested in Wasn't a Guy at All) manga revealed additional staff, ending theme, and the main promotional..."
     },
     {
+      "id": "dfc8f38b19588708bde4c7156213b91d",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93V1FhZ3gzemltYzFTUm1BeFRTU1VJOUhsdHpIc25vNWFRd1pPT283Q25QSU14cE1ScUlIS1BkWndpR1lGUUNCZnRyQ1oyN0ktVEtOWUF1S0VoOEk3eWdlN3pzR0xacEJiLVFVbjg1WEd5dTc0UUNJa2JwcXR0dk0?oc=5",
+      "source": "Polygon Anime",
+      "category": "manga",
+      "published_at": "2026-12-06T11:00:17Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "9 Best Books From the 21st Century That Hooked Me From the Opening Chapter - Polygon.com",
+      "summary_original": "9 Best Books From the 21st Century That Hooked Me From the Opening Chapter Polygon.com",
+      "title_ar": "9 Best Books From the 21st Century That Hooked Me From the Opening Chapter - Polygon.com",
+      "summary_ar": "9 Best Books From the 21st Century That Hooked Me From the Opening Chapter Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
       "id": "ed6364c033bdcbc2854f0ddc2668512d",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeldaQldER2hVRVdoUDMzMnFUcFZSSDZzd29ZLWI3cnZGTlFJLVlKQW95cTNBaUxJVzNOVkdrN2hBNzdWd0h3S3BnYlZ6aEJWY1FhcFMtTV96MENzNUMtaUxKUXJnS2NwVjFtTWhKcE9obXZWbHVQMnFWcHMtaXBzS3FsSjRwSS1rUjQxRmtkRDNLSTlhSWtHNWNjb3poNWY2amxNNDMwSllPMnhMbXlqRXM2cGIzakdD?oc=5",
       "source": "Crunchyroll News",
@@ -2222,784 +3228,34 @@
       "summary_ar": "Staff plan to use AI tools at every step of production"
     },
     {
-      "id": "99f32907d1ca21f5f061859e81e955ce",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-06/kemono-jihen-manga-ends-in-2-chapters/.244508",
-      "source": "Anime News Network",
-      "category": "manga",
-      "published_at": "2026-12-06T08:15:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH6/cms/news.5/182181/kemonojihen.jpg",
-      "title_original": "Kemono Jihen Manga Ends in 2 Chapters",
-      "summary_original": "Series debuted in December 2016",
-      "title_ar": "Kemono Jihen Manga Ends in 2 Chapters",
-      "summary_ar": "Series debuted in December 2016"
-    },
-    {
-      "id": "3db914df6b932b58ce0c3e945650fd74",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-06/digimon-story-time-stranger-resident-evil-requiem-more-games-win-2026-playstation-partner-awards/.244509",
-      "source": "Anime News Network",
+      "id": "aa1c4eaaf147e7d94bc175070aa3c995",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Tc0h1Q2lUczhrVHJGbzFCQlk3a0kwaE45WU41QkhKQzd0NU14NTRRajZwdEpZMklOWkNyVHlENWZ1a3h1YjVVbG5DMlREbXZmVGtnZ2lkZGRicmVSSFFBVWs5NUxHRmJSdjZlRlhpelhaUQ?oc=5",
+      "source": "Polygon Anime",
       "category": "anime",
-      "published_at": "2026-12-06T06:15:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gB8/cms/news.10/244509/digimon.png.jpg",
-      "title_original": "Digimon Story: Time Stranger, Resident Evil Requiem, More Games Win 2026 PlayStation Partner Awards",
-      "summary_original": "Crimson Desert , Nioh 3 , Onimusha: Way of the Sword , more also win awards",
-      "title_ar": "Digimon Story: Time Stranger, Resident Evil Requiem, More Games Win 2026 PlayStation Partner Awards",
-      "summary_ar": "Crimson Desert , Nioh 3 , Onimusha: Way of the Sword , more also win awards"
-    },
-    {
-      "id": "f9e1b6420a864e131b9a5abedd5b9656",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-06/one-piece-spinoff-mini-anime-chopper-gets-2nd-season/.244517",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-06T05:50:59Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGA/cms/news.10/244517/choppers-s2.jfif.jpeg",
-      "title_original": "One Piece Spinoff Mini-Anime Chopper's Gets 2nd Season",
-      "summary_original": "1st season debuted on January 5",
-      "title_ar": "One Piece Spinoff Mini-Anime Chopper's Gets 2nd Season",
-      "summary_ar": "1st season debuted on January 5"
-    },
-    {
-      "id": "36f93d3aeda0c898072b7d47afda811c",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-05/look-stylish-in-sailor-moon-new-global-apparel-brand/.244482",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-06T04:59:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGB/youtube/9et0Pm-Nn40.jpg",
-      "title_original": "Look Stylish in Sailor Moon's New Global Apparel Brand",
-      "summary_original": "It's time to “moon prism power makeup!”",
-      "title_ar": "Look Stylish in Sailor Moon's New Global Apparel Brand",
-      "summary_ar": "It's time to “moon prism power makeup!”"
-    },
-    {
-      "id": "c4bf766f5f86d3b16d7a88661de03f1b",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOGJDb0N0ODRCY1gxQ0NGSFI2cXpoeFZGLWxKVm9OeGJHZUhFUURqVXRYWlFlU3l1c25fQjVzclp4R3BjLU9ZZ0xPbUt3dFFIdk9RZ2xvaWs2NWQxU1JYZURzb2FMLUxaaTdUdVhmWmstWHNhalIzdFk2RmZQNlpqWlk5N3g5U0w0R2JtSjd4TFdVWmFOTHp6RHRmdTJLdlAwckxiQVBLMEN4TFk?oc=5",
-      "source": "Anime Trending",
-      "category": "anime",
-      "published_at": "2026-12-06T04:39:20Z",
+      "published_at": "2026-12-06T10:00:17Z",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "Original Anime Maiden Blood Gets Bloody 1st Trailer, April 2027 Start - Anime Trending",
-      "summary_original": "Original Anime Maiden Blood Gets Bloody 1st Trailer, April 2027 Start Anime Trending",
-      "title_ar": "Original Anime Maiden Blood Gets Bloody 1st Trailer, April 2027 Start - Anime Trending",
-      "summary_ar": "Original Anime Maiden Blood Gets Bloody 1st Trailer, April 2027 Start Anime Trending"
+      "title_original": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays - Polygon.com",
+      "summary_original": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays Polygon.com",
+      "title_ar": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays - Polygon.com",
+      "summary_ar": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
     },
     {
-      "id": "3ed369a232fa557be1d6a30194b32e7c",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-05/free-fire-daybreak-anime-will-stream-worldwide-for-free-on-youtube/.244516",
-      "source": "Anime News Network",
+      "id": "f9e45529c77a3fd5a0d9345ebe106c5c",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBBeDFyWWtBNkFUT2t3Y0w4TFNXZm1HeFBvSUFBYkxTbmZISDdpem9TZGdQTV9MYW9rMmpxNnBNQTVlcHVqOXJmS1JZSE5nQ0NxNWl3UnREdW41VUE2dlJ0ME1QUW5JeF84bTU1T2JaNEZ4WDU3djhNUDNVRTg?oc=5",
+      "source": "Polygon Anime",
       "category": "anime",
-      "published_at": "2026-12-06T04:30:59Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIK/encyc/A32730-1012176973.1785063174.jpg",
-      "title_original": "Free Fire: Daybreak Anime Will Stream Worldwide for Free on YouTube",
-      "summary_original": "Series debuts in April 2027",
-      "title_ar": "Free Fire: Daybreak Anime Will Stream Worldwide for Free on YouTube",
-      "summary_ar": "Series debuts in April 2027"
-    },
-    {
-      "id": "aaba63587e2277385059c7fd3e44c5c7",
-      "url": "https://myanimelist.net/news/75024872?_location=rss",
-      "source": "MyAnimeList",
-      "category": "anime",
-      "published_at": "2026-12-06T04:09:58Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796529865-f9cf13a25cfc7c481857f6208bbebc5b.jpeg",
-      "title_original": "'Maiden Blood' Reveals Additional Cast, First Promo for Spring 2027",
-      "summary_original": "The official website of the original television anime Maiden Blood revealed additional cast, a key visual (pictured), and the first promotional video on Saturday. The anime is scheduled to premiere on the Animeism programming block in...",
-      "title_ar": "'Maiden Blood' Reveals Additional Cast, First Promo for Spring 2027",
-      "summary_ar": "The official website of the original television anime Maiden Blood revealed additional cast, a key visual (pictured), and the first promotional video on Saturday. The anime is scheduled to premiere on the Animeism programming block in..."
-    },
-    {
-      "id": "573ba19812d10089330add7f0604d2e8",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-05/maiden-blood-original-anime-reveals-april-debut-more-cast-in-video/.244515",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-06T04:03:58Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLB/youtube/BSFxwJIJjIM.jpg",
-      "title_original": "Maiden Blood Original Anime Reveals April Debut, More Cast in Video",
-      "summary_original": "Hina Kino, Ami Koshimizu, Kenta Miyake join cast",
-      "title_ar": "Maiden Blood Original Anime Reveals April Debut, More Cast in Video",
-      "summary_ar": "Hina Kino, Ami Koshimizu, Kenta Miyake join cast"
-    },
-    {
-      "id": "f3b0d6e20ea77e0ba1e2ac7273d3c1d4",
-      "url": "https://comicbook.com/anime/feature/dragon-ball-super-really-dropped-the-ball-with-beerus/",
-      "source": "ComicBook Anime",
-      "category": "manga",
-      "published_at": "2026-12-06T03:59:16Z",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Beerus-Dragon-Ball-Anime.jpg?w=1056",
-      "title_original": "Dragon Ball Super Really Dropped the Ball With Beerus",
-      "summary_original": "©BIRD STUDIO/SHUEISHA, TOEI ANIMATION Warning: This article contains spoilers from the Dragon Ball Super manga! One of the best things about Akira Toriyama’s Dragon Ball is that it has endless possibilities for the story to expand...",
-      "title_ar": "Dragon Ball Super Really Dropped the Ball With Beerus",
-      "summary_ar": "©BIRD STUDIO/SHUEISHA, TOEI ANIMATION Warning: This article contains spoilers from the Dragon Ball Super manga! One of the best things about Akira Toriyama’s Dragon Ball is that it has endless possibilities for the story to expand..."
-    },
-    {
-      "id": "6bbe37bb8c04612fcc4042b8d0d6b614",
-      "url": "https://animecorner.me/original-anime-maiden-blood-reveals-first-trailer-key-visual-additional-cast-and-april-2027-premiere/",
-      "source": "Anime Corner",
-      "category": "anime",
-      "published_at": "2026-12-06T03:50:56Z",
-      "image": "https://static.animecorner.me/2026/12/1796528784-d1847bad2b3beddf1bc18e8d4266c2e0.png",
-      "title_original": "Original Anime Maiden Blood Reveals First Trailer, Key Visual, Additional Cast and April 2027 Premiere",
-      "summary_original": "Maiden Blood original anime revealed its first full trailer and key visual, along with three new voice cast members and an April 2027 release.",
-      "title_ar": "Original Anime Maiden Blood Reveals First Trailer, Key Visual, Additional Cast and April 2027 Premiere",
-      "summary_ar": "Maiden Blood original anime revealed its first full trailer and key visual, along with three new voice cast members and an April 2027 release."
-    },
-    {
-      "id": "12ac4538cd002c3dfdfd36ebd9c7d910",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOUVLa0pCems0amtqb0lZTVRBOGQ0dXVLd3ppZ2lPUUJtNEV5X2MxZjBPanBKR3dxTkFJdEtkbVBoQ2ppdDF1Mlp2eUNvVWdldUVQWWNodzlmcGFQcy13aHdiZGNFVEk1UDRZR3laay1JN3B5eDBfRjlTbEpoV3dLWk5WRGIxZnBCZjd2S0hURXEwMlIyNzJKWmxjVlp0ck5XZS0yaUVqR08xSzVCSlhsOW50SUlrRmxCd1EwdlMzNVpNcE9kcGc?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-06T03:27:00Z",
+      "published_at": "2026-12-06T09:00:18Z",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "Maiden Blood Anime Releases New Trailer, Key Visual - Crunchyroll",
-      "summary_original": "Maiden Blood Anime Releases New Trailer, Key Visual Crunchyroll",
-      "title_ar": "Maiden Blood Anime Releases New Trailer, Key Visual - Crunchyroll",
-      "summary_ar": "Maiden Blood Anime Releases New Trailer, Key Visual Crunchyroll"
-    },
-    {
-      "id": "e9346cfd2e1408e7f6d5e28d5f215aff",
-      "url": "https://animecorner.me/toilet-bound-hanako-kun-creator-draws-maomao-and-jinshi-illustration-for-the-apothecary-diaries-movie/",
-      "source": "Anime Corner",
-      "category": "anime",
-      "published_at": "2026-12-06T03:12:01Z",
-      "image": "https://static.animecorner.me/2026/12/1796526440-b6ba794f329ed61e90a5d25c1d1ad7ce.png",
-      "title_original": "Toilet-Bound Hanako-kun Creator Draws Maomao and Jinshi Illustration for The Apothecary Diaries Movie",
-      "summary_original": "Toilet-Bound Hanako-kun creator AidaIro drew a special Maomao & Jinshi illustration for The Apothecary Diaries: The Late Lady’s Treasure.",
-      "title_ar": "Toilet-Bound Hanako-kun Creator Draws Maomao and Jinshi Illustration for The Apothecary Diaries Movie",
-      "summary_ar": "Toilet-Bound Hanako-kun creator AidaIro drew a special Maomao & Jinshi illustration for The Apothecary Diaries: The Late Lady’s Treasure."
-    },
-    {
-      "id": "96cd81a5ff73611b2f91b0ff74b374dc",
-      "url": "https://comicbook.com/anime/list/5-2000s-anime-classics-that-still-hit-today/",
-      "source": "ComicBook Anime",
-      "category": "anime",
-      "published_at": "2026-12-06T03:04:28Z",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Monster-Johan.jpg?w=1056",
-      "title_original": "5 2000s Anime Classics That Still Hit Today",
-      "summary_original": "Image Courtesy of Madhouse When it comes to anime classics, the 1990s is appreciated more than any other decade. It was the most revolutionary time for the industry since the medium broke into the global mainstream. It was also when...",
-      "title_ar": "5 2000s Anime Classics That Still Hit Today",
-      "summary_ar": "Image Courtesy of Madhouse When it comes to anime classics, the 1990s is appreciated more than any other decade. It was the most revolutionary time for the industry since the medium broke into the global mainstream. It was also when..."
-    },
-    {
-      "id": "151ca002e0c87d2afa40e9d3512e57a3",
-      "url": "https://comicbook.com/anime/news/dragon-ball-super-star-shares-support-for-dragon-ball-heroes-dub-release/",
-      "source": "ComicBook Anime",
-      "category": "anime",
-      "published_at": "2026-12-06T02:00:43Z",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Dragon-Ball-Heroes.jpg?w=1056",
-      "title_original": "Dragon Ball Super Star Shares Support for Dragon Ball Heroes Dub Release",
-      "summary_original": "Image Courtesy of Toei Animation One of the VAs in Dragon Ball Super expresses his thoughts on wanting the English dub release of the most controversial series of the franchise yet. For over four decades, Dragon Ball has remained one...",
-      "title_ar": "Dragon Ball Super Star Shares Support for Dragon Ball Heroes Dub Release",
-      "summary_ar": "Image Courtesy of Toei Animation One of the VAs in Dragon Ball Super expresses his thoughts on wanting the English dub release of the most controversial series of the franchise yet. For over four decades, Dragon Ball has remained one..."
-    },
-    {
-      "id": "97a9f622a5685756ed94d98e26fe8f9f",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-05/that-time-i-got-reincarnated-as-a-slime-side-story-novels-delayed-to-february-27/.244507",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-06T02:00:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH5/cms/news.10/244507/48095-2904-a457749a06f81e91a3f19319fa30b510-1184x1200.jpg.webp",
-      "title_original": "That Time I Got Reincarnated as a Slime Side Story Novels Delayed to February 27",
-      "summary_original": "Rimuru no Yūga na Dassō-geki originally slated for 2026",
-      "title_ar": "That Time I Got Reincarnated as a Slime Side Story Novels Delayed to February 27",
-      "summary_ar": "Rimuru no Yūga na Dassō-geki originally slated for 2026"
-    },
-    {
-      "id": "1f6a4fadda8a98d5be35e949ef8aa1a8",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-05/cherry-magic-manga-creator-yu-toyota-to-launch-new-series/.244417",
-      "source": "Anime News Network",
-      "category": "manga",
-      "published_at": "2026-12-06T00:48:51Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGC/cms/news.10/244417/hyxuzw0aiaajjrj2.jpeg",
-      "title_original": "Cherry Magic! Manga Creator Yū Toyota to Launch New Series",
-      "summary_original": "40-sai de Motokare to Junai Suru Koto ni Nattan Da Ga launches before January 1",
-      "title_ar": "Cherry Magic! Manga Creator Yū Toyota to Launch New Series",
-      "summary_ar": "40-sai de Motokare to Junai Suru Koto ni Nattan Da Ga launches before January 1"
-    },
-    {
-      "id": "1bded5f33b663a8f8751510b1a43a720",
-      "url": "https://animecorner.me/nao-toyama-celebrates-10-year-singing-career-with-greatest-hits-album/",
-      "source": "Anime Corner",
-      "category": "anime",
-      "published_at": "2026-12-06T00:37:21Z",
-      "image": "https://static.animecorner.me/2026/12/1796517214-8e14689634013c30785816afbd0cf414-1024x576.jpg",
-      "title_original": "Nao Toyama Celebrates 10-Year Singing Career with Greatest Hits Album",
-      "summary_original": "Voice actress and singer Nao Toyama will celebrate her 10-year singing career in 2027.…",
-      "title_ar": "Nao Toyama Celebrates 10-Year Singing Career with Greatest Hits Album",
-      "summary_ar": "Voice actress and singer Nao Toyama will celebrate her 10-year singing career in 2027.…"
-    },
-    {
-      "id": "cc9b9dea7010534cabc398f4a678cccd",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-05/the-apothecary-diaries-film-streams-final-trailer/.244504",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-06T00:27:06Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKA/youtube/svtWY6BoTek.jpg",
-      "title_original": "The Apothecary Diaries Film Streams Final Trailer",
-      "summary_original": "Film opens in theaters in Japan on Friday",
-      "title_ar": "The Apothecary Diaries Film Streams Final Trailer",
-      "summary_ar": "Film opens in theaters in Japan on Friday"
-    },
-    {
-      "id": "dbd3bc53b2ae88a83eee75b95d7745ce",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GMHRnQ1VqMUlKamwzenpxNzZDZFdfNFEzVEh3cVl3QUNYcHNpM25abS1QSnBXSWFDY0Q3am9wa2RGTDR1LUQxQlhzU0V6X0t1QUV0YTZYQ1hPX0RMS2NzdHdOMUFzb0QwbUEw?oc=5",
-      "source": "Korean Webtoon News",
-      "category": "manhwa",
-      "published_at": "2026-12-05T23:00:00Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "Naver Webtoon Enters AGF for the First Time Amid Revenue Limits of 'Preview' Model - 머니투데이",
-      "summary_original": "Naver Webtoon Enters AGF for the First Time Amid Revenue Limits of 'Preview' Model 머니투데이",
-      "title_ar": "Naver Webtoon Enters AGF for the First Time Amid Revenue Limits of 'Preview' Model - 머니투데이",
-      "summary_ar": "Naver Webtoon Enters AGF for the First Time Amid Revenue Limits of 'Preview' Model 머니투데이"
-    },
-    {
-      "id": "3c5714a8b925e2fcbe3c4a359dce6060",
-      "url": "https://screenrant.com/netflix-announces-new-luffy-actor-for-one-piece/",
-      "source": "ScreenRant",
-      "category": "anime",
-      "published_at": "2026-12-05T22:00:18Z",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/06/the-one-piece-first-look-monkey-d-luffy.png",
-      "title_original": "Netflix Announces New Luffy Actor For One Piece",
-      "summary_original": "Ahead of its 2027 debut, Netflix just shook up One Piece with a surprise new Luffy actor, sparking fierce debate across the fandom.",
-      "title_ar": "Netflix Announces New Luffy Actor For One Piece",
-      "summary_ar": "Ahead of its 2027 debut, Netflix just shook up One Piece with a surprise new Luffy actor, sparking fierce debate across the fandom."
-    },
-    {
-      "id": "f219cffab6cadd0443f011b574dc68ac",
-      "url": "https://screenrant.com/demon-slayer-infinity-castle-crunchyroll-blu-ray-release/",
-      "source": "ScreenRant",
-      "category": "anime",
-      "published_at": "2026-12-05T21:52:51Z",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/11/demon-slayer-tanjiro-kamado-smiling.png",
-      "title_original": "Demon Slayer: Infinity Castle Confirms New Official Release For 2027",
-      "summary_original": "The highest-grossing anime movie ever made just got a brand-new update that'll be truly thrilling for discerning fans outside of Japan.",
-      "title_ar": "Demon Slayer: Infinity Castle Confirms New Official Release For 2027",
-      "summary_ar": "The highest-grossing anime movie ever made just got a brand-new update that'll be truly thrilling for discerning fans outside of Japan."
-    },
-    {
-      "id": "be19137b6e390c97c29c6d5617407e41",
-      "url": "https://screenrant.com/solo-leveling-crowns-omniscient-readers-viewpoint-biggest-rival/",
-      "source": "ScreenRant",
-      "category": "manhwa",
-      "published_at": "2026-12-05T21:30:18Z",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/sung-suho-from-solo-leveling-ragnarok-with-dokja-and-junghyeok-from-omniscient-reader.jpg",
-      "title_original": "Solo Leveling Has Officially Crowned Its Biggest Rival With One Clever Reference",
-      "summary_original": "After years of endless debates on which series is truly its biggest rival, Solo Leveling has crowned its one true rival itself.",
-      "title_ar": "Solo Leveling Has Officially Crowned Its Biggest Rival With One Clever Reference",
-      "summary_ar": "After years of endless debates on which series is truly its biggest rival, Solo Leveling has crowned its one true rival itself."
-    },
-    {
-      "id": "3c4e08e1cec46bc938fc1c008790d72f",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOWlpWVpCSXlESXhEbFJra0xMOFhBM09MRW9iODcwLXBKMEI5QjNQUGxoUERnN2VON0JGUlNqakttczUwSG4zNWZLdjBQWUZPZFFCRENRTXBxUy1kNnVnd3JmemVDdUxSSjdfUGNpS1I5Tk5JNk8yd3lrZFhGNk9QelJpN0lTTnQzX25SYV9vRFkzSDAwa0Rub0tPUmNpVXFkR2Y2N3IyMkRjeE4zbHRmUldLUW8yNkk?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-05T20:51:00Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "MURCIÉLAGO Anime Reveals January 9, 2027 Premiere in New Trailer - Crunchyroll",
-      "summary_original": "MURCIÉLAGO Anime Reveals January 9, 2027 Premiere in New Trailer Crunchyroll",
-      "title_ar": "MURCIÉLAGO Anime Reveals January 9, 2027 Premiere in New Trailer - Crunchyroll",
-      "summary_ar": "MURCIÉLAGO Anime Reveals January 9, 2027 Premiere in New Trailer Crunchyroll"
-    },
-    {
-      "id": "327ed2ca2da9bcfa86ce45263e827531",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMFhCU1J6MHBtOEhpWnRLNmd3NUYyM2poTFNXOWphbVRlWG4xcGdaOFg5cVVWYTF5UU9NV2JqQVRScGZEMWZCZHlwYzUwd0V2V1VoZlp5cG9oWEtfd3ZQRFVrTTNKVXNXNXh0ZUFCcWVHalBuTWxEaDRaY1NxZF8yOU9QZ2V2Y25UZ0NWdVdIZ0l1MTFmbjhNV2F3aDVaTUw1MUljRGdTYngwUG1oMGFlMm96YWl1LTRjek1kaHhpNVlqRHNW?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-05T20:38:00Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "Demon Slayer: Kimetsu no Yaiba Infinity Castle I Deluxe Edition Blu-ray Launches on February 23 - Crunchyroll",
-      "summary_original": "Demon Slayer: Kimetsu no Yaiba Infinity Castle I Deluxe Edition Blu-ray Launches on February 23 Crunchyroll",
-      "title_ar": "Demon Slayer: Kimetsu no Yaiba Infinity Castle I Deluxe Edition Blu-ray Launches on February 23 - Crunchyroll",
-      "summary_ar": "Demon Slayer: Kimetsu no Yaiba Infinity Castle I Deluxe Edition Blu-ray Launches on February 23 Crunchyroll"
-    },
-    {
-      "id": "baac1e2b0650621e9cc4e6519c01c125",
-      "url": "https://screenrant.com/boruto-naruto-shonen-jump-record-2026/",
-      "source": "ScreenRant",
-      "category": "manga",
-      "published_at": "2026-12-05T20:30:18Z",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/naruto-and-boruto.jpg",
-      "title_original": "Naruto’s Sequel Just Proved Every Hater Wrong With Massive 2026 Shonen Jump Record",
-      "summary_original": "With no active anime and a monthly schedule, Boruto just pulled off a stunning 2026 Shonen Jump record rivaling weekly giants.",
-      "title_ar": "Naruto’s Sequel Just Proved Every Hater Wrong With Massive 2026 Shonen Jump Record",
-      "summary_ar": "With no active anime and a monthly schedule, Boruto just pulled off a stunning 2026 Shonen Jump record rivaling weekly giants."
-    },
-    {
-      "id": "939fcce34b11d034e64576f69da367c8",
-      "url": "https://comicbook.com/anime/news/major-shonen-jump-series-ends-after-14-years-with-final-release/",
-      "source": "ComicBook Anime",
-      "category": "manga",
-      "published_at": "2026-12-05T19:43:41Z",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Seraph-of-the-End-Shonen-Jump-Manga-Logo.jpg?w=1056",
-      "title_original": "Major Shonen Jump Series Ends After 14 Years With Final Release",
-      "summary_original": "Image Courtesy of Shueisha A major series from Shueisha’s Shonen Jump library has now come to an end after 14 years with the release of its final chapter. It’s been a wild year for Shonen Jump on a whole as 15 titles in the main...",
-      "title_ar": "Major Shonen Jump Series Ends After 14 Years With Final Release",
-      "summary_ar": "Image Courtesy of Shueisha A major series from Shueisha’s Shonen Jump library has now come to an end after 14 years with the release of its final chapter. It’s been a wild year for Shonen Jump on a whole as 15 titles in the main..."
-    },
-    {
-      "id": "03207c50bb11d9e9ae74942d72e78817",
-      "url": "https://animecorner.me/black-clover-season-2-brings-back-black-catcher-by-vicke-blanka-in-episode-10-releases-special-video/",
-      "source": "Anime Corner",
-      "category": "anime",
-      "published_at": "2026-12-05T19:32:18Z",
-      "image": "https://static.animecorner.me/2026/12/1796497785-90239912cc15de5facac7768cc99de85-1024x576.png",
-      "title_original": "Black Clover Season 2 Brings Back “Black Catcher” by Vicke Blanka in Episode 10, Releases Special Video",
-      "summary_original": "Black Clover Season 2 brought back another one of the original anime’s opening theme songs, “Black Catcher” by Vickeblanka, as an insert song in Episode 10.",
-      "title_ar": "Black Clover Season 2 Brings Back “Black Catcher” by Vicke Blanka in Episode 10, Releases Special Video",
-      "summary_ar": "Black Clover Season 2 brought back another one of the original anime’s opening theme songs, “Black Catcher” by Vickeblanka, as an insert song in Episode 10."
-    },
-    {
-      "id": "1f08350dc0f091fe41f6ffd1903d99d6",
-      "url": "https://comicbook.com/anime/news/blue-eye-samurai-season-2-hypes-mizus-revenge-with-new-trailers-watch-now/",
-      "source": "ComicBook Anime",
-      "category": "anime",
-      "published_at": "2026-12-05T19:07:04Z",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Blue-Eye-Samurai-Season-2-Netflix-Mizu.jpg?w=1056",
-      "title_original": "Blue Eye Samurai Season 2 Hypes Mizu’s Revenge With New Trailers – Watch Now",
-      "summary_original": "Image Courtesy of Netflix Blue Eye Samurai is taking Mizu further down the path of revenge with Season 2 next year, and Netflix is getting ready for what’s next with some special new trailers highlighting her comeback. Blue Eye...",
-      "title_ar": "Blue Eye Samurai Season 2 Hypes Mizu’s Revenge With New Trailers – Watch Now",
-      "summary_ar": "Image Courtesy of Netflix Blue Eye Samurai is taking Mizu further down the path of revenge with Season 2 next year, and Netflix is getting ready for what’s next with some special new trailers highlighting her comeback. Blue Eye..."
-    },
-    {
-      "id": "7b6dc501b34be57063fd97572fe07ae0",
-      "url": "https://animecorner.me/murcielago-anime-reveals-main-trailer-key-visual-additional-cast-and-january-9-premiere/",
-      "source": "Anime Corner",
-      "category": "anime",
-      "published_at": "2026-12-05T19:05:27Z",
-      "image": "https://static.animecorner.me/2026/12/1796497078-a4f9dfab008b8138b05c5f2fc2feae6c.png",
-      "title_original": "MURCIÉLAGO Anime Reveals Main Trailer, Key Visual, Additional Cast and January 9 Premiere",
-      "summary_original": "MURCIÉLAGO has revealed its main trailer and key visual, along with two additional voice cast members and the opening theme song by ALI.",
-      "title_ar": "MURCIÉLAGO Anime Reveals Main Trailer, Key Visual, Additional Cast and January 9 Premiere",
-      "summary_ar": "MURCIÉLAGO has revealed its main trailer and key visual, along with two additional voice cast members and the opening theme song by ALI."
-    },
-    {
-      "id": "8f9267004e84fe2bfbae7224a65545cb",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOGNmWXN5NmlPQVpVdk1uNlkzUjZpd0pLYjN2STlVc2RKMTAtMmVKcmsxeHE1dUtXbEV5RWwwQWRsXzZPYzRxWkRNU2tJRnZWT3Vtd19UQ3hQREtfcVcyTi1EdUtIQnh4SDM4QWw4MzU1VExsYThUMmYzZWpzT0lVV1VrUUtJbExMaXBGdlZXMnhUWDh4UlNaOTJpdW5ZZWxGZzlRLU5VTE9uWGJLVm1lWmYtQmtCRGg0WkJ0Wl9DN0c5VktFTS1tbQ?oc=5",
-      "source": "Anime Trending",
-      "category": "anime",
-      "published_at": "2026-12-05T18:46:35Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "Red Riding Hood: A Detective Story Reveals New Visual, Trailer, Theme Songs & More Cast Members - Anime Trending",
-      "summary_original": "Red Riding Hood: A Detective Story Reveals New Visual, Trailer, Theme Songs & More Cast Members Anime Trending",
-      "title_ar": "Red Riding Hood: A Detective Story Reveals New Visual, Trailer, Theme Songs & More Cast Members - Anime Trending",
-      "summary_ar": "Red Riding Hood: A Detective Story Reveals New Visual, Trailer, Theme Songs & More Cast Members Anime Trending"
-    },
-    {
-      "id": "3a5b13fa51ef227e17d43b410edeae26",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-05/murcielago-anime-new-video-unveils-more-cast-theme-songs-january-9-debut/.244502",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-05T18:40:44Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gDO/cms/news.10/244502/kv.jpg",
-      "title_original": "Murciélago Anime's New Video Unveils More Cast, Theme Songs, January 9 Debut",
-      "summary_original": "Nichika Ōmori, Yō Taichi join cast",
-      "title_ar": "Murciélago Anime's New Video Unveils More Cast, Theme Songs, January 9 Debut",
-      "summary_ar": "Nichika Ōmori, Yō Taichi join cast"
-    },
-    {
-      "id": "bf718f5b7b574b7e9b54ff492a31afb6",
-      "url": "https://comicbook.com/anime/news/jujutsu-kaisen-just-won-tiktoks-anime-of-the-year-ahead-of-season-4/",
-      "source": "ComicBook Anime",
-      "category": "anime",
-      "published_at": "2026-12-05T18:32:34Z",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/01/Jujutsu-Kaisen-Season-3-Opening-Yuji.jpg?w=1056",
-      "title_original": "Jujutsu Kaisen Just Won TikTok’s Anime of the Year Ahead of Season 4",
-      "summary_original": "Courtesy of TOHO Animation Jujutsu Kaisen is now in the works on Season 4 of the anime, and the franchise is wrapping up the year with a major award to go out on. Jujutsu Kaisen really dominated the start of the year with the premiere...",
-      "title_ar": "Jujutsu Kaisen Just Won TikTok’s Anime of the Year Ahead of Season 4",
-      "summary_ar": "Courtesy of TOHO Animation Jujutsu Kaisen is now in the works on Season 4 of the anime, and the franchise is wrapping up the year with a major award to go out on. Jujutsu Kaisen really dominated the start of the year with the premiere..."
-    },
-    {
-      "id": "afbc83bcc43d2b320cf461496a26f555",
-      "url": "https://myanimelist.net/news/75022603?_location=rss",
-      "source": "MyAnimeList",
-      "category": "manga",
-      "published_at": "2026-12-05T18:30:02Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796493281-4917644b2ece8692193e9e6cc0086931.jpeg",
-      "title_original": "'Murciélago' Unveils Supporting Cast, Main Promo, Opening Theme",
-      "summary_original": "The official website of the Murciélago television anime revealed two supporting cast, a key visual (pictured), the main promo, and opening theme on Sunday. The anime series adapting Kana Yoshimura's girls love manga will air on January...",
-      "title_ar": "'Murciélago' Unveils Supporting Cast, Main Promo, Opening Theme",
-      "summary_ar": "The official website of the Murciélago television anime revealed two supporting cast, a key visual (pictured), the main promo, and opening theme on Sunday. The anime series adapting Kana Yoshimura's girls love manga will air on January..."
-    },
-    {
-      "id": "14195b5fb587017ab7a4443c8fd4b227",
-      "url": "https://www.animenewsnetwork.com/review/the-ramparts-of-ice-season-2/episode-24/.244506",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-05T18:30:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gTD/cms/episode-review.5/244506/vlcsnap-2026-12-05-12h19m24s310.png.jpg",
-      "title_original": "The Ramparts of Ice Season 2 ‒ Episode 24",
-      "summary_original": "I'm not against Koyuki and Minato getting together at all, but I can't be the only one that thinks it's way too soon for this to happen right?",
-      "title_ar": "The Ramparts of Ice Season 2 ‒ Episode 24",
-      "summary_ar": "I'm not against Koyuki and Minato getting together at all, but I can't be the only one that thinks it's way too soon for this to happen right?"
-    },
-    {
-      "id": "f81178a1cd16334f42036c5475680800",
-      "url": "https://comicbook.com/tv-shows/news/the-amazing-digital-circus-confirms-return-with-new-series-watch-first-look-trailer/",
-      "source": "ComicBook Anime",
-      "category": "anime",
-      "published_at": "2026-12-05T18:03:16Z",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/The-Amazing-Digital-Circus-Sideshow.jpg?w=1056",
-      "title_original": "The Amazing Digital Circus Confirms Return With New Series – Watch First Look Trailer",
-      "summary_original": "Image Courtesy of GLITCH The Amazing Digital Circus is officially coming back with a new series filled with new episodes exploring more of the characters and story from the fan favorite series. The Amazing Digital Circus has been one...",
-      "title_ar": "The Amazing Digital Circus Confirms Return With New Series – Watch First Look Trailer",
-      "summary_ar": "Image Courtesy of GLITCH The Amazing Digital Circus is officially coming back with a new series filled with new episodes exploring more of the characters and story from the fan favorite series. The Amazing Digital Circus has been one..."
-    },
-    {
-      "id": "02c8cf856702c0df128debe4b3afa813",
-      "url": "https://comicbook.com/anime/feature/dragon-balls-evil-saiyan-is-the-key-to-the-next-ultra-transformation/",
-      "source": "ComicBook Anime",
-      "category": "anime",
-      "published_at": "2026-12-05T17:40:00Z",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2025/11/Dragon-Ball-Cumber.jpeg?w=1056",
-      "title_original": "Dragon Ball’s Evil Saiyan Is the Key to the Next Ultra Transformation",
-      "summary_original": "Image Courtesy of Toei Animation Canon characters got first dibs on the ultra transformations, but it’s time to add the first ultra transformation to a non-canon character with Cumber. The Evil Saiyan, as he’s known in Super Dragon...",
-      "title_ar": "Dragon Ball’s Evil Saiyan Is the Key to the Next Ultra Transformation",
-      "summary_ar": "Image Courtesy of Toei Animation Canon characters got first dibs on the ultra transformations, but it’s time to add the first ultra transformation to a non-canon character with Cumber. The Evil Saiyan, as he’s known in Super Dragon..."
-    },
-    {
-      "id": "2265073ce1371c70a5f19556a3499f7f",
-      "url": "https://comicbook.com/anime/news/hidive-confirms-major-2027-returning-anime-for-season-3-after-3-years-watch-trailer/",
-      "source": "ComicBook Anime",
-      "category": "anime",
-      "published_at": "2026-12-05T17:17:44Z",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/The-Dangers-in-My-Heart-Season-3-HIDIVE-2027-Anime.jpg?w=1056",
-      "title_original": "HIDIVE Confirms Major 2027 Returning Anime for Season 3 After 3 Years – Watch Trailer",
-      "summary_original": "©Norio Sakurai(AKITASHOTEN)/The Dangers in My Heart Committee HIDIVE has locked down a major returning anime franchise coming back for its third season next year, and has dropped the first look trailer at what’s coming in the new...",
-      "title_ar": "HIDIVE Confirms Major 2027 Returning Anime for Season 3 After 3 Years – Watch Trailer",
-      "summary_ar": "©Norio Sakurai(AKITASHOTEN)/The Dangers in My Heart Committee HIDIVE has locked down a major returning anime franchise coming back for its third season next year, and has dropped the first look trailer at what’s coming in the new..."
-    },
-    {
-      "id": "1792df26797162d2dd1c1f111ed62110",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRHRMQlcyZ0N2NHBCUkE0cS1EYTZBdWc2R01HQ1Rvdl96ZnVoT2FDOU02VTU4OVpzVDdqOVRBZllqcm5qYjR5T1l2NmNaUlJkRUJzaldMTUlfQldKVTh1dlN6Yy12VzhiNnRraG1ZWTBnbWJLSXU0UmM3M3ZhV1VZRTdtSjhDbGxiNzd0NnZXRWZvWkdSSmx6VVhGY01FbEVqOFA1WjUxUQ?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-05T17:17:00Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "Takopi's Original Sin -Arigato, Mata Ashita- Anime Compilation Film Shares New Visual, First 13 Minutes - Crunchyroll",
-      "summary_original": "Takopi's Original Sin -Arigato, Mata Ashita- Anime Compilation Film Shares New Visual, First 13 Minutes Crunchyroll",
-      "title_ar": "Takopi's Original Sin -Arigato, Mata Ashita- Anime Compilation Film Shares New Visual, First 13 Minutes - Crunchyroll",
-      "summary_ar": "Takopi's Original Sin -Arigato, Mata Ashita- Anime Compilation Film Shares New Visual, First 13 Minutes Crunchyroll"
-    },
-    {
-      "id": "2002c51ce88f4ad14c9b7e60c48d1403",
-      "url": "https://www.animenewsnetwork.com/review/that-time-i-got-reincarnated-as-a-slime-season-4-episodes-85-96/anime/.243963",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-05T17:00:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/review.2/243963/tensura-4-2.jpeg",
-      "title_original": "That Time I Got Reincarnated as a Slime Season 4 Episodes 85-96 Anime Review",
-      "summary_original": "Not only is this the best arc of the series so far, but it also makes many of the weaker arcs better in retrospect.",
-      "title_ar": "That Time I Got Reincarnated as a Slime Season 4 Episodes 85-96 Anime Review",
-      "summary_ar": "Not only is this the best arc of the series so far, but it also makes many of the weaker arcs better in retrospect."
-    },
-    {
-      "id": "ababa83d4c1d5fc0f2049fc14ba5cc13",
-      "url": "https://comicbook.com/anime/news/shonen-jumps-best-new-anime-confirms-streaming-date-platform-ahead-of-2027-premiere/",
-      "source": "ComicBook Anime",
-      "category": "manga",
-      "published_at": "2026-12-05T16:53:06Z",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Akane-banashi-Season-2-Shonen-Jump-2027-Anime.jpg?w=1056",
-      "title_original": "Shonen Jump’s Best New Anime Confirms Streaming Date & Platform Ahead of 2027 Premiere",
-      "summary_original": "©Yuki Suenaga, Takamasa Moue / SHUEISHA, Akane-banashi Committee One of the major anime adaptation breakouts from Shueisha’s Weekly Shonen Jump magazine is coming back with its second season this January, and has now confirmed its...",
-      "title_ar": "Shonen Jump’s Best New Anime Confirms Streaming Date & Platform Ahead of 2027 Premiere",
-      "summary_ar": "©Yuki Suenaga, Takamasa Moue / SHUEISHA, Akane-banashi Committee One of the major anime adaptation breakouts from Shueisha’s Weekly Shonen Jump magazine is coming back with its second season this January, and has now confirmed its..."
-    },
-    {
-      "id": "cc88aed74029fc18aadf1bf7425f5834",
-      "url": "https://comicbook.com/anime/news/the-apothecary-diaries-drops-final-movie-trailer-ahead-of-release-watch-now/",
-      "source": "ComicBook Anime",
-      "category": "anime",
-      "published_at": "2026-12-05T16:28:26Z",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Maomao-The-Apothecary-Diaries-Movie-The-Late-Ladys-Treasure.jpg?w=1056",
-      "title_original": "The Apothecary Diaries Drops Final Movie Trailer Ahead of Release – Watch Now",
-      "summary_original": "Image Courtesy of TOHO Animation The Apothecary Diaries is coming to the big screen with its first feature film effort, and now fans have gotten a new look at what to expect with its final trailer ahead of its big premiere in Japan....",
-      "title_ar": "The Apothecary Diaries Drops Final Movie Trailer Ahead of Release – Watch Now",
-      "summary_ar": "Image Courtesy of TOHO Animation The Apothecary Diaries is coming to the big screen with its first feature film effort, and now fans have gotten a new look at what to expect with its final trailer ahead of its big premiere in Japan...."
-    },
-    {
-      "id": "a53d9b160d55f70b168483eba5084913",
-      "url": "https://comicbook.com/anime/news/netflix-confirms-jojos-bizarre-adventure-steel-ball-run-2027-return-date-watch-trailer/",
-      "source": "ComicBook Anime",
-      "category": "anime",
-      "published_at": "2026-12-05T15:56:45Z",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/JoJos-Bizarre-Adventure-Steel-Ball-Run-4th-Stage-Netflix-2027.jpg?w=1056",
-      "title_original": "Netflix Confirms JoJo’s Bizarre Adventure: Steel Ball Run 2027 Return Date – Watch Trailer",
-      "summary_original": "Image Courtesy of Warner Bros. Japan JoJo’s Bizarre Adventure: Steel Ball Run has wrapped up its run of episodes for the year with Netflix, and has already confirmed a release date for its next big season coming next year. JoJo’s...",
-      "title_ar": "Netflix Confirms JoJo’s Bizarre Adventure: Steel Ball Run 2027 Return Date – Watch Trailer",
-      "summary_ar": "Image Courtesy of Warner Bros. Japan JoJo’s Bizarre Adventure: Steel Ball Run has wrapped up its run of episodes for the year with Netflix, and has already confirmed a release date for its next big season coming next year. JoJo’s..."
-    },
-    {
-      "id": "36b6be1e02e232072e06fd7f2bd1c59b",
-      "url": "https://comicbook.com/anime/news/new-killer-shark-isekai-has-to-be-the-wildest-anime-yet-watch-trailer/",
-      "source": "ComicBook Anime",
-      "category": "anime",
-      "published_at": "2026-12-05T15:31:00Z",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Killer-Shark-in-Another-World.jpg?w=1056",
-      "title_original": "New Killer Shark Isekai Has to Be the Wildest Anime Yet – Watch Trailer",
-      "summary_original": "Image courtesy of Studio Rings Just when you thought isekai anime couldn’t get any more different, Killer Shark in Another World proves that the genre still has plenty of variety. Isekai has become one of the most popular genres in the...",
-      "title_ar": "New Killer Shark Isekai Has to Be the Wildest Anime Yet – Watch Trailer",
-      "summary_ar": "Image courtesy of Studio Rings Just when you thought isekai anime couldn’t get any more different, Killer Shark in Another World proves that the genre still has plenty of variety. Isekai has become one of the most popular genres in the..."
-    },
-    {
-      "id": "2e79ca454cdbfcd0eebbb6b5a42c8662",
-      "url": "https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-58/.244501",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-05T15:30:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gID/cms/episode-review.5/244501/apothecary-58.png.jpg",
-      "title_original": "The Apothecary Diaries Season 3 ‒ Episode 58",
-      "summary_original": "Maomao is present in the western capital as the princess of the La clan. To say that this annoys her may be understating the matter.",
-      "title_ar": "The Apothecary Diaries Season 3 ‒ Episode 58",
-      "summary_ar": "Maomao is present in the western capital as the princess of the La clan. To say that this annoys her may be understating the matter."
-    },
-    {
-      "id": "c402ad94a0f44d176f2e53c93e1fe9b9",
-      "url": "https://www.animenewsnetwork.com/review/magic-knight-rayearth/episode-9/.244497",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-05T14:30:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH8/cms/episode-review.5/244497/rayearth-3.jpg",
-      "title_original": "Magic Knight Rayearth ‒ Episode 9",
-      "summary_original": "This feels less like the moment we’ve all been waiting for, and more like the moment that just sort of happened.",
-      "title_ar": "Magic Knight Rayearth ‒ Episode 9",
-      "summary_ar": "This feels less like the moment we’ve all been waiting for, and more like the moment that just sort of happened."
-    },
-    {
-      "id": "896926427de488d16acb2991ebd12033",
-      "url": "https://suitablefortreatment.mangabookshelf.com/2026/12/05/from-bumbling-prodigy-to-villainess-will-the-dukes-love-go-unnoticed-vol-3/",
-      "source": "Manga Bookshelf",
-      "category": "manga",
-      "published_at": "2026-12-05T14:16:06Z",
-      "image": "https://suitablefortreatment.mangabookshelf.com/files/2026/12/bumblingprodigy3.jpg",
-      "title_original": "From Bumbling Prodigy to Villainess: Will the Duke’s Love Go Unnoticed?, Vol. 3",
-      "summary_original": "By Saki Ichibu and Yukako Fujimura. Released in Japan as “Munou Saijo wa Akujo ni Naritai ~Gimai no Migawari de Totsuida Reijou, Koushaku-sama no Dekiai ni Kizukanai~” by Dengeki no Shin Bungei. Released in North America by Cross...",
-      "title_ar": "From Bumbling Prodigy to Villainess: Will the Duke’s Love Go Unnoticed?, Vol. 3",
-      "summary_ar": "By Saki Ichibu and Yukako Fujimura. Released in Japan as “Munou Saijo wa Akujo ni Naritai ~Gimai no Migawari de Totsuida Reijou, Koushaku-sama no Dekiai ni Kizukanai~” by Dengeki no Shin Bungei. Released in North America by Cross..."
-    },
-    {
-      "id": "1573537fd2b051b2c331bad1a5f65715",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT1JpLTdUdWdzRjY1cEU3SDZaMjUyVXdiaF9oc0lqVnVWR2s3dGh0TEhKcHh6QVRtVndqSFZJd0kwTlZFMkJsTlNGcXgtOGFyUUVHR1ppQmdvZ1EybURVMEtseUF0UDhEVTAzNnplTFhsMzFzd29OOUdmZFYzWEFJSjA3a1FkcDBmSURoS1d3THU5UGQzb09YS2xhY2hiaTNKNFdEMjRTWTk0VklYRGNrMGhpTDFBNTBkekg1bg?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-05T13:47:00Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "Mercedes and the Waning Moon Anime Reveals Theme Song Performers in Third Trailer - Crunchyroll",
-      "summary_original": "Mercedes and the Waning Moon Anime Reveals Theme Song Performers in Third Trailer Crunchyroll",
-      "title_ar": "Mercedes and the Waning Moon Anime Reveals Theme Song Performers in Third Trailer - Crunchyroll",
-      "summary_ar": "Mercedes and the Waning Moon Anime Reveals Theme Song Performers in Third Trailer Crunchyroll"
-    },
-    {
-      "id": "7275fe91ce51519fbf781d214f76c9a0",
-      "url": "https://www.animenewsnetwork.com/review/fx-fighter-kurumi-chan/episode-10/.244456",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-05T13:30:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gPE/cms/episode-review.5/244456/fxfk101.jpg",
-      "title_original": "FX Fighter Kurumi-chan ‒ Episode 10",
-      "summary_original": "Thing is, I'm someone who loves characters who are lovable to hate, and I am thriving with Mochiko.",
-      "title_ar": "FX Fighter Kurumi-chan ‒ Episode 10",
-      "summary_ar": "Thing is, I'm someone who loves characters who are lovable to hate, and I am thriving with Mochiko."
-    },
-    {
-      "id": "fe4f2443c80ede7c9103e23c205ec895",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNT3F0VHA5RE91NWdXZEhSQnhzSzJzV1JVU0JhZ3pqc2lQbjktSXZ0WFFpb01OeFJhUDJnTlN1WVRQT2RGSndtWi16ak1zRlJDSm5heTEtY2RGcGNnOEE3c2ZmemRUQWtLbnZQeWdKbWVISzl6Wlk2Q3doQVJxblRGUzF4MU1wVU01dXY0Wnh1aFBVU1R6VXFzUWktNEJ3dXNlU3FqNHJPRDg1dU5MV2pzb21vMlJmSm5MMmZ3UHBTUndlOHZtN0Zr?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-05T13:21:00Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "Red Riding Hood: A Detective Story Anime Reveals January 11 Premiere Date in New Trailer - Crunchyroll",
-      "summary_original": "Red Riding Hood: A Detective Story Anime Reveals January 11 Premiere Date in New Trailer Crunchyroll",
-      "title_ar": "Red Riding Hood: A Detective Story Anime Reveals January 11 Premiere Date in New Trailer - Crunchyroll",
-      "summary_ar": "Red Riding Hood: A Detective Story Anime Reveals January 11 Premiere Date in New Trailer Crunchyroll"
-    },
-    {
-      "id": "cf618363e1337927ea98333094262612",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-05/red-riding-hood-a-detective-story-anime-2nd-video-unveils-more-cast-songs-january-11-debut/.244496",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-05T13:18:33Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIE/youtube/ArgPiBXOZew.jpg",
-      "title_original": "Red Riding Hood: A Detective Story Anime's 2nd Video Unveils More Cast, Songs, January 11 Debut",
-      "summary_original": "Sumire Morohoshi, Hiromi Igarashi, Yōko Hikasa, more join cast",
-      "title_ar": "Red Riding Hood: A Detective Story Anime's 2nd Video Unveils More Cast, Songs, January 11 Debut",
-      "summary_ar": "Sumire Morohoshi, Hiromi Igarashi, Yōko Hikasa, more join cast"
-    },
-    {
-      "id": "6bcf784bee58eb30ff4f02eb7ebae97d",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQVBLQ2tzUHJVR3FaMmtVdlBkd05NTnNnN2NRcHhiM01SY1JZbWhibkRHcGFHTjFRU09HWm1vSFNzVnp6WEJYVDd3MDFIQU9jTk9lYTFiaHUxS0xYTWRxeDF1R2hwMVdwalVHc2dUVm9mcFljbjZJOUdwZzBQNnR3eTBwSkxKd2JoeDFhZ19CZzF5LUxLeEVBM0ZQcEhzMkRrSHRJeExhYlB0cmdmaVdtQUMwemtTSmF3czRTbGtn?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-05T13:14:00Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "Doraemon the Movie: Nobita's Steam-Powered Time Machine Reveals Poster, Theme Song Artist - Crunchyroll",
-      "summary_original": "Doraemon the Movie: Nobita's Steam-Powered Time Machine Reveals Poster, Theme Song Artist Crunchyroll",
-      "title_ar": "Doraemon the Movie: Nobita's Steam-Powered Time Machine Reveals Poster, Theme Song Artist - Crunchyroll",
-      "summary_ar": "Doraemon the Movie: Nobita's Steam-Powered Time Machine Reveals Poster, Theme Song Artist Crunchyroll"
-    },
-    {
-      "id": "ea7f1bd7783f7d284dda4d7112bbd012",
-      "url": "https://animecorner.me/mercedes-and-the-waning-moon-reveals-new-trailer-theme-songs/",
-      "source": "Anime Corner",
-      "category": "anime",
-      "published_at": "2026-12-05T12:47:36Z",
-      "image": "https://static.animecorner.me/2026/12/1796474805-e71e6b2e1fb3b2fb1f3a4482677937ab.png",
-      "title_original": "Mercedes and the Waning Moon Reveals New Trailer, Theme Songs",
-      "summary_original": "Mercedes and the Waning Moon: The Dungeoneering Feats of a Discarded Vampire Aristocrat revealed…",
-      "title_ar": "Mercedes and the Waning Moon Reveals New Trailer, Theme Songs",
-      "summary_ar": "Mercedes and the Waning Moon: The Dungeoneering Feats of a Discarded Vampire Aristocrat revealed…"
-    },
-    {
-      "id": "b7f01ee2e9836aee0c9f803244a51c38",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-05/onegai-aipri-tv-anime-gets-2nd-season/.244495",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-05T12:25:48Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/youtube/-l5ICqh3cc0.jpg",
-      "title_original": "Onegai AiPri TV Anime Gets 2nd Season",
-      "summary_original": "New character hinted in teaser",
-      "title_ar": "Onegai AiPri TV Anime Gets 2nd Season",
-      "summary_ar": "New character hinted in teaser"
-    },
-    {
-      "id": "90e58bdddb6627eee2d7712c873388f6",
-      "url": "https://animecorner.me/red-riding-hood-a-detective-story-reveals-key-visual-2nd-trailer-january-11-premiere/",
-      "source": "Anime Corner",
-      "category": "anime",
-      "published_at": "2026-12-05T12:22:33Z",
-      "image": "https://static.animecorner.me/2026/12/1796473211-42746ecdd4333ae331d52fb6ec533b8c.png",
-      "title_original": "Red Riding Hood: A Detective Story Reveals Key Visual, 2nd Trailer, January 11 Premiere",
-      "summary_original": "The previously announced Red Riding Hood: A Detective Story anime revealed a key visual,…",
-      "title_ar": "Red Riding Hood: A Detective Story Reveals Key Visual, 2nd Trailer, January 11 Premiere",
-      "summary_ar": "The previously announced Red Riding Hood: A Detective Story anime revealed a key visual,…"
-    },
-    {
-      "id": "602d334e7cbbe4d7c45dfeaece6a65f3",
-      "url": "https://myanimelist.net/news/75021593?_location=rss",
-      "source": "MyAnimeList",
-      "category": "anime",
-      "published_at": "2026-12-05T11:20:00Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796469496-275ce22511b189177c2d2a04a347f86e.jpeg",
-      "title_original": "'Akazukin, Tabi no Tochuu de Shitai to Deau.' Reveals Additional Cast, Theme Songs, Second Promo",
-      "summary_original": "The livestream event for the television anime adaptation of Aito Aoyagi's Akazukin, Tabi no Tochuu de Shitai to Deau. (Red Riding Hood: A Detective Story) novel revealed additional cast, theme songs, a second key visual (pictured), and...",
-      "title_ar": "'Akazukin, Tabi no Tochuu de Shitai to Deau.' Reveals Additional Cast, Theme Songs, Second Promo",
-      "summary_ar": "The livestream event for the television anime adaptation of Aito Aoyagi's Akazukin, Tabi no Tochuu de Shitai to Deau. (Red Riding Hood: A Detective Story) novel revealed additional cast, theme songs, a second key visual (pictured), and..."
-    },
-    {
-      "id": "d38c89cdb362f2ba975bef8ec0c3be39",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-05/mercedes-and-the-waning-moon-tv-anime-reveals-3rd-promo-video-theme-song-artists/.244488",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-05T11:00:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK4/cms/news.10/244488/pv-cut-6.jpg",
-      "title_original": "Mercedes and the Waning Moon TV Anime Reveals 3rd Promo Video, Theme Song Artists",
-      "summary_original": "East of Eden, Nagi Yanagi perform themes for series debuting on January 10",
-      "title_ar": "Mercedes and the Waning Moon TV Anime Reveals 3rd Promo Video, Theme Song Artists",
-      "summary_ar": "East of Eden, Nagi Yanagi perform themes for series debuting on January 10"
-    },
-    {
-      "id": "1b499456cd4d80ef59000369a4094447",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-05/emaqi-adds-ginva-dont-call-it-blue-4-more-manga-in-december/.244480",
-      "source": "Anime News Network",
-      "category": "manga",
-      "published_at": "2026-12-05T10:15:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ6/cms/news.10/244480/261204-ginva-pr.jpg",
-      "title_original": "emaqi Adds Ginva, Don't Call It Blue, 4 More Manga in December",
-      "summary_original": "The Daishowa Robot Investigations, Heisei Holdout Sumire-chan, A Nobody Like Me Could Never Deserve the Prince's Proposal! more debut in English digitally",
-      "title_ar": "emaqi Adds Ginva, Don't Call It Blue, 4 More Manga in December",
-      "summary_ar": "The Daishowa Robot Investigations, Heisei Holdout Sumire-chan, A Nobody Like Me Could Never Deserve the Prince's Proposal! more debut in English digitally"
-    },
-    {
-      "id": "86776a6f325d4b9f95859c4b08bca4e8",
-      "url": "https://animecorner.me/umamusume-character-inspiration-win-variation-dies-at-18/",
-      "source": "Anime Corner",
-      "category": "anime",
-      "published_at": "2026-12-05T10:12:27Z",
-      "image": "https://static.animecorner.me/2026/12/1796465406-79d441953acf792c08528e2c807711a3-1024x576.png",
-      "title_original": "Umamusume Character Inspiration Win Variation Dies at 18",
-      "summary_original": "Win Variation, the retired racehorse who inspired a character in Uma Musume: Pretty Derby,…",
-      "title_ar": "Umamusume Character Inspiration Win Variation Dies at 18",
-      "summary_ar": "Win Variation, the retired racehorse who inspired a character in Uma Musume: Pretty Derby,…"
-    },
-    {
-      "id": "2affdb9b22bd21ae2390d032096b0194",
-      "url": "https://myanimelist.net/news/75021462?_location=rss",
-      "source": "MyAnimeList",
-      "category": "anime",
-      "published_at": "2026-12-05T09:45:45Z",
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796463834-742463d9481720a5ada8e33a98b6578b.jpeg",
-      "title_original": "'Tougen Anki: Nikko Kegon no Taki-hen' Announces Supporting Cast Pair",
-      "summary_original": "The official website for the Tougen Anki: Nikko Kegon no Taki-hen (Tougen Anki: Nikko Kegon Falls Arc) television anime announced supporting cast pair on Saturday. The first part of the second season adapting Yura Urushibara's action...",
-      "title_ar": "'Tougen Anki: Nikko Kegon no Taki-hen' Announces Supporting Cast Pair",
-      "summary_ar": "The official website for the Tougen Anki: Nikko Kegon no Taki-hen (Tougen Anki: Nikko Kegon Falls Arc) television anime announced supporting cast pair on Saturday. The first part of the second season adapting Yura Urushibara's action..."
-    },
-    {
-      "id": "cd9c2d14e2da79ea73bc530b61acab37",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-05/new-n-american-based-yuri-manga-publisher-prism-shell-announces-1st-3-licenses/.244486",
-      "source": "Anime News Network",
-      "category": "manga",
-      "published_at": "2026-12-05T09:15:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gL3/cms/news.10/244486/261204-cover-pairing-gear.png.jpg",
-      "title_original": "New N. American-Based Yuri Manga Publisher Prism Shell Announces 1st 3 Licenses",
-      "summary_original": "Publisher to release 2 anthologies, Rei Kyouso's Pairing Gear manga in spring 2027",
-      "title_ar": "New N. American-Based Yuri Manga Publisher Prism Shell Announces 1st 3 Licenses",
-      "summary_ar": "Publisher to release 2 anthologies, Rei Kyouso's Pairing Gear manga in spring 2027"
-    },
-    {
-      "id": "193f9726f1af7bfc32d9ea9896c3a656",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-05/independent-manga-alliance-to-launch-crowdfunding-campaign-to-release-shuho-sato-give-my-regards-to-/.244485",
-      "source": "Anime News Network",
-      "category": "manga",
-      "published_at": "2026-12-05T08:15:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gD7/cms/news.10/244485/gmrtbj-cnf.png.jpg",
-      "title_original": "Independent Manga Alliance to Launch Crowdfunding Campaign to Release Shuho Sato's Give My Regards to Black Jack Manga",
-      "summary_original": "Campaign to launch in early 2027",
-      "title_ar": "Independent Manga Alliance to Launch Crowdfunding Campaign to Release Shuho Sato's Give My Regards to Black Jack Manga",
-      "summary_ar": "Campaign to launch in early 2027"
-    },
-    {
-      "id": "c7eb37c3eb3c2ec9d545c3eb2bdf6115",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-05/manga-mavericks-licenses-mata-yuki-food-on-the-frontier-ohtori-master-soushen-the-spirit-medium-/.244484",
-      "source": "Anime News Network",
-      "category": "manga",
-      "published_at": "2026-12-05T07:15:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g9I/cms/news.10/244484/food-on-the-frontier-cover-front.png.jpg",
-      "title_original": "Manga Mavericks Licenses Mata Yuki's Food on the Frontier, Ohtori's Master Soushen the Spirit Medium Manga",
-      "summary_original": "Both manga debut digitally in early 2027",
-      "title_ar": "Manga Mavericks Licenses Mata Yuki's Food on the Frontier, Ohtori's Master Soushen the Spirit Medium Manga",
-      "summary_ar": "Both manga debut digitally in early 2027"
-    },
-    {
-      "id": "a5d8ecdd18155a561363409cd3d2e977",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-05/hidive-to-stream-wit-studio-original-tv-anime-lona-the-dangers-in-my-heart-season-3-anime-in-spring-/.244483",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-05T05:50:32Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEG/cms/news.10/244483/lona-jpn-teaserart-2000x3000.jpg",
-      "title_original": "HIDIVE to Stream Wit Studio's Original TV Anime LONA, The Dangers in My Heart Season 3 Anime in Spring 2027",
-      "summary_original": "Service to stream both series in U.S., Canada, U.K., Ireland, Australia, New Zealand",
-      "title_ar": "HIDIVE to Stream Wit Studio's Original TV Anime LONA, The Dangers in My Heart Season 3 Anime in Spring 2027",
-      "summary_ar": "Service to stream both series in U.S., Canada, U.K., Ireland, Australia, New Zealand"
-    },
-    {
-      "id": "69c23a456e4470f85e7b5eb325792efe",
-      "url": "https://animecorner.me/takopis-original-sin-movie-reveals-second-key-visual-first-13-minutes-available-on-youtube/",
-      "source": "Anime Corner",
-      "category": "anime",
-      "published_at": "2026-12-05T05:45:18Z",
-      "image": "https://static.animecorner.me/2026/12/1796449405-38291b93d1973bc4e54c0c782bee2a25.png",
-      "title_original": "Takopi’s Original Sin Movie Reveals Second Key Visual, First 13 Minutes Available on YouTube",
-      "summary_original": "Takopi’s Original Sin -Thank You, See You Tomorrow- anime film revealed its second key visual and released the first 13 minutes of the movie on YouTube.",
-      "title_ar": "Takopi’s Original Sin Movie Reveals Second Key Visual, First 13 Minutes Available on YouTube",
-      "summary_ar": "Takopi’s Original Sin -Thank You, See You Tomorrow- anime film revealed its second key visual and released the first 13 minutes of the movie on YouTube."
-    },
-    {
-      "id": "0c5bbefff738fb0e823aacb242df3990",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-04/star-detective-precure-cure-mystique-joins-street-fighter-6-posing/.244475",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-05T04:59:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g7E/youtube/BFgw9QV2GSE.jpg",
-      "title_original": "Star Detective Precure's Cure Mystique Joins Street Fighter 6 Posing",
-      "summary_original": "Cure Answer had her turn. Now it's time for her partner",
-      "title_ar": "Star Detective Precure's Cure Mystique Joins Street Fighter 6 Posing",
-      "summary_ar": "Cure Answer had her turn. Now it's time for her partner"
+      "title_original": "Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History - Polygon.com",
+      "summary_original": "Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History Polygon.com",
+      "title_ar": "Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History - Polygon.com",
+      "summary_ar": "Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History Polygon.com",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
     }
   ]
 }
