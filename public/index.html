@@ -86,6 +86,12 @@
               <option value="all">كل المصادر</option>
             </select>
           </div>
+
+          <div class="source-select-wrap">
+            <select id="genre-filter" aria-label="تصفية حسب التصنيف">
+              <option value="all">كل التصنيفات</option>
+            </select>
+          </div>
         </div>
       </div>
     </div>
@@ -118,7 +124,20 @@
       <div class="modal-body">
         <div class="modal-meta">
           <span id="modal-source" class="source-badge"></span>
+          <span id="modal-score" class="score-badge hidden"></span>
           <span id="modal-time" class="time-text"></span>
+        </div>
+
+        <div id="modal-genres" class="genre-list hidden"></div>
+
+        <div id="modal-video-wrap" class="modal-video-wrap hidden">
+          <iframe
+            id="modal-video-frame"
+            src=""
+            title="عرض تشويقي"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
         </div>
 
         <div class="modal-lang-block modal-ar-block">
@@ -134,6 +153,7 @@
         </div>
 
         <div class="modal-actions">
+          <button type="button" id="modal-copy-btn" class="btn-copy-share">📋 نسخ للنشر</button>
           <a id="modal-source-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-source-primary">
             المصدر الأصلي ↗
           </a>

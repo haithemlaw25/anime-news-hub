@@ -27,11 +27,13 @@
     lastUpdated: null,
     selectedCategory: "all",
     selectedSource: "all",
+    selectedGenre: "all",
     searchQuery: "",
     globalLang: "ar",
     cardLangOverrides: new Map(),
     visibleCount: PAGE_SIZE,
     readIds: loadReadIds(),
+    activeModalArticle: null,
   };
 
   const dom = {
@@ -46,6 +48,7 @@
     countManhwa: document.getElementById("count-manhwa"),
     searchInput: document.getElementById("search-input"),
     sourceFilter: document.getElementById("source-filter"),
+    genreFilter: document.getElementById("genre-filter"),
     statusBanner: document.getElementById("status-banner"),
     newsGrid: document.getElementById("news-grid"),
     paginationWrap: document.getElementById("pagination-wrap"),
@@ -58,11 +61,16 @@
     modalCategory: document.getElementById("modal-category"),
     modalNewBadge: document.getElementById("modal-new-badge"),
     modalSource: document.getElementById("modal-source"),
+    modalScore: document.getElementById("modal-score"),
     modalTime: document.getElementById("modal-time"),
+    modalGenres: document.getElementById("modal-genres"),
+    modalVideoWrap: document.getElementById("modal-video-wrap"),
+    modalVideoFrame: document.getElementById("modal-video-frame"),
     modalTitleAr: document.getElementById("modal-title-ar"),
     modalSummaryAr: document.getElementById("modal-summary-ar"),
     modalTitleOriginal: document.getElementById("modal-title-original"),
     modalSummaryOriginal: document.getElementById("modal-summary-original"),
+    modalCopyBtn: document.getElementById("modal-copy-btn"),
     modalSourceLink: document.getElementById("modal-source-link"),
   };
 
@@ -218,11 +226,50 @@
     }
   }
 
+  function populateGenreFilter(articles) {
+    const previous = state.selectedGenre;
+    const genreSet = new Set();
+    for (const article of articles) {
+      if (Array.isArray(article.genres)) {
+        for (const g of article.genres) {
+          if (g) genreSet.add(g);
+        }
+      }
+    }
+    const genres = Array.from(genreSet).sort((a, b) => a.localeCompare(b));
+
+    dom.genreFilter.replaceChildren();
+    const allOption = document.createElement("option");
+    allOption.value = "all";
+    allOption.textContent = "كل التصنيفات";
+    dom.genreFilter.appendChild(allOption);
+
+    for (const genre of genres) {
+      const option = document.createElement("option");
+      option.value = genre;
+      option.textContent = genre;
+      dom.genreFilter.appendChild(option);
+    }
+
+    if (genres.includes(previous)) {
+      dom.genreFilter.value = previous;
+    } else {
+      state.selectedGenre = "all";
+      dom.genreFilter.value = "all";
+    }
+  }
+
   function getBaseFilteredArticles() {
     const query = state.searchQuery.trim().toLowerCase();
     return state.articles.filter((article) => {
       if (state.selectedSource !== "all" && article.source !== state.selectedSource) {
         return false;
+      }
+      if (state.selectedGenre !== "all") {
+        const genres = Array.isArray(article.genres) ? article.genres : [];
+        if (!genres.includes(state.selectedGenre)) {
+          return false;
+        }
       }
       if (!query) return true;
       const haystack = [
@@ -319,6 +366,13 @@
       newBadge.textContent = "جديد";
       badges.appendChild(newBadge);
     }
+
+    if (article.youtube_id) {
+      const pvBadge = document.createElement("span");
+      pvBadge.className = "pv-badge";
+      pvBadge.textContent = "🎬 عرض تشويقي";
+      badges.appendChild(pvBadge);
+    }
     media.appendChild(badges);
 
     const body = document.createElement("div");
@@ -337,13 +391,33 @@
     timeText.textContent = formatArabicRelativeTime(article.published_at);
     timeText.title = article.published_at || "";
 
-    meta.append(sourceBadge, timeText);
+    meta.append(sourceBadge);
+    if (article.score !== null && article.score !== undefined) {
+      const scoreBadge = document.createElement("span");
+      scoreBadge.className = "score-badge";
+      scoreBadge.textContent = `★ ${article.score}%`;
+      meta.appendChild(scoreBadge);
+    }
+    meta.appendChild(timeText);
 
     const titleEl = document.createElement("h2");
     titleEl.className = "card-title";
 
     const summaryEl = document.createElement("p");
     summaryEl.className = "card-summary";
+
+    const genresList = Array.isArray(article.genres) ? article.genres.slice(0, 3) : [];
+    let genresWrap = null;
+    if (genresList.length > 0) {
+      genresWrap = document.createElement("div");
+      genresWrap.className = "genre-list";
+      for (const genre of genresList) {
+        const pill = document.createElement("span");
+        pill.className = "genre-pill";
+        pill.textContent = genre;
+        genresWrap.appendChild(pill);
+      }
+    }
 
     const footer = document.createElement("div");
     footer.className = "card-footer";
@@ -359,6 +433,15 @@
       applyCardLanguage(card, article, next);
     });
 
+    const copyBtn = document.createElement("button");
+    copyBtn.type = "button";
+    copyBtn.className = "btn-copy-share";
+    copyBtn.textContent = "📋 نسخ للنشر";
+    copyBtn.addEventListener("click", (event) => {
+      event.stopPropagation();
+      copySocialPost(article, copyBtn);
+    });
+
     const sourceLink = document.createElement("a");
     sourceLink.className = "card-source-link";
     sourceLink.href = article.url || "#";
@@ -370,8 +453,12 @@
       markAsRead(article.id);
     });
 
-    footer.append(cardLangBtn, sourceLink);
-    body.append(meta, titleEl, summaryEl, footer);
+    footer.append(cardLangBtn, copyBtn, sourceLink);
+    if (genresWrap) {
+      body.append(meta, titleEl, summaryEl, genresWrap, footer);
+    } else {
+      body.append(meta, titleEl, summaryEl, footer);
+    }
     card.append(media, body);
 
     applyCardLanguage(card, article, getCardLang(article.id));
@@ -433,7 +520,26 @@
     }
   }
 
+  async function copySocialPost(article, btnEl) {
+    const title = article.title_ar || article.title_original || "";
+    const summary = article.summary_ar || article.summary_original || "";
+    const postText = `🔥 ${title}\n\n${summary}\n\n📰 اقرأ التفاصيل والمزيد عبر نبض الأوتاكو:\nhttps://otakunews.pages.dev`;
+    try {
+      await navigator.clipboard.writeText(postText);
+      const originalLabel = "📋 نسخ للنشر";
+      btnEl.textContent = "✓ تم النسخ";
+      btnEl.classList.add("is-copied");
+      setTimeout(() => {
+        btnEl.textContent = originalLabel;
+        btnEl.classList.remove("is-copied");
+      }, 2000);
+    } catch {
+      // Ignore clipboard permission errors
+    }
+  }
+
   function openModal(article) {
+    state.activeModalArticle = article;
     markAsRead(article.id);
 
     const categoryKey = CATEGORY_LABELS[article.category] ? article.category : "anime";
@@ -447,8 +553,36 @@
     dom.modalImage.alt = article.title_ar || article.title_original || "صورة الخبر";
 
     dom.modalSource.textContent = article.source || "مصدر";
+    if (article.score !== null && article.score !== undefined) {
+      dom.modalScore.textContent = `★ ${article.score}%`;
+      dom.modalScore.classList.remove("hidden");
+    } else {
+      dom.modalScore.classList.add("hidden");
+    }
     dom.modalTime.textContent = formatArabicRelativeTime(article.published_at);
     dom.modalTime.title = article.published_at || "";
+
+    const modalGenres = Array.isArray(article.genres) ? article.genres.slice(0, 3) : [];
+    dom.modalGenres.replaceChildren();
+    if (modalGenres.length > 0) {
+      for (const genre of modalGenres) {
+        const pill = document.createElement("span");
+        pill.className = "genre-pill";
+        pill.textContent = genre;
+        dom.modalGenres.appendChild(pill);
+      }
+      dom.modalGenres.classList.remove("hidden");
+    } else {
+      dom.modalGenres.classList.add("hidden");
+    }
+
+    if (article.youtube_id) {
+      dom.modalVideoFrame.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(article.youtube_id)}`;
+      dom.modalVideoWrap.classList.remove("hidden");
+    } else {
+      dom.modalVideoFrame.src = "";
+      dom.modalVideoWrap.classList.add("hidden");
+    }
 
     dom.modalTitleAr.textContent = article.title_ar || article.title_original || "";
     dom.modalTitleAr.dir = "auto";
@@ -471,6 +605,9 @@
 
   function closeModal() {
     if (dom.modal.classList.contains("hidden")) return;
+    dom.modalVideoFrame.src = "";
+    dom.modalVideoWrap.classList.add("hidden");
+    state.activeModalArticle = null;
     dom.modal.classList.add("hidden");
     document.body.style.overflow = "";
   }
@@ -489,7 +626,7 @@
   async function loadNews() {
     renderSkeletons();
     try {
-      const response = await fetch(`./data/news.json?v=${Date.now()}`, {
+      const response = await fetch(`./data/news.json?t=${Date.now()}`, {
         cache: "no-store",
       });
       if (!response.ok) {
@@ -506,6 +643,7 @@
 
       updateLastUpdatedDisplay();
       populateSourceFilter(state.articles);
+      populateGenreFilter(state.articles);
       render();
     } catch (error) {
       dom.newsGrid.replaceChildren();
@@ -538,6 +676,18 @@
       state.selectedSource = dom.sourceFilter.value;
       state.visibleCount = PAGE_SIZE;
       render();
+    });
+
+    dom.genreFilter.addEventListener("change", () => {
+      state.selectedGenre = dom.genreFilter.value;
+      state.visibleCount = PAGE_SIZE;
+      render();
+    });
+
+    dom.modalCopyBtn.addEventListener("click", () => {
+      if (state.activeModalArticle) {
+        copySocialPost(state.activeModalArticle, dom.modalCopyBtn);
+      }
     });
 
     dom.searchInput.addEventListener("input", () => {
