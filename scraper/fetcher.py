@@ -37,6 +37,8 @@ GROQ_MODELS_URL = "https://api.groq.com/openai/v1/models".strip()
 GROQ_PREFERRED_MODELS = (
     "llama-3.1-8b-instant",
     "llama-3.3-70b-versatile",
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b",
 )
 GROQ_TEMPERATURE = 0.3
 GROQ_MAX_RETRIES = 3
@@ -418,13 +420,17 @@ def verify_groq_api(groq_api_key: str) -> str | None:
 
         models_data = resp.json().get("data") or []
         available_ids = [m.get("id") for m in models_data if isinstance(m, dict) and m.get("id")]
-        if not available_ids:
-            logger.error("Groq pre-flight failed: no models returned.")
+        safe_ids = [
+            m for m in available_ids
+            if not any(bad in m.lower() for bad in ("guard", "whisper", "tts"))
+        ]
+        if not safe_ids:
+            logger.error("Groq pre-flight failed: no chat/translation models available.")
             return None
 
         chosen_model = next(
-            (m for m in GROQ_PREFERRED_MODELS if m in available_ids),
-            available_ids[0],
+            (m for m in GROQ_PREFERRED_MODELS if m in safe_ids),
+            safe_ids[0],
         )
         logger.info("Groq pre-flight succeeded; using model=%s", chosen_model)
         return chosen_model
