@@ -29,16 +29,19 @@ REQUEST_TIMEOUT = 10
 MAX_WORKERS = 8
 MAX_ARTICLES = 200
 BACKFILL_LIMIT = 25
+MAX_TRANSLATIONS_PER_RUN = 40
+BATCH_SIZE = 20
 
 GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions".strip()
 GROQ_MODELS_URL = "https://api.groq.com/openai/v1/models".strip()
 GROQ_PREFERRED_MODELS = (
-    "llama-3.3-70b-versatile",
     "llama-3.1-8b-instant",
+    "llama-3.3-70b-versatile",
 )
 GROQ_TEMPERATURE = 0.3
 GROQ_MAX_RETRIES = 3
-GROQ_CALL_DELAY = 0.5
+GROQ_BATCH_DELAY = 2.5
+GROQ_BATCH_TIMEOUT = 30
 CIRCUIT_BREAKER_THRESHOLD = 3
 
 HEADERS = {
@@ -430,31 +433,24 @@ def verify_groq_api(groq_api_key: str) -> str | None:
         return None
 
 
-def translate_article_with_groq(
+def translate_batch_with_groq(
     groq_api_key: str,
     model_name: str | None,
     circuit_breaker: GroqCircuitBreaker,
-    title_original: str,
-    summary_original: str,
-) -> tuple[str, str]:
-    if not groq_api_key or not model_name or circuit_breaker.is_open or not title_original:
-        return title_original, summary_original
+    batch_items: list[dict[str, Any]],
+) -> dict[int, tuple[str, str]]:
+    if not groq_api_key or not model_name or circuit_breaker.is_open or not batch_items:
+        return {}
 
     system_prompt = (
         "You are an expert Arabic anime, manga, and manhwa news translator. "
-        "Translate the provided title and summary into natural, journalistic Modern Standard Arabic. "
-        "Keep official anime, manga, manhwa, character, and studio proper nouns accurate "
-        "(preserve well-known official titles or studio names cleanly alongside or within the Arabic text). "
-        'Return strictly valid JSON with exactly two string keys: "title_ar" and "summary_ar". '
-        'If summary_original is empty, set "summary_ar" to "".'
+        "Translate each item's 'title' and 'summary' into natural, journalistic Modern Standard Arabic. "
+        "Keep official anime, manga, manhwa, character, and studio proper nouns accurate. "
+        'Return strictly valid JSON with a single key "translations" containing an array of objects, '
+        'each with keys "id" (matching the input integer id), "title_ar", and "summary_ar". '
+        'If an item\'s "summary" is empty, set "summary_ar" to "".'
     )
-    user_payload = json.dumps(
-        {
-            "title_original": title_original,
-            "summary_original": summary_original,
-        },
-        ensure_ascii=False,
-    )
+    user_payload = json.dumps({"items": batch_items}, ensure_ascii=False)
 
     headers = {
         "Authorization": f"Bearer {groq_api_key}",
@@ -476,7 +472,7 @@ def translate_article_with_groq(
                 GROQ_API_URL,
                 headers=headers,
                 json=request_body,
-                timeout=REQUEST_TIMEOUT,
+                timeout=GROQ_BATCH_TIMEOUT,
             )
 
             if resp.status_code in (400, 401, 403, 404):
@@ -486,17 +482,17 @@ def translate_article_with_groq(
                     model_name,
                 )
                 circuit_breaker.record_failure(f"HTTP {resp.status_code}")
-                return title_original, summary_original
+                return {}
 
             if resp.status_code == 429:
                 retry_after = resp.headers.get("Retry-After")
                 try:
-                    wait_seconds = float(retry_after) if retry_after else 1.5 * (2**attempt)
+                    wait_seconds = float(retry_after) if retry_after else 2.0 * (2**attempt)
                 except ValueError:
-                    wait_seconds = 1.5 * (2**attempt)
+                    wait_seconds = 2.0 * (2**attempt)
                 if attempt == GROQ_MAX_RETRIES - 1:
                     circuit_breaker.record_failure("HTTP 429")
-                    return title_original, summary_original
+                    return {}
                 logger.warning("Groq rate limit (429); backing off %.1fs", wait_seconds)
                 time.sleep(wait_seconds)
                 continue
@@ -504,8 +500,8 @@ def translate_article_with_groq(
             if resp.status_code >= 500:
                 if attempt == GROQ_MAX_RETRIES - 1:
                     circuit_breaker.record_failure(f"HTTP {resp.status_code}")
-                    return title_original, summary_original
-                wait_seconds = 1.5 * (2**attempt)
+                    return {}
+                wait_seconds = 2.0 * (2**attempt)
                 logger.warning("Groq server error (%d); retrying in %.1fs", resp.status_code, wait_seconds)
                 time.sleep(wait_seconds)
                 continue
@@ -513,26 +509,32 @@ def translate_article_with_groq(
             resp.raise_for_status()
             content = resp.json()["choices"][0]["message"]["content"]
             parsed = json.loads(content)
+            translations_list = parsed.get("translations") or []
 
-            title_ar = str(parsed.get("title_ar") or "").strip() or title_original
-            summary_ar = (
-                str(parsed.get("summary_ar") or "").strip() or summary_original
-                if summary_original
-                else ""
-            )
+            results: dict[int, tuple[str, str]] = {}
+            for entry in translations_list:
+                if not isinstance(entry, dict) or "id" not in entry:
+                    continue
+                try:
+                    item_id = int(entry["id"])
+                except (TypeError, ValueError):
+                    continue
+                title_ar = str(entry.get("title_ar") or "").strip()
+                summary_ar = str(entry.get("summary_ar") or "").strip()
+                results[item_id] = (title_ar, summary_ar)
+
             circuit_breaker.record_success()
-            time.sleep(GROQ_CALL_DELAY)
-            return title_ar, summary_ar
+            return results
         except Exception as exc:
             if attempt == GROQ_MAX_RETRIES - 1:
-                logger.warning("Groq translation failed (%s); keeping original text.", exc)
+                logger.warning("Groq batch translation failed (%s); keeping original text.", exc)
                 circuit_breaker.record_failure(type(exc).__name__)
-                return title_original, summary_original
-            wait_seconds = 1.5 * (2**attempt)
-            logger.warning("Groq attempt %d error (%s); retrying in %.1fs", attempt + 1, exc, wait_seconds)
+                return {}
+            wait_seconds = 2.0 * (2**attempt)
+            logger.warning("Groq batch attempt %d error (%s); retrying in %.1fs", attempt + 1, exc, wait_seconds)
             time.sleep(wait_seconds)
 
-    return title_original, summary_original
+    return {}
 
 
 def main() -> None:
@@ -552,32 +554,9 @@ def main() -> None:
     with requests.Session() as session:
         session.headers.update(HEADERS)
 
-        backfill_count = 0
-        if groq_model:
-            sorted_existing = sorted(
-                merged_by_id.values(),
-                key=lambda a: a.get("published_at", ""),
-                reverse=True,
-            )
-            for article in sorted_existing:
-                if backfill_count >= BACKFILL_LIMIT or circuit_breaker.is_open:
-                    break
-                if needs_translation(article):
-                    title_ar, summary_ar = translate_article_with_groq(
-                        groq_api_key,
-                        groq_model,
-                        circuit_breaker,
-                        (article.get("title_original") or "").strip(),
-                        (article.get("summary_original") or "").strip(),
-                    )
-                    article["title_ar"] = title_ar
-                    article["summary_ar"] = summary_ar
-                    backfill_count += 1
-
-            if backfill_count:
-                logger.info("Backfill-translated %d existing articles via Groq", backfill_count)
-
         new_count = 0
+        to_translate: list[dict[str, Any]] = []
+
         for item in raw_candidates:
             article_id = item["id"]
             if article_id in merged_by_id:
@@ -589,15 +568,7 @@ def main() -> None:
             if not image_url:
                 image_url = CATEGORY_PLACEHOLDERS.get(item["category"], CATEGORY_PLACEHOLDERS["anime"])
 
-            title_ar, summary_ar = translate_article_with_groq(
-                groq_api_key,
-                groq_model,
-                circuit_breaker,
-                item["title_original"],
-                item["summary_original"],
-            )
-
-            merged_by_id[article_id] = {
+            article_obj = {
                 "id": article_id,
                 "url": item["url"],
                 "source": item["source"],
@@ -606,10 +577,67 @@ def main() -> None:
                 "image": image_url,
                 "title_original": item["title_original"],
                 "summary_original": item["summary_original"],
-                "title_ar": title_ar,
-                "summary_ar": summary_ar,
+                "title_ar": item["title_original"],
+                "summary_ar": item["summary_original"],
             }
+            merged_by_id[article_id] = article_obj
+            to_translate.append(article_obj)
             new_count += 1
+
+        backfill_candidates: list[dict[str, Any]] = []
+        if groq_model:
+            sorted_existing = sorted(
+                existing_by_id.values(),
+                key=lambda a: a.get("published_at", ""),
+                reverse=True,
+            )
+            for article in sorted_existing:
+                if len(backfill_candidates) >= BACKFILL_LIMIT:
+                    break
+                if needs_translation(article):
+                    backfill_candidates.append(merged_by_id[article["id"]])
+
+        translation_queue = (to_translate + backfill_candidates)[:MAX_TRANSLATIONS_PER_RUN]
+        translated_count = 0
+
+        if groq_model and translation_queue:
+            total_chunks = (len(translation_queue) + BATCH_SIZE - 1) // BATCH_SIZE
+            for chunk_idx in range(total_chunks):
+                if circuit_breaker.is_open:
+                    break
+                start = chunk_idx * BATCH_SIZE
+                chunk = translation_queue[start : start + BATCH_SIZE]
+                batch_payload = [
+                    {
+                        "id": idx,
+                        "title": (art.get("title_original") or "").strip(),
+                        "summary": (art.get("summary_original") or "").strip(),
+                    }
+                    for idx, art in enumerate(chunk)
+                ]
+                logger.info(
+                    "Translating batch %d/%d (%d articles) via Groq",
+                    chunk_idx + 1,
+                    total_chunks,
+                    len(chunk),
+                )
+                batch_results = translate_batch_with_groq(
+                    groq_api_key,
+                    groq_model,
+                    circuit_breaker,
+                    batch_payload,
+                )
+                for idx, art in enumerate(chunk):
+                    if idx in batch_results:
+                        t_ar, s_ar = batch_results[idx]
+                        if t_ar:
+                            art["title_ar"] = t_ar
+                        if art.get("summary_original") and s_ar:
+                            art["summary_ar"] = s_ar
+                        translated_count += 1
+
+                if chunk_idx < total_chunks - 1 and not circuit_breaker.is_open:
+                    time.sleep(GROQ_BATCH_DELAY)
 
     sorted_articles = sorted(
         merged_by_id.values(),
@@ -628,10 +656,10 @@ def main() -> None:
         fh.write("\n")
 
     logger.info(
-        "Saved %d total articles (%d new, %d backfilled) to %s",
+        "Saved %d total articles (%d new, %d translated) to %s",
         len(sorted_articles),
         new_count,
-        backfill_count,
+        translated_count,
         NEWS_JSON_PATH,
     )
 
