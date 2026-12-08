@@ -523,7 +523,8 @@
   async function copySocialPost(article, btnEl) {
     const title = article.title_ar || article.title_original || "";
     const summary = article.summary_ar || article.summary_original || "";
-    const postText = `🔥 ${title}\n\n${summary}\n\n📰 اقرأ التفاصيل والمزيد عبر نبض الأوتاكو:\nhttps://otakunews.pages.dev`;
+    const shareUrl = `${window.location.origin}/?news=${encodeURIComponent(article.id)}`;
+    const postText = `🔥 ${title}\n\n${summary}\n\n📰 اقرأ التفاصيل والمزيد عبر نبض الأوتاكو:\n${shareUrl}`;
     try {
       await navigator.clipboard.writeText(postText);
       const originalLabel = "📋 نسخ للنشر";
@@ -610,6 +611,9 @@
     state.activeModalArticle = null;
     dom.modal.classList.add("hidden");
     document.body.style.overflow = "";
+    if (new URLSearchParams(window.location.search).has("news")) {
+      window.history.replaceState({}, "", window.location.pathname);
+    }
   }
 
   function refreshRelativeTimes() {
@@ -645,6 +649,14 @@
       populateSourceFilter(state.articles);
       populateGenreFilter(state.articles);
       render();
+
+      const deepLinkId = new URLSearchParams(window.location.search).get("news");
+      if (deepLinkId) {
+        const targetArticle = state.articles.find((a) => a.id === deepLinkId);
+        if (targetArticle) {
+          openModal(targetArticle);
+        }
+      }
     } catch (error) {
       dom.newsGrid.replaceChildren();
       dom.paginationWrap.classList.add("hidden");
