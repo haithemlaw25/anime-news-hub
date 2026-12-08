@@ -4,6 +4,8 @@
   const PAGE_SIZE = 24;
   const NEW_THRESHOLD_MS = 3 * 60 * 60 * 1000;
   const READ_STORAGE_KEY = "anime_news_hub_read_ids_v1";
+  const BOOKMARKS_STORAGE_KEY = "otaku_bookmarks_v1";
+  const WATCHLIST_STORAGE_KEY = "otaku_watchlist_v1";
 
   const CATEGORY_LABELS = {
     anime: "أنمي",
@@ -29,11 +31,16 @@
     selectedSource: "all",
     selectedGenre: "all",
     searchQuery: "",
+    watchlistOnly: false,
     globalLang: "ar",
     cardLangOverrides: new Map(),
     visibleCount: PAGE_SIZE,
     readIds: loadReadIds(),
+    bookmarks: loadBookmarks(),
+    watchlist: loadWatchlist(),
     activeModalArticle: null,
+    currentUser: null,
+    fb: null,
   };
 
   const dom = {
@@ -46,9 +53,22 @@
     countAnime: document.getElementById("count-anime"),
     countManga: document.getElementById("count-manga"),
     countManhwa: document.getElementById("count-manhwa"),
+    countSaved: document.getElementById("count-saved"),
+    countWatchlist: document.getElementById("count-watchlist"),
     searchInput: document.getElementById("search-input"),
     sourceFilter: document.getElementById("source-filter"),
     genreFilter: document.getElementById("genre-filter"),
+    watchlistToggleBtn: document.getElementById("watchlist-toggle-btn"),
+    watchlistDrawer: document.getElementById("watchlist-drawer"),
+    watchlistForm: document.getElementById("watchlist-form"),
+    watchlistInput: document.getElementById("watchlist-input"),
+    watchlistFilterBtn: document.getElementById("watchlist-filter-btn"),
+    watchlistTags: document.getElementById("watchlist-tags"),
+    authLoginBtn: document.getElementById("auth-login-btn"),
+    authUserChip: document.getElementById("auth-user-chip"),
+    authUserAvatar: document.getElementById("auth-user-avatar"),
+    authUserName: document.getElementById("auth-user-name"),
+    authLogoutBtn: document.getElementById("auth-logout-btn"),
     statusBanner: document.getElementById("status-banner"),
     newsGrid: document.getElementById("news-grid"),
     paginationWrap: document.getElementById("pagination-wrap"),
@@ -71,6 +91,7 @@
     modalTitleOriginal: document.getElementById("modal-title-original"),
     modalSummaryOriginal: document.getElementById("modal-summary-original"),
     modalCopyBtn: document.getElementById("modal-copy-btn"),
+    modalBookmarkBtn: document.getElementById("modal-bookmark-btn"),
     modalSourceLink: document.getElementById("modal-source-link"),
   };
 
@@ -82,6 +103,129 @@
       return Array.isArray(parsed) ? new Set(parsed) : new Set();
     } catch {
       return new Set();
+    }
+  }
+
+  function loadBookmarks() {
+    try {
+      const raw = localStorage.getItem(BOOKMARKS_STORAGE_KEY);
+      if (!raw) return [];
+      const parsed = JSON.parse(raw);
+      return Array.isArray(parsed) ? parsed.filter((b) => b && b.id) : [];
+    } catch {
+      return [];
+    }
+  }
+
+  function saveBookmarks() {
+    try {
+      localStorage.setItem(BOOKMARKS_STORAGE_KEY, JSON.stringify(state.bookmarks));
+    } catch {
+      // Ignore storage errors
+    }
+  }
+
+  function loadWatchlist() {
+    try {
+      const raw = localStorage.getItem(WATCHLIST_STORAGE_KEY);
+      if (!raw) return [];
+      const parsed = JSON.parse(raw);
+      return Array.isArray(parsed) ? parsed.filter((k) => typeof k === "string" && k.trim()) : [];
+    } catch {
+      return [];
+    }
+  }
+
+  function saveWatchlist() {
+    try {
+      localStorage.setItem(WATCHLIST_STORAGE_KEY, JSON.stringify(state.watchlist));
+    } catch {
+      // Ignore storage errors
+    }
+  }
+
+  function isBookmarked(articleId) {
+    return state.bookmarks.some((b) => b.id === articleId);
+  }
+
+  function toBookmarkRecord(article) {
+    return {
+      id: article.id,
+      title_ar: article.title_ar || "",
+      title_original: article.title_original || "",
+      summary_ar: article.summary_ar || "",
+      summary_original: article.summary_original || "",
+      image: article.image || "",
+      url: article.url || "",
+      source: article.source || "",
+      category: article.category || "anime",
+      published_at: article.published_at || "",
+      youtube_id: article.youtube_id || null,
+      score: article.score ?? null,
+      genres: Array.isArray(article.genres) ? article.genres : [],
+    };
+  }
+
+  function updateBookmarkButtons(articleId) {
+    const saved = isBookmarked(articleId);
+    const cardBtn = dom.newsGrid.querySelector(
+      `[data-article-id="${CSS.escape(articleId)}"] .btn-bookmark`
+    );
+    if (cardBtn) {
+      cardBtn.classList.toggle("is-saved", saved);
+      cardBtn.textContent = saved ? "✅ محفوظ" : "🔖 حفظ";
+    }
+    if (state.activeModalArticle && state.activeModalArticle.id === articleId) {
+      dom.modalBookmarkBtn.classList.toggle("is-saved", saved);
+      dom.modalBookmarkBtn.textContent = saved ? "✅ محفوظ" : "🔖 حفظ";
+    }
+  }
+
+  function toggleBookmark(article) {
+    if (!article || !article.id) return;
+    if (isBookmarked(article.id)) {
+      state.bookmarks = state.bookmarks.filter((b) => b.id !== article.id);
+    } else {
+      state.bookmarks = [toBookmarkRecord(article), ...state.bookmarks];
+    }
+    saveBookmarks();
+    dom.countSaved.textContent = String(state.bookmarks.length);
+    updateBookmarkButtons(article.id);
+    if (state.selectedCategory === "saved") {
+      render();
+    }
+    syncUserDataToFirestore();
+  }
+
+  function renderWatchlistTags() {
+    dom.countWatchlist.textContent = String(state.watchlist.length);
+    dom.watchlistTags.replaceChildren();
+    if (state.watchlist.length === 0) {
+      const emptyHint = document.createElement("span");
+      emptyHint.style.fontSize = "0.78rem";
+      emptyHint.style.color = "var(--text-muted)";
+      emptyHint.textContent = "لا توجد كلمات متابعة بعد. أضف اسم أنمي أو مانغا لتصفية الأخبار.";
+      dom.watchlistTags.appendChild(emptyHint);
+      return;
+    }
+    for (const kw of state.watchlist) {
+      const tag = document.createElement("span");
+      tag.className = "watchlist-tag";
+      const label = document.createElement("span");
+      label.textContent = kw;
+      const removeBtn = document.createElement("button");
+      removeBtn.type = "button";
+      removeBtn.setAttribute("aria-label", `حذف ${kw}`);
+      removeBtn.textContent = "×";
+      removeBtn.addEventListener("click", () => {
+        state.watchlist = state.watchlist.filter((item) => item !== kw);
+        saveWatchlist();
+        renderWatchlistTags();
+        if (state.watchlistOnly) render();
+        syncUserDataToFirestore();
+      });
+      tag.append(label, removeBtn);
+      dom.watchlistTags.appendChild(tag);
     }
   }
 
@@ -259,15 +403,22 @@
     }
   }
 
-  function getBaseFilteredArticles() {
+  function getBaseFilteredArticles(sourceList = state.articles) {
     const query = state.searchQuery.trim().toLowerCase();
-    return state.articles.filter((article) => {
+    const watchlistLower = state.watchlist.map((k) => k.toLowerCase());
+    return sourceList.filter((article) => {
       if (state.selectedSource !== "all" && article.source !== state.selectedSource) {
         return false;
       }
       if (state.selectedGenre !== "all") {
         const genres = Array.isArray(article.genres) ? article.genres : [];
         if (!genres.includes(state.selectedGenre)) {
+          return false;
+        }
+      }
+      if (state.watchlistOnly && watchlistLower.length > 0) {
+        const titleText = `${article.title_original || ""} ${article.title_ar || ""}`.toLowerCase();
+        if (!watchlistLower.some((kw) => titleText.includes(kw))) {
           return false;
         }
       }
@@ -296,6 +447,7 @@
     dom.countAnime.textContent = String(counts.anime);
     dom.countManga.textContent = String(counts.manga);
     dom.countManhwa.textContent = String(counts.manhwa);
+    dom.countSaved.textContent = String(state.bookmarks.length);
   }
 
   function updateLastUpdatedDisplay() {
@@ -433,6 +585,16 @@
       applyCardLanguage(card, article, next);
     });
 
+    const bookmarkBtn = document.createElement("button");
+    bookmarkBtn.type = "button";
+    const saved = isBookmarked(article.id);
+    bookmarkBtn.className = `btn-bookmark${saved ? " is-saved" : ""}`;
+    bookmarkBtn.textContent = saved ? "✅ محفوظ" : "🔖 حفظ";
+    bookmarkBtn.addEventListener("click", (event) => {
+      event.stopPropagation();
+      toggleBookmark(article);
+    });
+
     const copyBtn = document.createElement("button");
     copyBtn.type = "button";
     copyBtn.className = "btn-copy-share";
@@ -453,7 +615,7 @@
       markAsRead(article.id);
     });
 
-    footer.append(cardLangBtn, copyBtn, sourceLink);
+    footer.append(cardLangBtn, bookmarkBtn, copyBtn, sourceLink);
     if (genresWrap) {
       body.append(meta, titleEl, summaryEl, genresWrap, footer);
     } else {
@@ -478,12 +640,26 @@
     const baseFiltered = getBaseFilteredArticles();
     updateCategoryCounts(baseFiltered);
 
-    const filtered =
-      state.selectedCategory === "all"
-        ? baseFiltered
-        : baseFiltered.filter((a) => a.category === state.selectedCategory);
+    let filtered;
+    if (state.selectedCategory === "saved") {
+      filtered = getBaseFilteredArticles(state.bookmarks);
+    } else if (state.selectedCategory === "all") {
+      filtered = baseFiltered;
+    } else {
+      filtered = baseFiltered.filter((a) => a.category === state.selectedCategory);
+    }
 
-    if (state.articles.length === 0) {
+    if (state.selectedCategory === "saved" && state.bookmarks.length === 0) {
+      dom.newsGrid.replaceChildren();
+      dom.paginationWrap.classList.add("hidden");
+      showStatusBanner(
+        "لا توجد مقالات محفوظة بعد",
+        "اضغط على زر (🔖 حفظ) في أي خبر لحفظه هنا والرجوع إليه لاحقاً."
+      );
+      return;
+    }
+
+    if (state.selectedCategory !== "saved" && state.articles.length === 0) {
       dom.newsGrid.replaceChildren();
       dom.paginationWrap.classList.add("hidden");
       showStatusBanner(
@@ -598,6 +774,7 @@
     dom.modalSummaryOriginal.dir = "auto";
 
     dom.modalSourceLink.href = article.url || "#";
+    updateBookmarkButtons(article.id);
 
     dom.modal.classList.remove("hidden");
     document.body.style.overflow = "hidden";
@@ -702,6 +879,42 @@
       }
     });
 
+    dom.modalBookmarkBtn.addEventListener("click", () => {
+      if (state.activeModalArticle) {
+        toggleBookmark(state.activeModalArticle);
+      }
+    });
+
+    dom.watchlistToggleBtn.addEventListener("click", () => {
+      const isOpen = !dom.watchlistDrawer.classList.contains("hidden");
+      dom.watchlistDrawer.classList.toggle("hidden", isOpen);
+      dom.watchlistToggleBtn.setAttribute("aria-expanded", String(!isOpen));
+    });
+
+    dom.watchlistForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const kw = dom.watchlistInput.value.trim();
+      if (!kw) return;
+      if (!state.watchlist.some((item) => item.toLowerCase() === kw.toLowerCase())) {
+        state.watchlist = [...state.watchlist, kw];
+        saveWatchlist();
+        renderWatchlistTags();
+        if (state.watchlistOnly) render();
+        syncUserDataToFirestore();
+      }
+      dom.watchlistInput.value = "";
+    });
+
+    dom.watchlistFilterBtn.addEventListener("click", () => {
+      state.watchlistOnly = !state.watchlistOnly;
+      dom.watchlistFilterBtn.setAttribute("aria-pressed", String(state.watchlistOnly));
+      state.visibleCount = PAGE_SIZE;
+      render();
+    });
+
+    dom.authLoginBtn.addEventListener("click", handleGoogleSignIn);
+    dom.authLogoutBtn.addEventListener("click", handleGoogleSignOut);
+
     dom.searchInput.addEventListener("input", () => {
       state.searchQuery = dom.searchInput.value;
       state.visibleCount = PAGE_SIZE;
@@ -744,6 +957,130 @@
     setInterval(refreshRelativeTimes, 30000);
   }
 
+  async function initFirebase() {
+    if (state.fb || !window.FIREBASE_CONFIG) return state.fb;
+    try {
+      const [appMod, authMod, fsMod] = await Promise.all([
+        import("https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js"),
+        import("https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js"),
+        import("https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js"),
+      ]);
+      const app = appMod.initializeApp(window.FIREBASE_CONFIG);
+      const auth = authMod.getAuth(app);
+      const db = fsMod.getFirestore(app);
+      state.fb = { auth, db, authMod, fsMod };
+
+      authMod.onAuthStateChanged(auth, async (user) => {
+        state.currentUser = user || null;
+        updateAuthUI(user);
+        if (user) {
+          await mergeLocalAndCloudData(user);
+        }
+      });
+      return state.fb;
+    } catch {
+      return null;
+    }
+  }
+
+  function updateAuthUI(user) {
+    if (user) {
+      dom.authLoginBtn.classList.add("hidden");
+      dom.authUserChip.classList.remove("hidden");
+      dom.authUserName.textContent = user.displayName || user.email || "مستخدم";
+      if (user.photoURL) {
+        dom.authUserAvatar.src = user.photoURL;
+        dom.authUserAvatar.classList.remove("hidden");
+      } else {
+        dom.authUserAvatar.classList.add("hidden");
+      }
+    } else {
+      dom.authLoginBtn.classList.remove("hidden");
+      dom.authUserChip.classList.add("hidden");
+    }
+  }
+
+  async function mergeLocalAndCloudData(user) {
+    if (!state.fb || !user) return;
+    try {
+      const { db, fsMod } = state.fb;
+      const userRef = fsMod.doc(db, "users", user.uid);
+      const snap = await fsMod.getDoc(userRef);
+      const cloudData = snap.exists() ? snap.data() : {};
+
+      const cloudBookmarks = Array.isArray(cloudData.bookmarks) ? cloudData.bookmarks : [];
+      const mergedMap = new Map();
+      for (const b of [...state.bookmarks, ...cloudBookmarks]) {
+        if (b && b.id && !mergedMap.has(b.id)) {
+          mergedMap.set(b.id, toBookmarkRecord(b));
+        }
+      }
+      state.bookmarks = Array.from(mergedMap.values());
+
+      const cloudWatchlist = Array.isArray(cloudData.watchlist) ? cloudData.watchlist : [];
+      const kwSet = new Set([...state.watchlist, ...cloudWatchlist].map((k) => String(k).trim()).filter(Boolean));
+      state.watchlist = Array.from(kwSet);
+
+      saveBookmarks();
+      saveWatchlist();
+      renderWatchlistTags();
+      render();
+
+      await fsMod.setDoc(
+        userRef,
+        {
+          bookmarks: state.bookmarks,
+          watchlist: state.watchlist,
+          updatedAt: new Date().toISOString(),
+        },
+        { merge: true }
+      );
+    } catch {
+      // Ignore Firestore sync errors when offline
+    }
+  }
+
+  async function syncUserDataToFirestore() {
+    if (!state.fb || !state.currentUser) return;
+    try {
+      const { db, fsMod } = state.fb;
+      const userRef = fsMod.doc(db, "users", state.currentUser.uid);
+      await fsMod.setDoc(
+        userRef,
+        {
+          bookmarks: state.bookmarks,
+          watchlist: state.watchlist,
+          updatedAt: new Date().toISOString(),
+        },
+        { merge: true }
+      );
+    } catch {
+      // Ignore Firestore sync errors
+    }
+  }
+
+  async function handleGoogleSignIn() {
+    const fb = await initFirebase();
+    if (!fb) return;
+    try {
+      const provider = new fb.authMod.GoogleAuthProvider();
+      await fb.authMod.signInWithPopup(fb.auth, provider);
+    } catch {
+      // Ignore user-cancelled popup
+    }
+  }
+
+  async function handleGoogleSignOut() {
+    if (!state.fb) return;
+    try {
+      await state.fb.authMod.signOut(state.fb.auth);
+    } catch {
+      // Ignore sign-out errors
+    }
+  }
+
+  renderWatchlistTags();
   bindEvents();
+  initFirebase();
   loadNews();
 })();

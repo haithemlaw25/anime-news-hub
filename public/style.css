@@ -521,6 +521,202 @@ body {
   display: block;
 }
 
+/* Auth, Bookmarks & Watchlist (Phase 4) */
+.btn-auth-login,
+.btn-auth-logout,
+.btn-watchlist-toggle,
+.btn-watchlist-add,
+.btn-watchlist-filter,
+.btn-bookmark {
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.btn-auth-login {
+  padding: 0.46rem 0.95rem;
+  color: #0b1120;
+  background: linear-gradient(135deg, #f8fafc, #cbd5e1);
+  border: none;
+  border-radius: 999px;
+}
+
+.btn-auth-login:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+.auth-user-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.28rem 0.65rem;
+  background: rgba(22, 32, 50, 0.85);
+  border: 1px solid var(--border-light);
+  border-radius: 999px;
+}
+
+.auth-avatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.auth-name {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.btn-auth-logout {
+  padding: 0.22rem 0.55rem;
+  font-size: 0.74rem;
+  color: #f87171;
+  background: rgba(248, 113, 113, 0.12);
+  border: 1px solid rgba(248, 113, 113, 0.3);
+  border-radius: 999px;
+}
+
+.btn-auth-logout:hover {
+  background: rgba(248, 113, 113, 0.22);
+}
+
+.btn-watchlist-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.48rem 0.85rem;
+  color: #fbbf24;
+  background: rgba(251, 191, 36, 0.12);
+  border: 1px solid rgba(251, 191, 36, 0.32);
+}
+
+.btn-watchlist-toggle:hover,
+.btn-watchlist-toggle[aria-expanded="true"] {
+  background: rgba(251, 191, 36, 0.22);
+  border-color: #fbbf24;
+}
+
+.watchlist-drawer {
+  padding: 0.85rem 1rem;
+  background: rgba(15, 23, 42, 0.88);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.watchlist-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.watchlist-form {
+  display: flex;
+  flex: 1;
+  min-width: 240px;
+  gap: 0.45rem;
+}
+
+.watchlist-form input {
+  flex: 1;
+  font-family: inherit;
+  font-size: 0.85rem;
+  padding: 0.45rem 0.75rem;
+  color: var(--text-primary);
+  background: rgba(22, 32, 50, 0.9);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm);
+  outline: none;
+}
+
+.watchlist-form input:focus {
+  border-color: var(--accent);
+}
+
+.btn-watchlist-add {
+  padding: 0.45rem 0.9rem;
+  color: #0b1120;
+  background: var(--accent);
+  border: none;
+  border-radius: var(--radius-sm);
+}
+
+.btn-watchlist-filter {
+  padding: 0.45rem 0.85rem;
+  color: var(--text-secondary);
+  background: rgba(22, 32, 50, 0.8);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm);
+}
+
+.btn-watchlist-filter[aria-pressed="true"] {
+  color: #0b1120;
+  background: #fbbf24;
+  border-color: #fbbf24;
+}
+
+.watchlist-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.watchlist-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.22rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #fde68a;
+  background: rgba(251, 191, 36, 0.14);
+  border: 1px solid rgba(251, 191, 36, 0.3);
+}
+
+.watchlist-tag button {
+  background: none;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  font-size: 0.9rem;
+  line-height: 1;
+  padding: 0;
+}
+
+.btn-bookmark {
+  font-size: 0.76rem;
+  padding: 0.34rem 0.68rem;
+  border-radius: var(--radius-sm);
+  background: rgba(15, 23, 42, 0.55);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-light);
+}
+
+.btn-bookmark:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.btn-bookmark.is-saved {
+  color: #34d399;
+  border-color: rgba(52, 211, 153, 0.55);
+  background: rgba(52, 211, 153, 0.14);
+}
+
 .card-body {
   display: flex;
   flex-direction: column;

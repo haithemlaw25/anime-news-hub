@@ -43,6 +43,16 @@
             <span class="lang-icon" aria-hidden="true">🌐</span>
             <span id="global-lang-label">عرض النص الأصلي</span>
           </button>
+
+          <button type="button" id="auth-login-btn" class="btn-auth-login">
+            <span>تسجيل الدخول بغوغل</span>
+          </button>
+
+          <div id="auth-user-chip" class="auth-user-chip hidden">
+            <img id="auth-user-avatar" src="" alt="" class="auth-avatar" />
+            <span id="auth-user-name" class="auth-name"></span>
+            <button type="button" id="auth-logout-btn" class="btn-auth-logout">تسجيل الخروج</button>
+          </div>
         </div>
       </div>
 
@@ -63,6 +73,10 @@
           <button type="button" class="tab-btn" data-category="manhwa">
             <span>مانهوا</span>
             <span class="tab-count" id="count-manhwa">0</span>
+          </button>
+          <button type="button" class="tab-btn" data-category="saved">
+            <span>🔖 المحفوظات</span>
+            <span class="tab-count" id="count-saved">0</span>
           </button>
         </nav>
 
@@ -92,7 +106,31 @@
               <option value="all">كل التصنيفات</option>
             </select>
           </div>
+
+          <button type="button" id="watchlist-toggle-btn" class="btn-watchlist-toggle" aria-expanded="false">
+            <span>⭐ أنمياتي</span>
+            <span class="tab-count" id="count-watchlist">0</span>
+          </button>
         </div>
+      </div>
+
+      <div id="watchlist-drawer" class="watchlist-drawer hidden">
+        <div class="watchlist-row">
+          <form id="watchlist-form" class="watchlist-form">
+            <input
+              type="text"
+              id="watchlist-input"
+              placeholder="أضف اسم أنمي أو مانغا (مثل: Conan, Solo Leveling)..."
+              aria-label="إضافة كلمة مفتاحية لقائمة المتابعة"
+              autocomplete="off"
+            />
+            <button type="submit" class="btn-watchlist-add">إضافة</button>
+          </form>
+          <button type="button" id="watchlist-filter-btn" class="btn-watchlist-filter" aria-pressed="false">
+            تصفية حسب أنمياتي
+          </button>
+        </div>
+        <div id="watchlist-tags" class="watchlist-tags"></div>
       </div>
     </div>
   </header>
@@ -153,6 +191,7 @@
         </div>
 
         <div class="modal-actions">
+          <button type="button" id="modal-bookmark-btn" class="btn-bookmark">🔖 حفظ</button>
           <button type="button" id="modal-copy-btn" class="btn-copy-share">📋 نسخ للنشر</button>
           <a id="modal-source-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-source-primary">
             المصدر الأصلي ↗
@@ -168,6 +207,7 @@
     </div>
   </footer>
 
+  <script src="./firebase-config.js" defer></script>
   <script src="./app.js" defer></script>
 </body>
 </html>
