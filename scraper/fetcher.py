@@ -519,8 +519,17 @@ def translate_batch_with_groq(
             if content.startswith("```"):
                 content = re.sub(r"^```(?:json)?\s*", "", content, flags=re.I)
                 content = re.sub(r"\s*```$", "", content)
+            if not content.startswith("{") and not content.startswith("["):
+                match = re.search(r"(\{[\s\S]*\}|\[[\s\S]*\])", content)
+                if match:
+                    content = match.group(1)
             parsed = json.loads(content)
-            translations_list = parsed.get("translations") or []
+            if isinstance(parsed, list):
+                translations_list = parsed
+            elif isinstance(parsed, dict):
+                translations_list = parsed.get("translations") or []
+            else:
+                translations_list = []
 
             results: dict[int, tuple[str, str]] = {}
             for entry in translations_list:
@@ -533,6 +542,9 @@ def translate_batch_with_groq(
                 title_ar = str(entry.get("title_ar") or "").strip()
                 summary_ar = str(entry.get("summary_ar") or "").strip()
                 results[item_id] = (title_ar, summary_ar)
+
+            if not results:
+                logger.warning("Groq batch returned 0 parsed translations; raw=%s", content[:300])
 
             circuit_breaker.record_success()
             return results
