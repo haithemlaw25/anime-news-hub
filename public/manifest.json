@@ -1,0 +1,19 @@
+{
+  "name": "نبض الأوتاكو | أخبار الأنمي والمانغا",
+  "short_name": "نبض الأوتاكو",
+  "description": "مجمع أخبار الأنمي والمانغا والمانهوا المحدث تلقائياً مع ترجمة عربية فورية.",
+  "start_url": "/",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -4,7 +4,40 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>نبض الأوتاكو | أخبار الأنمي والمانغا والمانهوا بالعربية</title>
-  <meta name="description" content="مجمع أخبار الأنمي والمانغا والمانهوا المحدث تلقائياً مع ترجمة عربية فورية من أشهر المصادر العالمية." />
+  <meta name="description" content="مجمع أخبار الأنمي والمانغا والمانهوا المحدث تلقائياً كل 20 دقيقة مع ترجمة عربية فورية وعروض تشويقية من أشهر المصادر العالمية." />
+  <meta name="keywords" content="أخبار الأنمي, أخبار المانغا, أخبار المانهوا, ويبتون, عروض تشويقية, أنمي مترجم, نبض الأوتاكو, Anime News Arabic" />
+  <meta name="theme-color" content="#0b1120" />
+  <link rel="canonical" href="https://otakunews.pages.dev/" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="نبض الأوتاكو" />
+  <meta property="og:title" content="نبض الأوتاكو | أخبار الأنمي والمانغا والمانهوا بالعربية" />
+  <meta property="og:description" content="مجمع أخبار الأنمي والمانغا والمانهوا المحدث تلقائياً مع ترجمة عربية فورية من أشهر المصادر العالمية." />
+  <meta property="og:url" content="https://otakunews.pages.dev/" />
+  <meta property="og:locale" content="ar_AR" />
+  <meta property="og:image" content="https://otakunews.pages.dev/icon.svg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="نبض الأوتاكو | أخبار الأنمي والمانغا والمانهوا بالعربية" />
+  <meta name="twitter:description" content="مجمع أخبار الأنمي والمانغا والمانهوا المحدث تلقائياً مع ترجمة عربية فورية." />
+  <meta name="twitter:image" content="https://otakunews.pages.dev/icon.svg" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsMediaOrganization",
+    "name": "نبض الأوتاكو",
+    "url": "https://otakunews.pages.dev/",
+    "logo": "https://otakunews.pages.dev/icon.svg",
+    "inLanguage": "ar",
+    "description": "مجمع أخبار الأنمي والمانغا والمانهوا المحدث تلقائياً مع ترجمة عربية فورية من أشهر المصادر العالمية."
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -119,6 +152,9 @@
   </header>
 
   <main class="container main-content">
+    <!-- Top Ad Slot (paste Monetag script/tag inside; hidden automatically when empty) -->
+    <div id="ad-slot-top" class="ad-slot"></div>
+
     <section id="status-banner" class="status-banner hidden" aria-live="polite"></section>
 
     <section id="news-grid" class="news-grid" aria-live="polite"></section>
@@ -173,6 +209,9 @@
           <h3 id="modal-title-original" dir="auto"></h3>
           <p id="modal-summary-original" dir="auto"></p>
         </div>
+
+        <!-- Modal Ad Slot (paste Monetag script/tag inside; hidden automatically when empty) -->
+        <div id="ad-slot-modal" class="ad-slot"></div>
 
         <div class="modal-actions">
           <button type="button" id="modal-bookmark-btn" class="btn-bookmark">🔖 حفظ</button>

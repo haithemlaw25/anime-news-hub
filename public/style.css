@@ -1208,6 +1208,17 @@ body {
   padding-block: 1rem;
 }
 
+.ad-slot {
+  margin-block: 0.75rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ad-slot:empty {
+  display: none;
+}
+
 .footer-inner p {
   margin: 0;
   text-align: center;

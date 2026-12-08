@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://otakunews.pages.dev/sitemap.xml
