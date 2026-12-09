@@ -1,6 +1,84 @@
 {
-  "last_updated": "2026-12-09T19:30:46Z",
+  "last_updated": "2026-12-09T20:51:28Z",
   "articles": [
+    {
+      "id": "9fa6c4e7c8442acf247218f7bbacfec3",
+      "url": "https://anilist.co/manga/220819",
+      "source": "AniList",
+      "category": "manhwa",
+      "published_at": "2026-12-09T20:47:36Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx220819-VCydwgu28ewt.jpg",
+      "title_original": "New Manhwa Announcement: Gwansangboneun Byeonhosa Han Tae-Ju",
+      "summary_original": "Han Tae-Ju, a late-blooming lawyer, was barely scraping by with a part-time job at a convenience store, having no clients. The day after he paid 1 million won as a consultation fee to a suspicious old man at a fortune-telling shop he’d...",
+      "title_ar": "إعلان مانهوا جديد: Gwansangboneun Byeonhosa Han Tae-Ju",
+      "summary_ar": "هان تاي-جو، محامٍ متأخر النمو، كان يكاد ينجو من خلال عمل جزئي في متجر بقالة، دون وجود أي عملاء. في اليوم التالي بعد أن دفع مليون وون كرسوم استشارة لرجل مسن مشبوه في محل تنبؤات.",
+      "youtube_id": null,
+      "genres": [
+        "Drama",
+        "Fantasy"
+      ],
+      "score": null
+    },
+    {
+      "id": "28a27cfac42e368eacf1b143e65f7721",
+      "url": "https://myanimelist.net/news/75038780?_location=rss",
+      "source": "MyAnimeList",
+      "category": "manga",
+      "published_at": "2026-12-09T20:38:43Z",
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1796848519-95f5ab4f668a01952ff11de11cc4c323.jpeg",
+      "title_original": "Manga 'Yancha Gal no Anjou-san' Gets Anime Adaptation",
+      "summary_original": "Mangaka Yuuichi Katou's official X announced on Thursday that an anime adaptation of the Yancha Gal no Anjou-san (Anjo the Mischievous Gal) manga is in production. Katou began serializing the school romcom manga in Young King magazine...",
+      "title_ar": "مانغا 'Yancha Gal no Anjou-san' يحصل على تعديل أنيمي",
+      "summary_ar": "أعلن المانجاكا يوييتشي كاتو عبر حسابه الرسمي X يوم الخميس أن تعديل أنيمي للمانغا Yancha Gal no Anjou-san (أنجو الفتاة المشاغبة) قيد الإنتاج. بدأ كاتو في نشر مانغا الرومانسية المدرسية في مجلة Young King.",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
+      "id": "763d7fe43f7d241038ef785507128965",
+      "url": "https://comicbook.com/anime/news/fantasy-webtoon-anime-readies-for-2027-launch-with-epic-trailer-watch-now/",
+      "source": "ComicBook Anime",
+      "category": "manhwa",
+      "published_at": "2026-12-09T20:21:00Z",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Doom-Breaker-Webtoon-anime-trailer.jpg?w=1056",
+      "title_original": "Fantasy Webtoon Anime Readies for 2027 Launch With Epic Trailer – Watch Now",
+      "summary_original": "Image courtesy of Sublimation One of the many webtoon anime adaptations arriving in 2027 is gearing up for an epic release with an impressive trailer and staff reveal. Webtoon anime adaptations have become a popular trend over the past...",
+      "title_ar": "أنيمي ويب تون فانتازيا يستعد لإطلاق 2027 مع عرض تشويقي ملحمي – شاهد الآن",
+      "summary_ar": "الصورة مقدمة من Sublimation. أحد العديد من تعديلات أنيمي الويبتون التي ستصل في 2027 يستعد لإصدار ملحمي مع عرض تشويقي مبهر وكشف عن طاقم العمل. أصبحت تعديلات أنيمي الويبتون اتجاهًا شائعًا في الفترة الأخيرة.",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
+      "id": "7619457506ccf7b929aa024e5d95a5b3",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWlrTTI0SlVTcjYyaXdHTGFPQ2RkQkdVTkRxWnJ0cFYyeWNENDRoZmVqMnQ3OC1CUFNnMUtIZXRIMTEzcDAyQS0tX3BpRVp3eWFCcklRQmhoMnhCX0F2TmRJQzd4V2pNY3NBNVJsR2x1bjBmVzM0UkhES052ZmVaUkUzRGpsZHBMT2tna3Fn?oc=5",
+      "source": "Crunchyroll News",
+      "category": "manga",
+      "published_at": "2026-12-09T20:00:00Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "J-Novel Club to Bring A Wild Last Boss Appeared! Manga and More to Print in July 2027 - Crunchyroll",
+      "summary_original": "J-Novel Club to Bring A Wild Last Boss Appeared! Manga and More to Print in July 2027 Crunchyroll",
+      "title_ar": "J-Novel Club سيطبع مانغا 'A Wild Last Boss Appeared!' والمزيد في يوليو 2027 - Crunchyroll",
+      "summary_ar": "J-Novel Club سيطبع مانغا 'A Wild Last Boss Appeared!' والمزيد في يوليو 2027 عبر Crunchyroll",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
+      "id": "76ebb7da59fbb6adeb695493be82a372",
+      "url": "https://gamerant.com/solo-leveling-cha-hae-in-strongest-weapons-ranked/",
+      "source": "GameRant Anime",
+      "category": "manhwa",
+      "published_at": "2026-12-09T19:30:15Z",
+      "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/solo-leveling-cha-hae-in-strongest-weapons.jpg",
+      "title_original": "Ranking Cha Hae-In's Strongest Weapons in Solo Leveling",
+      "summary_original": "Explore Cha Hae-In's strongest weapons in Solo Leveling, from her signature sword to the Demon King's Longsword.",
+      "title_ar": "تصنيف أقوى أسلحة تشا هاي-إن في Solo Leveling",
+      "summary_ar": "استكشف أقوى أسلحة تشا هاي-إن في Solo Leveling، من سيفها المميز إلى سيف الملك الشيطاني الطويل.",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
     {
       "id": "fbc2c2352dd316868a7e1c79781757af",
       "url": "https://screenrant.com/jujutsu-kaisen-anime-guide-filler-episodes/",
@@ -3640,72 +3718,6 @@
       "summary_original": "The official website of the Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made (Magical Buffs: The Support Caster Is Stronger Than He Realized!) television anime revealed additional cast, staff, the ending theme, and a third...",
       "title_ar": "مسلسل \"Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made\" يكشف عن طاقم إضافي، وفريق العمل، وموسيقى النهاية، والعرض الترويجي الثالث",
       "summary_ar": "أفصحت الموقع الرسمي لأنمي Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made (Magical Buffs: The Support Caster Is Stronger Than He Realized!) عن طاقم إضافي، وفريق العمل، وموسيقى النهاية، والعرض الترويجي الثالث."
-    },
-    {
-      "id": "71d06304c1e067500f7c445dba0e8b7b",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQlJtQ1Z0Vk1EYUVGdE50UGF3QlNicUlsMUUwTGVFdVpGWEY5aU14b3FJMXp0amd1WmRLcFNrbVRESTRodDh0bDMwbkdhTW5heE1kWEd1WEtXTDBVN2djT2ItUkN1YmY4WnFsX3N1YzJpU2hlbDZJdEVIc0lYUDdEVQ?oc=5",
-      "source": "Polygon Anime",
-      "category": "anime",
-      "published_at": "2026-12-08T02:18:00Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "Nintendo Switch Officially Lets You Keep 11 Free Games If You Act Immediately - Polygon.com",
-      "summary_original": "Nintendo Switch Officially Lets You Keep 11 Free Games If You Act Immediately Polygon.com",
-      "title_ar": "ننتندو سويتش يتيح لك رسميًا الاحتفاظ بـ 11 لعبة مجانية إذا تصرفت فورًا - Polygon.com",
-      "summary_ar": "ننتندو سويتش يتيح لك رسميًا الاحتفاظ بـ 11 لعبة مجانية إذا تصرفت فورًا Polygon.com",
-      "youtube_id": null,
-      "genres": [],
-      "score": null
-    },
-    {
-      "id": "118471b9d39594397c3eac9c4b15ddd8",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSnllMUVoczUxUDNkX2pPMG1FZENxYlBJaXFkdHNCRkZXRlVzLWV2RUxjLUc0OEtzZG9TX3dfdVFDYm1vdWo0eF8zM0ZLNlRBZXc1UFp4eDVYT1dlZWZiQlBkQUZzOTY0bG9fYVpIbXh2cW82cjlMdnNTSTlZcFoyLUpPVngwQUxXZVQ3SlJST0F5WHk4NkZXbTRRbjdSeGdYaTZVNDM4NjdweEQyS2VlRlE4UnpOQQ?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-08T02:17:00Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "A Tale of the Secret Saint Stage Play Trailer Unveils Cast Visuals in Costume - Crunchyroll",
-      "summary_original": "A Tale of the Secret Saint Stage Play Trailer Unveils Cast Visuals in Costume Crunchyroll",
-      "title_ar": "عرض تشويقي لمسرحية A Tale of the Secret Saint يكشف عن صور الممثلين بالزي - Crunchyroll",
-      "summary_ar": "عرض تشويقي لمسرحية A Tale of the Secret Saint يكشف عن صور الممثلين بالزي - Crunchyroll",
-      "youtube_id": null,
-      "genres": [],
-      "score": null
-    },
-    {
-      "id": "79b18e82cce8b30be8c3deee86ac3619",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-07/musicians-hiroyuki-sawano-kohta-yamamoto-to-play-greatest-hits-from-attack-on-titan-live-on-youtube/.244554",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-08T02:00:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH7/youtube/4vyulc_fWzQ.jpg",
-      "title_original": "Musicians Hiroyuki Sawano, Kohta Yamamoto to Play Greatest Hits from Attack on Titan Live on YouTube",
-      "summary_original": "1st of 6 live videos debuts on Tuesday",
-      "title_ar": "الموسيقيان هيرويكي سوانو، وكوختا ياماموتو سيؤديان أشهر أغاني Attack on Titan مباشرة على يوتيوب",
-      "summary_ar": "أول فيديو من ستة فيديوهات مباشرة سيُعرض يوم الثلاثاء"
-    },
-    {
-      "id": "20c406baf303395d3a9b83fe992341a4",
-      "url": "https://gamerant.com/best-anime-like-solo-leveling/",
-      "source": "GameRant Anime",
-      "category": "manhwa",
-      "published_at": "2026-12-08T01:31:14Z",
-      "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/09/anime-like-solo-leveling-to-watch-tomb-raider-king-and-overgeared-with-sung.jpg",
-      "title_original": "25 Best Anime Like Solo Leveling",
-      "summary_original": "The Solo Leveling movie should be released in 2027, so die-hard fans should watch these anime in the meantime.",
-      "title_ar": "أفضل 25 أنمي شبيهاً بـ Solo Leveling",
-      "summary_ar": "من المتوقع صدور فيلم Solo Leveling في عام 2027، لذا ينبغي على المعجبين المتحمسين مشاهدة هذه الأنميات في الوقت الحالي."
-    },
-    {
-      "id": "42c5ca752546e5875f968bb88f2714c3",
-      "url": "https://animecorner.me/gachiakuta-season-2-reveals-new-trailer-and-2027-release-date/",
-      "source": "Anime Corner",
-      "category": "anime",
-      "published_at": "2026-12-08T01:28:37Z",
-      "image": "https://static.animecorner.me/2026/12/1796693287-e05b0a8be677b1817ae7fbf664417d9e.png",
-      "title_original": "Gachiakuta Season 2 Reveals New Trailer and 2027 Release Date",
-      "summary_original": "Gachiakuta Season 2 has revealed its second trailer, showing new footage from the upcoming sequel along with a 2027 release date.",
-      "title_ar": "الموسم الثاني من Gachiakuta يكشف عن عرض ترويجي جديد وتاريخ الإصدار 2027",
-      "summary_ar": "كشف الموسم الثاني من Gachiakuta عن عرضه الترويجي الثاني، الذي يعرض لقطات جديدة من الجزء القادم مع تحديد تاريخ الإصدار في عام 2027."
     }
   ]
 }
