@@ -1,6 +1,66 @@
 {
-  "last_updated": "2026-12-09T01:02:03Z",
+  "last_updated": "2026-12-09T02:24:39Z",
   "articles": [
+    {
+      "id": "e2d4c9a0560eacf48404b25d463a6588",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-08/the-seven-deadly-sins-four-knights-of-the-apocalypse-manga-to-enter-final-arc/.244608",
+      "source": "Anime News Network",
+      "category": "manga",
+      "published_at": "2026-12-09T01:38:53Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG6/cms/news.5/185458/four-knights-01.jpeg",
+      "title_original": "The Seven Deadly Sins: Four Knights of the Apocalypse Manga to Enter Final Arc",
+      "summary_original": "Sequel series teases start of final arc on December 23",
+      "title_ar": "مانجا Four Knights of the Apocalypse من سلسلة The Seven Deadly Sins ستدخل القوس النهائي",
+      "summary_ar": "السلسلة المكملة تلمّح إلى بدء القوس النهائي في 23 ديسمبر",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
+      "id": "58b2e9813c8d8560f55b8c5d433007f3",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByOTNlNFNKZG51S2YtV0VMVEdXTFVLckR4VnhBNUJDZlNfeE52Vm8tbDdOb1RFYVM2UTFodzRoVVFsN291OTcwRUNreFFtOXNQLWl2bFg2a05TTU1ZMnlrSnFUb1NqOE14N3YxN0c1dEZyX19RVjBzdGhn0gGOAUFVX3lxTE03UTRVZXROaEpwanRCaHdaRTJtS3ZsdFNWbWR3U3R5blJxZjlYMm9HUTNGXzlneG1qUGJGX2N2bnR0X2lFNnVNZG1XUFkxZ0dBdUZ3Y3FQQjVvRUFMR1QwS1VUTmNGYTRxMWJjUFNFb1I0N3RlcV9ydzFFeVBOWTUzR0trcFhjNUZacXVpcmc?oc=5",
+      "source": "Korean Webtoon News",
+      "category": "manhwa",
+      "published_at": "2026-12-09T01:16:00Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Naver Webtoon to expand merchandise offerings after pop-ups draw 65,000 - Chosunbiz",
+      "summary_original": "Naver Webtoon to expand merchandise offerings after pop-ups draw 65,000 Chosunbiz",
+      "title_ar": "Naver ويبتون سيُوسّع عروض البضائع بعد أن جذبت المتاجر المؤقتة 65,000 زائر - Chosunbiz",
+      "summary_ar": "Naver ويبتون سيُوسّع عروض البضائع بعد أن جذبت المتاجر المؤقتة 65,000 زائر – Chosunbiz",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
+      "id": "9b10d0b740bd9de1e3848b299ddf9733",
+      "url": "https://www.cbr.com/frieren-apothecary-diaries-maomao-fantasy-makeover/",
+      "source": "CBR Anime",
+      "category": "manga",
+      "published_at": "2026-12-09T01:00:12Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/videoframe_54001.png",
+      "title_original": "Frieren Artist Gives The Apothecary Diaries’ Maomao a Gorgeous Fantasy Makeover",
+      "summary_original": "Frieren manga artist Tsukasa Abe unveils jaw-dropping artwork inspired by one of Fall 2026's most compelling anime heroines.",
+      "title_ar": "فنان Frieren يمنح شخصية Maamoo من The Apothecary Diaries تحولًا خياليًا رائعًا",
+      "summary_ar": "فنان مانجا Frieren تسوكاسا أبي يكشف عن عمل فني مذهل مستوحى من إحدى بطلات الأنمي الأكثر إقناعًا في خريف 2026",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
+      "id": "075300dfb9812fd9934426d6be45e94e",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-08/corpse-party-ii-darkness-distortion-game-gets-delay-to-july-22-new-switch-2-version/.244603",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-09T01:00:00Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g5C/youtube/JZHILWGkHU0.jpg",
+      "title_original": "Corpse Party II: Darkness Distortion Game Gets Delay to July 22, New Switch 2 Version",
+      "summary_original": "Game launches for Switch, PS4, PS5, PC with digital Switch 2 release on same day",
+      "title_ar": "لعبة Corpse Party II: Darkness Distortion تُؤجل إلى 22 يوليو، نسخة Switch 2 الجديدة",
+      "summary_ar": "اللعبة تُطلق على Switch وPS4 وPS5 وPC مع إصدار رقمي لـ Switch 2 في نفس اليوم",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
     {
       "id": "fc9114f8e1b0895dc88eb6b40157f705",
       "url": "https://anilist.co/manga/220804",
@@ -3469,54 +3529,6 @@
       "youtube_id": null,
       "genres": [],
       "score": null
-    },
-    {
-      "id": "5503c2b8d8d8f3e1a5788a672c789e42",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-07/webtoon-expands-canvas-translation-beta-to-7-regions/.244544",
-      "source": "Anime News Network",
-      "category": "manga",
-      "published_at": "2026-12-07T13:45:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJC/cms/news.8/224522/thumb_basic.png.jpg",
-      "title_original": "WEBTOON Expands CANVAS Translation Beta to 7 Regions",
-      "summary_original": "Program allows eligible creators to make their series available in English, Spanish, French, German, Indonesian, Thai, Traditional Chinese",
-      "title_ar": "ويبتون توسّع نسخة بيتا للترجمة على CANVAS إلى 7 مناطق",
-      "summary_ar": "يتيح البرنامج للمبدعين المؤهلين نشر سلاسلهم باللغات الإنجليزية والإسبانية والفرنسية والألمانية والإندونيسية والتايلاندية والصينية التقليدية"
-    },
-    {
-      "id": "e45aed7f67435f10be2229d560609964",
-      "url": "https://www.animenewsnetwork.com/review/black-clover-season-2/episode-180/.244514",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-07T13:30:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gMV/cms/episode-review.5/244514/black-clover-s2-e10.png.jpg",
-      "title_original": "Black Clover Season 2 ‒ Episode 180",
-      "summary_original": "A giant mecha-house fights a giant blob monster? In my shonen anime? Now we’re talkin’.",
-      "title_ar": "Black Clover موسم 2 ‒ الحلقة 180",
-      "summary_ar": "منزل ميكا عملاق يقاتل وحشًا هلاميًا ضخمًا؟ في أنمي شونن الخاص بي؟ الآن نتحدث بجدية."
-    },
-    {
-      "id": "c59424d6b78d44a2d0fc7905771a4340",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-07/2026-world-webtoon-festival-draws-more-than-30000-visitors/.244542",
-      "source": "Anime News Network",
-      "category": "manga",
-      "published_at": "2026-12-07T13:15:00Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEB/cms/news.10/244542/news-261207-2-4.jpg",
-      "title_original": "2026 World Webtoon Festival Draws More Than 30,000 Visitors",
-      "summary_original": "3rd annual event featured 67 companies, organizations; showcased 200+ webtoon titles through exhibitions, pop-up stores, interactive programs",
-      "title_ar": "مهرجان ويبتون العالمي 2026 يجذب أكثر من 30,000 زائر",
-      "summary_ar": "الفعالية السنوية الثالثة ضمت 67 شركة ومنظمة؛ عرضت أكثر من 200 عنوان ويبتون عبر المعارض والمتاجر المؤقتة والبرامج التفاعلية"
-    },
-    {
-      "id": "26e051e96490a59d6cd7d13b53ab2f21",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRV9SanlGZnNSSktubHA2OXdUMnNIaHBpRGR6SHZISUpFb2VmZ0RCSFh6SC1XYXlxU0diMml3aTFkQnJwRHotRk4ydGNJTlVleWRxRThqdDJobmhpM0JoRWdRYmtrbVBpSTFIV0xGczIyeGlxcHhoVnBxNFRSLXUtRjRGMU9VZGlwYWFpeWFNcHdBY0VTbnN2Mi1TbnBJUDFJdmFqOTBvMkk1Z091d1NFbGZ2WFhmUVU?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-07T13:01:00Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "Doraemon the Movie: Nobita's Steam-Powered Time Machine Publishes Full Trailer - Crunchyroll",
-      "summary_original": "Doraemon the Movie: Nobita's Steam-Powered Time Machine Publishes Full Trailer Crunchyroll",
-      "title_ar": "دورايمون الفيلم: آلة الزمن البخارية لنوبتا تنشر عرض تشويقي كامل - Crunchyroll",
-      "summary_ar": "دورايمون الفيلم: آلة الزمن البخارية لنوبتا تنشر عرض تشويقي كامل - Crunchyroll"
     }
   ]
 }
