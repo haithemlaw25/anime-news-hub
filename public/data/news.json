@@ -1,6 +1,79 @@
 {
-  "last_updated": "2026-12-10T06:09:03Z",
+  "last_updated": "2026-12-10T08:27:35Z",
   "articles": [
+    {
+      "id": "083d391586c1f8ae69746b983706ee30",
+      "url": "https://anilist.co/anime/220733",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-10T08:24:13Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220733-eFqqcVGyRi5a.jpg",
+      "title_original": "New Anime Announcement: Hinekure Kishi to Fuwafuwa Hime-sama: Kojou Gurashi to Chiisana Ouchi",
+      "summary_original": "The knight Lux fully intended to decline the engagement to Princess Cronya, despite the request coming from her father, the king himself. However, upon arriving, he’s surprised to find that the princess is a bit eccentric, living in an...",
+      "title_ar": "إعلان جديد للأنمي: Hinekure Kishi to Fuwafuwa Hime-sama: Kojou Gurashi to Chiisana Ouchi",
+      "summary_ar": "كان الفارس لوكس يعتزم تمامًا رفض الخطوبة من الأميرة كرونيا، رغم أن الطلب جاء من والدها، الملك نفسه. ومع ذلك، عند وصوله، تفاجأ باكتشاف أن الأميرة غريبة بعض الشيء وتعيش في",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "score": null
+    },
+    {
+      "id": "875ad0d7b779fd220812496504d70ee9",
+      "url": "https://anilist.co/anime/220722",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-10T08:24:13Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220722-k5wYFdaS7oGK.jpg",
+      "title_original": "New Anime Announcement: Kuru Hi mo Neko Me~waku",
+      "summary_original": "Yuriko Murakami is a college student who is repeatedly summoned by evolved bipedal cats living in the future. Having inherited human culture, the cats adore Yuriko and look to her for guidance, but their strange requests lead to a...",
+      "title_ar": "إعلان جديد للأنمي: Kuru Hi mo Neko Me~waku",
+      "summary_ar": "يورِيكو موراكامي طالبة جامعية تُستدعى مرارًا من قبل قطط ثنائية القوائم متطورة تعيش في المستقبل. بعد أن ورثت هذه القطط الثقافة البشرية، تعشق يورِيكو وتلجأ إليها للحصول على الإرشاد، لكن طلباتهم الغريبة تؤدي إلى",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "score": null
+    },
+    {
+      "id": "92a6394b524c930d34a02e9d0333e11e",
+      "url": "https://anilist.co/anime/220698",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-10T08:24:13Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220698-ozmRYczY0UIk.jpg",
+      "title_original": "New Anime Announcement: Douluo Dalu 3: Longwang Chuanshuo",
+      "summary_original": "In an era of highly advanced soul-tool technology, humanity has conquered the oceans and discovered new continents, pushing the power of soul masters to its zenith. Meanwhile, soul beasts face extinction, driven to the brink by...",
+      "title_ar": "إعلان جديد للأنمي: Douluo Dalu 3: Longwang Chuanshuo",
+      "summary_ar": "في عصرٍ يتميز بتقنية أدوات الروح المتقدمة للغاية، سيطرت البشرية على المحيطات واكتشفت قارات جديدة، مما دفع قوة سادة الروح إلى ذروتها. وفي الوقت نفسه، تواجه وحوش الروح خطر الانقراض، مدفوعة إلى حافة الهاوية ب",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Romance"
+      ],
+      "score": null
+    },
+    {
+      "id": "b9240844c0ddeb14ee77aad20eb721fe",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-10/midori-yuma-maydare-tensei-monogatari-novels-get-anime-adaptation/.244645",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-10T07:51:26Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ8/cms/news.10/244645/maydare.jpg",
+      "title_original": "Midori Yūma's Maydare Tensei Monogatari Novels Get Anime Adaptation",
+      "summary_original": "Remake of Yūma's original story Ore-tachi no Maō wa Kore kara da. launched in 2019",
+      "title_ar": "تحصل روايات Midori Yūma Maydare Tensei Monogatari على تعديل أنمي",
+      "summary_ar": "إعادة صنع القصة الأصلية لـ Yūma بعنوان Ore-tachi no Maō wa Kore kara da. أُطلقت في 2019",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
     {
       "id": "7505302dabad661709a9687bb2f856cc",
       "url": "https://animecorner.me/one-punch-man-season-3-reveals-sneak-peek-at-new-original-ova-written-based-on-story-by-one/",
@@ -430,6 +503,21 @@
         "Romance",
         "Supernatural"
       ],
+      "score": null
+    },
+    {
+      "id": "ecdffab354dffbb3602e7fb8927a78eb",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wVEM5VHpTVW44akpJUDNlV1NpdmphNlJrYlkxUl9MT01Udkp1dHU0aGktN3phRTI5Y05oNmQtOHJDcGdHOHBIU1BnZWoyRXFsSDhqUWF1Sk5yQmE1bUFIVDdvcDF2TGs4QVdmQlU2U3FYZw?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-10T00:22:55Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "The moment Mandy went viral... - GTA 6 - Polygon.com",
+      "summary_original": "The moment Mandy went viral... - GTA 6 Polygon.com",
+      "title_ar": "اللحظة التي أصبحت فيها ماندي شائعة - GTA 6 - Polygon.com",
+      "summary_ar": "اللحظة التي أصبحت فيها ماندي شائعة - GTA 6 Polygon.com",
+      "youtube_id": null,
+      "genres": [],
       "score": null
     },
     {
@@ -3768,94 +3856,6 @@
       "summary_original": "New Manhwa Announcement on AniList.",
       "title_ar": "إعلان مانهوا جديد: Mamul Dochuksawa Mollang Yeongae",
       "summary_ar": "إعلان مانهوا جديد على AniList.",
-      "youtube_id": null,
-      "genres": [
-        "Romance"
-      ],
-      "score": null
-    },
-    {
-      "id": "f0116bd644aca89e502a0a9e34eeba99",
-      "url": "https://anilist.co/manga/220757",
-      "source": "AniList",
-      "category": "manhwa",
-      "published_at": "2026-12-08T13:37:57Z",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx220757-4HN4u4SqDhMT.png",
-      "title_original": "New Manhwa Announcement: Daerinim Salligi",
-      "summary_original": "New Manhwa Announcement on AniList.",
-      "title_ar": "إعلان مانهوا جديد: Daerinim Salligi",
-      "summary_ar": "إعلان مانهوا جديد على AniList.",
-      "youtube_id": null,
-      "genres": [
-        "Romance"
-      ],
-      "score": null
-    },
-    {
-      "id": "dcc2f4cd6ac62aab2a739b3f3fbb20da",
-      "url": "https://anilist.co/manga/220756",
-      "source": "AniList",
-      "category": "manhwa",
-      "published_at": "2026-12-08T13:37:57Z",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx220756-XCyQv1vQm7A2.jpg",
-      "title_original": "New Manhwa Announcement: Majimang Gu-Won",
-      "summary_original": "On a day when the rain is pouring down in sheets, the face of a crying boy surfaces in An Gu-Won’s memory. At a bar he visits to shake off his melancholy, an unknown man approaches him. Gu-Won, hoping the man will beat and trample him...",
-      "title_ar": "إعلان مانهوا جديد: Majimang Gu-Won",
-      "summary_ar": "في يوم تهطل فيه الأمطار بغزارة، يظهر وجه صبي يبكي في ذاكرة أن غو-ون. في حانة يزورها لتخفيف كآبته، يقترب منه رجل غامض. غو-ون يأمل أن يضربه الرجل ويدوسه.",
-      "youtube_id": null,
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "score": null
-    },
-    {
-      "id": "842433422122624f15874cc4231e8de9",
-      "url": "https://anilist.co/manga/220755",
-      "source": "AniList",
-      "category": "manhwa",
-      "published_at": "2026-12-08T13:37:57Z",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx220755-Yc7FYyF4ySSZ.jpg",
-      "title_original": "New Manhwa Announcement: Posikjaui Jjak",
-      "summary_original": "Ru-A, who had been abused since childhood and was sold to a Beta male with the promise of marriage, had lived her entire life unaware of the “Heat Cycle.” Ru-A suffers terribly every time the Heat Cycle strikes, but her Beta husband...",
-      "title_ar": "إعلان مانهوا جديد: Posikjaui Jjak",
-      "summary_ar": "رو-آ، التي تعرضت للإساءة منذ الطفولة وتم بيعها إلى رجل بيتا بوعد الزواج، عاشت طوال حياتها دون معرفة «دورة الحرارة». تعاني رو-آ بشدة في كل مرة تضرب فيها دورة الحرارة، لكن زوجها بيتا...",
-      "youtube_id": null,
-      "genres": [
-        "Drama",
-        "Hentai",
-        "Romance"
-      ],
-      "score": null
-    },
-    {
-      "id": "0ce32b10b5ecd236968225212001a04b",
-      "url": "https://anilist.co/manga/220754",
-      "source": "AniList",
-      "category": "manhwa",
-      "published_at": "2026-12-08T13:37:57Z",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx220754-jRibxmqXTbLJ.jpg",
-      "title_original": "New Manhwa Announcement: Jeonsong Hanyeoui Jeonsong Juin",
-      "summary_original": "Viscount Adrian is a perfectionist. He wants his first time with his lover to be ecstatic and successful. However, having heard from his friends that a first time isn’t easy, he comes up with a clever plan. That plan is to ask for help...",
-      "title_ar": "إعلان مانهوا جديد: Jeonsong Hanyeoui Jeonsong Juin",
-      "summary_ar": "الفارس أدريان هو شخص مثالي. يريد أن تكون ليلته الأولى مع حبيبته مبهجة وناجحة. ومع ذلك، بعد أن سمع من أصدقائه أن الليلة الأولى ليست سهلة، ابتكر خطة ذكية. الخطة هي طلب المساعدة...",
-      "youtube_id": null,
-      "genres": [
-        "Romance"
-      ],
-      "score": null
-    },
-    {
-      "id": "1f23ef46fe5263535ab950d75ece466e",
-      "url": "https://anilist.co/manga/220753",
-      "source": "AniList",
-      "category": "manhwa",
-      "published_at": "2026-12-08T13:37:57Z",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx220753-HRe6xr3f72cz.jpg",
-      "title_original": "New Manhwa Announcement: A Dareugo Eo Dareun Sai",
-      "summary_original": "The sex education I-Seung received from Ji-Ha when he was ten became a guiding principle for him. He thought it would be wonderful if, after growing into a mature adult who took good care of his body and mind, he could be with Ji-Ha...",
-      "title_ar": "إعلان مانهوا جديد: A Dareugo Eo Dareun Sai",
-      "summary_ar": "التثقيف الجنسي الذي تلقاه إي-سونغ من جي-ها عندما كان في العاشرة من عمره أصبح مبدئًا إرشاديًا له. كان يعتقد أنه سيكون رائعًا إذا، بعد أن كبر ليصبح بالغًا ناضجًا يعتني بجسده وعقله، يستطيع أن يكون مع جي-ها...",
       "youtube_id": null,
       "genres": [
         "Romance"
