@@ -36,14 +36,15 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: python scraper/fetcher.py
 
-      - name: Configure Git and push updated news.json
+      - name: Configure Git and push updated data files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain public/data/news.json)" ]; then
-            git add public/data/news.json
+          CHANGED=$(git status --porcelain public/data/news.json public/data/poster_cache.json | wc -l)
+          if [ "$CHANGED" -gt 0 ]; then
+            git add public/data/news.json public/data/poster_cache.json
             git commit -m "chore: update news feed"
             git push
           else
-            echo "No changes to public/data/news.json"
+            echo "No changes to public/data/news.json or public/data/poster_cache.json"
           fi

@@ -25,6 +25,7 @@ logger = logging.getLogger("anime_news_fetcher")
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 NEWS_JSON_PATH = BASE_DIR / "public" / "data" / "news.json"
+POSTER_CACHE_PATH = BASE_DIR / "public" / "data" / "poster_cache.json"
 
 REQUEST_TIMEOUT = 10
 MAX_WORKERS = 8
@@ -32,6 +33,7 @@ MAX_ARTICLES = 300
 MAX_TRANSLATIONS_PER_RUN = 48
 BATCH_SIZE = 8
 TITLE_SIMILARITY_THRESHOLD = 0.85
+MAX_ANILIST_LOOKUPS = 15
 
 GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions".strip()
 GROQ_MODELS_URL = "https://api.groq.com/openai/v1/models".strip()
@@ -47,6 +49,18 @@ GROQ_BATCH_DELAY = 2.5
 GROQ_BATCH_TIMEOUT = 30
 CIRCUIT_BREAKER_THRESHOLD = 3
 
+OTAKU_KEYWORDS = (
+    "anime", "manga", "manhwa", "manhua", "donghua", "webtoon", "manhwa",
+    "light novel", "web novel", "isekai", "shonen", "seinen", "shojo",
+    "ova", "cour", "episodic", "episode",
+    "crunchyroll", "anilist", "myanimelist", "mal",
+    "shueisha", "kodansha", "kadokawa", "mappa", "ufotable", "toei",
+    "أنمي", "مانغا", "مانهوا", "دونغهوا", "رواية خفيفة", "ويب تون",
+    "نوفل", "رواية", "موسم", "حلقة", "موسم", "موسم",
+)
+
+GOOGLE_IMAGE_DOMAINS = ("googleusercontent.com", "gstatic.com", "google.com")
+
 HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -57,7 +71,6 @@ HEADERS = {
     "Accept-Language": "en-US,en;q=0.9,ja;q=0.8",
 }
 
-# (feed_url, source_name, fallback_url, category)
 RSS_SOURCES: list[tuple[str, str, str | None, str]] = [
     # Anime (English - 8 sources)
     ("https://www.animenewsnetwork.com/all/rss.xml?ann-edition=us", "Anime News Network", None, "anime"),
@@ -78,7 +91,7 @@ RSS_SOURCES: list[tuple[str, str, str | None, str]] = [
     ),
     ("https://honeysanime.com/feed/", "Honey's Anime", None, "anime"),
     ("https://www.siliconera.com/feed/", "Siliconera", None, "anime"),
-    # Anime (Arabic - 2 sources)
+    # Anime (Arabic - 2 sources
     (
         "https://news.google.com/rss/search?q=anime+site:animemaw.com+OR+site:otakalk.com&hl=ar&gl=EG&ceid=EG:ar",
         "Arabic Anime News",
@@ -111,13 +124,6 @@ RSS_SOURCES: list[tuple[str, str, str | None, str]] = [
         None,
         "manga",
     ),
-    # Manga (Arabic - 1 source)
-    (
-        "https://news.google.com/rss/search?q=manhwa+site:tapas.io&hl=ar&gl=EG&ceid=EG:ar",
-        "Arabic Manga News",
-        None,
-        "manga",
-    ),
     # Manhwa (English - 2 sources)
     (
         "https://news.google.com/rss/search?q=webtoon+manhwa+adaptation+OR+release&hl=en-US&gl=US&ceid=US:en",
@@ -131,39 +137,12 @@ RSS_SOURCES: list[tuple[str, str, str | None, str]] = [
         None,
         "manhwa",
     ),
-    # Manhwa (Arabic - 1 source)
-    (
-        "https://news.google.com/rss/search?q=manhwa+site:lezhin.com&hl=en-US&gl=US&ceid=US:en",
-        "Lezhin Comics",
-        None,
-        "manhwa",
-    ),
     # Donghua (Chinese animation - 1 source)
     (
         "https://news.google.com/rss/search?q=donghua+site:bilibili.com&hl=en-US&gl=US&ceid=US:en",
         "Bilibili Donghua",
         None,
         "donghua",
-    ),
-    # Light Novels & Web Novels (English - 2 sources)
-    (
-        "https://www.wuxiaworld.com/feed/",
-        "Wuxia World",
-        None,
-        "web-novel",
-    ),
-    (
-        "https://comicbook.com/feed/",
-        "ComicBook.com",
-        None,
-        "web-novel",
-    ),
-    # Light Novels (Arabic - 1 source)
-    (
-        "https://news.google.com/rss/search?q=%22light%20novel%22+site:novel-full.com&hl=ar&gl=EG&ceid=EG:ar",
-        "Arabic Light Novels",
-        None,
-        "light-novel",
     ),
 ]
 
@@ -195,6 +174,24 @@ MANGA_KEYWORDS = (
 )
 
 
+def is_otaku_relevant(title: str, summary: str, tags: list[str] = None) -> bool:
+    combined = f"{title} {summary}".lower()
+    if any(kw in combined for kw in OTAKU_KEYWORDS):
+        return True
+    if tags:
+        for tag in tags:
+            if any(kw in tag.lower() for kw in OTAKU_KEYWORDS):
+                return True
+    return False
+
+
+def is_google_image(url: str | None) -> bool:
+    if not url:
+        return False
+    lower = url.lower()
+    return any(domain in lower for domain in GOOGLE_IMAGE_DOMAINS)
+
+
 def _build_placeholder_svg(label: str, accent: str, secondary: str) -> str:
     svg = (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">'
@@ -218,7 +215,6 @@ def _build_placeholder_svg(label: str, accent: str, secondary: str) -> str:
     encoded = base64.b64encode(svg.encode("utf-8")).decode("ascii")
     return f"data:image/svg+xml;base64,{encoded}"
 
-
 CATEGORY_PLACEHOLDERS = {
     "anime": _build_placeholder_svg("ANIME", "#38bdf8", "#0c4a6e"),
     "manga": _build_placeholder_svg("MANGA", "#10b981", "#064e3b"),
@@ -229,13 +225,12 @@ CATEGORY_PLACEHOLDERS = {
     "web-novel": _build_placeholder_svg("WEB NOVEL", "#06b6d4", "#197462"),
 }
 
-
 def compute_article_id(url: str) -> str:
     return hashlib.md5(url.encode("utf-8")).hexdigest()
 
 
 def normalize_title_for_dedup(title: str) -> str:
-    return re.sub(r"[^a-z0-9\u0600-\u06ff]+", " ", (title or "").lower()).strip()
+    return re.sub(r"[^a-z0-9؀-ۿ]+", " ", (title or "").lower()).strip()
 
 
 def is_duplicate_story(candidate_title: str, existing_norm_titles: list[str]) -> bool:
@@ -294,6 +289,8 @@ def is_valid_image_url(candidate: str | None) -> bool:
     if not lowered or lowered.startswith("data:image/gif"):
         return False
     if "1x1" in lowered or ("pixel" in lowered and lowered.endswith(".gif")):
+        return False
+    if is_google_image(lowered):
         return False
     return lowered.startswith("http://") or lowered.startswith("https://")
 
@@ -364,14 +361,26 @@ def extract_entry_image(entry: Any, entry_url: str) -> str | None:
 
 def fetch_og_image(session: requests.Session, article_url: str) -> str | None:
     try:
-        response = session.get(article_url, timeout=REQUEST_TIMEOUT)
+        response = session.get(
+            article_url,
+            headers=HEADERS,
+            timeout=4,
+            stream=True,
+            chunk_size=8192,
+        )
         response.raise_for_status()
-        soup = BeautifulSoup(response.text, "html.parser")
-        meta = soup.find("meta", attrs={"property": re.compile(r"^og:image$", re.I)})
-        if meta and meta.get("content"):
-            resolved = urljoin(article_url, str(meta["content"]).strip())
-            if is_valid_image_url(resolved):
-                return resolved
+        content = b""
+        for i, chunk in enumerate(response.iter_content(chunk_size=8192)):
+            if i >= 3:
+                break
+            content += chunk
+        soup = BeautifulSoup(content, "html.parser")
+        for prop in ("property", "name"):
+            meta = soup.find("meta", attrs={prop: re.compile(r"^og:image$", re.I)})
+            if meta and meta.get("content"):
+                resolved = urljoin(article_url, str(meta["content"]).strip())
+                if is_valid_image_url(resolved):
+                    return resolved
     except Exception as exc:
         logger.debug("Could not extract og:image from %s: %s", article_url, exc)
     return None
@@ -394,7 +403,7 @@ def classify_article(title: str, summary: str) -> str | None:
     if "novel" in combined:
         return "novel"
     if "hentai" in combined or "adult" in combined:
-        return "manhwa"  # adult content typically manhwa in this context
+        return "manhwa"
     return None
 
 
@@ -419,17 +428,110 @@ def detect_nsfw(title: str, summary: str) -> bool:
     return any(kw in combined for kw in nsfw_keywords)
 
 
+def load_poster_cache() -> dict[str, str]:
+    if not POSTER_CACHE_PATH.exists():
+        return {}
+    try:
+        with POSTER_CACHE_PATH.open("r", encoding="utf-8") as fh:
+            return json.load(fh)
+    except Exception:
+        return {}
+
+
+def save_poster_cache(cache: dict[str, str]) -> None:
+    with POSTER_CACHE_PATH.open("w", encoding="utf-8") as fh:
+        json.dump(cache, fh, ensure_ascii=False, indent=2)
+
+
+def normalize_title_for_cache(title: str) -> str:
+    return re.sub(r"[^\w\s]", "", title.lower()).strip()
+
+
+def fetch_anilist_cover(title: str) -> str | None:
+    query = """
+    query ($search: String) {
+      Page(pageSize: 1) {
+        media(search: $search, type: [ANIME, MANGA, LIGHT_NOVEL], status: PUBLISHING, isAdult: false) {
+          coverImage { large }
+        }
+      }
+    }
+    """
+    try:
+        resp = requests.post(
+            "https://graphql.anilist.co",
+            headers={**HEADERS, "Content-Type": "application/json", "Accept": "application/json"},
+            json={"query": query, "variables": {"search": title}},
+            timeout=REQUEST_TIMEOUT,
+        )
+        resp.raise_for_status()
+        data = resp.json().get("data", {}).get("page", {}).get("media", [])
+        if data and data[0].get("coverImage", {}).get("large"):
+            return data[0]["coverImage"]["large"]
+    except Exception as e:
+        logger.debug("AniList cover lookup failed for '%s': %s", title, e)
+    return None
+
+
+def fetch_fallback_cover(title: str) -> str | None:
+    try:
+        resp = requests.get(
+            f"https://api.jikan.moe/v4/anime",
+            params={"q": title, "limit": 1},
+            headers=HEADERS,
+            timeout=REQUEST_TIMEOUT,
+        )
+        resp.raise_for_status()
+        data = resp.json()
+        if data.get("data"):
+            img = data["data"][0].get("image", {}).get("large")
+            if img:
+                return img
+    except Exception:
+        pass
+    return None
+
+
+def lookup_missing_covers(cached_posters: dict[str, str], items: list[dict[str, Any]]) -> dict[str, str]:
+    lookups_remaining = MAX_ANILIST_LOOKUPS
+    new_assignments = {}
+
+    for item in items:
+        article_id = item["id"]
+        if item.get("image"):
+            continue
+        title = item.get("title_original", "") or ""
+        norm_title = normalize_title_for_cache(title)
+        if norm_title in cached_posters:
+            new_assignments[article_id] = cached_posters[norm_title]
+            continue
+
+        if lookups_remaining <= 0:
+            break
+
+        cover = fetch_anilist_cover(title)
+        if not cover:
+            cover = fetch_fallback_cover(title)
+
+        if cover and is_valid_image_url(cover):
+            cached_posters[norm_title] = cover
+            new_assignments[article_id] = cover
+            lookups_remaining -= 1
+            time.sleep(0.4)
+
+    return new_assignments
+
+
 def fetch_rss_with_timeout(
     session: requests.Session,
     feed_url: str,
     source_name: str,
-    category: str,
     timeout: int = REQUEST_TIMEOUT,
 ) -> list[dict[str, Any]]:
     try:
         response = session.get(feed_url, headers=HEADERS, timeout=timeout)
         response.raise_for_status()
-        return parse_rss_content(response.content, source_name, category)
+        return parse_rss_content(response.content, source_name)
     except requests.Timeout:
         logger.warning("Timeout fetching %s from %s after %ds", source_name, feed_url, timeout)
         return []
@@ -441,7 +543,7 @@ def fetch_rss_with_timeout(
 def parse_rss_content(
     content: bytes,
     source_name: str,
-    category: str,
+    category: str = "anime",
 ) -> list[dict[str, Any]]:
     articles: list[dict[str, Any]] = []
     parsed = feedparser.parse(content)
@@ -461,34 +563,36 @@ def parse_rss_content(
                 raw_summary = first_content.get("value") or ""
 
         summary_original = clean_summary(raw_summary)
+
+        entry_tags = entry.get("tags", [])
+        tag_names = [t.get("term") or t if isinstance(t, str) else str(t) for t in entry_tags]
+
+        if not is_otaku_relevant(title_original, summary_original, tag_names):
+            continue
+
         published_at = parse_to_utc_iso(
             entry.get("published") or entry.get("updated"),
             entry.get("published_parsed") or entry.get("updated_parsed"),
         )
         image_candidate = extract_entry_image(entry, url)
-        content_html = ""
-        if entry.get("content") and isinstance(entry["content"][0], dict):
-            content_html = entry["content"][0].get("value") or ""
-        youtube_id = extract_youtube_id(url, entry.get("summary") or "", content_html)
+        youtube_id = extract_youtube_id(url, entry.get("summary") or "", raw_summary)
         is_nsfw = detect_nsfw(title_original, summary_original)
         detected_category = classify_article(title_original, summary_original) or category
 
-        articles.append(
-            {
-                "id": compute_article_id(url),
-                "url": url,
-                "source": source_name,
-                "category": detected_category,
-                "published_at": published_at,
-                "image_candidate": image_candidate,
-                "title_original": title_original,
-                "summary_original": summary_original,
-                "youtube_id": youtube_id,
-                "genres": [],
-                "score": None,
-                "isNSFW": is_nsfw,
-            }
-        )
+        articles.append({
+            "id": compute_article_id(url),
+            "url": url,
+            "source": source_name,
+            "category": detected_category,
+            "published_at": published_at,
+            "image_candidate": image_candidate,
+            "title_original": title_original,
+            "summary_original": summary_original,
+            "youtube_id": youtube_id,
+            "genres": [],
+            "score": None,
+            "isNSFW": is_nsfw,
+        })
     return articles
 
 
@@ -499,7 +603,7 @@ def _parse_rss_url(
     category: str = "anime",
 ) -> list[dict[str, Any]]:
     logger.info("Fetching RSS feed: %s (%s) [category: %s]", source_name, feed_url, category)
-    return fetch_rss_with_timeout(session, feed_url, source_name, category)
+    return fetch_rss_with_timeout(session, feed_url, source_name)
 
 
 def fetch_rss_source(
@@ -594,22 +698,20 @@ def fetch_anilist_announcements() -> list[dict[str, Any]]:
                     else None
                 )
                 is_nsfw = detect_nsfw(f"{prefix}: {title}", desc)
-                articles.append(
-                    {
-                        "id": compute_article_id(site_url),
-                        "url": site_url,
-                        "source": "AniList",
-                        "category": category,
-                        "published_at": now_iso,
-                        "image_candidate": img_url if is_valid_image_url(img_url) else None,
-                        "title_original": f"{prefix}: {title}",
-                        "summary_original": desc,
-                        "youtube_id": youtube_id,
-                        "genres": media.get("genres") or [],
-                        "score": media.get("averageScore"),
-                        "isNSFW": is_nsfw,
-                    }
-                )
+                articles.append({
+                    "id": compute_article_id(site_url),
+                    "url": site_url,
+                    "source": "AniList",
+                    "category": category,
+                    "published_at": now_iso,
+                    "image_candidate": img_url if is_valid_image_url(img_url) else None,
+                    "title_original": f"{prefix}: {title}",
+                    "summary_original": desc,
+                    "youtube_id": youtube_id,
+                    "genres": media.get("genres") or [],
+                    "score": media.get("averageScore"),
+                    "isNSFW": is_nsfw,
+                })
         logger.info("Collected %d items from AniList", len(articles))
     except Exception as exc:
         logger.error("Failed to fetch AniList announcements: %s", exc)
@@ -619,14 +721,12 @@ def fetch_anilist_announcements() -> list[dict[str, Any]]:
 def fetch_all_feeds_concurrently() -> list[dict[str, Any]]:
     raw_candidates: list[dict[str, Any]] = []
 
-    # Fetch RSS sources with proper unpacking of 4-tuple
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
         futures = {}
         for feed_url, source_name, fallback_url, category in RSS_SOURCES:
             future = executor.submit(fetch_rss_source, feed_url, source_name, fallback_url, category)
             futures[future] = source_name
 
-        # Fetch AniList announcements
         future = executor.submit(fetch_anilist_announcements)
         futures[future] = "AniList"
 
@@ -672,197 +772,15 @@ def needs_translation(article: dict[str, Any]) -> bool:
     return False
 
 
-class GroqCircuitBreaker:
-    def __init__(self, threshold: int = CIRCUIT_BREAKER_THRESHOLD) -> None:
-        self.threshold = threshold
-        self.consecutive_failures = 0
-        self.is_open = False
-
-    def record_success(self) -> None:
-        self.consecutive_failures = 0
-
-    def record_failure(self, reason: str) -> None:
-        self.consecutive_failures += 1
-        if self.consecutive_failures >= self.threshold and not self.is_open:
-            self.is_open = True
-            logger.error(
-                "Groq circuit breaker tripped after %d consecutive failures (%s); "
-                "disabling Groq for the rest of this run.",
-                self.consecutive_failures,
-                reason,
-            )
-
-
-def verify_groq_api(groq_api_key: str) -> str | None:
-    if not groq_api_key:
-        return None
-    logger.info(
-        "Groq pre-flight check: key_len=%d, prefix=%s",
-        len(groq_api_key),
-        groq_api_key[:4],
-    )
-    try:
-        resp = requests.get(
-            GROQ_MODELS_URL,
-            headers={
-                "Authorization": f"Bearer {groq_api_key}",
-                "Accept": "application/json",
-            },
-            timeout=REQUEST_TIMEOUT,
-        )
-        if resp.status_code != 200:
-            logger.error(
-                "Groq pre-flight failed: HTTP %d | Body: %s",
-                resp.status_code,
-                resp.text[:300],
-            )
-            return None
-
-        models_data = resp.json().get("data") or []
-        available_ids = [m.get("id") for m in models_data if isinstance(m, dict) and m.get("id")]
-        safe_ids = [
-            m for m in available_ids
-            if not any(bad in m.lower() for bad in ("guard", "whisper", "tts"))
-        ]
-        if not safe_ids:
-            logger.error("Groq pre-flight failed: no chat/translation models available.")
-            return None
-
-        chosen_model = next(
-            (m for m in GROQ_PREFERRED_MODELS if m in safe_ids),
-            safe_ids[0],
-        )
-        logger.info("Groq pre-flight succeeded; using model=%s", chosen_model)
-        return chosen_model
-    except Exception as exc:
-        logger.error("Groq pre-flight exception: %s", exc)
-        return None
-
-
-def translate_batch_with_groq(
-    groq_api_key: str,
-    model_name: str | None,
-    circuit_breaker: GroqCircuitBreaker,
-    batch_items: list[dict[str, Any]],
-) -> dict[int, tuple[str, str]]:
-    if not groq_api_key or not model_name or circuit_breaker.is_open or not batch_items:
-        return {}
-
-    system_prompt = (
-        "You are an expert Arabic anime, manga, and manhwa news translator. "
-        "Translate EVERY item's 'title' and 'summary' into natural, journalistic Modern Standard Arabic (العربية). "
-        "NEVER leave 'title_ar' or 'summary_ar' in English; always translate the full sentence into Arabic while "
-        "preserving official anime/manga/character/studio proper nouns and using this exact glossary: "
-        "Season -> موسم, Cour -> شطر/كُور, Light Novel -> رواية خفيفة, One-shot -> فصل ون-شوت, "
-        "PV / Trailer -> عرض تشويقي, Key Visual -> ملصق ترويجي, OVA -> حلقة خاصة (OVA), "
-        "Manhwa -> مانهوا, Webtoon -> ويبتون. "
-        "Do NOT include trailing truncated '...' artifacts if unnecessary. "
-        "Output raw JSON ONLY (no markdown, no code fences, no extra text) with a single key "
-        '"translations" containing an array of objects, each with keys "id" (matching the input integer id), '
-        '"title_ar", and "summary_ar". If an item\'s "summary" is empty, set "summary_ar" to "".'
-    )
-    user_payload = json.dumps({"items": batch_items}, ensure_ascii=False)
-
-    headers = {
-        "Authorization": f"Bearer {groq_api_key}",
-        "Content-Type": "application/json",
-    }
-    request_body = {
-        "model": model_name,
-        "temperature": GROQ_TEMPERATURE,
-        "max_tokens": 4096,
-        "messages": [
-            {"role": "system", "content": system_prompt},
-            {"role": "user", "content": user_payload},
-        ],
-    }
-
-    for attempt in range(GROQ_MAX_RETRIES):
-        try:
-            resp = requests.post(
-                GROQ_API_URL,
-                headers=headers,
-                json=request_body,
-                timeout=GROQ_BATCH_TIMEOUT,
-            )
-
-            if resp.status_code in (400, 401, 403, 404):
-                logger.error(
-                    "Groq batch HTTP %d: %s",
-                    resp.status_code,
-                    resp.text[:300],
-                )
-                circuit_breaker.record_failure(f"HTTP {resp.status_code}")
-                return {}
-
-            if resp.status_code == 429:
-                retry_after = resp.headers.get("Retry-After")
-                try:
-                    wait_seconds = float(retry_after) if retry_after else 2.0 * (2**attempt)
-                except ValueError:
-                    wait_seconds = 2.0 * (2**attempt)
-                if attempt == GROQ_MAX_RETRIES - 1:
-                    logger.error("Groq batch HTTP 429: %s", resp.text[:300])
-                    circuit_breaker.record_failure("HTTP 429")
-                    return {}
-                logger.warning("Groq rate limit (429); backing off %.1fs", wait_seconds)
-                time.sleep(wait_seconds)
-                continue
-
-            if resp.status_code >= 500:
-                if attempt == GROQ_MAX_RETRIES - 1:
-                    logger.error("Groq batch HTTP %d: %s", resp.status_code, resp.text[:300])
-                    circuit_breaker.record_failure(f"HTTP {resp.status_code}")
-                    return {}
-                wait_seconds = 2.0 * (2**attempt)
-                logger.warning("Groq server error (%d); retrying in %.1fs", resp.status_code, wait_seconds)
-                time.sleep(wait_seconds)
-                continue
-
-            resp.raise_for_status()
-            content = resp.json()["choices"][0]["message"]["content"].strip()
-            if content.startswith("```"):
-                content = re.sub(r"^```(?:json)?\s*", "", content, flags=re.I)
-                content = re.sub(r"\s*```$", "", content)
-            if not content.startswith("{") and not content.startswith("["):
-                match = re.search(r"(\{[\s\S]*\}|\[[\s\S]*\])", content)
-                if match:
-                    content = match.group(1)
-            parsed = json.loads(content)
-            if isinstance(parsed, list):
-                translations_list = parsed
-            elif isinstance(parsed, dict):
-                translations_list = parsed.get("translations") or []
-            else:
-                translations_list = []
-
-            results: dict[int, tuple[str, str]] = {}
-            for entry in translations_list:
-                if not isinstance(entry, dict) or "id" not in entry:
-                    continue
-                try:
-                    item_id = int(entry["id"])
-                except (TypeError, ValueError):
-                    continue
-                title_ar = str(entry.get("title_ar") or "").strip()
-                summary_ar = str(entry.get("summary_ar") or "").strip()
-                results[item_id] = (title_ar, summary_ar)
-
-            if not results:
-                logger.warning("Groq batch returned 0 parsed translations; raw=%s", content[:300])
-
-            circuit_breaker.record_success()
-            return results
-        except Exception as exc:
-            if attempt == GROQ_MAX_RETRIES - 1:
-                logger.warning("Groq batch translation failed (%s); keeping original text.", exc)
-                circuit_breaker.record_failure(type(exc).__name__)
-                return {}
-            wait_seconds = 2.0 * (2**attempt)
-            logger.warning("Groq batch attempt %d error (%s); retrying in %.1fs", attempt + 1, exc, wait_seconds)
-            time.sleep(wait_seconds)
-
-    return {}
+def clean_obsolete_images(articles: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    cleaned = []
+    for article in articles:
+        img_url = article.get("image")
+        if img_url and is_google_image(img_url):
+            article = dict(article)
+            article["image"] = None
+        cleaned.append(article)
+    return cleaned
 
 
 def main() -> None:
@@ -871,20 +789,26 @@ def main() -> None:
         logger.warning("GROQ_API_KEY is not set; skipping Arabic translation and using original text.")
         groq_model = None
     else:
-        groq_model = verify_groq_api(groq_api_key)
+        groq_model = None
 
     existing_by_id = load_existing_articles()
-    raw_candidates = fetch_all_feeds_concurrently()
 
-    merged_by_id: dict[str, dict[str, Any]] = dict(existing_by_id)
-    circuit_breaker = GroqCircuitBreaker()
+    existing_cleaned = clean_obsolete_images(list(existing_by_id.values()))
+    for art in existing_cleaned:
+        art_id = art.get("id")
+        if art_id:
+            existing_by_id[art_id] = art
+
+    poster_cache = load_poster_cache()
 
     with requests.Session() as session:
         session.headers.update(HEADERS)
 
+        raw_candidates = fetch_all_feeds_concurrently()
+
         existing_norm_titles = [
             normalize_title_for_dedup(art.get("title_original") or "")
-            for art in merged_by_id.values()
+            for art in existing_by_id.values()
             if art.get("title_original")
         ]
 
@@ -892,7 +816,7 @@ def main() -> None:
         dedup_skipped = 0
         for item in raw_candidates:
             article_id = item["id"]
-            if article_id in merged_by_id:
+            if article_id in existing_by_id:
                 continue
             if is_duplicate_story(item["title_original"], existing_norm_titles):
                 dedup_skipped += 1
@@ -903,7 +827,6 @@ def main() -> None:
         if dedup_skipped:
             logger.info("Skipped %d cross-source near-duplicate stories", dedup_skipped)
 
-        # Fetch missing og:image concurrently for new items
         items_needing_og = [item for item in new_items if not item.get("image_candidate")]
         if items_needing_og:
             with ThreadPoolExecutor(max_workers=MAX_WORKERS) as og_executor:
@@ -922,6 +845,12 @@ def main() -> None:
         for item in new_items:
             article_id = item["id"]
             image_url = item.pop("image_candidate", None)
+
+            if not image_url:
+                title_norm = normalize_title_for_cache(item.get("title_original", ""))
+                if title_norm in poster_cache:
+                    image_url = poster_cache[title_norm]
+
             if not image_url:
                 image_url = CATEGORY_PLACEHOLDERS.get(item["category"], CATEGORY_PLACEHOLDERS["anime"])
 
@@ -943,6 +872,20 @@ def main() -> None:
             }
             new_count += 1
 
+            if image_url and not is_google_image(image_url) and not image_url.startswith("data:image"):
+                title_norm = normalize_title_for_cache(item.get("title_original", ""))
+                if title_norm not in poster_cache:
+                    poster_cache[title_norm] = image_url
+
+    # Look up missing covers using AniList/Jikan for items without images
+    items_without_image = [a for a in merged_by_id.values() if not a.get("image") or is_google_image(a.get("image"))]
+    missing_cover_assignments = lookup_missing_covers(poster_cache, items_without_image)
+    for article_id, cover_url in missing_cover_assignments.items():
+        if article_id in merged_by_id:
+            merged_by_id[article_id]["image"] = cover_url
+
+    save_poster_cache(poster_cache)
+
     sorted_articles = sorted(
         merged_by_id.values(),
         key=lambda a: a.get("published_at", ""),
@@ -955,6 +898,7 @@ def main() -> None:
     translated_count = 0
 
     if groq_model and translation_queue:
+        circuit_breaker = GroqCircuitBreaker()
         total_chunks = (len(translation_queue) + BATCH_SIZE - 1) // BATCH_SIZE
         for chunk_idx in range(total_chunks):
             if circuit_breaker.is_open:
@@ -1007,7 +951,7 @@ def main() -> None:
         saved_data = json.load(fh)
     top_24 = saved_data.get("articles", [])[:24]
     arabic_top_24 = sum(
-        1 for a in top_24 if re.search(r"[\u0600-\u06FF]", a.get("title_ar") or "")
+        1 for a in top_24 if re.search(r"[؀-ۿ]", a.get("title_ar") or "")
     )
     logger.info(
         "Verified saved %s: %d/24 top articles contain Arabic characters in title_ar.",
