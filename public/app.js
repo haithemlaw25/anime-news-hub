@@ -760,6 +760,7 @@ var showOriginal = false;
   }
 
   function createArticleCard(article) {
+    const isEn = state.globalLang === "original";
     const card = document.createElement("article");
     card.className = "news-card";
     card.dataset.articleId = article.id;
@@ -846,7 +847,6 @@ var showOriginal = false;
       const summaryToggleBtn = document.createElement("button");
       summaryToggleBtn.type = "button";
       summaryToggleBtn.className = "card-summary-toggle";
-      const isEn = state.globalLang === "original";
       summaryToggleBtn.innerHTML = isEn
         ? `Show more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`
         : `عرض المزيد <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`;
