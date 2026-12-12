@@ -715,7 +715,7 @@
     dom.countSaved.textContent = String(state.bookmarks.length);
 
     for (const cat of ["anime", "manga", "manhwa", "donghua", "novel", "light-novel", "web-novel"]) {
-      const tab = dom.categoryTabs.querySelector(`[data-category="${cat}"]`);
+      const tab = dom.categoryTabs?.querySelector(`[data-category="${cat}"]`);
       if (tab) {
         const isEmpty = counts[cat] === 0 && state.selectedCategory !== cat;
         tab.classList.toggle("hidden", isEmpty);
@@ -726,16 +726,16 @@
   function updateLastUpdatedDisplay() {
     if (!state.lastUpdated) {
       const text = "غير متوفر";
-      dom.lastUpdatedText.textContent = text;
+      if (dom.lastUpdatedText) dom.lastUpdatedText.textContent = text;
       if (dom.headerLastUpdatedText) dom.headerLastUpdatedText.textContent = text;
-      dom.lastUpdated.title = "";
+      if (dom.lastUpdated) dom.lastUpdated.title = "";
       if (dom.headerLastUpdated) dom.headerLastUpdated.title = "";
       return;
     }
     const formatted = formatArabicRelativeTime(state.lastUpdated);
-    dom.lastUpdatedText.textContent = formatted;
+    if (dom.lastUpdatedText) dom.lastUpdatedText.textContent = formatted;
     if (dom.headerLastUpdatedText) dom.headerLastUpdatedText.textContent = formatted;
-    dom.lastUpdated.title = state.lastUpdated;
+    if (dom.lastUpdated) dom.lastUpdated.title = state.lastUpdated;
     if (dom.headerLastUpdated) dom.headerLastUpdated.title = state.lastUpdated;
   }
 
@@ -945,6 +945,7 @@
   }
 
   function syncCategoryTabUI() {
+    if (!dom.categoryTabs) return;
     for (const tab of dom.categoryTabs.querySelectorAll(".tab-btn")) {
       tab.classList.toggle("active", tab.dataset.category === state.selectedCategory);
     }
@@ -1337,7 +1338,7 @@
 
   function setFiltersPanelOpen(open, pushHistory = true) {
     dom.filtersPanel.classList.toggle("hidden", !open);
-    dom.filtersToggleBtn.setAttribute("aria-expanded", String(open));
+    if (dom.filtersToggleBtn) dom.filtersToggleBtn.setAttribute("aria-expanded", String(open));
     if (open && pushHistory) {
       window.history.pushState({ view: "filters" }, "", window.location.href);
     }
