@@ -14,7 +14,11 @@ from urllib.parse import urljoin
 
 import feedparser
 import requests
-from bs4 import BeautifulSoup
+import warnings
+from bs4 import BeautifulSoup, MarkupResemblesLocatorWarning
+
+# Ignore BeautifulSoup warning about markup
+warnings.filterwarnings("ignore", category=MarkupResemblesLocatorWarning)
 from dateutil import parser as date_parser
 
 logging.basicConfig(
@@ -72,7 +76,7 @@ HEADERS = {
 }
 
 RSS_SOURCES: list[tuple[str, str, str | None, str]] = [
-    # Anime (English - 8 sources)
+    # Anime (English - 7 sources)
     ("https://www.animenewsnetwork.com/all/rss.xml?ann-edition=us", "Anime News Network", None, "anime"),
     ("https://animecorner.me/feed/", "Anime Corner", None, "anime"),
     ("https://myanimelist.net/rss/news.xml", "MyAnimeList", None, "anime"),
@@ -90,19 +94,24 @@ RSS_SOURCES: list[tuple[str, str, str | None, str]] = [
         "anime",
     ),
     ("https://honeysanime.com/feed/", "Honey's Anime", None, "anime"),
-    ("https://www.siliconera.com/feed/", "Siliconera", None, "anime"),
-    # Anime (Arabic - 2 sources
+    # Anime (Arabic/Chinese - 3 sources)
     (
-        "https://news.google.com/rss/search?q=anime+site:animemaw.com+OR+site:otakalk.com&hl=ar&gl=EG&ceid=EG:ar",
+        "https://news.google.com/rss/search?q=أخبار+الأنمي+OR+أنمي+جديد&hl=ar&gl=SA&ceid=SA:ar",
         "Arabic Anime News",
         None,
         "anime",
     ),
     (
-        "https://news.google.com/rss/search?q=site:animeup.com&hl=ar&gl=EG&ceid=EG:ar",
-        "AnimeUp Arabic",
+        "https://news.google.com/rss/search?q=مانغا+OR+مانهوا&hl=ar&gl=SA&ceid=SA:ar",
+        "Arabic Manga/Manhwa",
         None,
-        "anime",
+        "manga",
+    ),
+    (
+        "https://news.google.com/rss/search?q=donghua+anime+OR+chinese+anime&hl=en-US&gl=US&ceid=US:en",
+        "Donghua News",
+        None,
+        "donghua",
     ),
     # Manga (English - 4 sources)
     ("https://mangabookshelf.com/feed/", "Manga Bookshelf", None, "manga"),
@@ -792,6 +801,7 @@ def main() -> None:
         groq_model = None
 
     existing_by_id = load_existing_articles()
+    merged_by_id = existing_by_id.copy()
 
     existing_cleaned = clean_obsolete_images(list(existing_by_id.values()))
     for art in existing_cleaned:

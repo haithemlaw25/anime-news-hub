@@ -8,8 +8,24 @@
   const WATCHLIST_STORAGE_KEY = "otaku_watchlist_v1";
 
   const CATEGORY_LABELS = {
-    ar: { anime: "أنمي", manga: "مانغا", manhwa: "مانهوا" },
-    original: { anime: "Anime", manga: "Manga", manhwa: "Manhwa" },
+    ar: {
+      anime: "أنمي",
+      manga: "مانغا",
+      manhwa: "مانهوا",
+      donghua: "دونغهوا",
+      novel: "روايات",
+      "light-novel": "روايات خفيفة",
+      "web-novel": "روايات ويب",
+    },
+    original: {
+      anime: "Anime",
+      manga: "Manga",
+      manhwa: "Manhwa",
+      donghua: "Donghua",
+      novel: "Novels",
+      "light-novel": "Light Novels",
+      "web-novel": "Web Novels",
+    },
   };
 
   function getCategoryLabel(category, lang = state.globalLang) {
@@ -24,8 +40,12 @@
 
   const CATEGORY_PLACEHOLDERS = {
     anime: buildPlaceholderSvg("ANIME", "#38bdf8", "#0c4a6e"),
-    manga: buildPlaceholderSvg("MANGA", "#a855f7", "#3b0764"),
-    manhwa: buildPlaceholderSvg("MANHWA", "#10b981", "#064e3b"),
+    manga: buildPlaceholderSvg("MANGA", "#10b981", "#064e3b"),
+    manhwa: buildPlaceholderSvg("MANHWA", "#ec4899", "#4c1d95"),
+    donghua: buildPlaceholderSvg("DONGHUA", "#8b5cf6", "#4c1d95"),
+    novel: buildPlaceholderSvg("NOVEL", "#f59e0b", "#92400e"),
+    "light-novel": buildPlaceholderSvg("LIGHT NOVEL", "#14b8a6", "#166534"),
+    "web-novel": buildPlaceholderSvg("WEB NOVEL", "#06b6d4", "#197462"),
   };
 
   const state = {
@@ -36,6 +56,7 @@
     selectedGenre: "all",
     searchQuery: "",
     watchlistOnly: false,
+    showNSFW: false,
     globalLang: "ar",
     visibleCount: PAGE_SIZE,
     readIds: loadReadIds(),
@@ -105,12 +126,18 @@
     globalLangLabel: document.getElementById("global-lang-label"),
     headerLangBtn: document.getElementById("header-lang-btn"),
     headerLangLabel: document.getElementById("header-lang-label"),
+    nsfwToggle: document.getElementById("nsfw-toggle"),
+    nsfwLabel: document.getElementById("nsfw-label"),
     themeToggleBtn: document.getElementById("theme-toggle-btn"),
     categoryTabs: document.getElementById("category-tabs"),
     countAll: document.getElementById("count-all"),
     countAnime: document.getElementById("count-anime"),
     countManga: document.getElementById("count-manga"),
     countManhwa: document.getElementById("count-manhwa"),
+    countDonghua: document.getElementById("count-donghua"),
+    countNovel: document.getElementById("count-novel"),
+    countLightNovel: document.getElementById("count-light-novel"),
+    countWebNovel: document.getElementById("count-web-novel"),
     countSaved: document.getElementById("count-saved"),
     countWatchlist: document.getElementById("count-watchlist"),
     searchBarPanel: document.getElementById("search-bar-panel"),
@@ -419,6 +446,83 @@
     return CATEGORY_PLACEHOLDERS[category] || CATEGORY_PLACEHOLDERS.anime;
   }
 
+  function createSkeletonCard() {
+    const card = document.createElement("div");
+    card.className = "skeleton-card";
+    card.setAttribute("aria-hidden", "true");
+    card.innerHTML = `
+      <div class="skeleton-box skeleton-media"></div>
+      <div class="skeleton-body">
+        <div class="skeleton-box skeleton-line short"></div>
+        <div class="skeleton-box skeleton-line title"></div>
+        <div class="skeleton-box skeleton-line"></div>
+        <div class="skeleton-box skeleton-line medium"></div>
+      </div>
+    `;
+    return card;
+  }
+
+  function renderProgressiveGrid(items, startIndex = 0) {
+    const gridItems = items.slice(startIndex);
+    const visibleItems = gridItems.slice(0, state.visibleCount);
+    const fragment = document.createDocumentFragment();
+
+    // Render skeletons first for items beyond the initial batch
+    const initialBatchSize = Math.min(PAGE_SIZE, visibleItems.length);
+    const remainingAfterInitial = visibleItems.length - initialBatchSize;
+
+    // Create placeholders for all items that will be visible
+    for (let i = 0; i < visibleItems.length; i++) {
+      const placeholder = document.createElement("div");
+      placeholder.dataset.articleId = visibleItems[i].id;
+      placeholder.dataset.rendered = "false";
+      fragment.appendChild(placeholder);
+    }
+
+    dom.newsGrid.replaceChildren(fragment);
+
+    // Render initial batch immediately
+    const initialItems = visibleItems.slice(0, initialBatchSize);
+    let renderedCount = 0;
+
+    function renderBatch() {
+      const batch = visibleItems.slice(renderedCount, renderedCount + PAGE_SIZE);
+      for (const article of batch) {
+        const placeholder = dom.newsGrid.querySelector(`[data-article-id="${safeCssEscape(article.id)}"][data-rendered="false"]`);
+        if (placeholder) {
+          const card = createArticleCard(article);
+          placeholder.replaceWith(card);
+          renderedCount++;
+        }
+      }
+
+      if (renderedCount < visibleItems.length) {
+        // Use requestIdleCallback or setTimeout for progressive rendering
+        if (window.requestIdleCallback) {
+          requestIdleCallback(renderBatch);
+        } else {
+          setTimeout(renderBatch, 0);
+        }
+      }
+    }
+
+    // Start rendering after initial paint
+    if (window.requestIdleCallback) {
+      requestIdleCallback(renderBatch);
+    } else {
+      setTimeout(renderBatch, 0);
+    }
+
+    // Show Load More button if there are more items
+    const remaining = gridItems.length - visibleItems.length;
+    if (remaining > 0) {
+      dom.paginationWrap.classList.remove("hidden");
+      dom.remainingCount.textContent = `(${remaining})`;
+    } else {
+      dom.paginationWrap.classList.add("hidden");
+    }
+  }
+
   function attachImageFallback(imgEl, category) {
     imgEl.dataset.fallbackApplied = "";
     imgEl.onerror = () => {
@@ -544,6 +648,9 @@
           return false;
         }
       }
+      if (!state.showNSFW && article.isNSFW) {
+        return false;
+      }
       if (state.watchlistOnly && watchlistLower.length > 0) {
         const titleText = `${article.title_original || ""} ${article.title_ar || ""}`.toLowerCase();
         if (!watchlistLower.some((kw) => titleText.includes(kw))) {
@@ -565,7 +672,16 @@
   }
 
   function updateCategoryCounts(baseArticles) {
-    const counts = { all: baseArticles.length, anime: 0, manga: 0, manhwa: 0 };
+    const counts = {
+      all: baseArticles.length,
+      anime: 0,
+      manga: 0,
+      manhwa: 0,
+      donghua: 0,
+      novel: 0,
+      "light-novel": 0,
+      "web-novel": 0,
+    };
     for (const article of baseArticles) {
       if (counts[article.category] !== undefined) {
         counts[article.category] += 1;
@@ -575,9 +691,13 @@
     dom.countAnime.textContent = String(counts.anime);
     dom.countManga.textContent = String(counts.manga);
     dom.countManhwa.textContent = String(counts.manhwa);
+    dom.countDonghua.textContent = String(counts.donghua);
+    dom.countNovel.textContent = String(counts.novel);
+    dom.countLightNovel.textContent = String(counts["light-novel"]);
+    dom.countWebNovel.textContent = String(counts["web-novel"]);
     dom.countSaved.textContent = String(state.bookmarks.length);
 
-    for (const cat of ["anime", "manga", "manhwa"]) {
+    for (const cat of ["anime", "manga", "manhwa", "donghua", "novel", "light-novel", "web-novel"]) {
       const tab = dom.categoryTabs.querySelector(`[data-category="${cat}"]`);
       if (tab) {
         const isEmpty = counts[cat] === 0 && state.selectedCategory !== cat;
@@ -1046,20 +1166,7 @@
     }
 
     const gridItems = filtered.slice(gridStartIndex);
-    const visibleItems = gridItems.slice(0, state.visibleCount);
-    const fragment = document.createDocumentFragment();
-    for (const article of visibleItems) {
-      fragment.appendChild(createArticleCard(article));
-    }
-    dom.newsGrid.replaceChildren(fragment);
-
-    const remaining = gridItems.length - visibleItems.length;
-    if (remaining > 0) {
-      dom.paginationWrap.classList.remove("hidden");
-      dom.remainingCount.textContent = `(${remaining})`;
-    } else {
-      dom.paginationWrap.classList.add("hidden");
-    }
+    renderProgressiveGrid(gridItems);
   }
 
   async function copySocialPost(article, btnEl) {
@@ -1400,8 +1507,28 @@
       dom.loadMoreLabel.textContent = isOriginal ? "Load more" : "عرض المزيد";
 
       const tabLabels = isOriginal
-        ? { all: "All", anime: "Anime", manga: "Manga", manhwa: "Manhwa", saved: "Saved" }
-        : { all: "الكل", anime: "أنمي", manga: "مانغا", manhwa: "مانهوا", saved: "المحفوظات" };
+        ? {
+            all: "All",
+            anime: "Anime",
+            manga: "Manga",
+            manhwa: "Manhwa",
+            donghua: "Donghua",
+            novel: "Novels",
+            "light-novel": "Light Novels",
+            "web-novel": "Web Novels",
+            saved: "Saved",
+          }
+        : {
+            all: "الكل",
+            anime: "أنمي",
+            manga: "مانغا",
+            manhwa: "مانهوا",
+            donghua: "دونغهوا",
+            novel: "روايات",
+            "light-novel": "روايات خفيفة",
+            "web-novel": "روايات ويب",
+            saved: "المحفوظات",
+          };
       for (const tab of dom.categoryTabs.querySelectorAll(".tab-btn")) {
         const labelEl = tab.querySelector(".tab-label");
         const cat = tab.dataset.category;
@@ -1412,10 +1539,13 @@
 
       dom.globalLangToggle.setAttribute("aria-pressed", String(isOriginal));
       dom.globalLangLabel.textContent = isOriginal
-        ? "مفعّل (النص الأصلي)"
-        : "معطّل (العربية)";
+        ? "Enabled (Original)"
+        : "Disabled (Arabic)";
       dom.headerLangBtn.setAttribute("aria-pressed", String(isOriginal));
       dom.headerLangLabel.textContent = isOriginal ? "AR" : "EN";
+      dom.nsfwLabel.textContent = state.showNSFW
+        ? (isOriginal ? "Show" : "إظهار")
+        : (isOriginal ? "Hide" : "إخفاء");
 
       dom.trailersSectionTitle.innerHTML = isOriginal
         ? `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.4rem;"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg> Latest Trailers`
@@ -1751,6 +1881,35 @@
   applyTheme(state.theme);
   renderWatchlistTags();
   updateWatchlistFilterUI();
+  initNSFW();
+  function initNSFW() {
+    try {
+      const saved = localStorage.getItem("anime_news_show_nsfw");
+      if (saved !== null) {
+        state.showNSFW = saved === "true";
+      }
+    } catch {
+      state.showNSFW = false;
+    }
+    dom.nsfwToggle.setAttribute("aria-pressed", String(state.showNSFW));
+    const isOriginal = state.globalLang === "original";
+    dom.nsfwLabel.textContent = state.showNSFW
+      ? (isOriginal ? "Show" : "إظهار")
+      : (isOriginal ? "Hide" : "إخفاء");
+
+    dom.nsfwToggle.addEventListener("click", () => {
+      state.showNSFW = !state.showNSFW;
+      localStorage.setItem("anime_news_show_nsfw", String(state.showNSFW));
+      dom.nsfwToggle.setAttribute("aria-pressed", String(state.showNSFW));
+      const isOriginalNow = state.globalLang === "original";
+      dom.nsfwLabel.textContent = state.showNSFW
+        ? (isOriginalNow ? "Show" : "إظهار")
+        : (isOriginalNow ? "Hide" : "إخفاء");
+      state.visibleCount = PAGE_SIZE;
+      render();
+    });
+  }
+
   bindEvents();
   initFirebase();
   loadNews();

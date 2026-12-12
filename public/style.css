@@ -681,6 +681,22 @@ select:focus-visible,
   background: linear-gradient(135deg, #8b5cf6 0%, #ec4899 100%);
 }
 
+.category-donghua {
+  background: linear-gradient(135deg, #8b5cf6 0%, #a78bfa 100%);
+}
+
+.category-novel {
+  background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+}
+
+.category-light-novel {
+  background: linear-gradient(135deg, #14b8a6 0%, #2dd4bf 100%);
+}
+
+.category-web-novel {
+  background: linear-gradient(135deg, #06b6d4 0%, #22d3ee 100%);
+}
+
 .new-badge {
   display: inline-flex;
   align-items: center;
