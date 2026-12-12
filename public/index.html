@@ -118,17 +118,79 @@
             </span>
           </button>
 
-          <button type="button" id="filters-toggle-btn" class="btn-header-action" aria-expanded="false" aria-label="الفلاتر">
-            <span aria-hidden="true">
+          <!-- Glassmorphic Category Dropdown -->
+          <div class="category-dropdown" id="category-dropdown">
+            <button type="button" class="category-dropdown-trigger btn-header-action" id="category-dropdown-trigger" aria-expanded="false" aria-haspopup="listbox" aria-label="تصنيف الأخبار">
+              <span class="category-dropdown-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="9" rx="1"/>
+                  <rect x="14" y="3" width="7" height="5" rx="1"/>
+                  <rect x="14" y="12" width="7" height="9" rx="1"/>
+                  <rect x="3" y="16" width="7" height="5" rx="1"/>
+                </svg>
+              </span>
+              <span class="category-dropdown-label" id="category-dropdown-label">الكل</span>
+              <span class="category-dropdown-chevron" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </span>
+              <span id="active-filters-count" class="badge-count hidden">0</span>
+            </button>
+            <div class="category-dropdown-menu hidden" id="category-dropdown-menu" role="listbox" aria-label="تصنيف الأخبار">
+              <div class="category-dropdown-option active" data-category="all" role="option">
+                <span class="category-option-label">الكل</span>
+                <span class="category-option-count" id="count-all">0</span>
+              </div>
+              <div class="category-dropdown-option" data-category="anime" role="option">
+                <span class="category-option-label">أنمي</span>
+                <span class="category-option-count" id="count-anime">0</span>
+              </div>
+              <div class="category-dropdown-option" data-category="manga" role="option">
+                <span class="category-option-label">مانغا</span>
+                <span class="category-option-count" id="count-manga">0</span>
+              </div>
+              <div class="category-dropdown-option" data-category="manhwa" role="option">
+                <span class="category-option-label">مانهوا</span>
+                <span class="category-option-count" id="count-manhwa">0</span>
+              </div>
+              <div class="category-dropdown-option" data-category="donghua" role="option">
+                <span class="category-option-label">دونغهوا</span>
+                <span class="category-option-count" id="count-donghua">0</span>
+              </div>
+              <div class="category-dropdown-option" data-category="novel" role="option">
+                <span class="category-option-label">روايات</span>
+                <span class="category-option-count" id="count-novel">0</span>
+              </div>
+              <div class="category-dropdown-option" data-category="light-novel" role="option">
+                <span class="category-option-label">روايات خفيفة</span>
+                <span class="category-option-count" id="count-light-novel">0</span>
+              </div>
+              <div class="category-dropdown-option" data-category="web-novel" role="option">
+                <span class="category-option-label">روايات ويب</span>
+                <span class="category-option-count" id="count-web-novel">0</span>
+              </div>
+              <div class="category-dropdown-option" data-category="saved" role="option">
+                <span class="category-option-label">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.3rem;">
+                    <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+                  </svg>
+                  المحفوظات
+                </span>
+                <span class="category-option-count" id="count-saved">0</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- NSFW Toggle in Toolbar -->
+          <button type="button" id="nsfw-toggle-toolbar" class="btn-header-action nsfw-toggle-toolbar" aria-pressed="false" aria-label="إظهار المحتوى الحساس (+18)" title="إظهار المحتوى الحساس (+18)">
+            <span class="nsfw-toggle-icon" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="3" width="7" height="9" rx="1"/>
-                <rect x="14" y="3" width="7" height="5" rx="1"/>
-                <rect x="14" y="12" width="7" height="9" rx="1"/>
-                <rect x="3" y="16" width="7" height="5" rx="1"/>
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="M8 4v16M16 4v16M12 4v16"/>
               </svg>
             </span>
-            <span class="hide-xs" id="filters-btn-label">الفلاتر</span>
-            <span id="active-filters-count" class="badge-count hidden">0</span>
+            <span class="nsfw-toggle-label hide-xs" id="nsfw-toggle-toolbar-label">+18</span>
           </button>
 
           <button type="button" id="header-lang-btn" class="btn-header-action" aria-pressed="false" title="Switch Arabic / English">
@@ -222,51 +284,6 @@
         </button>
         </div>
       </div>
-
-      <!-- Row 2: Single-Line Horizontal Category Bar -->
-      <nav class="category-tabs" aria-label="تصنيف الأخبار" id="category-tabs">
-        <button type="button" class="tab-btn active" data-category="all">
-          <span class="tab-label">الكل</span>
-          <span class="tab-count" id="count-all">0</span>
-        </button>
-        <button type="button" class="tab-btn" data-category="anime">
-          <span class="tab-label">أنمي</span>
-          <span class="tab-count" id="count-anime">0</span>
-        </button>
-        <button type="button" class="tab-btn" data-category="manga">
-          <span class="tab-label">مانغا</span>
-          <span class="tab-count" id="count-manga">0</span>
-        </button>
-        <button type="button" class="tab-btn" data-category="manhwa">
-          <span class="tab-label">مانهوا</span>
-          <span class="tab-count" id="count-manhwa">0</span>
-        </button>
-        <button type="button" class="tab-btn" data-category="donghua">
-          <span class="tab-label">دونغهوا</span>
-          <span class="tab-count" id="count-donghua">0</span>
-        </button>
-        <button type="button" class="tab-btn" data-category="novel">
-          <span class="tab-label">روايات</span>
-          <span class="tab-count" id="count-novel">0</span>
-        </button>
-        <button type="button" class="tab-btn" data-category="light-novel">
-          <span class="tab-label">روايات خفيفة</span>
-          <span class="tab-count" id="count-light-novel">0</span>
-        </button>
-        <button type="button" class="tab-btn" data-category="web-novel">
-          <span class="tab-label">روايات ويب</span>
-          <span class="tab-count" id="count-web-novel">0</span>
-        </button>
-        <button type="button" class="tab-btn" data-category="saved">
-          <span class="tab-label">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.3rem;">
-              <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
-            </svg>
-            المحفوظات
-          </span>
-          <span class="tab-count" id="count-saved">0</span>
-        </button>
-      </nav>
     </div>
   </header>
 
@@ -475,11 +492,8 @@
 
             <div class="pref-item">
               <div class="pref-label">
-                <span>آخر تحديث للبيانات</span>
-                <small id="last-updated" title="">
-                  <span class="pulse-dot" aria-hidden="true"></span>
-                  <strong id="last-updated-text">جاري التحميل...</strong>
-                </small>
+                <span>تثبيت التطبيق</span>
+                <small>أضف نبض الأوتاكو للشاشة الرئيسية</small>
               </div>
               <button type="button" id="pwa-install-btn" class="btn-pwa-install hidden">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.3rem;">
@@ -487,7 +501,7 @@
                   <path d="M8 21h8"/>
                   <path d="M12 17v4"/>
                 </svg>
-                تثبيت التطبيق
+                تثبيت
               </button>
             </div>
           </div>

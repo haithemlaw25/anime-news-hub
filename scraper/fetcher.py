@@ -16,10 +16,10 @@ import feedparser
 import requests
 import warnings
 from bs4 import BeautifulSoup, MarkupResemblesLocatorWarning
+from dateutil import parser as date_parser
 
 # Ignore BeautifulSoup warning about markup
 warnings.filterwarnings("ignore", category=MarkupResemblesLocatorWarning)
-from dateutil import parser as date_parser
 
 logging.basicConfig(
     level=logging.INFO,
@@ -38,6 +38,11 @@ MAX_TRANSLATIONS_PER_RUN = 48
 BATCH_SIZE = 8
 TITLE_SIMILARITY_THRESHOLD = 0.85
 MAX_ANILIST_LOOKUPS = 15
+
+# 72 hours = 3 days in seconds
+MAX_ARTICLE_AGE_SECONDS = 72 * 3600
+# Max articles to translate per run (newest first)
+MAX_DELTA_TRANSLATIONS = 40
 
 GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions".strip()
 GROQ_MODELS_URL = "https://api.groq.com/openai/v1/models".strip()
@@ -63,7 +68,34 @@ OTAKU_KEYWORDS = (
     "نوفل", "رواية", "موسم", "حلقة", "موسم", "موسم",
 )
 
-GOOGLE_IMAGE_DOMAINS = ("googleusercontent.com", "gstatic.com", "google.com")
+NON_OTAKU_KEYWORDS = (
+    "witcher", "star wars", "marvel", "dc comics", "x-men", "doctor doom", "thanos", "ultron",
+    "sony", "ps5", "playstation", "xbox", "steam", "pc game", "sonic", "cyberpunk",
+    "avengers", "doomsday", "robert downey", "keanu reeves", "capcom", "resident evil",
+    "sanrio", "hello kitty", "wolverine", "polygon", "kenner", "gta", "naughty dog",
+    "fantastic four", "spider-man", "batman", "superman", "justice league", "mcu",
+    "game awards", "tga", "game of the year", "nintendo", "switch", "zelda",
+    "persona", "final fantasy", "dragon quest", "elden ring", "fromsoftware",
+    "armored core", "silksong", "hollow knight", "metroid", "pokemon", "pokémon",
+    "digimon", "yugioh", "yu-gi-oh", "magic the gathering", "mtg", "dungeons & dragons",
+    "critical role", "baldur's gate", "skyrim", "fallout", "elder scrolls",
+    "call of duty", "battlefield", "apex legends", "fortnite", "valorant",
+    "league of legends", "dota", "counter-strike", "cs2", "cs:go",
+    "overwatch", "rocket league", "minecraft", "roblox", "among us",
+    "god of war", "horizon", "last of us", "uncharted", "ghost of tsushima",
+    "spiderman", "miles morales", "ratchet", "clank", "demon's souls",
+    "returnal", "deathloop", "prey", "dishonored", "dishonored 2",
+    "hitman", "assassin's creed", "far cry", "watch dogs", "division",
+    "rainbow six", "siege", "destiny", "destiny 2", "halo", "gears of war",
+    "forza", "gran turismo", "need for speed", "burnout", "f1", "fia",
+    "madden", "fifa", "ea sports", "2k", "nba 2k", "mlb the show",
+    "street fighter", "tekken", "guilty gear", "blazblue", "king of fighters",
+    "smash bros", "super smash", "pikmin", "kirby", "donkey kong",
+    "metroid prime", "metroid dread", "pokemon scarlet", "pokemon violet",
+    "pokemon legends", "pokemon arceus", "pokémon scarlet", "pokémon violet",
+)
+
+GOOGLE_IMAGE_DOMAINS = ("googleusercontent.com", "gstatic.com", "google.com", "lh3.googleusercontent.com")
 
 HEADERS = {
     "User-Agent": (
@@ -76,7 +108,6 @@ HEADERS = {
 }
 
 RSS_SOURCES: list[tuple[str, str, str | None, str]] = [
-    # Anime (English - 7 sources)
     ("https://www.animenewsnetwork.com/all/rss.xml?ann-edition=us", "Anime News Network", None, "anime"),
     ("https://animecorner.me/feed/", "Anime Corner", None, "anime"),
     ("https://myanimelist.net/rss/news.xml", "MyAnimeList", None, "anime"),
@@ -94,7 +125,6 @@ RSS_SOURCES: list[tuple[str, str, str | None, str]] = [
         "anime",
     ),
     ("https://honeysanime.com/feed/", "Honey's Anime", None, "anime"),
-    # Anime (Arabic/Chinese - 3 sources)
     (
         "https://news.google.com/rss/search?q=أخبار+الأنمي+OR+أنمي+جديد&hl=ar&gl=SA&ceid=SA:ar",
         "Arabic Anime News",
@@ -113,7 +143,6 @@ RSS_SOURCES: list[tuple[str, str, str | None, str]] = [
         None,
         "donghua",
     ),
-    # Manga (English - 4 sources)
     ("https://mangabookshelf.com/feed/", "Manga Bookshelf", None, "manga"),
     (
         "https://news.google.com/rss/search?q=site:viz.com/blog+OR+site:viz.com/news&hl=en-US&gl=US&ceid=US:en",
@@ -133,7 +162,6 @@ RSS_SOURCES: list[tuple[str, str, str | None, str]] = [
         None,
         "manga",
     ),
-    # Manhwa (English - 2 sources)
     (
         "https://news.google.com/rss/search?q=webtoon+manhwa+adaptation+OR+release&hl=en-US&gl=US&ceid=US:en",
         "Webtoon News",
@@ -146,7 +174,6 @@ RSS_SOURCES: list[tuple[str, str, str | None, str]] = [
         None,
         "manhwa",
     ),
-    # Donghua (Chinese animation - 1 source)
     (
         "https://news.google.com/rss/search?q=donghua+site:bilibili.com&hl=en-US&gl=US&ceid=US:en",
         "Bilibili Donghua",
@@ -156,42 +183,27 @@ RSS_SOURCES: list[tuple[str, str, str | None, str]] = [
 ]
 
 MANHWA_KEYWORDS = (
-    "manhwa",
-    "webtoon",
-    "korean",
-    "solo leveling",
-    "tower of god",
-    "omniscient reader",
-    "kakao",
-    "naver",
-    "tapas",
-    "tappytoon",
-    "lezhin",
+    "manhwa", "webtoon", "korean", "solo leveling", "tower of god",
+    "omniscient reader", "kakao", "naver", "tapas", "tappytoon", "lezhin",
 )
 
 MANGA_KEYWORDS = (
-    "manga",
-    "light novel",
-    "chapter",
-    "volume",
-    "viz media",
-    "kodansha",
-    "shonen jump",
-    "mangaplus",
-    "seinen",
-    "shojo",
+    "manga", "light novel", "chapter", "volume", "viz media", "kodansha",
+    "shonen jump", "mangaplus", "seinen", "shojo",
 )
 
 
 def is_otaku_relevant(title: str, summary: str, tags: list[str] = None) -> bool:
     combined = f"{title} {summary}".lower()
-    if any(kw in combined for kw in OTAKU_KEYWORDS):
-        return True
+    if not any(kw in combined for kw in OTAKU_KEYWORDS):
+        return False
+    if any(kw in combined for kw in NON_OTAKU_KEYWORDS):
+        return False
     if tags:
         for tag in tags:
             if any(kw in tag.lower() for kw in OTAKU_KEYWORDS):
                 return True
-    return False
+    return True
 
 
 def is_google_image(url: str | None) -> bool:
@@ -224,6 +236,7 @@ def _build_placeholder_svg(label: str, accent: str, secondary: str) -> str:
     encoded = base64.b64encode(svg.encode("utf-8")).decode("ascii")
     return f"data:image/svg+xml;base64,{encoded}"
 
+
 CATEGORY_PLACEHOLDERS = {
     "anime": _build_placeholder_svg("ANIME", "#38bdf8", "#0c4a6e"),
     "manga": _build_placeholder_svg("MANGA", "#10b981", "#064e3b"),
@@ -233,6 +246,7 @@ CATEGORY_PLACEHOLDERS = {
     "light-novel": _build_placeholder_svg("LIGHT NOVEL", "#14b8a6", "#166534"),
     "web-novel": _build_placeholder_svg("WEB NOVEL", "#06b6d4", "#197462"),
 }
+
 
 def compute_article_id(url: str) -> str:
     return hashlib.md5(url.encode("utf-8")).hexdigest()
@@ -269,7 +283,12 @@ def clean_summary(raw_html: str, max_len: int = 240) -> str:
     return f"{truncated}..."
 
 
-def parse_to_utc_iso(raw_date: str | None, parsed_struct: Any = None) -> str:
+def parse_to_utc_epoch(raw_date: str | None, parsed_struct: Any = None) -> tuple[int, str]:
+    """Parse date and return (epoch_seconds, iso8601_string). Penalize missing/future dates."""
+    now = datetime.now(timezone.utc)
+    now_epoch = int(now.timestamp())
+    five_min_future = now_epoch + 300
+
     if raw_date:
         try:
             dt = date_parser.parse(raw_date, fuzzy=True)
@@ -277,18 +296,26 @@ def parse_to_utc_iso(raw_date: str | None, parsed_struct: Any = None) -> str:
                 dt = dt.replace(tzinfo=timezone.utc)
             else:
                 dt = dt.astimezone(timezone.utc)
-            return dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+            epoch = int(dt.timestamp())
+            # Penalize future dates (>5 min in future) by clamping to now
+            if epoch > five_min_future:
+                epoch = now_epoch
+            return epoch, dt.strftime("%Y-%m-%dT%H:%M:%SZ")
         except (ValueError, TypeError, OverflowError):
             pass
 
     if parsed_struct:
         try:
             dt = datetime(*parsed_struct[:6], tzinfo=timezone.utc)
-            return dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+            epoch = int(dt.timestamp())
+            if epoch > five_min_future:
+                epoch = now_epoch
+            return epoch, dt.strftime("%Y-%m-%dT%H:%M:%SZ")
         except (TypeError, ValueError):
             pass
 
-    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    # No valid date - penalize heavily (epoch = 0 so it sorts to bottom)
+    return 0, datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
 def is_valid_image_url(candidate: str | None) -> bool:
@@ -579,7 +606,7 @@ def parse_rss_content(
         if not is_otaku_relevant(title_original, summary_original, tag_names):
             continue
 
-        published_at = parse_to_utc_iso(
+        published_epoch, published_at = parse_to_utc_epoch(
             entry.get("published") or entry.get("updated"),
             entry.get("published_parsed") or entry.get("updated_parsed"),
         )
@@ -594,6 +621,7 @@ def parse_rss_content(
             "source": source_name,
             "category": detected_category,
             "published_at": published_at,
+            "published_epoch": published_epoch,
             "image_candidate": image_candidate,
             "title_original": title_original,
             "summary_original": summary_original,
@@ -684,6 +712,7 @@ def fetch_anilist_announcements() -> list[dict[str, Any]]:
         resp.raise_for_status()
         data = resp.json().get("data") or {}
         now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        now_epoch = int(datetime.now(timezone.utc).timestamp())
 
         groups = [
             ((data.get("anime") or {}).get("media") or [], "anime", "New Anime Announcement"),
@@ -713,6 +742,7 @@ def fetch_anilist_announcements() -> list[dict[str, Any]]:
                     "source": "AniList",
                     "category": category,
                     "published_at": now_iso,
+                    "published_epoch": now_epoch,
                     "image_candidate": img_url if is_valid_image_url(img_url) else None,
                     "title_original": f"{prefix}: {title}",
                     "summary_original": desc,
@@ -792,22 +822,197 @@ def clean_obsolete_images(articles: list[dict[str, Any]]) -> list[dict[str, Any]
     return cleaned
 
 
+def purge_old_articles(articles: list[dict[str, Any]], max_age_seconds: int) -> list[dict[str, Any]]:
+    """Remove articles older than max_age_seconds."""
+    now_epoch = int(datetime.now(timezone.utc).timestamp())
+    cutoff = now_epoch - max_age_seconds
+    kept = []
+    purged = 0
+    for article in articles:
+        epoch = article.get("published_epoch", 0)
+        if epoch and epoch < cutoff:
+            purged += 1
+            continue
+        kept.append(article)
+    if purged:
+        logger.info("Purged %d articles older than %d hours", purged, max_age_seconds // 3600)
+    return kept
+
+
+def purge_non_otaku_articles(articles: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Remove non-otaku articles (gaming, superhero, etc.) from the feed."""
+    kept = []
+    purged = 0
+    for article in articles:
+        title = article.get("title_original", "") or ""
+        summary = article.get("summary_original", "") or ""
+        if not is_otaku_relevant(title, summary):
+            purged += 1
+            continue
+        kept.append(article)
+    if purged:
+        logger.info("Purged %d non-otaku articles", purged)
+    return kept
+
+
+def fix_google_images(articles: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Replace google image URLs with category placeholders."""
+    fixed = 0
+    for article in articles:
+        img_url = article.get("image")
+        if img_url and is_google_image(img_url):
+            article = dict(article)
+            article["image"] = CATEGORY_PLACEHOLDERS.get(article["category"], CATEGORY_PLACEHOLDERS["anime"])
+            fixed += 1
+    if fixed:
+        logger.info("Fixed %d google image URLs with category placeholders", fixed)
+    return articles
+
+
+def translate_batch_google(texts: list[str], target_lang: str = "ar") -> list[str]:
+    """Fallback translation using Google Translate (free, no API key)."""
+    translated = []
+    for text in texts:
+        if not text or not text.strip():
+            translated.append("")
+            continue
+        try:
+            # Use Google Translate web endpoint (no API key required)
+            url = "https://translate.googleapis.com/translate_a/single"
+            params = {
+                "client": "gtx",
+                "sl": "auto",
+                "tl": target_lang,
+                "dt": "t",
+                "q": text,
+            }
+            resp = requests.get(url, params=params, headers=HEADERS, timeout=10)
+            resp.raise_for_status()
+            data = resp.json()
+            if data and data[0] and data[0][0] and data[0][0][0]:
+                translated.append(data[0][0][0])
+            else:
+                translated.append(text)
+        except Exception as e:
+            logger.debug("Google translate failed for '%s': %s", text[:50], e)
+            translated.append(text)
+        time.sleep(0.1)  # Rate limiting
+    return translated
+
+
+class GroqCircuitBreaker:
+    def __init__(self):
+        self.failures = 0
+        self.is_open = False
+
+    def record_success(self):
+        self.failures = 0
+        self.is_open = False
+
+    def record_failure(self):
+        self.failures += 1
+        if self.failures >= CIRCUIT_BREAKER_THRESHOLD:
+            self.is_open = True
+            logger.warning("Groq circuit breaker OPEN - too many failures")
+
+
+def translate_batch_with_groq(
+    api_key: str,
+    model: str,
+    circuit_breaker: GroqCircuitBreaker,
+    batch_payload: list[dict[str, Any]],
+) -> dict[int, tuple[str, str]]:
+    results = {}
+    for attempt in range(GROQ_MAX_RETRIES):
+        try:
+            prompt = build_translation_prompt(batch_payload)
+            resp = requests.post(
+                GROQ_API_URL,
+                headers={
+                    "Authorization": f"Bearer {api_key}",
+                    "Content-Type": "application/json",
+                },
+                json={
+                    "model": model,
+                    "messages": [{"role": "user", "content": prompt}],
+                    "temperature": GROQ_TEMPERATURE,
+                    "max_tokens": 2000,
+                },
+                timeout=GROQ_BATCH_TIMEOUT,
+            )
+            if resp.status_code == 429:
+                raise requests.RequestException("Rate limited")
+            resp.raise_for_status()
+            data = resp.json()
+            content = data["choices"][0]["message"]["content"]
+            parsed = parse_translation_response(content, batch_payload)
+            circuit_breaker.record_success()
+            return parsed
+        except Exception as e:
+            circuit_breaker.record_failure()
+            logger.warning("Groq translation attempt %d/%d failed: %s", attempt + 1, GROQ_MAX_RETRIES, e)
+            if circuit_breaker.is_open:
+                break
+            time.sleep(2 ** attempt)
+    return results
+
+
+def build_translation_prompt(batch_payload: list[dict[str, Any]]) -> str:
+    items = []
+    for item in batch_payload:
+        items.append(f"ID: {item['id']}\nTitle: {item['title']}\nSummary: {item['summary']}")
+    joined = "\n---\n".join(items)
+    return f"""Translate the following anime/manga news items to Arabic. Keep names, titles, and proper nouns in their original form when appropriate. Return JSON array with objects: {{"id": int, "title_ar": str, "summary_ar": str}}.
+
+{joined}"""
+
+
+def parse_translation_response(content: str, batch_payload: list[dict[str, Any]]) -> dict[int, tuple[str, str]]:
+    results = {}
+    try:
+        # Try to extract JSON from response
+        json_match = re.search(r'\[.*\]', content, re.DOTALL)
+        if json_match:
+            translations = json.loads(json_match.group())
+            for t in translations:
+                idx = t.get("id")
+                if idx is not None and idx < len(batch_payload):
+                    title_ar = t.get("title_ar", "").strip()
+                    summary_ar = t.get("summary_ar", "").strip()
+                    if title_ar or summary_ar:
+                        results[idx] = (title_ar, summary_ar)
+    except Exception as e:
+        logger.debug("Failed to parse translation response: %s", e)
+    return results
+
+
 def main() -> None:
     groq_api_key = os.environ.get("GROQ_API_KEY", "").strip()
     if not groq_api_key:
-        logger.warning("GROQ_API_KEY is not set; skipping Arabic translation and using original text.")
+        logger.warning("GROQ_API_KEY is not set; using Google Translate fallback.")
         groq_model = None
     else:
-        groq_model = None
+        groq_model = GROQ_PREFERRED_MODELS[0]
 
+    # Load existing articles
     existing_by_id = load_existing_articles()
-    merged_by_id = existing_by_id.copy()
 
-    existing_cleaned = clean_obsolete_images(list(existing_by_id.values()))
-    for art in existing_cleaned:
-        art_id = art.get("id")
-        if art_id:
-            existing_by_id[art_id] = art
+    # Purge old articles (>72h) from existing
+    existing_list = list(existing_by_id.values())
+    existing_list = purge_old_articles(existing_list, MAX_ARTICLE_AGE_SECONDS)
+    existing_by_id = {a["id"]: a for a in existing_list}
+
+    # Purge non-otaku articles from existing
+    existing_list = list(existing_by_id.values())
+    existing_list = purge_non_otaku_articles(existing_list)
+    existing_by_id = {a["id"]: a for a in existing_list}
+
+    # Fix google images in existing
+    existing_list = list(existing_by_id.values())
+    existing_list = fix_google_images(existing_list)
+    existing_by_id = {a["id"]: a for a in existing_list}
+
+    merged_by_id = existing_by_id.copy()
 
     poster_cache = load_poster_cache()
 
@@ -870,6 +1075,7 @@ def main() -> None:
                 "source": item["source"],
                 "category": item["category"],
                 "published_at": item["published_at"],
+                "published_epoch": item.get("published_epoch", 0),
                 "image": image_url,
                 "title_original": item["title_original"],
                 "summary_original": item["summary_original"],
@@ -896,56 +1102,73 @@ def main() -> None:
 
     save_poster_cache(poster_cache)
 
-    sorted_articles = sorted(
-        merged_by_id.values(),
-        key=lambda a: a.get("published_at", ""),
-        reverse=True,
-    )[:MAX_ARTICLES]
+    # Sort by epoch descending (newest first), cap at MAX_ARTICLES
+    all_articles = list(merged_by_id.values())
+    all_articles.sort(key=lambda a: a.get("published_epoch", 0), reverse=True)
+    sorted_articles = all_articles[:MAX_ARTICLES]
 
+    # Delta Translation: translate up to MAX_DELTA_TRANSLATIONS newest untranslated articles
     translation_queue = [
         art for art in sorted_articles if needs_translation(art)
-    ][:MAX_TRANSLATIONS_PER_RUN]
+    ][:MAX_DELTA_TRANSLATIONS]
     translated_count = 0
 
-    if groq_model and translation_queue:
-        circuit_breaker = GroqCircuitBreaker()
-        total_chunks = (len(translation_queue) + BATCH_SIZE - 1) // BATCH_SIZE
-        for chunk_idx in range(total_chunks):
-            if circuit_breaker.is_open:
-                break
-            start = chunk_idx * BATCH_SIZE
-            chunk = translation_queue[start : start + BATCH_SIZE]
-            batch_payload = [
-                {
-                    "id": idx,
-                    "title": (art.get("title_original") or "").strip(),
-                    "summary": (art.get("summary_original") or "").strip(),
-                }
-                for idx, art in enumerate(chunk)
-            ]
-            logger.info(
-                "Translating batch %d/%d (%d articles) via Groq",
-                chunk_idx + 1,
-                total_chunks,
-                len(chunk),
-            )
-            batch_results = translate_batch_with_groq(
-                groq_api_key,
-                groq_model,
-                circuit_breaker,
-                batch_payload,
-            )
-            for idx, art in enumerate(chunk):
-                if idx in batch_results:
-                    t_ar, s_ar = batch_results[idx]
-                    if t_ar and t_ar != art.get("title_original"):
-                        art["title_ar"] = t_ar
-                        translated_count += 1
-                    if art.get("summary_original") and s_ar and s_ar != art.get("summary_original"):
-                        art["summary_ar"] = s_ar
+    if translation_queue:
+        # Try Groq first if available
+        if groq_model:
+            circuit_breaker = GroqCircuitBreaker()
+            total_chunks = (len(translation_queue) + BATCH_SIZE - 1) // BATCH_SIZE
+            for chunk_idx in range(total_chunks):
+                if circuit_breaker.is_open:
+                    break
+                start = chunk_idx * BATCH_SIZE
+                chunk = translation_queue[start : start + BATCH_SIZE]
+                batch_payload = [
+                    {
+                        "id": idx,
+                        "title": (art.get("title_original") or "").strip(),
+                        "summary": (art.get("summary_original") or "").strip(),
+                    }
+                    for idx, art in enumerate(chunk)
+                ]
+                logger.info(
+                    "Translating batch %d/%d (%d articles) via Groq",
+                    chunk_idx + 1,
+                    total_chunks,
+                    len(chunk),
+                )
+                batch_results = translate_batch_with_groq(
+                    groq_api_key,
+                    groq_model,
+                    circuit_breaker,
+                    batch_payload,
+                )
+                for idx, art in enumerate(chunk):
+                    if idx in batch_results:
+                        t_ar, s_ar = batch_results[idx]
+                        if t_ar and t_ar != art.get("title_original"):
+                            art["title_ar"] = t_ar
+                            translated_count += 1
+                        if art.get("summary_original") and s_ar and s_ar != art.get("summary_original"):
+                            art["summary_ar"] = s_ar
 
-            if chunk_idx < total_chunks - 1 and not circuit_breaker.is_open:
-                time.sleep(GROQ_BATCH_DELAY)
+                if chunk_idx < total_chunks - 1 and not circuit_breaker.is_open:
+                    time.sleep(GROQ_BATCH_DELAY)
+
+        # Fallback: Google Translate for remaining untranslated
+        remaining_untranslated = [art for art in translation_queue if needs_translation(art)]
+        if remaining_untranslated:
+            logger.info("Fallback translating %d articles via Google Translate", len(remaining_untranslated))
+            titles = [art.get("title_original", "") for art in remaining_untranslated]
+            summaries = [art.get("summary_original", "") for art in remaining_untranslated]
+            titles_ar = translate_batch_google(titles)
+            summaries_ar = translate_batch_google(summaries)
+            for art, t_ar, s_ar in zip(remaining_untranslated, titles_ar, summaries_ar):
+                if t_ar and t_ar != art.get("title_original"):
+                    art["title_ar"] = t_ar
+                    translated_count += 1
+                if s_ar and s_ar != art.get("summary_original"):
+                    art["summary_ar"] = s_ar
 
     output_payload = {
         "last_updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),

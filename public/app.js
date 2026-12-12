@@ -128,7 +128,12 @@
     headerLangLabel: document.getElementById("header-lang-label"),
     nsfwToggle: document.getElementById("nsfw-toggle"),
     nsfwLabel: document.getElementById("nsfw-label"),
+    nsfwToggleToolbar: document.getElementById("nsfw-toggle-toolbar"),
+    nsfwToggleToolbarLabel: document.getElementById("nsfw-toggle-toolbar-label"),
     themeToggleBtn: document.getElementById("theme-toggle-btn"),
+    categoryDropdownTrigger: document.getElementById("category-dropdown-trigger"),
+    categoryDropdownMenu: document.getElementById("category-dropdown-menu"),
+    categoryDropdownLabel: document.getElementById("category-dropdown-label"),
     categoryTabs: document.getElementById("category-tabs"),
     countAll: document.getElementById("count-all"),
     countAnime: document.getElementById("count-anime"),
@@ -523,13 +528,25 @@
     }
   }
 
-  function attachImageFallback(imgEl, category) {
+  function isGoogleImageUrl(url) {
+    if (!url) return false;
+    const lower = url.toLowerCase();
+    return lower.includes("googleusercontent.com") ||
+           lower.includes("gstatic.com") ||
+           lower.includes("news.google");
+  }
+
+  // Client-side Google image guard: any blocked/gaunt image URL falls back to the
+  // category SVG cover before it ever hits the network, plus onerror fallback.
+  function setImageSource(imgEl, url, category) {
     imgEl.dataset.fallbackApplied = "";
+    const source = url && !isGoogleImageUrl(url) ? url : getFallbackImage(category);
     imgEl.onerror = () => {
       if (imgEl.dataset.fallbackApplied === "1") return;
       imgEl.dataset.fallbackApplied = "1";
       imgEl.src = getFallbackImage(category);
     };
+    imgEl.src = source;
   }
 
   function renderSkeletons(count = 8) {
@@ -757,8 +774,7 @@
     img.loading = "lazy";
     img.decoding = "async";
     img.alt = article.title_ar || article.title_original || "صورة الخبر";
-    attachImageFallback(img, article.category);
-    img.src = article.image || getFallbackImage(article.category);
+    setImageSource(img, article.image, article.category);
     media.appendChild(img);
 
     const badges = document.createElement("div");
@@ -818,26 +834,34 @@
     const summaryEl = document.createElement("p");
     summaryEl.className = "card-summary";
 
-    // Summary expand/collapse toggle
-    const summaryToggleBtn = document.createElement("button");
-    summaryToggleBtn.type = "button";
-    summaryToggleBtn.className = "card-summary-toggle";
-    const isEn = state.globalLang === "original";
-    summaryToggleBtn.innerHTML = isEn
-      ? `Show more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`
-      : `عرض المزيد <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`;
-    summaryToggleBtn.addEventListener("click", (event) => {
-      event.stopPropagation();
-      const isExpanded = summaryEl.classList.toggle("expanded");
-      summaryToggleBtn.classList.toggle("expanded", isExpanded);
+    // Only show "Show more" button if summary exceeds 130 chars
+    const summaryText = showOriginal
+      ? article.summary_original || article.summary_ar || ""
+      : article.summary_ar || article.summary_original || "";
+    const showToggle = summaryText.length > 130;
+
+    if (showToggle) {
+      // Summary expand/collapse toggle
+      const summaryToggleBtn = document.createElement("button");
+      summaryToggleBtn.type = "button";
+      summaryToggleBtn.className = "card-summary-toggle";
+      const isEn = state.globalLang === "original";
       summaryToggleBtn.innerHTML = isEn
-        ? (isExpanded
-            ? `Show less <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`
-            : `Show more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`)
-        : (isExpanded
-            ? `عرض أقل <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`
-            : `عرض المزيد <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`);
-    });
+        ? `Show more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`
+        : `عرض المزيد <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`;
+      summaryToggleBtn.addEventListener("click", (event) => {
+        event.stopPropagation();
+        const isExpanded = summaryEl.classList.toggle("expanded");
+        summaryToggleBtn.classList.toggle("expanded", isExpanded);
+        summaryToggleBtn.innerHTML = isEn
+          ? (isExpanded
+              ? `Show less <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`
+              : `Show more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`)
+          : (isExpanded
+              ? `عرض أقل <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`
+              : `عرض المزيد <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`);
+      });
+    }
 
     const genresList = Array.isArray(article.genres) ? article.genres.slice(0, 3) : [];
     let genresWrap = null;
@@ -893,9 +917,17 @@
 
     footer.append(bookmarkBtn, copyBtn, readFullBtn);
     if (genresWrap) {
-      body.append(meta, titleEl, summaryEl, summaryToggleBtn, genresWrap, footer);
+      if (showToggle) {
+        body.append(meta, titleEl, summaryEl, summaryToggleBtn, genresWrap, footer);
+      } else {
+        body.append(meta, titleEl, summaryEl, genresWrap, footer);
+      }
     } else {
-      body.append(meta, titleEl, summaryEl, summaryToggleBtn, footer);
+      if (showToggle) {
+        body.append(meta, titleEl, summaryEl, summaryToggleBtn, footer);
+      } else {
+        body.append(meta, titleEl, summaryEl, footer);
+      }
     }
     card.append(media, body);
 
@@ -941,8 +973,7 @@
       state.globalLang === "original"
         ? heroArticle.title_original || heroArticle.title_ar || "Featured article"
         : heroArticle.title_ar || heroArticle.title_original || "خبر بارز";
-    attachImageFallback(img, heroArticle.category);
-    img.src = heroArticle.image || getFallbackImage(heroArticle.category);
+    setImageSource(img, heroArticle.image, heroArticle.category);
     media.appendChild(img);
 
     const badges = document.createElement("div");
@@ -1019,8 +1050,7 @@
           state.globalLang === "original"
             ? art.title_original || art.title_ar || "Spotlight"
             : art.title_ar || art.title_original || "خبر";
-        attachImageFallback(sImg, art.category);
-        sImg.src = art.image || getFallbackImage(art.category);
+        setImageSource(sImg, art.image, art.category);
         thumb.appendChild(sImg);
 
         const info = document.createElement("div");
@@ -1200,8 +1230,7 @@
 
     dom.modalNewBadge.classList.toggle("hidden", !isNewArticle(article.published_at));
 
-    attachImageFallback(dom.modalImage, categoryKey);
-    dom.modalImage.src = article.image || getFallbackImage(categoryKey);
+    setImageSource(dom.modalImage, article.image, categoryKey);
     dom.modalImage.alt = article.title_ar || article.title_original || "صورة الخبر";
 
     dom.modalSource.textContent = article.source || "مصدر";
@@ -1428,19 +1457,81 @@
         resetToHome();
       }
     });
-    dom.categoryTabs.addEventListener("click", (event) => {
-      const btn = event.target.closest(".tab-btn");
-      if (!btn) return;
-      const category = btn.dataset.category;
-      if (!category || category === state.selectedCategory) return;
 
-      state.selectedCategory = category;
-      state.visibleCount = PAGE_SIZE;
-      if (category !== "all") {
-        window.history.pushState({ view: "category", category }, "", window.location.href);
-      }
-      render();
-    });
+    // Glassmorphic Category Dropdown
+    if (dom.categoryDropdownTrigger) {
+      dom.categoryDropdownTrigger.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const isOpen = !dom.categoryDropdownMenu.classList.contains("hidden");
+        dom.categoryDropdownMenu.classList.toggle("hidden", isOpen);
+        dom.categoryDropdownTrigger.setAttribute("aria-expanded", String(!isOpen));
+      });
+
+      // Close dropdown when clicking outside
+      document.addEventListener("click", (e) => {
+        if (!dom.categoryDropdownTrigger.contains(e.target) && !dom.categoryDropdownMenu.contains(e.target)) {
+          dom.categoryDropdownMenu.classList.add("hidden");
+          dom.categoryDropdownTrigger.setAttribute("aria-expanded", "false");
+        }
+      });
+
+      // Close on Escape key
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && !dom.categoryDropdownMenu.classList.contains("hidden")) {
+          dom.categoryDropdownMenu.classList.add("hidden");
+          dom.categoryDropdownTrigger.setAttribute("aria-expanded", "false");
+        }
+      });
+
+      // Handle category selection from dropdown
+      dom.categoryDropdownMenu.addEventListener("click", (e) => {
+        const option = e.target.closest(".category-dropdown-option");
+        if (!option) return;
+        const category = option.dataset.category;
+        if (!category) return;
+
+        state.selectedCategory = category;
+        state.visibleCount = PAGE_SIZE;
+
+        // Update active class in dropdown options
+        for (const opt of dom.categoryDropdownMenu.querySelectorAll(".category-dropdown-option")) {
+          opt.classList.toggle("active", opt.dataset.category === category);
+        }
+
+        // Update trigger label
+        const isOriginal = state.globalLang === "original";
+        const catLabels = isOriginal
+          ? { all: "All", anime: "Anime", manga: "Manga", manhwa: "Manhwa", donghua: "Donghua", novel: "Novels", "light-novel": "Light Novels", "web-novel": "Web Novels", saved: "Saved" }
+          : { all: "الكل", anime: "أنمي", manga: "مانغا", manhwa: "مانهوا", donghua: "دونغهوا", novel: "روايات", "light-novel": "روايات خفيفة", "web-novel": "روايات ويب", saved: "المحفوظات" };
+        dom.categoryDropdownLabel.textContent = catLabels[category] || category;
+
+        // Close dropdown
+        dom.categoryDropdownMenu.classList.add("hidden");
+        dom.categoryDropdownTrigger.setAttribute("aria-expanded", "false");
+
+        if (category !== "all") {
+          window.history.pushState({ view: "category", category }, "", window.location.href);
+        }
+        render();
+      });
+    }
+
+    // Keep old category tabs working if present
+    if (dom.categoryTabs) {
+      dom.categoryTabs.addEventListener("click", (event) => {
+        const btn = event.target.closest(".tab-btn");
+        if (!btn) return;
+        const category = btn.dataset.category;
+        if (!category || category === state.selectedCategory) return;
+
+        state.selectedCategory = category;
+        state.visibleCount = PAGE_SIZE;
+        if (category !== "all") {
+          window.history.pushState({ view: "category", category }, "", window.location.href);
+        }
+        render();
+      });
+    }
 
     dom.sourceFilter.addEventListener("change", () => {
       state.selectedSource = dom.sourceFilter.value;
