@@ -28,7 +28,7 @@ NEWS_JSON_PATH = BASE_DIR / "public" / "data" / "news.json"
 
 REQUEST_TIMEOUT = 10
 MAX_WORKERS = 8
-MAX_ARTICLES = 250
+MAX_ARTICLES = 300
 MAX_TRANSLATIONS_PER_RUN = 48
 BATCH_SIZE = 8
 TITLE_SIMILARITY_THRESHOLD = 0.85
@@ -57,85 +57,113 @@ HEADERS = {
     "Accept-Language": "en-US,en;q=0.9,ja;q=0.8",
 }
 
-# (feed_url, source_name, fallback_url)
-RSS_SOURCES: list[tuple[str, str, str | None]] = [
-    ("https://www.animenewsnetwork.com/all/rss.xml?ann-edition=us", "Anime News Network", None),
-    ("https://animecorner.me/feed/", "Anime Corner", None),
-    ("https://myanimelist.net/rss/news.xml", "MyAnimeList", None),
+# (feed_url, source_name, fallback_url, category)
+RSS_SOURCES: list[tuple[str, str, str | None, str]] = [
+    # Anime (English - 8 sources)
+    ("https://www.animenewsnetwork.com/all/rss.xml?ann-edition=us", "Anime News Network", None, "anime"),
+    ("https://animecorner.me/feed/", "Anime Corner", None, "anime"),
+    ("https://myanimelist.net/rss/news.xml", "MyAnimeList", None, "anime"),
     (
         "https://news.google.com/rss/search?q=site:crunchyroll.com/news&hl=en-US&gl=US&ceid=US:en",
         "Crunchyroll News",
         None,
+        "anime",
     ),
+    ("https://otakuusamagazine.com/feed/", "Otaku USA", None, "anime"),
     (
         "https://anitrendz.net/news/feed/",
         "Anime Trending",
         "https://news.google.com/rss/search?q=site:anitrendz.net&hl=en-US&gl=US&ceid=US:en",
+        "anime",
     ),
-    ("https://otakuusamagazine.com/feed/", "Otaku USA", None),
-    ("https://www.cbr.com/feed/category/anime-news/", "CBR Anime", None),
-    ("https://screenrant.com/feed/anime/", "ScreenRant", None),
+    ("https://honeysanime.com/feed/", "Honey's Anime", None, "anime"),
+    ("https://www.siliconera.com/feed/", "Siliconera", None, "anime"),
+    # Anime (Arabic - 2 sources)
     (
-        "https://comicbook.com/category/anime/feed/",
-        "ComicBook Anime",
-        "https://news.google.com/rss/search?q=site:comicbook.com/anime&hl=en-US&gl=US&ceid=US:en",
-    ),
-    ("https://mangabookshelf.com/feed/", "Manga Bookshelf", None),
-    # Anime & Industry
-    ("https://www.animesenpai.net/feed/", "Anime Senpai", None),
-    (
-        "https://news.google.com/rss/search?q=site:animeuknews.net&hl=en-US&gl=US&ceid=US:en",
-        "Anime UK News",
+        "https://news.google.com/rss/search?q=anime+site:animemaw.com+OR+site:otakalk.com&hl=ar&gl=EG&ceid=EG:ar",
+        "Arabic Anime News",
         None,
-    ),
-    ("https://honeysanime.com/feed/", "Honey's Anime", None),
-    ("https://gamerant.com/feed/anime/", "GameRant Anime", None),
-    (
-        "https://news.google.com/rss/search?q=site:siliconera.com+anime+OR+manga&hl=en-US&gl=US&ceid=US:en",
-        "Siliconera",
-        None,
+        "anime",
     ),
     (
-        "https://news.google.com/rss/search?q=site:polygon.com+anime&hl=en-US&gl=US&ceid=US:en",
-        "Polygon Anime",
+        "https://news.google.com/rss/search?q=site:animeup.com&hl=ar&gl=EG&ceid=EG:ar",
+        "AnimeUp Arabic",
         None,
+        "anime",
     ),
-    # Manga & Light Novels
+    # Manga (English - 4 sources)
+    ("https://mangabookshelf.com/feed/", "Manga Bookshelf", None, "manga"),
     (
         "https://news.google.com/rss/search?q=site:viz.com/blog+OR+site:viz.com/news&hl=en-US&gl=US&ceid=US:en",
         "VIZ Media News",
         None,
+        "manga",
     ),
     (
         "https://news.google.com/rss/search?q=site:kodansha.us&hl=en-US&gl=US&ceid=US:en",
         "Kodansha Manga News",
         None,
+        "manga",
     ),
     (
         "https://news.google.com/rss/search?q=site:yenpress.com/news&hl=en-US&gl=US&ceid=US:en",
         "Yen Press News",
         None,
+        "manga",
     ),
-    # Manhwa & Webtoon
+    # Manga (Arabic - 1 source)
+    (
+        "https://news.google.com/rss/search?q=manhwa+site:tapas.io&hl=ar&gl=EG&ceid=EG:ar",
+        "Arabic Manga News",
+        None,
+        "manga",
+    ),
+    # Manhwa (English - 2 sources)
     (
         "https://news.google.com/rss/search?q=webtoon+manhwa+adaptation+OR+release&hl=en-US&gl=US&ceid=US:en",
         "Webtoon News",
         None,
-    ),
-    (
-        "https://news.google.com/rss/search?q=site:tapas.io+OR+site:tappytoon.com&hl=en-US&gl=US&ceid=US:en",
-        "Tapas & Tappytoon",
-        None,
-    ),
-    (
-        "https://news.google.com/rss/search?q=%22manhwa%22+anime+OR+adaptation&hl=en-US&gl=US&ceid=US:en",
-        "Manhwa Adaptations",
-        None,
+        "manhwa",
     ),
     (
         "https://news.google.com/rss/search?q=%22Naver+Webtoon%22+OR+%22Kakao+Webtoon%22+OR+%22manhwa%22&hl=en-US&gl=US&ceid=US:en",
         "Korean Webtoon News",
         None,
+        "manhwa",
+    ),
+    # Manhwa (Arabic - 1 source)
+    (
+        "https://news.google.com/rss/search?q=manhwa+site:lezhin.com&hl=en-US&gl=US&ceid=US:en",
+        "Lezhin Comics",
+        None,
+        "manhwa",
+    ),
+    # Donghua (Chinese animation - 1 source)
+    (
+        "https://news.google.com/rss/search?q=donghua+site:bilibili.com&hl=en-US&gl=US&ceid=US:en",
+        "Bilibili Donghua",
+        None,
+        "donghua",
+    ),
+    # Light Novels & Web Novels (English - 2 sources)
+    (
+        "https://www.wuxiaworld.com/feed/",
+        "Wuxia World",
+        None,
+        "web-novel",
+    ),
+    (
+        "https://comicbook.com/feed/",
+        "ComicBook.com",
+        None,
+        "web-novel",
+    ),
+    # Light Novels (Arabic - 1 source)
+    (
+        "https://news.google.com/rss/search?q=%22light%20novel%22+site:novel-full.com&hl=ar&gl=EG&ceid=EG:ar",
+        "Arabic Light Novels",
+        None,
+        "light-novel",
     ),
 ]
 
@@ -195,6 +223,10 @@ CATEGORY_PLACEHOLDERS = {
     "anime": _build_placeholder_svg("ANIME", "#38bdf8", "#0c4a6e"),
     "manga": _build_placeholder_svg("MANGA", "#10b981", "#064e3b"),
     "manhwa": _build_placeholder_svg("MANHWA", "#ec4899", "#4c1d95"),
+    "donghua": _build_placeholder_svg("DONGHUA", "#8b5cf6", "#4c1d95"),
+    "novel": _build_placeholder_svg("NOVEL", "#f59e0b", "#92400e"),
+    "light-novel": _build_placeholder_svg("LIGHT NOVEL", "#14b8a6", "#166534"),
+    "web-novel": _build_placeholder_svg("WEB NOVEL", "#06b6d4", "#197462"),
 }
 
 
@@ -345,13 +377,25 @@ def fetch_og_image(session: requests.Session, article_url: str) -> str | None:
     return None
 
 
-def classify_article(title: str, summary: str) -> str:
+def classify_article(title: str, summary: str) -> str | None:
     combined = f"{title} {summary}".lower()
     if any(kw in combined for kw in MANHWA_KEYWORDS):
         return "manhwa"
     if any(kw in combined for kw in MANGA_KEYWORDS):
         return "manga"
-    return "anime"
+    if "anime" in combined or "anime news" in combined or "anime review" in combined:
+        return "anime"
+    if "donghua" in combined or "chinese anime" in combined:
+        return "donghua"
+    if "light novel" in combined or "light novel" in summary.lower():
+        return "light-novel"
+    if "web novel" in combined or "web novel" in summary.lower():
+        return "web-novel"
+    if "novel" in combined:
+        return "novel"
+    if "hentai" in combined or "adult" in combined:
+        return "manhwa"  # adult content typically manhwa in this context
+    return None
 
 
 YOUTUBE_ID_PATTERN = re.compile(
@@ -369,16 +413,38 @@ def extract_youtube_id(*texts: str) -> str | None:
     return None
 
 
-def _parse_rss_url(
+def detect_nsfw(title: str, summary: str) -> bool:
+    combined = f"{title} {summary}".lower()
+    nsfw_keywords = ("nsfw", "adult", "sexual", "nudity", "explicit", "hentai", "18+", "ecchi", "lewd")
+    return any(kw in combined for kw in nsfw_keywords)
+
+
+def fetch_rss_with_timeout(
     session: requests.Session,
     feed_url: str,
     source_name: str,
+    category: str,
+    timeout: int = REQUEST_TIMEOUT,
+) -> list[dict[str, Any]]:
+    try:
+        response = session.get(feed_url, headers=HEADERS, timeout=timeout)
+        response.raise_for_status()
+        return parse_rss_content(response.content, source_name, category)
+    except requests.Timeout:
+        logger.warning("Timeout fetching %s from %s after %ds", source_name, feed_url, timeout)
+        return []
+    except requests.RequestException as e:
+        logger.error("Request error for %s (%s): %s", source_name, feed_url, e)
+        return []
+
+
+def parse_rss_content(
+    content: bytes,
+    source_name: str,
+    category: str,
 ) -> list[dict[str, Any]]:
     articles: list[dict[str, Any]] = []
-    logger.info("Fetching RSS feed: %s (%s)", source_name, feed_url)
-    response = session.get(feed_url, headers=HEADERS, timeout=REQUEST_TIMEOUT)
-    response.raise_for_status()
-    parsed = feedparser.parse(response.content)
+    parsed = feedparser.parse(content)
     if parsed.bozo and not parsed.entries:
         raise ValueError(f"Malformed RSS feed: {parsed.bozo_exception}")
 
@@ -399,19 +465,20 @@ def _parse_rss_url(
             entry.get("published") or entry.get("updated"),
             entry.get("published_parsed") or entry.get("updated_parsed"),
         )
-        category = classify_article(title_original, summary_original)
         image_candidate = extract_entry_image(entry, url)
         content_html = ""
         if entry.get("content") and isinstance(entry["content"][0], dict):
             content_html = entry["content"][0].get("value") or ""
         youtube_id = extract_youtube_id(url, entry.get("summary") or "", content_html)
+        is_nsfw = detect_nsfw(title_original, summary_original)
+        detected_category = classify_article(title_original, summary_original) or category
 
         articles.append(
             {
                 "id": compute_article_id(url),
                 "url": url,
                 "source": source_name,
-                "category": category,
+                "category": detected_category,
                 "published_at": published_at,
                 "image_candidate": image_candidate,
                 "title_original": title_original,
@@ -419,20 +486,32 @@ def _parse_rss_url(
                 "youtube_id": youtube_id,
                 "genres": [],
                 "score": None,
+                "isNSFW": is_nsfw,
             }
         )
     return articles
+
+
+def _parse_rss_url(
+    session: requests.Session,
+    feed_url: str,
+    source_name: str,
+    category: str = "anime",
+) -> list[dict[str, Any]]:
+    logger.info("Fetching RSS feed: %s (%s) [category: %s]", source_name, feed_url, category)
+    return fetch_rss_with_timeout(session, feed_url, source_name, category)
 
 
 def fetch_rss_source(
     feed_url: str,
     source_name: str,
     fallback_url: str | None = None,
+    category: str = "anime",
 ) -> list[dict[str, Any]]:
     with requests.Session() as session:
         session.headers.update(HEADERS)
         try:
-            articles = _parse_rss_url(session, feed_url, source_name)
+            articles = _parse_rss_url(session, feed_url, source_name, category)
             if articles:
                 logger.info("Collected %d items from %s", len(articles), source_name)
                 return articles
@@ -441,7 +520,7 @@ def fetch_rss_source(
             logger.error("Failed to fetch %s (%s): %s", source_name, feed_url, exc)
             if fallback_url:
                 try:
-                    articles = _parse_rss_url(session, fallback_url, source_name)
+                    articles = _parse_rss_url(session, fallback_url, source_name, category)
                     logger.info("Collected %d items from %s (fallback)", len(articles), source_name)
                     return articles
                 except Exception as fb_exc:
@@ -514,6 +593,7 @@ def fetch_anilist_announcements() -> list[dict[str, Any]]:
                     and re.fullmatch(r"[A-Za-z0-9_-]{11}", raw_yt_id)
                     else None
                 )
+                is_nsfw = detect_nsfw(f"{prefix}: {title}", desc)
                 articles.append(
                     {
                         "id": compute_article_id(site_url),
@@ -527,6 +607,7 @@ def fetch_anilist_announcements() -> list[dict[str, Any]]:
                         "youtube_id": youtube_id,
                         "genres": media.get("genres") or [],
                         "score": media.get("averageScore"),
+                        "isNSFW": is_nsfw,
                     }
                 )
         logger.info("Collected %d items from AniList", len(articles))
@@ -537,16 +618,23 @@ def fetch_anilist_announcements() -> list[dict[str, Any]]:
 
 def fetch_all_feeds_concurrently() -> list[dict[str, Any]]:
     raw_candidates: list[dict[str, Any]] = []
+
+    # Fetch RSS sources with proper unpacking of 4-tuple
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
-        futures = {
-            executor.submit(fetch_rss_source, feed_url, source_name, fallback_url): source_name
-            for feed_url, source_name, fallback_url in RSS_SOURCES
-        }
-        futures[executor.submit(fetch_anilist_announcements)] = "AniList"
+        futures = {}
+        for feed_url, source_name, fallback_url, category in RSS_SOURCES:
+            future = executor.submit(fetch_rss_source, feed_url, source_name, fallback_url, category)
+            futures[future] = source_name
+
+        # Fetch AniList announcements
+        future = executor.submit(fetch_anilist_announcements)
+        futures[future] = "AniList"
+
         for future in as_completed(futures):
             source_name = futures[future]
             try:
-                raw_candidates.extend(future.result())
+                result = future.result(timeout=REQUEST_TIMEOUT * 2)
+                raw_candidates.extend(result)
             except Exception as exc:
                 logger.error("Worker error for %s: %s", source_name, exc)
     return raw_candidates
@@ -851,6 +939,7 @@ def main() -> None:
                 "youtube_id": item.get("youtube_id"),
                 "genres": item.get("genres") or [],
                 "score": item.get("score"),
+                "isNSFW": item.get("isNSFW", False),
             }
             new_count += 1
 

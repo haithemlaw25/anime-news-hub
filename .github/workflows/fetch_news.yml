@@ -2,15 +2,15 @@ name: Fetch Anime, Manga & Manhwa News
 
 on:
   schedule:
-    - cron: '*/20 * * * *'
+    - cron: '*/15 * * * *'
   workflow_dispatch:
-
-permissions:
-  contents: write
 
 concurrency:
   group: fetch-news
   cancel-in-progress: false
+
+permissions:
+  contents: write
 
 jobs:
   fetch-and-update:
@@ -18,6 +18,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
 
       - name: Set up Python 3.11
         uses: actions/setup-python@v5
