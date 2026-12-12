@@ -1,6 +1,92 @@
 {
-  "last_updated": "2026-12-12T00:36:40Z",
+  "last_updated": "2026-12-12T02:27:32Z",
   "articles": [
+    {
+      "id": "351460193a7cd51b9b0a3abc95a07c2f",
+      "url": "https://anilist.co/anime/220622",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-12T02:24:18Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220622-hndO4F9uiIRV.jpg",
+      "title_original": "New Anime Announcement: STEEL BALL RUN JoJo's Bizarre Adventure 4th - 6th STAGE",
+      "summary_original": "In the 4th STAGE, as they race toward Kansas City, Johnny Joestar and Gyro Zeppeli come face to face with a mysterious man who tells them, \"If you kill me, you can leave this place\"... Who is this man, and can they escape? (Source...",
+      "title_ar": "إعلان أنيمي جديد: STEEL BALL RUN JoJo's Bizarre Adventure المرحلة الرابعة إلى السادسة",
+      "summary_ar": "في المرحلة الرابعة، بينما يركضون نحو كانساس سيتي، يواجه جوني جوستار وجيرو زيبلي رجلاً غامضًا يقول لهما: \"إذا قتلتني، يمكنكما مغادرة هذا المكان\"... من هو هذا الرجل، وهل يستطيعان الهرب؟ (المصدر...",
+      "youtube_id": "13wjnh_3gx8",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Mystery",
+        "Supernatural"
+      ],
+      "score": null
+    },
+    {
+      "id": "13b4e5c7843d52bf659fe44960a2db3b",
+      "url": "https://anilist.co/anime/220599",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-12T02:24:18Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220599-4VpQYfxUmCSr.jpg",
+      "title_original": "New Anime Announcement: Detective Conan: The Two Great Detectives",
+      "summary_original": "The thirtieth movie of Detective Conan.",
+      "title_ar": "إعلان أنيمي جديد: Detective Conan: The Two Great Detectives",
+      "summary_ar": "الفيلم الثلاثون لسلسلة المحقق كونان.",
+      "youtube_id": "bP2Y0Be6WS8",
+      "genres": [
+        "Mystery"
+      ],
+      "score": null
+    },
+    {
+      "id": "6a143f68d8e2abc612276f7593681b0c",
+      "url": "https://anilist.co/anime/220597",
+      "source": "AniList",
+      "category": "anime",
+      "published_at": "2026-12-12T02:24:18Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220597-hbecjlNuojRt.jpg",
+      "title_original": "New Anime Announcement: Jump+ SHORTS",
+      "summary_original": "\"One-Shot Stories\" Go Beyond— \"Shonen Jump+\" x Talented Animation Studios: A New Era Film Collection is Born! In 2024, \"Shonen Jump+\", celebrating its 10th anniversary, moves from the forefront of manga to theatrical animation....",
+      "title_ar": "إعلان أنيمي جديد: Jump+ SHORTS",
+      "summary_ar": "\"قصص فصل ون-شوت\" تتجاوز الحدود— \"Shonen Jump+\" بالتعاون مع استوديوهات الرسوم المتحركة الموهوبة: ولدت مجموعة أفلام لعصر جديد! في عام ٢٠٢٤، تحتفل \"Shonen Jump+\" بالذكرى العاشرة، وتنتقل من صدارة المانجا إلى الرسوم المتحركة السينمائية....",
+      "youtube_id": "i_WGYqh4GiY",
+      "genres": [],
+      "score": null
+    },
+    {
+      "id": "23ce1f4e4c6c3b1eb79ae5f74185a8ee",
+      "url": "https://anilist.co/manga/220930",
+      "source": "AniList",
+      "category": "manhwa",
+      "published_at": "2026-12-12T02:24:18Z",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx220930-5YnL7I3U9VyS.jpg",
+      "title_original": "New Manhwa Announcement: Neoege Doraganeun Gil",
+      "summary_original": "Senior year, a new semester. Bom and Eun-Seong—who have been feuding since childhood—reunite for the first time since elementary school. They still growl at each other the moment their eyes meet, yet somehow the distance between them...",
+      "title_ar": "إعلان مانهوا جديد: Neoege Doraganeun Gil",
+      "summary_ar": "السنة الأخيرة، فصل دراسي جديد. بوم وإيون-سونغ—الذين كانا يتنازعان منذ الطفولة—يلتقيان للمرة الأولى منذ المدرسة الابتدائية. لا يزالان يزممران بعضهما عندما تتقاطع أنظارهما، ومع ذلك يبدو أن الفجوة بينهما...",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "score": null
+    },
+    {
+      "id": "1e6964644415516ebc80f9395e876430",
+      "url": "https://screenrant.com/kpop-demon-hunters-dystopian-twist-alien-stage/",
+      "source": "ScreenRant",
+      "category": "anime",
+      "published_at": "2026-12-12T01:00:05Z",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/kpop-demon-hunters.jpg",
+      "title_original": "KPop Demon Hunters Meets Dystopian Sci-Fi In New Series That Already Looks Incredible",
+      "summary_original": "This sci-fi series puts a dystopian twist on KPop Demon Hunters, interweaving on-stage performances with a struggle for survival.",
+      "title_ar": "صائدو الشياطين في KPop يلتقون بالخيال العلمي الديستوبي في سلسلة جديدة تبدو مذهلة بالفعل",
+      "summary_ar": "تضيف هذه السلسلة الخيالية العلمية لمسة ديستوبية إلى صائدو الشياطين في KPop، حيث تمزج بين العروض على المسرح وصراع البقاء على قيد الحياة.",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
     {
       "id": "9cbab94bcd0cdd93888f07315a70816c",
       "url": "https://anilist.co/anime/220559",
@@ -220,6 +306,21 @@
       "summary_original": "Capping a massive year for Snoopy fans, these 5 Peanuts Christmas gifts feature a restocked classic and fast-selling 2026 drops.",
       "title_ar": "أفضل 5 منتجات من بيّنات لتقديمها كهدايا هذا الكريسماس",
       "summary_ar": "ختاماً لسنة ضخمة لعشّاق سونوبي، تُقدِّم هذه الهدايا الخمسة لعيد الميلاد من بيّنات نسخة كلاسيكية معاد تخزينها وإصدارات 2026 سريعة البيع.",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
+      "id": "235fea73e59a0ad74e0ff2223147dded",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uNEhPSXNoR2pjQnFhTEV1ZkZoR1lBeVZ0aTFZS0lxdGFDM0hUaWN2dG14NzhkZGZqY29ISHl2YXpvQ2puNnFJOGxrQUtNZW9KX0F2eGpIXzdObFVlbjF1b3BMaDh6VUN0dFRwQjE3ZlZyQzh5ajFuVV95WWVHMWc?oc=5",
+      "source": "Polygon Anime",
+      "category": "anime",
+      "published_at": "2026-12-11T22:48:28Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Every free game this week on Steam, Epic, and Xbox (Dec. 11-17) - Polygon.com",
+      "summary_original": "Every free game this week on Steam, Epic, and Xbox (Dec. 11-17) Polygon.com",
+      "title_ar": "كل لعبة مجانية هذا الأسبوع على Steam و Epic و Xbox (11-17 ديسمبر) - Polygon.com",
+      "summary_ar": "كل لعبة مجانية هذا الأسبوع على Steam و Epic و Xbox (11-17 ديسمبر) - Polygon.com",
       "youtube_id": null,
       "genres": [],
       "score": null
@@ -755,6 +856,21 @@
       "genres": [
         "Romance"
       ],
+      "score": null
+    },
+    {
+      "id": "ab6d93b6b10f2fba811c3fe66dfe34cd",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Ebmtzb2lIcEZQU0dkWmZHMUNQM3BuejBSRnZ4SXAxTmluTm5jNG5lY2JPOF9RamFOY0ROZXRDa3RmN3JnREFnejYyMjZSRWVtbjNKRlRtSkppZw?oc=5",
+      "source": "Anime Trending",
+      "category": "anime",
+      "published_at": "2026-12-11T19:43:38Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Anime Archives - Page 995 of 995 - Anime Trending | Your Voice in Anime! - Anime Trending",
+      "summary_original": "Anime Archives - Page 995 of 995 - Anime Trending | Your Voice in Anime! Anime Trending",
+      "title_ar": "أرشيف الأنيمي - الصفحة 995 من 995 - Anime Trending | صوتك في الأنيمي! - Anime Trending",
+      "summary_ar": "أرشيف الأنيمي - الصفحة 995 من 995 - Anime Trending | صوتك في الأنيمي! - Anime Trending",
+      "youtube_id": null,
+      "genres": [],
       "score": null
     },
     {
@@ -2576,6 +2692,21 @@
       "score": null
     },
     {
+      "id": "65b35344ff1e69d4eb2a3d924e538f9b",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY1ltTWdkcmZYMk1WV1dWLU5tYkY1QmZJaklkaGhGMWQyc0RMdExTSE93dE5BdTBQcklkZjMwemcxOElqSEd0U2tqc2owLS0yWDdDM1k2SHd3Vk1WUkZHU1lPNmlFLS1MdDluUjgwVVQ3V3p6alhlZEU2d2JsVFlYNGJEOGMtbUZvS3BLSDRkRDltdTZUVzJSZmNBM0FqRFJCVkNPQm1idTJhQk1rYzctLWtJOGY?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-11T02:31:00Z",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
+      "title_original": "Shinji Mikami Unveils Trio of New Games at The Game Awards 2026 - Crunchyroll",
+      "summary_original": "Shinji Mikami Unveils Trio of New Games at The Game Awards 2026 Crunchyroll",
+      "title_ar": "شينجي ميكامي يكشف عن ثلاثية ألعاب جديدة في جوائز The Game Awards 2026 - Crunchyroll",
+      "summary_ar": "شينجي ميكامي يكشف عن ثلاثية ألعاب جديدة في جوائز The Game Awards 2026 - Crunchyroll",
+      "youtube_id": null,
+      "genres": [],
+      "score": null
+    },
+    {
       "id": "1d7446b996e27d787f64ec1521f1c467",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VbmY5UW9EbkhXSEt5bFhBRVNMWm9VY3Z4anZTVnJIX2Y0d2JiU0pBU1NmZ2xXMGdfV2QwSW1ueWo5dTR3X0RqY1VqYUUzQmJDSDB4bEZ0eHpFajFRYU9TYmFIcDVTRmUwT3dZekJERGFUcG9fRjQ4WTZacw?oc=5",
       "source": "Polygon Anime",
@@ -3712,134 +3843,6 @@
       "summary_original": "JoJo’s Bizarre Adventure Anime 15th Anniversary Launches Siliconera",
       "title_ar": "إطلاق الذكرى الخامسة عشر لسلسلة الأنمي JoJo’s Bizarre Adventure - Siliconera",
       "summary_ar": "إطلاق الذكرى الخامسة عشر لسلسلة الأنمي JoJo’s Bizarre Adventure عبر Siliconera",
-      "youtube_id": null,
-      "genres": [],
-      "score": null
-    },
-    {
-      "id": "c8d9646ef403323aaf31d087c2c77390",
-      "url": "https://anilist.co/anime/220665",
-      "source": "AniList",
-      "category": "anime",
-      "published_at": "2026-12-10T15:59:37Z",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220665-rqGaZabDnIp0.jpg",
-      "title_original": "New Anime Announcement: Onegai AiPri 2",
-      "summary_original": "Second season of Onegai AiPri , announced at the Pretty Series Crossing Live 2026.",
-      "title_ar": "إعلان جديد للأنمي: Onegai AiPri 2",
-      "summary_ar": "الموسم الثاني من Onegai AiPri، أعلن عنه في فعالية Pretty Series Crossing Live 2026.",
-      "youtube_id": "-l5ICqh3cc0",
-      "genres": [
-        "Music"
-      ],
-      "score": null
-    },
-    {
-      "id": "d1d7159abb3fe822e974e4456261fd4f",
-      "url": "https://anilist.co/anime/220625",
-      "source": "AniList",
-      "category": "anime",
-      "published_at": "2026-12-10T15:59:37Z",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220625-UBuQ7v0v48mS.jpg",
-      "title_original": "New Anime Announcement: Sotsugyou Album no Kanojotachi",
-      "summary_original": "Movie otaku Meguru Kanae had potential love interests in elementary, junior high, and high school, but he never made a move due to his lack of experience in love. Disillusioned by his past experience, he vows to devote all his energy...",
-      "title_ar": "إعلان جديد للأنمي: Sotsugyou Album no Kanojotachi",
-      "summary_ar": "كان ميغورو كاناي، عاشق الأفلام، لديه احتمالات عاطفية في المرحلة الابتدائية والمتوسطة والثانوية، لكنه لم يتخذ أي خطوة بسبب نقص خبرته في الحب. بعد خيبة أمله من تجاربه السابقة، تعهد بأن يكرس كل طاقته.",
-      "youtube_id": null,
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "score": null
-    },
-    {
-      "id": "9ea385fbeaa8917e9b307d8c123a56c8",
-      "url": "https://anilist.co/manga/220852",
-      "source": "AniList",
-      "category": "manhwa",
-      "published_at": "2026-12-10T15:59:37Z",
-      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx220852-78KIAlqCWuW5.jpg",
-      "title_original": "New Manhwa Announcement: Cheonjae Samnammaeneun Nolmyeonseo Mudangpareul Sewotda",
-      "summary_original": "New Manhwa Announcement on AniList.",
-      "title_ar": "إعلان جديد للمانهوا: Cheonjae Samnammaeneun Nolmyeonseo Mudangpareul Sewotda",
-      "summary_ar": "إعلان جديد للمانهوا على AniList.",
-      "youtube_id": null,
-      "genres": [
-        "Action",
-        "Fantasy"
-      ],
-      "score": null
-    },
-    {
-      "id": "b2ae189e903d87f1f52176161b9b19bb",
-      "url": "https://comicbook.com/anime/news/solo-leveling-studios-next-big-anime-drops-new-trailer-ahead-of-2027-release-watch-now/",
-      "source": "ComicBook Anime",
-      "category": "manhwa",
-      "published_at": "2026-12-10T15:56:00Z",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Bless-anime-Solo-Leveling.jpg?w=1056",
-      "title_original": "Solo Leveling Studio’s Next Big Anime Drops New Trailer Ahead of 2027 Release – Watch Now",
-      "summary_original": "Imag courtesy of A-1 Pictures Solo Leveling studio’s next slice-of-life anime of 2027 is gearing up for its release, with a new trailer highlighting its unique charm. The anime industry has often been dubbed an entertainment industry...",
-      "title_ar": "الأنمي الكبير القادم من استوديو Solo Leveling يُصدر عرضًا تشويقيًا جديدًا قبل إصدار 2027 – شاهد الآن",
-      "summary_ar": "الصورة مقدمة من A-1 Pictures. الأنمي القادم من استوديو Solo Leveling من نوع Slice-of-life لعام 2027 يستعد للإصدار، مع عرض تشويقي جديد يبرز سحره الفريد. غالبًا ما يُشار إلى صناعة الأنمي بأنها صناعة ترفيهية.",
-      "youtube_id": null,
-      "genres": [],
-      "score": null
-    },
-    {
-      "id": "0095686236f32e4929e6961c2eb60d9d",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wajBsWGRtRGExaDRSdG1mWHNkekJyenI1Q2RzeGdwYWs4VTBSODIwMDUtMUlROEhidTdtWUhManNXNnJvTXhObC12Z2VCN2had3prWURJWkNJWDJLSzJDWlhKcklxZlhOdzdySXBKeVg?oc=5",
-      "source": "Polygon Anime",
-      "category": "anime",
-      "published_at": "2026-12-10T15:36:29Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "EC Comics is back with new horror and Western series in 2027 - Polygon.com",
-      "summary_original": "EC Comics is back with new horror and Western series in 2027 Polygon.com",
-      "title_ar": "إي سي كومكس تعود بسلاسل رعب وغربي جديدة في 2027 - بوليغون.كوم",
-      "summary_ar": "إي سي كومكس تعود بسلاسل رعب وغربي جديدة في 2027 على بوليغون.كوم.",
-      "youtube_id": null,
-      "genres": [],
-      "score": null
-    },
-    {
-      "id": "18bc161bb1390040ab6471699d1b815b",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-10/netflix-streams-grotesqqque-anime-film-worldwide-on-december-25/.244654",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-10T15:35:08Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH7/youtube/8jOO9ONJr3M.jpg",
-      "title_original": "Netflix Streams Grotesqqque Anime Film Worldwide on December 25",
-      "summary_original": "English-subbed trailer streamed for omnibus film with 3 stories",
-      "title_ar": "نتفليكس يبث فيلم الأنمي Grotesqqque عالميًا في 25 ديسمبر",
-      "summary_ar": "تم بث عرض تشويقي مدبلج بالإنجليزية لفيلم شامل يضم ثلاث قصص",
-      "youtube_id": null,
-      "genres": [],
-      "score": null
-    },
-    {
-      "id": "dadf417acf1fd0b57ecb80af862ba752",
-      "url": "https://gamerant.com/black-clover-strongest-devil-host-ranked/",
-      "source": "GameRant Anime",
-      "category": "anime",
-      "published_at": "2026-12-10T15:32:13Z",
-      "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/picsart_26-12-10_18-53-23-114.jpg",
-      "title_original": "Black Clover: 7 Strongest Devil Host In The Series, Ranked",
-      "summary_original": "These Black Clover characters are the strongest devil hosts in the series.",
-      "title_ar": "Black Clover: أقوى 7 مضيفين شيطانيين في السلسلة، حسب الترتيب",
-      "summary_ar": "هؤلاء الشخصيات من Black Clover هم أقوى مضيفين شيطانيين في السلسلة.",
-      "youtube_id": null,
-      "genres": [],
-      "score": null
-    },
-    {
-      "id": "dfda69070ac32f654f7ef76bd3ab5cd8",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12ODEtdGl0d25nZ01LYy01dEh1djBDQzM4MGZKOXU4dDBPTWZ3Z24weGdXSkVGaDJqLVNWRmFSMi1uOFc4S0tWZkRVY1FyeVRIWmVESTRUaTEyZW93b0dpOWU3WGNGUEhOOXN1VkVBdEp6amp5LS1oXw?oc=5",
-      "source": "Polygon Anime",
-      "category": "anime",
-      "published_at": "2026-12-10T15:00:49Z",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300-rw",
-      "title_original": "Avengers: Doomsday Officially Confirms Another Returning Hero Days Before Release - Polygon.com",
-      "summary_original": "Avengers: Doomsday Officially Confirms Another Returning Hero Days Before Release Polygon.com",
-      "title_ar": "أفنجرز: يوم القيامة يؤكد رسميًا عودة بطل آخر قبل أيام من الإصدار - Polygon.com",
-      "summary_ar": "أفنجرز: يوم القيامة يؤكد رسميًا عودة بطل آخر قبل أيام من الإصدار عبر Polygon.com",
       "youtube_id": null,
       "genres": [],
       "score": null
