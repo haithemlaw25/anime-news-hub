@@ -1,4 +1,5 @@
-const CACHE_NAME = "nabd-otaku-v3";
+const CACHE_NAME = "nabd-otaku-v4";
+const CACHE_PREFIX = "nabd-otaku-";
 const STATIC_ASSETS = [
   "/",
   "/index.html",
@@ -26,7 +27,9 @@ self.addEventListener("activate", (event) => {
       .keys()
       .then((keys) =>
         Promise.all(
-          keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))
+          keys
+            .filter((key) => key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME)
+            .map((key) => caches.delete(key))
         )
       )
       .then(() => self.clients.claim())
@@ -44,15 +47,35 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  if (url.protocol !== "http:" && url.protocol !== "https:") {
+  if (url.protocol !== "http:" && url.protocol !== "https:") return;
+  if (url.origin !== self.location.origin) return;
+
+  // Always prefer the network for the application shell. This prevents an
+  // older cached app.js from surviving a frontend deployment indefinitely.
+  const isAppShell =
+    url.pathname === "/" ||
+    url.pathname.endsWith("/index.html") ||
+    /\.(?:js|css)$/.test(url.pathname);
+
+  if (isAppShell) {
+    event.respondWith(
+      fetch(new Request(request, { cache: "no-store" }))
+        .then((response) => {
+          if (response && response.ok) {
+            const copy = response.clone();
+            caches
+              .open(CACHE_NAME)
+              .then((cache) => cache.put(request, copy))
+              .catch(() => {});
+          }
+          return response;
+        })
+        .catch(() => caches.match(request))
+    );
     return;
   }
 
-  if (url.origin !== self.location.origin) {
-    return;
-  }
-
-  // Network-First for news.json so fresh news is prioritized while offline works
+  // Network-First for news.json, with an offline cache fallback.
   if (url.pathname.endsWith("/data/news.json")) {
     event.respondWith(
       fetch(request)
@@ -71,7 +94,7 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Stale-While-Revalidate for same-origin static shell assets
+  // Stale-While-Revalidate for non-critical same-origin static assets.
   event.respondWith(
     caches.match(request).then((cached) => {
       const networkFetch = fetch(request)
