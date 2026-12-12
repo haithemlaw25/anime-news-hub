@@ -841,10 +841,11 @@ var showOriginal = false;
       ? article.summary_original || article.summary_ar || ""
       : article.summary_ar || article.summary_original || "";
     const showToggle = summaryText.length > 130;
+    let summaryToggleBtn = null;
 
     if (showToggle) {
       // Summary expand/collapse toggle
-      const summaryToggleBtn = document.createElement("button");
+      summaryToggleBtn = document.createElement("button");
       summaryToggleBtn.type = "button";
       summaryToggleBtn.className = "card-summary-toggle";
       summaryToggleBtn.innerHTML = isEn
