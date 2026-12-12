@@ -45,7 +45,50 @@
     currentUser: null,
     fb: null,
     deferredInstallPrompt: null,
+    theme: loadTheme(),
   };
+
+  function loadTheme() {
+    try {
+      const saved = localStorage.getItem("anime_news_theme");
+      if (saved === "dark" || saved === "light" || saved === "auto") {
+        return saved;
+      }
+    } catch {
+      // Ignore storage errors
+    }
+    return "auto";
+  }
+
+  function saveTheme(theme) {
+    try {
+      localStorage.setItem("anime_news_theme", theme);
+    } catch {
+      // Ignore storage errors
+    }
+  }
+
+  function applyTheme(theme) {
+    const html = document.documentElement;
+    if (theme === "auto") {
+      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      html.setAttribute("data-theme", prefersDark ? "dark" : "light");
+    } else {
+      html.setAttribute("data-theme", theme);
+    }
+    updateThemeIcons(theme);
+  }
+
+  function updateThemeIcons(theme) {
+    const lightIcon = document.getElementById("theme-icon-light");
+    const darkIcon = document.getElementById("theme-icon-dark");
+    const autoIcon = document.getElementById("theme-icon-auto");
+    if (lightIcon && darkIcon && autoIcon) {
+      lightIcon.classList.toggle("hidden", theme !== "light");
+      darkIcon.classList.toggle("hidden", theme !== "dark");
+      autoIcon.classList.toggle("hidden", theme !== "auto");
+    }
+  }
 
   const dom = {
     brandHomeBtn: document.getElementById("brand-home-btn"),
@@ -56,10 +99,13 @@
     loadMoreLabel: document.getElementById("load-more-label"),
     lastUpdated: document.getElementById("last-updated"),
     lastUpdatedText: document.getElementById("last-updated-text"),
+    headerLastUpdated: document.getElementById("header-last-updated"),
+    headerLastUpdatedText: document.getElementById("header-last-updated-text"),
     globalLangToggle: document.getElementById("global-lang-toggle"),
     globalLangLabel: document.getElementById("global-lang-label"),
     headerLangBtn: document.getElementById("header-lang-btn"),
     headerLangLabel: document.getElementById("header-lang-label"),
+    themeToggleBtn: document.getElementById("theme-toggle-btn"),
     categoryTabs: document.getElementById("category-tabs"),
     countAll: document.getElementById("count-all"),
     countAnime: document.getElementById("count-anime"),
@@ -250,11 +296,15 @@
     );
     if (cardBtn) {
       cardBtn.classList.toggle("is-saved", saved);
-      cardBtn.textContent = saved ? "✅ محفوظ" : "🔖 حفظ";
+      cardBtn.innerHTML = saved
+      ? `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg> محفوظ`
+      : `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg> حفظ`;
     }
     if (state.activeModalArticle && state.activeModalArticle.id === articleId) {
       dom.modalBookmarkBtn.classList.toggle("is-saved", saved);
-      dom.modalBookmarkBtn.textContent = saved ? "✅ محفوظ" : "🔖 حفظ";
+      dom.modalBookmarkBtn.innerHTML = saved
+      ? `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg> محفوظ`
+      : `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg> حفظ`;
     }
   }
 
@@ -538,12 +588,18 @@
 
   function updateLastUpdatedDisplay() {
     if (!state.lastUpdated) {
-      dom.lastUpdatedText.textContent = "غير متوفر";
+      const text = "غير متوفر";
+      dom.lastUpdatedText.textContent = text;
+      if (dom.headerLastUpdatedText) dom.headerLastUpdatedText.textContent = text;
       dom.lastUpdated.title = "";
+      if (dom.headerLastUpdated) dom.headerLastUpdated.title = "";
       return;
     }
-    dom.lastUpdatedText.textContent = formatArabicRelativeTime(state.lastUpdated);
+    const formatted = formatArabicRelativeTime(state.lastUpdated);
+    dom.lastUpdatedText.textContent = formatted;
+    if (dom.headerLastUpdatedText) dom.headerLastUpdatedText.textContent = formatted;
     dom.lastUpdated.title = state.lastUpdated;
+    if (dom.headerLastUpdated) dom.headerLastUpdated.title = state.lastUpdated;
   }
 
   function applyCardLanguage(cardEl, article, lang) {
@@ -606,7 +662,7 @@
     if (isValidYouTubeId(article.youtube_id)) {
       const pvBadge = document.createElement("span");
       pvBadge.className = "pv-badge";
-      pvBadge.textContent = state.globalLang === "original" ? "🎬 Trailer" : "🎬 عرض تشويقي";
+      pvBadge.textContent = state.globalLang === "original" ? "Trailer" : "عرض تشويقي";
       badges.appendChild(pvBadge);
     }
     media.appendChild(badges);
@@ -642,6 +698,27 @@
     const summaryEl = document.createElement("p");
     summaryEl.className = "card-summary";
 
+    // Summary expand/collapse toggle
+    const summaryToggleBtn = document.createElement("button");
+    summaryToggleBtn.type = "button";
+    summaryToggleBtn.className = "card-summary-toggle";
+    const isEn = state.globalLang === "original";
+    summaryToggleBtn.innerHTML = isEn
+      ? `Show more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`
+      : `عرض المزيد <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`;
+    summaryToggleBtn.addEventListener("click", (event) => {
+      event.stopPropagation();
+      const isExpanded = summaryEl.classList.toggle("expanded");
+      summaryToggleBtn.classList.toggle("expanded", isExpanded);
+      summaryToggleBtn.innerHTML = isEn
+        ? (isExpanded
+            ? `Show less <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`
+            : `Show more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`)
+        : (isExpanded
+            ? `عرض أقل <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`
+            : `عرض المزيد <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>`);
+    });
+
     const genresList = Array.isArray(article.genres) ? article.genres.slice(0, 3) : [];
     let genresWrap = null;
     if (genresList.length > 0) {
@@ -661,15 +738,14 @@
     const bookmarkBtn = document.createElement("button");
     bookmarkBtn.type = "button";
     const saved = isBookmarked(article.id);
-    const isEn = state.globalLang === "original";
     bookmarkBtn.className = `btn-bookmark${saved ? " is-saved" : ""}`;
-    bookmarkBtn.textContent = saved
+    bookmarkBtn.innerHTML = saved
       ? isEn
-        ? "✅ Saved"
-        : "✅ محفوظ"
+        ? `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg> Saved`
+        : `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg> محفوظ`
       : isEn
-        ? "🔖 Save"
-        : "🔖 حفظ";
+        ? `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg> Save`
+        : `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg> حفظ`;
     bookmarkBtn.addEventListener("click", (event) => {
       event.stopPropagation();
       toggleBookmark(article);
@@ -678,17 +754,28 @@
     const copyBtn = document.createElement("button");
     copyBtn.type = "button";
     copyBtn.className = "btn-copy-share";
-    copyBtn.textContent = isEn ? "📋 Share" : "📋 مشاركة";
+    copyBtn.innerHTML = isEn
+      ? `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Share`
+      : `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> مشاركة`;
     copyBtn.addEventListener("click", (event) => {
       event.stopPropagation();
       copySocialPost(article, copyBtn);
     });
 
-    footer.append(bookmarkBtn, copyBtn);
+    const readFullBtn = document.createElement("a");
+    readFullBtn.className = "btn-read-full";
+    readFullBtn.href = sanitizeHttpUrl(article.url);
+    readFullBtn.target = "_blank";
+    readFullBtn.rel = "noopener noreferrer";
+    readFullBtn.innerHTML = isEn
+      ? `Read Full News <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>`
+      : `قراءة الخبر الكامل <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>`;
+
+    footer.append(bookmarkBtn, copyBtn, readFullBtn);
     if (genresWrap) {
-      body.append(meta, titleEl, summaryEl, genresWrap, footer);
+      body.append(meta, titleEl, summaryEl, summaryToggleBtn, genresWrap, footer);
     } else {
-      body.append(meta, titleEl, summaryEl, footer);
+      body.append(meta, titleEl, summaryEl, summaryToggleBtn, footer);
     }
     card.append(media, body);
 
@@ -751,7 +838,7 @@
     if (isValidYouTubeId(heroArticle.youtube_id)) {
       const pv = document.createElement("span");
       pv.className = "pv-badge";
-      pv.textContent = state.globalLang === "original" ? "🎬 Trailer" : "🎬 عرض تشويقي";
+      pv.textContent = state.globalLang === "original" ? "Trailer" : "عرض تشويقي";
       badges.appendChild(pv);
     }
     media.appendChild(badges);
@@ -898,7 +985,7 @@
       dom.paginationWrap.classList.add("hidden");
       showStatusBanner(
         "لا توجد مقالات محفوظة بعد",
-        "اضغط على زر (🔖 حفظ) في أي خبر لحفظه هنا والرجوع إليه لاحقاً."
+        "اضغط على زر (حفظ) في أي خبر لحفظه هنا والرجوع إليه لاحقاً."
       );
       return;
     }
@@ -979,10 +1066,10 @@
     const title = article.title_ar || article.title_original || "";
     const summary = article.summary_ar || article.summary_original || "";
     const shareUrl = `${window.location.origin}/?news=${encodeURIComponent(article.id)}`;
-    const postText = `🔥 ${title}\n\n${summary}\n\n📰 اقرأ التفاصيل والمزيد عبر نبض الأوتاكو:\n${shareUrl}`;
+    const postText = `${title}\n\n${summary}\n\nاقرأ التفاصيل والمزيد عبر نبض الأوتاكو:\n${shareUrl}`;
     try {
       await navigator.clipboard.writeText(postText);
-      const originalLabel = "📋 مشاركة";
+      const originalLabel = "مشاركة";
       btnEl.textContent = "✓ تم النسخ";
       btnEl.classList.add("is-copied");
       setTimeout(() => {
@@ -1313,8 +1400,8 @@
       dom.loadMoreLabel.textContent = isOriginal ? "Load more" : "عرض المزيد";
 
       const tabLabels = isOriginal
-        ? { all: "All", anime: "Anime", manga: "Manga", manhwa: "Manhwa", saved: "🔖 Saved" }
-        : { all: "الكل", anime: "أنمي", manga: "مانغا", manhwa: "مانهوا", saved: "🔖 المحفوظات" };
+        ? { all: "All", anime: "Anime", manga: "Manga", manhwa: "Manhwa", saved: "Saved" }
+        : { all: "الكل", anime: "أنمي", manga: "مانغا", manhwa: "مانهوا", saved: "المحفوظات" };
       for (const tab of dom.categoryTabs.querySelectorAll(".tab-btn")) {
         const labelEl = tab.querySelector(".tab-label");
         const cat = tab.dataset.category;
@@ -1330,13 +1417,15 @@
       dom.headerLangBtn.setAttribute("aria-pressed", String(isOriginal));
       dom.headerLangLabel.textContent = isOriginal ? "AR" : "EN";
 
-      dom.trailersSectionTitle.textContent = isOriginal
-        ? "🎬 Latest Trailers"
-        : "🎬 أحدث العروض التشويقية";
-      dom.mangaManhwaSectionTitle.textContent = isOriginal
-        ? "📖 Manga & Manhwa Highlights"
-        : "📖 مختارات المانغا والمانهوا";
-      dom.latestSectionTitle.textContent = isOriginal ? "📰 Latest News" : "📰 أحدث الأخبار";
+      dom.trailersSectionTitle.innerHTML = isOriginal
+        ? `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.4rem;"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg> Latest Trailers`
+        : `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.4rem;"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg> أحدث العروض التشويقية`;
+      dom.mangaManhwaSectionTitle.innerHTML = isOriginal
+        ? `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.4rem;"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg> Manga & Manhwa Highlights`
+        : `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.4rem;"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg> مختارات المانغا والمانهوا`;
+      dom.latestSectionTitle.innerHTML = isOriginal
+        ? `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.4rem;"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2zm0 0h16"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg> Latest News`
+        : `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.4rem;"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2zm0 0h16"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg> أحدث الأخبار`;
       dom.searchInput.placeholder = isOriginal
         ? "Search anime, manga, or manhwa..."
         : "ابحث بالعربية أو الإنجليزية...";
@@ -1346,6 +1435,24 @@
 
     dom.globalLangToggle.addEventListener("click", toggleGlobalLanguage);
     dom.headerLangBtn.addEventListener("click", toggleGlobalLanguage);
+
+    const cycleTheme = () => {
+      const themes = ["auto", "light", "dark"];
+      const currentIndex = themes.indexOf(state.theme);
+      const nextIndex = (currentIndex + 1) % themes.length;
+      state.theme = themes[nextIndex];
+      saveTheme(state.theme);
+      applyTheme(state.theme);
+    };
+    if (dom.themeToggleBtn) {
+      dom.themeToggleBtn.addEventListener("click", cycleTheme);
+    }
+
+    window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", (e) => {
+      if (state.theme === "auto") {
+        applyTheme("auto");
+      }
+    });
 
     dom.loadMoreBtn.addEventListener("click", () => {
       state.visibleCount += PAGE_SIZE;
@@ -1641,6 +1748,7 @@
     });
   }
 
+  applyTheme(state.theme);
   renderWatchlistTags();
   updateWatchlistFilterUI();
   bindEvents();

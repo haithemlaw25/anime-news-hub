@@ -86,6 +86,12 @@
           </div>
         </div>
 
+        <!-- Last Site Update in Header -->
+        <div id="header-last-updated" class="header-last-updated" title="">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span id="header-last-updated-text">جاري التحميل...</span>
+        </div>
+
         <div class="header-actions">
           <div id="search-bar-panel" class="search-bar-panel">
             <div class="search-box">
@@ -104,22 +110,80 @@
           </div>
 
           <button type="button" id="search-toggle-btn" class="btn-header-icon mobile-only" aria-expanded="false" aria-label="بحث">
-            <span aria-hidden="true">🔍</span>
+            <span aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+            </span>
           </button>
 
           <button type="button" id="filters-toggle-btn" class="btn-header-action" aria-expanded="false" aria-label="الفلاتر">
-            <span aria-hidden="true">🎛️</span>
+            <span aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="9" rx="1"/>
+                <rect x="14" y="3" width="7" height="5" rx="1"/>
+                <rect x="14" y="12" width="7" height="9" rx="1"/>
+                <rect x="3" y="16" width="7" height="5" rx="1"/>
+              </svg>
+            </span>
             <span class="hide-xs" id="filters-btn-label">الفلاتر</span>
             <span id="active-filters-count" class="badge-count hidden">0</span>
           </button>
 
           <button type="button" id="header-lang-btn" class="btn-header-action" aria-pressed="false" title="Switch Arabic / English">
-            <span aria-hidden="true">🌐</span>
+            <span aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="2" y1="12" x2="22" y2="12"/>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </span>
             <span id="header-lang-label">EN</span>
           </button>
 
+          <button type="button" id="theme-toggle-btn" class="btn-header-action" aria-label="تبديل السمة" title="Theme">
+            <span aria-hidden="true" id="theme-icon-light" class="theme-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="5"/>
+                <line x1="12" y1="1" x2="12" y2="3"/>
+                <line x1="12" y1="21" x2="12" y2="23"/>
+                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                <line x1="1" y1="12" x2="3" y2="12"/>
+                <line x1="21" y1="12" x2="23" y2="12"/>
+                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+              </svg>
+            </span>
+            <span aria-hidden="true" id="theme-icon-dark" class="theme-icon hidden">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+              </svg>
+            </span>
+            <span aria-hidden="true" id="theme-icon-auto" class="theme-icon hidden">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="5"/>
+                <line x1="12" y1="1" x2="12" y2="3"/>
+                <line x1="12" y1="21" x2="12" y2="23"/>
+                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                <line x1="1" y1="12" x2="3" y2="12"/>
+                <line x1="21" y1="12" x2="23" y2="12"/>
+                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke-dasharray="3 3"/>
+              </svg>
+            </span>
+          </button>
+
           <button type="button" id="settings-toggle-btn" class="btn-header-action" aria-expanded="false" aria-label="الإعدادات">
-            <span aria-hidden="true">⚙️</span>
+            <span aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+              </svg>
+            </span>
             <span class="hide-xs" id="settings-btn-label">الإعدادات</span>
           </button>
         </div>
@@ -141,11 +205,21 @@
           </div>
 
           <button type="button" id="watchlist-filter-btn" class="btn-watchlist-filter" aria-pressed="false">
-            <span>⭐ تصفية حسب أنمياتي</span>
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.3rem;">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+              </svg>
+              تصفية حسب أنمياتي
+            </span>
             <span class="tab-count" id="count-watchlist">0</span>
           </button>
 
-          <button type="button" id="filters-close-btn" class="btn-panel-close" aria-label="إغلاق الفلاتر">✕</button>
+          <button type="button" id="filters-close-btn" class="btn-panel-close" aria-label="إغلاق الفلاتر">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
         </div>
       </div>
 
@@ -168,7 +242,12 @@
           <span class="tab-count" id="count-manhwa">0</span>
         </button>
         <button type="button" class="tab-btn" data-category="saved">
-          <span class="tab-label">🔖 المحفوظات</span>
+          <span class="tab-label">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.3rem;">
+              <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+            </svg>
+            المحفوظات
+          </span>
           <span class="tab-count" id="count-saved">0</span>
         </button>
       </nav>
@@ -187,7 +266,13 @@
     <!-- Conditional Trailers Showcase (hidden if 0 items with youtube_id) -->
     <section id="trailers-section" class="editorial-section hidden" aria-label="أحدث العروض التشويقية">
       <div class="section-header">
-        <h2 id="trailers-section-title">🎬 أحدث العروض التشويقية</h2>
+        <h2 id="trailers-section-title">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.4rem;">
+            <polygon points="23 7 16 12 23 17 23 7"/>
+            <rect x="1" y="5" width="15" height="14" rx="2" ry="2"/>
+          </svg>
+          أحدث العروض التشويقية
+        </h2>
       </div>
       <div id="trailers-grid" class="editorial-grid"></div>
     </section>
@@ -195,13 +280,28 @@
     <!-- Conditional Manga & Manhwa Highlights (hidden if 0 manga/manhwa items) -->
     <section id="manga-manhwa-section" class="editorial-section hidden" aria-label="أخبار المانغا والمانهوا">
       <div class="section-header">
-        <h2 id="manga-manhwa-section-title">📖 مختارات المانغا والمانهوا</h2>
+        <h2 id="manga-manhwa-section-title">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.4rem;">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+          </svg>
+          مختارات المانغا والمانهوا
+        </h2>
       </div>
       <div id="manga-manhwa-grid" class="editorial-grid"></div>
     </section>
 
     <div id="latest-section-header" class="section-header hidden">
-      <h2 id="latest-section-title">📰 أحدث الأخبار</h2>
+      <h2 id="latest-section-title">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.4rem;">
+          <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2zm0 0h16"/>
+          <polyline points="14 2 14 8 20 8"/>
+          <line x1="16" y1="13" x2="8" y2="13"/>
+          <line x1="16" y1="17" x2="8" y2="17"/>
+          <polyline points="10 9 9 9 8 9"/>
+        </svg>
+        أحدث الأخبار
+      </h2>
     </div>
 
     <section id="news-grid" class="news-grid" aria-live="polite"></section>
@@ -218,7 +318,12 @@
   <div id="article-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title-ar">
     <div class="modal-backdrop" id="modal-backdrop"></div>
     <div class="modal-dialog" role="document">
-      <button type="button" class="modal-close" id="modal-close" aria-label="إغلاق النافذة">✕</button>
+      <button type="button" class="modal-close" id="modal-close" aria-label="إغلاق النافذة">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
       <div class="modal-media">
         <img id="modal-image" src="" alt="" />
         <div class="modal-badges">
@@ -261,10 +366,26 @@
         <div id="ad-slot-modal" class="ad-slot"></div>
 
         <div class="modal-actions">
-          <button type="button" id="modal-bookmark-btn" class="btn-bookmark">🔖 حفظ</button>
-          <button type="button" id="modal-copy-btn" class="btn-copy-share">📋 مشاركة</button>
+          <button type="button" id="modal-bookmark-btn" class="btn-bookmark">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.3rem;">
+              <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+            </svg>
+            حفظ
+          </button>
+          <button type="button" id="modal-copy-btn" class="btn-copy-share">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.3rem;">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            مشاركة
+          </button>
           <a id="modal-source-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-source-primary">
-            المصدر الأصلي ↗
+            المصدر الأصلي
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-start: 0.3rem;">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+              <polyline points="15 3 21 3 21 9"/>
+              <line x1="10" y1="14" x2="21" y2="3"/>
+            </svg>
           </a>
         </div>
       </div>
@@ -276,8 +397,19 @@
     <div class="modal-backdrop" id="settings-backdrop"></div>
     <div class="modal-dialog settings-dialog" role="document">
       <div class="settings-header">
-        <h2 id="settings-modal-title">⚙️ الإعدادات والحساب</h2>
-        <button type="button" class="modal-close settings-close" id="settings-close" aria-label="إغلاق الإعدادات">✕</button>
+        <h2 id="settings-modal-title">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.4rem;">
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+          </svg>
+          الإعدادات والحساب
+        </h2>
+        <button type="button" class="modal-close settings-close" id="settings-close" aria-label="إغلاق الإعدادات">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
       </div>
 
       <div class="settings-body">
@@ -324,7 +456,12 @@
                 </small>
               </div>
               <button type="button" id="pwa-install-btn" class="btn-pwa-install hidden">
-                📲 تثبيت التطبيق
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.3rem;">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                  <path d="M8 21h8"/>
+                  <path d="M12 17v4"/>
+                </svg>
+                تثبيت التطبيق
               </button>
             </div>
           </div>
