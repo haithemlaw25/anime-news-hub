@@ -47,8 +47,8 @@ MAX_DELTA_TRANSLATIONS = 40
 GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions".strip()
 GROQ_MODELS_URL = "https://api.groq.com/openai/v1/models".strip()
 GROQ_PREFERRED_MODELS = (
-    "llama-3.1-8b-instant",
     "llama-3.3-70b-versatile",
+    "llama-3.1-8b-instant",
     "openai/gpt-oss-120b",
     "openai/gpt-oss-20b",
 )
@@ -175,8 +175,8 @@ RSS_SOURCES: list[tuple[str, str, str | None, str]] = [
         "manhwa",
     ),
     (
-        "https://news.google.com/rss/search?q=donghua+site:bilibili.com&hl=en-US&gl=US&ceid=US:en",
-        "Bilibili Donghua",
+        "https://news.google.com/rss/search?q=chinese+animation+donghua+release&hl=en-US&gl=US&ceid=US:en",
+        "Donghua News",
         None,
         "donghua",
     ),
@@ -992,7 +992,7 @@ def main() -> None:
         logger.warning("GROQ_API_KEY is not set; using Google Translate fallback.")
         groq_model = None
     else:
-        groq_model = GROQ_PREFERRED_MODELS[0]
+        groq_model = "llama-3.3-70b-versatile"
 
     # Load existing articles
     existing_by_id = load_existing_articles()

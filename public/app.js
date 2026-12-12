@@ -1450,8 +1450,8 @@
   }
 
   function bindEvents() {
-    dom.brandHomeBtn.addEventListener("click", resetToHome);
-    dom.brandHomeBtn.addEventListener("keydown", (event) => {
+    dom.brandHomeBtn?.addEventListener("click", resetToHome);
+    dom.brandHomeBtn?.addEventListener("keydown", (event) => {
       if (event.key === "Enter" || event.key === " ") {
         event.preventDefault();
         resetToHome();
@@ -1469,7 +1469,7 @@
 
       // Close dropdown when clicking outside
       document.addEventListener("click", (e) => {
-        if (!dom.categoryDropdownTrigger.contains(e.target) && !dom.categoryDropdownMenu.contains(e.target)) {
+        if (!dom.categoryDropdownTrigger.contains(e.target) && dom.categoryDropdownMenu && !dom.categoryDropdownMenu.contains(e.target)) {
           dom.categoryDropdownMenu.classList.add("hidden");
           dom.categoryDropdownTrigger.setAttribute("aria-expanded", "false");
         }
@@ -1477,14 +1477,14 @@
 
       // Close on Escape key
       document.addEventListener("keydown", (e) => {
-        if (e.key === "Escape" && !dom.categoryDropdownMenu.classList.contains("hidden")) {
+        if (e.key === "Escape" && dom.categoryDropdownMenu && !dom.categoryDropdownMenu.classList.contains("hidden")) {
           dom.categoryDropdownMenu.classList.add("hidden");
           dom.categoryDropdownTrigger.setAttribute("aria-expanded", "false");
         }
       });
 
       // Handle category selection from dropdown
-      dom.categoryDropdownMenu.addEventListener("click", (e) => {
+      dom.categoryDropdownMenu?.addEventListener("click", (e) => {
         const option = e.target.closest(".category-dropdown-option");
         if (!option) return;
         const category = option.dataset.category;
@@ -1503,7 +1503,7 @@
         const catLabels = isOriginal
           ? { all: "All", anime: "Anime", manga: "Manga", manhwa: "Manhwa", donghua: "Donghua", novel: "Novels", "light-novel": "Light Novels", "web-novel": "Web Novels", saved: "Saved" }
           : { all: "الكل", anime: "أنمي", manga: "مانغا", manhwa: "مانهوا", donghua: "دونغهوا", novel: "روايات", "light-novel": "روايات خفيفة", "web-novel": "روايات ويب", saved: "المحفوظات" };
-        dom.categoryDropdownLabel.textContent = catLabels[category] || category;
+        if (dom.categoryDropdownLabel) dom.categoryDropdownLabel.textContent = catLabels[category] || category;
 
         // Close dropdown
         dom.categoryDropdownMenu.classList.add("hidden");
@@ -1533,25 +1533,25 @@
       });
     }
 
-    dom.sourceFilter.addEventListener("change", () => {
+    dom.sourceFilter?.addEventListener("change", () => {
       state.selectedSource = dom.sourceFilter.value;
       state.visibleCount = PAGE_SIZE;
       render();
     });
 
-    dom.genreFilter.addEventListener("change", () => {
+    dom.genreFilter?.addEventListener("change", () => {
       state.selectedGenre = dom.genreFilter.value;
       state.visibleCount = PAGE_SIZE;
       render();
     });
 
-    dom.searchInput.addEventListener("input", () => {
+    dom.searchInput?.addEventListener("input", () => {
       state.searchQuery = dom.searchInput.value;
       state.visibleCount = PAGE_SIZE;
       render();
     });
 
-    dom.searchToggleBtn.addEventListener("click", () => {
+    dom.searchToggleBtn?.addEventListener("click", () => {
       const isOpen = dom.searchBarPanel.classList.contains("is-open");
       if (isOpen && window.history.state && window.history.state.view === "search") {
         window.history.back();
@@ -1560,7 +1560,7 @@
       }
     });
 
-    dom.filtersToggleBtn.addEventListener("click", () => {
+    dom.filtersToggleBtn?.addEventListener("click", () => {
       const isOpen = !dom.filtersPanel.classList.contains("hidden");
       if (isOpen) {
         requestCloseFiltersPanel();
@@ -1569,9 +1569,9 @@
       }
     });
 
-    dom.filtersCloseBtn.addEventListener("click", requestCloseFiltersPanel);
+    dom.filtersCloseBtn?.addEventListener("click", requestCloseFiltersPanel);
 
-    dom.settingsToggleBtn.addEventListener("click", () => {
+    dom.settingsToggleBtn?.addEventListener("click", () => {
       if (dom.settingsModal.classList.contains("hidden")) {
         openSettingsModal(true);
       } else {
@@ -1579,8 +1579,8 @@
       }
     });
 
-    dom.settingsClose.addEventListener("click", requestCloseSettingsModal);
-    dom.settingsBackdrop.addEventListener("click", requestCloseSettingsModal);
+    dom.settingsClose?.addEventListener("click", requestCloseSettingsModal);
+    dom.settingsBackdrop?.addEventListener("click", requestCloseSettingsModal);
 
     const toggleGlobalLanguage = () => {
       state.globalLang = state.globalLang === "ar" ? "original" : "ar";
@@ -1589,13 +1589,13 @@
       document.documentElement.dir = isOriginal ? "ltr" : "rtl";
       document.documentElement.lang = isOriginal ? "en" : "ar";
 
-      dom.brandTitle.textContent = isOriginal ? "Otaku News" : "نبض الأوتاكو";
-      dom.brandSubtitle.textContent = isOriginal
+      if (dom.brandTitle) dom.brandTitle.textContent = isOriginal ? "Otaku News" : "نبض الأوتاكو";
+      if (dom.brandSubtitle) dom.brandSubtitle.textContent = isOriginal
         ? "Anime, Manga & Manhwa News"
         : "أخبار الأنمي والمانغا والمانهوا";
-      dom.filtersBtnLabel.textContent = isOriginal ? "Filters" : "الفلاتر";
-      dom.settingsBtnLabel.textContent = isOriginal ? "Settings" : "الإعدادات";
-      dom.loadMoreLabel.textContent = isOriginal ? "Load more" : "عرض المزيد";
+      if (dom.filtersBtnLabel) dom.filtersBtnLabel.textContent = isOriginal ? "Filters" : "الفلاتر";
+      if (dom.settingsBtnLabel) dom.settingsBtnLabel.textContent = isOriginal ? "Settings" : "الإعدادات";
+      if (dom.loadMoreLabel) dom.loadMoreLabel.textContent = isOriginal ? "Load more" : "عرض المزيد";
 
       const tabLabels = isOriginal
         ? {
@@ -1620,42 +1620,48 @@
             "web-novel": "روايات ويب",
             saved: "المحفوظات",
           };
-      for (const tab of dom.categoryTabs.querySelectorAll(".tab-btn")) {
-        const labelEl = tab.querySelector(".tab-label");
-        const cat = tab.dataset.category;
-        if (labelEl && tabLabels[cat]) {
-          labelEl.textContent = tabLabels[cat];
+      if (dom.categoryTabs) {
+        for (const tab of dom.categoryTabs.querySelectorAll(".tab-btn")) {
+          const labelEl = tab.querySelector(".tab-label");
+          const cat = tab.dataset.category;
+          if (labelEl && tabLabels[cat]) {
+            labelEl.textContent = tabLabels[cat];
+          }
         }
       }
 
-      dom.globalLangToggle.setAttribute("aria-pressed", String(isOriginal));
-      dom.globalLangLabel.textContent = isOriginal
-        ? "Enabled (Original)"
-        : "Disabled (Arabic)";
-      dom.headerLangBtn.setAttribute("aria-pressed", String(isOriginal));
-      dom.headerLangLabel.textContent = isOriginal ? "AR" : "EN";
-      dom.nsfwLabel.textContent = state.showNSFW
+      if (dom.globalLangToggle) {
+        dom.globalLangToggle.setAttribute("aria-pressed", String(isOriginal));
+        if (dom.globalLangLabel) dom.globalLangLabel.textContent = isOriginal
+          ? "Enabled (Original)"
+          : "Disabled (Arabic)";
+      }
+      if (dom.headerLangBtn) {
+        dom.headerLangBtn.setAttribute("aria-pressed", String(isOriginal));
+        if (dom.headerLangLabel) dom.headerLangLabel.textContent = isOriginal ? "AR" : "EN";
+      }
+      if (dom.nsfwLabel) dom.nsfwLabel.textContent = state.showNSFW
         ? (isOriginal ? "Show" : "إظهار")
         : (isOriginal ? "Hide" : "إخفاء");
 
-      dom.trailersSectionTitle.innerHTML = isOriginal
+      if (dom.trailersSectionTitle) dom.trailersSectionTitle.innerHTML = isOriginal
         ? `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.4rem;"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg> Latest Trailers`
         : `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.4rem;"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg> أحدث العروض التشويقية`;
-      dom.mangaManhwaSectionTitle.innerHTML = isOriginal
+      if (dom.mangaManhwaSectionTitle) dom.mangaManhwaSectionTitle.innerHTML = isOriginal
         ? `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.4rem;"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg> Manga & Manhwa Highlights`
         : `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.4rem;"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg> مختارات المانغا والمانهوا`;
-      dom.latestSectionTitle.innerHTML = isOriginal
+      if (dom.latestSectionTitle) dom.latestSectionTitle.innerHTML = isOriginal
         ? `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.4rem;"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2zm0 0h16"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg> Latest News`
         : `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-inline-end: 0.4rem;"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2zm0 0h16"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg> أحدث الأخبار`;
-      dom.searchInput.placeholder = isOriginal
+      if (dom.searchInput) dom.searchInput.placeholder = isOriginal
         ? "Search anime, manga, or manhwa..."
         : "ابحث بالعربية أو الإنجليزية...";
 
       render();
     };
 
-    dom.globalLangToggle.addEventListener("click", toggleGlobalLanguage);
-    dom.headerLangBtn.addEventListener("click", toggleGlobalLanguage);
+    dom.globalLangToggle?.addEventListener("click", toggleGlobalLanguage);
+    dom.headerLangBtn?.addEventListener("click", toggleGlobalLanguage);
 
     const cycleTheme = () => {
       const themes = ["auto", "light", "dark"];
@@ -1675,21 +1681,21 @@
       }
     });
 
-    dom.loadMoreBtn.addEventListener("click", () => {
+    dom.loadMoreBtn?.addEventListener("click", () => {
       state.visibleCount += PAGE_SIZE;
       render();
     });
 
-    dom.modalClose.addEventListener("click", requestCloseModal);
-    dom.modalBackdrop.addEventListener("click", requestCloseModal);
+    dom.modalClose?.addEventListener("click", requestCloseModal);
+    dom.modalBackdrop?.addEventListener("click", requestCloseModal);
 
-    dom.modalCopyBtn.addEventListener("click", () => {
+    dom.modalCopyBtn?.addEventListener("click", () => {
       if (state.activeModalArticle) {
         copySocialPost(state.activeModalArticle, dom.modalCopyBtn);
       }
     });
 
-    dom.modalBookmarkBtn.addEventListener("click", () => {
+    dom.modalBookmarkBtn?.addEventListener("click", () => {
       if (state.activeModalArticle) {
         toggleBookmark(state.activeModalArticle);
       }
@@ -1705,10 +1711,10 @@
       render();
     };
 
-    dom.watchlistFilterBtn.addEventListener("click", toggleWatchlistFilter);
-    dom.settingsWatchlistFilterBtn.addEventListener("click", toggleWatchlistFilter);
+    dom.watchlistFilterBtn?.addEventListener("click", toggleWatchlistFilter);
+    dom.settingsWatchlistFilterBtn?.addEventListener("click", toggleWatchlistFilter);
 
-    dom.watchlistForm.addEventListener("submit", (event) => {
+    dom.watchlistForm?.addEventListener("submit", (event) => {
       event.preventDefault();
       const kw = dom.watchlistInput.value.trim();
       if (!kw) return;
@@ -1722,16 +1728,16 @@
       dom.watchlistInput.value = "";
     });
 
-    dom.authLoginBtn.addEventListener("click", handleGoogleSignIn);
-    dom.authLogoutBtn.addEventListener("click", handleGoogleSignOut);
+    dom.authLoginBtn?.addEventListener("click", handleGoogleSignIn);
+    dom.authLogoutBtn?.addEventListener("click", handleGoogleSignOut);
 
     window.addEventListener("beforeinstallprompt", (event) => {
       event.preventDefault();
       state.deferredInstallPrompt = event;
-      dom.pwaInstallBtn.classList.remove("hidden");
+      dom.pwaInstallBtn?.classList.remove("hidden");
     });
 
-    dom.pwaInstallBtn.addEventListener("click", async () => {
+    dom.pwaInstallBtn?.addEventListener("click", async () => {
       if (!state.deferredInstallPrompt) return;
       state.deferredInstallPrompt.prompt();
       await state.deferredInstallPrompt.userChoice;
@@ -1741,9 +1747,9 @@
 
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape") {
-        if (!dom.modal.classList.contains("hidden")) {
+        if (dom.modal && !dom.modal.classList.contains("hidden")) {
           requestCloseModal();
-        } else if (!dom.settingsModal.classList.contains("hidden")) {
+        } else if (dom.settingsModal && !dom.settingsModal.classList.contains("hidden")) {
           requestCloseSettingsModal();
         }
       }
@@ -1752,16 +1758,16 @@
     window.addEventListener("popstate", (event) => {
       const s = event.state || { view: "home" };
 
-      if (s.view !== "article" && !dom.modal.classList.contains("hidden")) {
+      if (s.view !== "article" && dom.modal && !dom.modal.classList.contains("hidden")) {
         closeModalDirect();
       }
-      if (s.view !== "settings" && !dom.settingsModal.classList.contains("hidden")) {
+      if (s.view !== "settings" && dom.settingsModal && !dom.settingsModal.classList.contains("hidden")) {
         closeSettingsModalDirect();
       }
-      if (s.view !== "filters" && !dom.filtersPanel.classList.contains("hidden")) {
+      if (s.view !== "filters" && dom.filtersPanel && !dom.filtersPanel.classList.contains("hidden")) {
         setFiltersPanelOpen(false, false);
       }
-      if (s.view !== "search" && dom.searchBarPanel.classList.contains("is-open")) {
+      if (s.view !== "search" && dom.searchBarPanel && dom.searchBarPanel.classList.contains("is-open")) {
         setMobileSearchOpen(false, false);
       }
 
