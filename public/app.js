@@ -1,3 +1,4 @@
+var showOriginal = false;
 (() => {
   "use strict";
 
@@ -743,7 +744,7 @@
     const titleEl = cardEl.querySelector(".card-title");
     const summaryEl = cardEl.querySelector(".card-summary");
 
-    const showOriginal = lang === "original";
+    showOriginal = lang === "original";
     const titleText = showOriginal
       ? article.title_original || article.title_ar || ""
       : article.title_ar || article.title_original || "";
