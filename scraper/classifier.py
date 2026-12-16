@@ -35,6 +35,7 @@ except ImportError:
     )
 
 _LN_PATTERN = re.compile(r"\bln\b", re.IGNORECASE)
+_ADULT_GENRES = frozenset({"ecchi", "hentai", "erotica"})
 _CATEGORY_DEFAULT_GENRE: dict[str, str] = {
     "anime": "Action",
     "donghua": "Fantasy",
@@ -43,31 +44,57 @@ _CATEGORY_DEFAULT_GENRE: dict[str, str] = {
     "novel": "Fantasy",
     "general": "Drama",
 }
+_KEYWORD_REGEX_CACHE: dict[str, re.Pattern[str]] = {}
+
+
+def _keyword_matches(keyword: str, text_lower: str) -> bool:
+    """Match ASCII keywords on word boundaries to avoid substring false positives (e.g. 'ai' in 'trailer')."""
+    if keyword.isascii() and any(ch.isalnum() for ch in keyword):
+        pattern = _KEYWORD_REGEX_CACHE.get(keyword)
+        if pattern is None:
+            pattern = re.compile(rf"(?<![a-z0-9]){re.escape(keyword)}(?![a-z0-9])", re.IGNORECASE)
+            _KEYWORD_REGEX_CACHE[keyword] = pattern
+        return bool(pattern.search(text_lower))
+    return keyword in text_lower
 
 
 def is_otaku_relevant(
     title: str,
     summary: str,
     tags: Iterable[str] | None = None,
+    trusted_source: bool = False,
 ) -> bool:
     """Return True if the article is relevant to anime/manga/manhwa/donghua/novel."""
     combined = f"{title} {summary}".lower()
-    if any(kw in combined for kw in NON_OTAKU_KEYWORDS):
+    if any(_keyword_matches(kw, combined) for kw in NON_OTAKU_KEYWORDS):
         return False
-    if any(kw in combined for kw in OTAKU_KEYWORDS):
+    if trusted_source:
+        return True
+    if any(_keyword_matches(kw, combined) for kw in OTAKU_KEYWORDS):
         return True
     if tags:
         for tag in tags:
             tag_lower = str(tag).lower()
-            if any(kw in tag_lower for kw in OTAKU_KEYWORDS):
+            if any(_keyword_matches(kw, tag_lower) for kw in OTAKU_KEYWORDS):
                 return True
     return False
 
 
-def detect_nsfw(title: str, summary: str) -> bool:
-    """Return True if title or summary matches 18+ / NSFW keyword rules."""
+def detect_nsfw(
+    title: str,
+    summary: str,
+    raw_genres: Iterable[str] | None = None,
+    anilist_is_adult: bool = False,
+) -> bool:
+    """Return True if AniList flags isAdult, genres include Ecchi/Hentai/Erotica, or NSFW keywords match."""
+    if anilist_is_adult:
+        return True
+    if raw_genres:
+        for g in raw_genres:
+            if str(g).strip().lower() in _ADULT_GENRES:
+                return True
     combined = f"{title} {summary}".lower()
-    return any(kw in combined for kw in NSFW_KEYWORDS)
+    return any(_keyword_matches(kw, combined) for kw in NSFW_KEYWORDS)
 
 
 def classify_article(
@@ -110,8 +137,9 @@ def extract_genres(
     anilist_genres: Iterable[str] | None = None,
     category: str = "general",
     tags: Iterable[str] | None = None,
+    groq_genres: Iterable[str] | None = None,
 ) -> list[str]:
-    """Extract 1 to 4 canonical genres using AniList metadata plus bilingual keywords."""
+    """Extract 1 to 4 canonical genres using AniList/Jikan metadata, Groq AI, and word-boundary keywords."""
     selected: list[str] = []
     seen: set[str] = set()
 
@@ -126,6 +154,12 @@ def extract_genres(
             if mapped:
                 _add_genre(mapped)
 
+    if groq_genres:
+        for raw_genre in groq_genres:
+            cleaned = str(raw_genre).strip()
+            mapped = ANILIST_GENRE_MAP.get(cleaned.lower()) or cleaned
+            _add_genre(mapped)
+
     if len(selected) < 4:
         tag_text = " ".join(str(t) for t in tags) if tags else ""
         combined = f"{title} {summary} {tag_text}".lower()
@@ -134,7 +168,7 @@ def extract_genres(
             if genre in seen:
                 continue
             keywords = GENRE_KEYWORDS.get(genre, ())
-            hits = sum(1 for kw in keywords if kw in combined)
+            hits = sum(1 for kw in keywords if _keyword_matches(kw, combined))
             if hits > 0:
                 scored.append((hits, genre))
 

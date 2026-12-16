@@ -1,5 +1,6 @@
 """Sharded static API & infinite monthly archive publisher for anime-news-hub."""
 
+import difflib
 import hashlib
 import json
 import logging
@@ -14,10 +15,13 @@ try:
         ARCHIVE_INDEX_PATH,
         FEED_JSON_PATH,
         FEED_LIMIT,
+        GOOGLE_IMAGE_DOMAINS,
         LATEST_JSON_PATH,
         LATEST_LIMIT,
+        MAX_ARTICLE_AGE_SECONDS,
         MAX_ARTICLES,
         NEWS_JSON_PATH,
+        TITLE_SIMILARITY_THRESHOLD,
     )
 except ImportError:
     from config import (
@@ -25,16 +29,127 @@ except ImportError:
         ARCHIVE_INDEX_PATH,
         FEED_JSON_PATH,
         FEED_LIMIT,
+        GOOGLE_IMAGE_DOMAINS,
         LATEST_JSON_PATH,
         LATEST_LIMIT,
+        MAX_ARTICLE_AGE_SECONDS,
         MAX_ARTICLES,
         NEWS_JSON_PATH,
+        TITLE_SIMILARITY_THRESHOLD,
     )
 
 logger = logging.getLogger("anime_news_fetcher")
 
 _MONTH_PATTERN = re.compile(r"^\d{4}-\d{2}$")
 _LATEST_MAX_BYTES = 30 * 1024
+_SOURCE_SUFFIX_RE = re.compile(r"\s+[-|–—]\s+[^-|–—]{2,45}$")
+_BOILERPLATE_RE = re.compile(
+    r"\b(?:announces?|announced|reveals?|revealed|gets?|getting|anime|manga|manhwa|donghua|"
+    r"light\s+novel|web\s+novel|adaptation|adapted|new|trailer|teaser|pv|cm|key\s+visual|"
+    r"visual|release\s+date|premieres?|premiering|confirmed|official|season|cour|episode|"
+    r"chapter|volume|vol|news|update|video|stream|streams|streaming|announcement)\b",
+    re.IGNORECASE,
+)
+_STOPWORDS = frozenset({
+    "the", "a", "an", "of", "in", "on", "to", "for", "and", "or", "with",
+    "is", "are", "was", "were", "by", "from", "at", "as", "its", "s", "it",
+})
+
+
+def _is_real_image(url: str | None) -> bool:
+    if not url:
+        return False
+    lower = url.strip().lower()
+    if not lower or lower.startswith("data:image"):
+        return False
+    return not any(domain in lower for domain in GOOGLE_IMAGE_DOMAINS)
+
+
+def normalize_title_for_dedup(title: str) -> str:
+    """Normalize a headline by stripping source suffixes, quotes, punctuation, and news boilerplate."""
+    text = (title or "").strip()
+    text = _SOURCE_SUFFIX_RE.sub("", text)
+    text = re.sub(r"^(?:new\s+(?:anime|manga|manhwa|donghua|novel)\s+announcement)\s*:\s*", "", text, flags=re.IGNORECASE)
+    text = _BOILERPLATE_RE.sub(" ", text)
+    text = re.sub(r"[^a-z0-9\u0600-\u06ff]+", " ", text.lower())
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def extract_core_tokens(title: str) -> set[str]:
+    """Extract meaningful series tokens from a normalized title."""
+    norm = normalize_title_for_dedup(title)
+    return {tok for tok in norm.split() if len(tok) >= 2 and tok not in _STOPWORDS}
+
+
+def compute_title_similarity(title_a: str, title_b: str) -> float:
+    """Return semantic similarity [0.0, 1.0] combining normalized SequenceMatcher and token Jaccard."""
+    norm_a = normalize_title_for_dedup(title_a)
+    norm_b = normalize_title_for_dedup(title_b)
+    if not norm_a or not norm_b or len(norm_a) < 6 or len(norm_b) < 6:
+        return 0.0
+    seq_ratio = difflib.SequenceMatcher(None, norm_a, norm_b).ratio()
+    tok_a = extract_core_tokens(title_a)
+    tok_b = extract_core_tokens(title_b)
+    if tok_a and tok_b:
+        union = tok_a | tok_b
+        jaccard = len(tok_a & tok_b) / len(union) if union else 0.0
+        return max(seq_ratio, jaccard)
+    return seq_ratio
+
+
+def _article_quality_score(article: dict[str, Any]) -> tuple[int, int, int, int]:
+    """Score an article so deduplication keeps the item with a valid image and longer summary."""
+    img = article.get("image") or article.get("image_candidate") or ""
+    has_img = 1 if _is_real_image(img) else 0
+    summary = str(article.get("summary") or article.get("summary_original") or "")
+    has_ar = 1 if re.search(r"[\u0600-\u06ff]", str(article.get("title_ar") or "")) else 0
+    epoch, _ = _parse_sort_key(article)
+    return (has_img, len(summary), has_ar, epoch)
+
+
+def deduplicate_articles(
+    articles: list[dict[str, Any]],
+    threshold: float = TITLE_SIMILARITY_THRESHOLD,
+    window_seconds: int = MAX_ARTICLE_AGE_SECONDS,
+) -> tuple[list[dict[str, Any]], int]:
+    """Remove cross-source semantic duplicates within a 72-hour window, keeping highest quality."""
+    kept: list[dict[str, Any]] = []
+    kept_epochs: list[int] = []
+    kept_titles: list[str] = []
+    removed = 0
+
+    for art in articles:
+        title = str(art.get("title") or art.get("title_original") or "").strip()
+        epoch, _ = _parse_sort_key(art)
+        if not title:
+            kept.append(art)
+            kept_epochs.append(epoch)
+            kept_titles.append("")
+            continue
+
+        dup_idx: int | None = None
+        for idx, existing_title in enumerate(kept_titles):
+            if not existing_title:
+                continue
+            existing_epoch = kept_epochs[idx]
+            if epoch > 0 and existing_epoch > 0 and abs(epoch - existing_epoch) > window_seconds:
+                continue
+            if compute_title_similarity(title, existing_title) >= threshold:
+                dup_idx = idx
+                break
+
+        if dup_idx is None:
+            kept.append(art)
+            kept_epochs.append(epoch)
+            kept_titles.append(title)
+        else:
+            removed += 1
+            if _article_quality_score(art) > _article_quality_score(kept[dup_idx]):
+                kept[dup_idx] = art
+                kept_epochs[dup_idx] = epoch
+                kept_titles[dup_idx] = title
+
+    return kept, removed
 
 
 def canonicalize_url(url: str | None) -> str:
@@ -291,14 +406,22 @@ def publish_outputs(
         touched_months.update(_upsert_into_shards(shards, url_to_id, legacy_seed_articles))
     touched_months.update(_upsert_into_shards(shards, url_to_id, active_articles))
 
-    # 2. Write monthly archive shards (retain all older months indefinitely)
+    # 2. Deduplicate and write monthly archive shards (retain all older months indefinitely)
     all_index_records: list[tuple[tuple[int, str], dict[str, Any]]] = []
+    total_shard_dedup = 0
     for month in sorted(shards.keys(), reverse=True):
         month_articles = sorted(
             shards[month].values(),
             key=_parse_sort_key,
             reverse=True,
         )
+        deduped_month, removed_in_month = deduplicate_articles(month_articles)
+        if removed_in_month:
+            total_shard_dedup += removed_in_month
+            shards[month] = {art["id"]: art for art in deduped_month if art.get("id")}
+            touched_months.add(month)
+            month_articles = deduped_month
+
         shard_path = ARCHIVE_DIR / f"{month}.json"
         if month in touched_months or not shard_path.exists():
             _write_json(
@@ -314,6 +437,9 @@ def publish_outputs(
 
         for art in month_articles:
             all_index_records.append((_parse_sort_key(art), to_index_record(art, month)))
+
+    if total_shard_dedup:
+        logger.info("Deduplicated %d cross-source duplicates across archive shards", total_shard_dedup)
 
     # 3. Build and write global archive-index.json
     all_index_records.sort(key=lambda pair: pair[0], reverse=True)

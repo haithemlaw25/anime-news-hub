@@ -15,8 +15,10 @@ except ImportError:
     GoogleTranslator = None
 
 try:
+    from scraper.classifier import detect_nsfw, extract_genres
     from scraper.config import (
         BATCH_SIZE,
+        CANONICAL_GENRES,
         CIRCUIT_BREAKER_THRESHOLD,
         GROQ_API_URL,
         GROQ_BATCH_DELAY,
@@ -32,8 +34,10 @@ try:
         TRANSLATION_CACHE_PATH,
     )
 except ImportError:
+    from classifier import detect_nsfw, extract_genres
     from config import (
         BATCH_SIZE,
+        CANONICAL_GENRES,
         CIRCUIT_BREAKER_THRESHOLD,
         GROQ_API_URL,
         GROQ_BATCH_DELAY,
@@ -175,16 +179,20 @@ class GroqCircuitBreaker:
 
 
 def build_translation_prompt(batch_payload: list[dict[str, Any]]) -> str:
-    """Build the JSON batch translation prompt for Groq."""
+    """Build the JSON batch translation + genre/18+ classification prompt for Groq."""
     items = [
         f"ID: {item['id']}\nTitle: {item['title']}\nSummary: {item['summary']}"
         for item in batch_payload
     ]
     joined = "\n---\n".join(items)
+    allowed_genres = ", ".join(CANONICAL_GENRES)
     return (
-        "Translate the following anime/manga/donghua/novel news items to Arabic. "
-        "Keep names, titles, and proper nouns in their original form when appropriate. "
-        'Return a JSON array with objects: {"id": int, "title_ar": str, "summary_ar": str}.\n\n'
+        "Translate the following anime/manga/manhwa/donghua/novel news items to Arabic, "
+        "and classify each item's genres and 18+ status.\n"
+        "Keep names, titles, and proper nouns in their original form when appropriate.\n"
+        f"Allowed genres (pick 1 to 3 most accurate): {allowed_genres}.\n"
+        "Set is_adult to true ONLY if the work/news involves ecchi, hentai, erotica, nudity, or 18+/NSFW content.\n"
+        'Return a JSON array with objects: {"id": int, "title_ar": str, "summary_ar": str, "genres": [str], "is_adult": bool}.\n\n'
         f"{joined}"
     )
 
@@ -192,9 +200,9 @@ def build_translation_prompt(batch_payload: list[dict[str, Any]]) -> str:
 def parse_translation_response(
     content: str,
     batch_payload: list[dict[str, Any]],
-) -> dict[int, tuple[str, str]]:
-    """Parse JSON array translation output from Groq."""
-    results: dict[int, tuple[str, str]] = {}
+) -> dict[int, dict[str, Any]]:
+    """Parse JSON array translation + classification output from Groq."""
+    results: dict[int, dict[str, Any]] = {}
     try:
         json_match = re.search(r"\[.*\]", content, re.DOTALL)
         if not json_match:
@@ -205,8 +213,16 @@ def parse_translation_response(
             if isinstance(idx, int) and 0 <= idx < len(batch_payload):
                 title_ar = str(item.get("title_ar") or "").strip()
                 summary_ar = str(item.get("summary_ar") or "").strip()
-                if title_ar or summary_ar:
-                    results[idx] = (title_ar, summary_ar)
+                raw_genres = item.get("genres")
+                genres = [str(g).strip() for g in raw_genres] if isinstance(raw_genres, list) else []
+                is_adult = bool(item.get("is_adult", False))
+                if title_ar or summary_ar or genres:
+                    results[idx] = {
+                        "title_ar": title_ar,
+                        "summary_ar": summary_ar,
+                        "genres": genres,
+                        "is_adult": is_adult,
+                    }
     except Exception as exc:
         logger.debug("Failed to parse Groq translation response: %s", exc)
     return results
@@ -217,9 +233,9 @@ def translate_batch_with_groq(
     model: str,
     circuit_breaker: GroqCircuitBreaker,
     batch_payload: list[dict[str, Any]],
-) -> dict[int, tuple[str, str]]:
+) -> dict[int, dict[str, Any]]:
     """Translate a batch of articles using Groq chat completions."""
-    results: dict[int, tuple[str, str]] = {}
+    results: dict[int, dict[str, Any]] = {}
     for attempt in range(GROQ_MAX_RETRIES):
         try:
             prompt = build_translation_prompt(batch_payload)
@@ -407,12 +423,26 @@ def translate_articles(
                 )
                 for idx, art in enumerate(chunk):
                     if idx in batch_results:
-                        t_ar, s_ar = batch_results[idx]
+                        res = batch_results[idx]
+                        t_ar = res.get("title_ar", "")
+                        s_ar = res.get("summary_ar", "")
+                        g_raw = res.get("genres") or []
+                        g_adult = bool(res.get("is_adult", False))
                         if t_ar and t_ar != art.get("title_original"):
                             art["title_ar"] = t_ar
                             translated_count += 1
                         if art.get("summary_original") and s_ar and s_ar != art.get("summary_original"):
                             art["summary_ar"] = s_ar
+                        if g_raw:
+                            art["genres"] = extract_genres(
+                                art.get("title_original", ""),
+                                art.get("summary_original", ""),
+                                anilist_genres=art.get("anilist_genres"),
+                                category=art.get("category", "general"),
+                                groq_genres=g_raw,
+                            )
+                        if g_adult or detect_nsfw(art.get("title_original", ""), art.get("summary_original", ""), raw_genres=g_raw):
+                            art["isNSFW"] = True
                         _cache_article_translation(cache, art)
 
                 if chunk_idx < total_chunks - 1 and not circuit_breaker.is_open:

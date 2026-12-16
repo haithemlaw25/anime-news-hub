@@ -14,7 +14,7 @@ POSTER_CACHE_PATH = DATA_DIR / "poster_cache.json"
 TRANSLATION_CACHE_PATH = DATA_DIR / "translation_cache.json"
 TRANSLATION_CACHE_MAX_ENTRIES = 2000
 
-REQUEST_TIMEOUT = 10
+REQUEST_TIMEOUT = 12
 MAX_WORKERS = 8
 MAX_ARTICLES = 300
 LATEST_LIMIT = 30
@@ -22,8 +22,8 @@ FEED_LIMIT = 250
 MAX_TRANSLATIONS_PER_RUN = 48
 MAX_DELTA_TRANSLATIONS = 40
 BATCH_SIZE = 8
-TITLE_SIMILARITY_THRESHOLD = 0.85
-MAX_ANILIST_LOOKUPS = 15
+TITLE_SIMILARITY_THRESHOLD = 0.65
+MAX_ANILIST_LOOKUPS = 40
 MAX_ARTICLE_AGE_SECONDS = 72 * 3600
 
 GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions"
@@ -164,13 +164,13 @@ NSFW_KEYWORDS: tuple[str, ...] = (
     "18+",
     "r-18",
     "r18",
-    "adult",
     "sexual",
     "nudity",
     "explicit",
     "hentai",
     "ecchi",
     "lewd",
+    "erotic",
     "erotica",
     "uncensored",
     "doujinshi",
@@ -345,42 +345,36 @@ HEADERS: dict[str, str] = {
 }
 
 RSS_SOURCES: list[tuple[str, str, str | None, str]] = [
+    # --- Anime (5 RSS + 1 AniList GraphQL = 6) ---
     ("https://www.animenewsnetwork.com/all/rss.xml?ann-edition=us", "Anime News Network", None, "anime"),
-    ("https://animecorner.me/feed/", "Anime Corner", None, "anime"),
-    ("https://myanimelist.net/rss/news.xml", "MyAnimeList", None, "anime"),
     (
         "https://news.google.com/rss/search?q=site:crunchyroll.com/news&hl=en-US&gl=US&ceid=US:en",
         "Crunchyroll News",
         None,
         "anime",
     ),
-    ("https://otakuusamagazine.com/feed/", "Otaku USA", None, "anime"),
+    ("https://myanimelist.net/rss/news.xml", "MyAnimeList", None, "anime"),
+    ("https://animecorner.me/feed/", "Anime Corner", None, "anime"),
     (
         "https://anitrendz.net/news/feed/",
         "Anime Trending",
         "https://news.google.com/rss/search?q=site:anitrendz.net&hl=en-US&gl=US&ceid=US:en",
         "anime",
     ),
-    ("https://honeysanime.com/feed/", "Honey's Anime", None, "anime"),
+    # --- Manga (5 RSS) ---
+    ("https://mangabookshelf.com/feed/", "Manga Bookshelf", None, "manga"),
     (
-        "https://news.google.com/rss/search?q=أخبار+الأنمي+OR+أنمي+جديد&hl=ar&gl=SA&ceid=SA:ar",
-        "Arabic Anime News",
-        None,
-        "anime",
-    ),
-    (
-        "https://news.google.com/rss/search?q=مانغا+OR+مانهوا&hl=ar&gl=SA&ceid=SA:ar",
-        "Arabic Manga/Manhwa",
+        "https://news.google.com/rss/search?q=site:animenewsnetwork.com/news+manga&hl=en-US&gl=US&ceid=US:en",
+        "ANN Manga",
         None,
         "manga",
     ),
     (
-        "https://news.google.com/rss/search?q=donghua+anime+OR+chinese+anime&hl=en-US&gl=US&ceid=US:en",
-        "Donghua News",
+        "https://news.google.com/rss/search?q=site:myanimelist.net/news+manga&hl=en-US&gl=US&ceid=US:en",
+        "MAL Manga",
         None,
-        "donghua",
+        "manga",
     ),
-    ("https://mangabookshelf.com/feed/", "Manga Bookshelf", None, "manga"),
     (
         "https://news.google.com/rss/search?q=site:viz.com/blog+OR+site:viz.com/news&hl=en-US&gl=US&ceid=US:en",
         "VIZ Media News",
@@ -389,22 +383,11 @@ RSS_SOURCES: list[tuple[str, str, str | None, str]] = [
     ),
     (
         "https://news.google.com/rss/search?q=site:kodansha.us&hl=en-US&gl=US&ceid=US:en",
-        "Kodansha Manga News",
+        "Kodansha News",
         None,
         "manga",
     ),
-    (
-        "https://news.google.com/rss/search?q=site:yenpress.com/news&hl=en-US&gl=US&ceid=US:en",
-        "Yen Press News",
-        None,
-        "novel",
-    ),
-    (
-        "https://news.google.com/rss/search?q=webtoon+manhwa+adaptation+OR+release&hl=en-US&gl=US&ceid=US:en",
-        "Webtoon News",
-        None,
-        "manhwa",
-    ),
+    # --- Manhwa (4 RSS + 1 AniList GraphQL = 5) ---
     (
         "https://news.google.com/rss/search?q=%22Naver+Webtoon%22+OR+%22Kakao+Webtoon%22+OR+%22manhwa%22&hl=en-US&gl=US&ceid=US:en",
         "Korean Webtoon News",
@@ -412,10 +395,66 @@ RSS_SOURCES: list[tuple[str, str, str | None, str]] = [
         "manhwa",
     ),
     (
-        "https://news.google.com/rss/search?q=chinese+animation+donghua+release&hl=en-US&gl=US&ceid=US:en",
+        "https://news.google.com/rss/search?q=site:webtoons.com+OR+%22WEBTOON%22+manhwa+OR+adaptation&hl=en-US&gl=US&ceid=US:en",
+        "WEBTOON News",
+        None,
+        "manhwa",
+    ),
+    (
+        "https://news.google.com/rss/search?q=site:tapas.io+OR+%22Tapas%22+manhwa+OR+webtoon&hl=en-US&gl=US&ceid=US:en",
+        "Tapas News",
+        None,
+        "manhwa",
+    ),
+    (
+        "https://www.reddit.com/r/manhwa/search.rss?q=flair%3ANews+OR+announcement&restrict_sr=1&sort=new",
+        "Manhwa Community Feed",
+        "https://news.google.com/rss/search?q=site:reddit.com/r/manhwa+news+OR+announcement&hl=en-US&gl=US&ceid=US:en",
+        "manhwa",
+    ),
+    # --- Donghua (3 RSS + 1 AniList GraphQL = 4) ---
+    (
+        "https://news.google.com/rss/search?q=donghua+anime+OR+chinese+anime&hl=en-US&gl=US&ceid=US:en",
         "Donghua News",
         None,
         "donghua",
+    ),
+    (
+        "https://news.google.com/rss/search?q=donghua+review+OR+%22donghua+anime%22&hl=en-US&gl=US&ceid=US:en",
+        "Donghua Reviews",
+        None,
+        "donghua",
+    ),
+    (
+        "https://www.reddit.com/r/Donghua/search.rss?q=trailer+OR+news+OR+announcement&restrict_sr=1&sort=new",
+        "Donghua Community Feed",
+        "https://news.google.com/rss/search?q=site:reddit.com/r/Donghua+news+OR+trailer&hl=en-US&gl=US&ceid=US:en",
+        "donghua",
+    ),
+    # --- Novels (4 RSS + AniList Novel Releases merged into Light Novel Releases = 4) ---
+    (
+        "https://news.google.com/rss/search?q=site:j-novel.club+OR+%22J-Novel+Club%22&hl=en-US&gl=US&ceid=US:en",
+        "J-Novel Club",
+        None,
+        "novel",
+    ),
+    (
+        "https://news.google.com/rss/search?q=site:yenpress.com/news&hl=en-US&gl=US&ceid=US:en",
+        "Yen Press",
+        None,
+        "novel",
+    ),
+    (
+        "https://sevenseasentertainment.com/feed/",
+        "Seven Seas Entertainment",
+        "https://news.google.com/rss/search?q=site:sevenseasentertainment.com+OR+%22Seven+Seas%22+manga+OR+novel&hl=en-US&gl=US&ceid=US:en",
+        "novel",
+    ),
+    (
+        "https://www.reddit.com/r/LightNovels/search.rss?q=flair%3ANews+OR+License&restrict_sr=1&sort=new",
+        "Light Novel Releases",
+        "https://news.google.com/rss/search?q=site:reddit.com/r/LightNovels+news+OR+license&hl=en-US&gl=US&ceid=US:en",
+        "novel",
     ),
 ]
 
