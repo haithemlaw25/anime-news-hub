@@ -645,11 +645,14 @@
 
   function isAdultArticle(article) {
     if (!article) return false;
-    if (article.is_adult === true) return true;
-    const genres = Array.isArray(article.genres) ? article.genres : [];
+    if (article.is_adult === true || article.work_info?.is_adult === true) return true;
+    const genres = [
+      ...(Array.isArray(article.genres) ? article.genres : []),
+      ...(Array.isArray(article.work_info?.genres) ? article.work_info.genres : []),
+    ];
     return genres.some((g) => {
       const lower = String(g || '').toLowerCase();
-      return lower === 'ecchi' || lower === 'hentai';
+      return lower === 'ecchi' || lower === 'hentai' || lower === 'erotica';
     });
   }
 
@@ -857,7 +860,8 @@
         genres: Array.isArray(article.genres) ? article.genres : [],
         image: article.image || '',
         published_at: article.published_at || '',
-        is_adult: Boolean(article.is_adult),
+        is_adult: isAdultArticle(article),
+        work_info: article.work_info || null,
         saved_at: new Date().toISOString(),
       };
       state.bookmarks.set(article.id, payload);
@@ -1497,13 +1501,63 @@
     return entry ? `${entry.ar} / ${entry.en}` : '';
   }
 
+  function normalizePrelinkedWorkInfo(article) {
+    const wi = article && article.work_info;
+    if (!wi || typeof wi !== 'object') return null;
+
+    const titleMain = wi.title_en || wi.title_romaji || wi.title_native || '';
+    const titleSub = wi.title_romaji && wi.title_romaji !== titleMain
+      ? wi.title_romaji
+      : (wi.title_native && wi.title_native !== titleMain ? wi.title_native : '');
+
+    const format = wi.format ? String(wi.format).toUpperCase() : '';
+    const isManga = format === 'MANGA'
+      || format === 'ONE_SHOT'
+      || format === 'NOVEL'
+      || article.category === 'manga'
+      || article.category === 'manhwa'
+      || article.category === 'novel';
+
+    const rawScore = Number(wi.score);
+    const score = Number.isFinite(rawScore) && rawScore > 0
+      ? (rawScore > 10 ? (rawScore / 10).toFixed(1) : rawScore.toFixed(1))
+      : null;
+
+    const sourceName = (wi.anilist_url || wi.anilist_id)
+      ? 'AniList'
+      : ((wi.mal_url || wi.mal_id) ? 'MyAnimeList' : 'AniList');
+
+    return {
+      sourceName,
+      mediaType: isManga ? 'MANGA' : 'ANIME',
+      cover: wi.cover_image || '',
+      titleMain,
+      titleSub,
+      format,
+      episodes: wi.episodes || null,
+      chapters: wi.chapters || null,
+      creator: wi.studio_or_author || '',
+      creatorKind: isManga ? 'author' : 'studio',
+      genres: Array.isArray(wi.genres) ? wi.genres.slice(0, 6) : [],
+      score,
+      status: wi.status || '',
+      anilistUrl: wi.anilist_url || null,
+      malUrl: wi.mal_url || null,
+      trailerUrl: wi.trailer_url || null,
+    };
+  }
+
   function renderWorkMetadata(meta) {
     if (!meta || !dom.workInfoCard) {
-      if (dom.workInfoCard) dom.workInfoCard.hidden = true;
+      if (dom.workInfoCard) {
+        dom.workInfoCard.hidden = true;
+        dom.workInfoCard.style.display = 'none';
+      }
       return;
     }
 
     dom.workInfoCard.hidden = false;
+    dom.workInfoCard.style.display = 'block';
     dom.workInfoSkeleton.hidden = true;
     dom.workInfoContent.hidden = false;
 
@@ -1607,7 +1661,10 @@
     const target = extractWorkTarget(article);
 
     if (!target || !dom.workInfoCard) {
-      if (dom.workInfoCard) dom.workInfoCard.hidden = true;
+      if (dom.workInfoCard) {
+        dom.workInfoCard.hidden = true;
+        dom.workInfoCard.style.display = 'none';
+      }
       return;
     }
 
@@ -1621,11 +1678,15 @@
     if (cached !== undefined) {
       if (requestId === state.workMetaRequestId) {
         renderWorkMetadata(cached);
+        if (cached && Array.isArray(cached.genres) && cached.genres.length > 0) {
+          renderModalTags(article, cached.genres);
+        }
       }
       return;
     }
 
     dom.workInfoCard.hidden = false;
+    dom.workInfoCard.style.display = 'block';
     dom.workInfoSkeleton.hidden = false;
     dom.workInfoContent.hidden = true;
 
@@ -1650,7 +1711,33 @@
 
     if (requestId === state.workMetaRequestId) {
       renderWorkMetadata(result);
+      if (result && Array.isArray(result.genres) && result.genres.length > 0) {
+        renderModalTags(article, result.genres);
+      }
     }
+  }
+
+  function renderModalTags(article, genresOverride) {
+    if (!dom.modalTags || !article) return;
+    const tagsFrag = document.createDocumentFragment();
+    if (article.category) {
+      const catTag = document.createElement('span');
+      catTag.className = 'modal-tag';
+      catTag.textContent = getCategoryLabel(article.category);
+      tagsFrag.appendChild(catTag);
+    }
+    const genres = Array.isArray(genresOverride)
+      ? genresOverride
+      : (Array.isArray(article.work_info?.genres) && article.work_info.genres.length > 0
+        ? article.work_info.genres
+        : (Array.isArray(article.genres) ? article.genres : []));
+    for (const genre of genres) {
+      const tag = document.createElement('span');
+      tag.className = 'modal-tag';
+      tag.textContent = getGenreLabel(genre);
+      tagsFrag.appendChild(tag);
+    }
+    dom.modalTags.replaceChildren(tagsFrag);
   }
 
   function openArticleModal(article) {
@@ -1677,23 +1764,8 @@
       dom.modalPoster.src = '';
     }
 
-    // Tags: Category + localized Genres
-    const tagsFrag = document.createDocumentFragment();
-    if (article.category) {
-      const catTag = document.createElement('span');
-      catTag.className = 'modal-tag';
-      catTag.textContent = getCategoryLabel(article.category);
-      tagsFrag.appendChild(catTag);
-    }
-    if (Array.isArray(article.genres)) {
-      for (const genre of article.genres) {
-        const tag = document.createElement('span');
-        tag.className = 'modal-tag';
-        tag.textContent = getGenreLabel(genre);
-        tagsFrag.appendChild(tag);
-      }
-    }
-    dom.modalTags.replaceChildren(tagsFrag);
+    // Tags: Category + localized Genres (synced with work_info.genres when present)
+    renderModalTags(article);
 
     const summaryText = getArticleSummary(article).trim() || t('no_summary');
     const summaryParagraphs = summaryText.split(/\n+/).filter(Boolean);
@@ -1712,6 +1784,14 @@
       dom.modalExternalLink.hidden = true;
     }
 
+    const prelinkedMeta = normalizePrelinkedWorkInfo(article);
+    if (prelinkedMeta) {
+      state.workMetaRequestId += 1;
+      renderWorkMetadata(prelinkedMeta);
+    } else {
+      loadWorkMetadata(article);
+    }
+
     if (typeof dom.articleModal.showModal === 'function') {
       if (!dom.articleModal.open) {
         dom.articleModal.showModal();
@@ -1719,8 +1799,6 @@
     } else {
       dom.articleModal.setAttribute('open', '');
     }
-
-    loadWorkMetadata(article);
   }
 
   function closeModal(dialog) {
@@ -1876,6 +1954,7 @@
     const q = state.savedQuery.trim().toLowerCase();
     const list = Array.from(state.bookmarks.values())
       .map((item) => state.articleMap.get(item.id) || item)
+      .filter((article) => !(state.nsfwMode === 'hide' && isAdultArticle(article)))
       .sort((a, b) => {
         const ta = new Date(a.saved_at || a.published_at || 0).getTime();
         const tb = new Date(b.saved_at || b.published_at || 0).getTime();

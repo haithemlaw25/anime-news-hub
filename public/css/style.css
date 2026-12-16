@@ -705,22 +705,20 @@ html[lang="en"] [data-lang-only="ar"] {
   position: relative;
 }
 
-body[data-nsfw-blur="on"] .news-card.is-nsfw:not(.is-revealed) .card-poster img {
-  filter: blur(22px);
-  transform: scale(1.1);
-}
-
+body[data-nsfw-blur="on"] .news-card.is-nsfw:not(.is-revealed) .card-poster,
 body[data-nsfw-blur="on"] .news-card.is-nsfw:not(.is-revealed) .card-title,
 body[data-nsfw-blur="on"] .news-card.is-nsfw:not(.is-revealed) .card-excerpt-wrap {
   filter: blur(22px);
   user-select: none;
 }
 
-body[data-nsfw-blur="off"] .news-card.is-nsfw .card-poster img,
+body[data-nsfw-blur="off"] .news-card.is-nsfw .card-poster,
 body[data-nsfw-blur="off"] .news-card.is-nsfw .card-title,
-body[data-nsfw-blur="off"] .news-card.is-nsfw .card-excerpt-wrap {
+body[data-nsfw-blur="off"] .news-card.is-nsfw .card-excerpt-wrap,
+.news-card.is-nsfw.is-revealed .card-poster,
+.news-card.is-nsfw.is-revealed .card-title,
+.news-card.is-nsfw.is-revealed .card-excerpt-wrap {
   filter: none;
-  transform: none;
   user-select: auto;
 }
 
