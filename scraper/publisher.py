@@ -42,6 +42,7 @@ logger = logging.getLogger("anime_news_fetcher")
 
 _MONTH_PATTERN = re.compile(r"^\d{4}-\d{2}$")
 _LATEST_MAX_BYTES = 30 * 1024
+_SUMMARY_MAX_LEN = 800
 _SOURCE_SUFFIX_RE = re.compile(r"\s+[-|–—]\s+[^-|–—]{2,45}$")
 _BOILERPLATE_RE = re.compile(
     r"\b(?:announces?|announced|reveals?|revealed|gets?|getting|anime|manga|manhwa|donghua|"
@@ -191,14 +192,25 @@ def _parse_sort_key(article: dict[str, Any]) -> tuple[int, str]:
     return 0, published_at
 
 
+def _trim_summary(text: str, max_len: int = _SUMMARY_MAX_LEN) -> str:
+    """Retain up to max_len characters without premature truncation."""
+    cleaned = str(text or "").strip()
+    if len(cleaned) <= max_len:
+        return cleaned
+    truncated = cleaned[: max_len - 3].rstrip()
+    if " " in truncated and len(truncated) > 40:
+        truncated = truncated.rsplit(" ", 1)[0].rstrip(" ,;:-")
+    return f"{truncated}..."
+
+
 def to_sharded_article(article: dict[str, Any]) -> dict[str, Any]:
     """Normalize an article into the sharded static API full-field schema."""
     url = canonicalize_url(article.get("url"))
     article_id = article.get("id") or (compute_article_id(url) if url else "")
     title = str(article.get("title") or article.get("title_original") or "").strip()
-    summary = str(article.get("summary") or article.get("summary_original") or "").strip()
+    summary = _trim_summary(article.get("summary") or article.get("summary_original") or "")
     title_ar = str(article.get("title_ar") or title).strip()
-    summary_ar = str(article.get("summary_ar") or summary).strip()
+    summary_ar = _trim_summary(article.get("summary_ar") or summary)
     is_adult = bool(
         article.get("is_adult")
         if "is_adult" in article
@@ -207,6 +219,9 @@ def to_sharded_article(article: dict[str, Any]) -> dict[str, Any]:
     genres = article.get("genres")
     if not isinstance(genres, list):
         genres = []
+    work_info = article.get("work_info")
+    if not isinstance(work_info, dict):
+        work_info = None
 
     return {
         "id": article_id,
@@ -221,6 +236,7 @@ def to_sharded_article(article: dict[str, Any]) -> dict[str, Any]:
         "genres": genres,
         "published_at": str(article.get("published_at") or "").strip(),
         "is_adult": is_adult,
+        "work_info": work_info,
     }
 
 
@@ -257,6 +273,11 @@ def _merge_article(existing: dict[str, Any], incoming: dict[str, Any]) -> dict[s
                 or (existing_img.startswith("data:image") and not incoming_img.startswith("data:image"))
             ):
                 merged["image"] = incoming_img
+        elif key == "work_info":
+            if isinstance(val, dict):
+                merged["work_info"] = val
+            elif "work_info" not in merged:
+                merged["work_info"] = None
         elif val not in (None, "", []):
             merged[key] = val
     return merged

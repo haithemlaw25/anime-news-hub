@@ -179,7 +179,7 @@ class GroqCircuitBreaker:
 
 
 def build_translation_prompt(batch_payload: list[dict[str, Any]]) -> str:
-    """Build the JSON batch translation + genre/18+ classification prompt for Groq."""
+    """Build the JSON batch translation + entity/genre/18+ classification prompt for Groq."""
     items = [
         f"ID: {item['id']}\nTitle: {item['title']}\nSummary: {item['summary']}"
         for item in batch_payload
@@ -188,11 +188,14 @@ def build_translation_prompt(batch_payload: list[dict[str, Any]]) -> str:
     allowed_genres = ", ".join(CANONICAL_GENRES)
     return (
         "Translate the following anime/manga/manhwa/donghua/novel news items to Arabic, "
-        "and classify each item's genres and 18+ status.\n"
+        "extract the exact official series title if applicable, and classify each item's genres and 18+ status.\n"
         "Keep names, titles, and proper nouns in their original form when appropriate.\n"
-        f"Allowed genres (pick 1 to 3 most accurate): {allowed_genres}.\n"
-        "Set is_adult to true ONLY if the work/news involves ecchi, hentai, erotica, nudity, or 18+/NSFW content.\n"
-        'Return a JSON array with objects: {"id": int, "title_ar": str, "summary_ar": str, "genres": [str], "is_adult": bool}.\n\n'
+        "Preserve up to 800 characters in summary_ar without premature '...' truncation.\n"
+        "Set canonical_title to the exact official English or Romaji series title if the article is about a specific "
+        "anime, manga, manhwa, donghua, or light novel (or \"\" if it is general industry news, studio news, or multi-series roundup).\n"
+        f"Allowed genres (pick 1 to 3 most accurate; never default blindly to Sci-Fi): {allowed_genres}.\n"
+        "Set is_adult to true ONLY if the work or news involves adult, hentai, ecchi, erotic, nudity, or explicit NSFW themes.\n"
+        'Return a JSON array with objects: {"id": int, "title_ar": str, "summary_ar": str, "canonical_title": str, "genres": [str], "is_adult": bool}.\n\n'
         f"{joined}"
     )
 
@@ -213,13 +216,15 @@ def parse_translation_response(
             if isinstance(idx, int) and 0 <= idx < len(batch_payload):
                 title_ar = str(item.get("title_ar") or "").strip()
                 summary_ar = str(item.get("summary_ar") or "").strip()
+                canonical_title = str(item.get("canonical_title") or "").strip()
                 raw_genres = item.get("genres")
                 genres = [str(g).strip() for g in raw_genres] if isinstance(raw_genres, list) else []
                 is_adult = bool(item.get("is_adult", False))
-                if title_ar or summary_ar or genres:
+                if title_ar or summary_ar or genres or canonical_title:
                     results[idx] = {
                         "title_ar": title_ar,
                         "summary_ar": summary_ar,
+                        "canonical_title": canonical_title,
                         "genres": genres,
                         "is_adult": is_adult,
                     }
@@ -249,7 +254,7 @@ def translate_batch_with_groq(
                     "model": model,
                     "messages": [{"role": "user", "content": prompt}],
                     "temperature": GROQ_TEMPERATURE,
-                    "max_tokens": 2000,
+                    "max_tokens": 4096,
                 },
                 timeout=GROQ_BATCH_TIMEOUT,
             )
@@ -426,6 +431,7 @@ def translate_articles(
                         res = batch_results[idx]
                         t_ar = res.get("title_ar", "")
                         s_ar = res.get("summary_ar", "")
+                        c_title = res.get("canonical_title", "")
                         g_raw = res.get("genres") or []
                         g_adult = bool(res.get("is_adult", False))
                         if t_ar and t_ar != art.get("title_original"):
@@ -433,6 +439,8 @@ def translate_articles(
                             translated_count += 1
                         if art.get("summary_original") and s_ar and s_ar != art.get("summary_original"):
                             art["summary_ar"] = s_ar
+                        if "canonical_title" in res:
+                            art["canonical_title"] = c_title
                         if g_raw:
                             art["genres"] = extract_genres(
                                 art.get("title_original", ""),
@@ -443,6 +451,7 @@ def translate_articles(
                             )
                         if g_adult or detect_nsfw(art.get("title_original", ""), art.get("summary_original", ""), raw_genres=g_raw):
                             art["isNSFW"] = True
+                            art["is_adult"] = True
                         _cache_article_translation(cache, art)
 
                 if chunk_idx < total_chunks - 1 and not circuit_breaker.is_open:

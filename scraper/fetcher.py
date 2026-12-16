@@ -151,7 +151,7 @@ def clean_text(raw_html: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
-def clean_summary(raw_html: str, max_len: int = 240) -> str:
+def clean_summary(raw_html: str, max_len: int = 800) -> str:
     text = clean_text(raw_html)
     if len(text) <= max_len:
         return text
@@ -353,6 +353,182 @@ _SERIES_SPLIT_RE = re.compile(
     r"anime\s+adaptation|manga\s+adaptation)\b",
     re.IGNORECASE,
 )
+_ANILIST_URL_RE = re.compile(r"anilist\.co/(anime|manga)/(\d+)", re.IGNORECASE)
+_MAL_URL_RE = re.compile(r"myanimelist\.net/(anime|manga)/(\d+)", re.IGNORECASE)
+_ADULT_GENRE_NAMES = frozenset({"ecchi", "hentai", "erotica"})
+
+_ANILIST_MEDIA_FIELDS = """
+  id
+  idMal
+  siteUrl
+  title { english romaji native }
+  format
+  episodes
+  chapters
+  status
+  averageScore
+  coverImage { extraLarge large }
+  genres
+  isAdult
+  trailer { id site }
+  studios(isMain: true) { nodes { name } }
+  staff(perPage: 3) { edges { role node { name { full } } } }
+"""
+
+
+def extract_official_ids_from_url(url: str | None) -> tuple[str | None, int | None, int | None]:
+    """Extract (media_type, anilist_id, mal_id) from AniList or MyAnimeList URLs."""
+    text = (url or "").strip()
+    if not text:
+        return None, None, None
+    al_match = _ANILIST_URL_RE.search(text)
+    if al_match:
+        return al_match.group(1).upper(), int(al_match.group(2)), None
+    mal_match = _MAL_URL_RE.search(text)
+    if mal_match:
+        return mal_match.group(1).upper(), None, int(mal_match.group(2))
+    return None, None, None
+
+
+def _is_plausible_title_match(search_title: str, title_en: str | None, title_romaji: str | None) -> bool:
+    """Ensure SEARCH_MATCH returned an actual match rather than an unrelated series."""
+    q_norm = normalize_title_for_cache(search_title)
+    if not q_norm or len(q_norm) < 3:
+        return False
+    for candidate in (title_en, title_romaji):
+        c_norm = normalize_title_for_cache(candidate or "")
+        if not c_norm:
+            continue
+        if q_norm in c_norm or c_norm in q_norm:
+            return True
+        if difflib.SequenceMatcher(None, q_norm, c_norm).ratio() >= 0.55:
+            return True
+        q_tokens = set(q_norm.split())
+        c_tokens = set(c_norm.split())
+        if q_tokens and c_tokens:
+            overlap = len(q_tokens & c_tokens) / max(len(q_tokens), len(c_tokens))
+            if overlap >= 0.5:
+                return True
+    return False
+
+
+def _extract_studio_or_author(media: dict[str, Any]) -> str | None:
+    studios = ((media.get("studios") or {}).get("nodes") or [])
+    for node in studios:
+        if isinstance(node, dict) and node.get("name"):
+            return str(node["name"]).strip()
+    edges = ((media.get("staff") or {}).get("edges") or [])
+    for edge in edges:
+        if not isinstance(edge, dict):
+            continue
+        role = str(edge.get("role") or "").lower()
+        name = ((edge.get("node") or {}).get("name") or {}).get("full")
+        if name and any(tok in role for tok in ("story", "original creator", "art")):
+            return str(name).strip()
+    for edge in edges:
+        if isinstance(edge, dict):
+            name = ((edge.get("node") or {}).get("name") or {}).get("full")
+            if name:
+                return str(name).strip()
+    return None
+
+
+def _build_work_info_from_anilist(media: dict[str, Any]) -> dict[str, Any]:
+    title_obj = media.get("title") or {}
+    cover_obj = media.get("coverImage") or {}
+    cover_img = cover_obj.get("extraLarge") or cover_obj.get("large")
+    cover_img = cover_img if is_valid_image_url(cover_img) else None
+    raw_genres = [str(g).strip() for g in (media.get("genres") or []) if g]
+    is_adult = bool(media.get("isAdult", False)) or any(
+        g.lower() in _ADULT_GENRE_NAMES for g in raw_genres
+    )
+    anilist_id = media.get("id")
+    mal_id = media.get("idMal")
+    site_url = (media.get("siteUrl") or "").strip() or None
+    fmt = str(media.get("format") or "").upper()
+    media_kind = "manga" if (fmt in ("MANGA", "NOVEL", "ONE_SHOT") or (site_url and "/manga/" in site_url)) else "anime"
+    if not site_url and anilist_id:
+        site_url = f"https://anilist.co/{media_kind}/{anilist_id}"
+    mal_url = f"https://myanimelist.net/{media_kind}/{mal_id}" if mal_id else None
+
+    trailer = media.get("trailer") or {}
+    trailer_id = str(trailer.get("id") or "").strip()
+    trailer_url = (
+        f"https://www.youtube.com/watch?v={trailer_id}"
+        if str(trailer.get("site") or "").lower() == "youtube" and trailer_id
+        else None
+    )
+
+    return {
+        "anilist_id": anilist_id,
+        "mal_id": mal_id,
+        "title_en": title_obj.get("english") or None,
+        "title_romaji": title_obj.get("romaji") or None,
+        "title_native": title_obj.get("native") or None,
+        "format": media.get("format") or None,
+        "episodes": media.get("episodes"),
+        "chapters": media.get("chapters"),
+        "status": media.get("status") or None,
+        "score": media.get("averageScore"),
+        "studio_or_author": _extract_studio_or_author(media),
+        "cover_image": cover_img,
+        "genres": raw_genres,
+        "is_adult": is_adult,
+        "anilist_url": site_url,
+        "mal_url": mal_url,
+        "trailer_url": trailer_url,
+    }
+
+
+def _build_work_info_from_jikan(item: dict[str, Any], endpoint: str) -> dict[str, Any]:
+    img = (item.get("images") or {}).get("jpg", {}).get("large_image_url")
+    cover_img = img if is_valid_image_url(img) else None
+    raw_genres = [
+        str(g.get("name")).strip()
+        for key in ("genres", "themes", "explicit_genres")
+        for g in (item.get(key) or [])
+        if isinstance(g, dict) and g.get("name")
+    ]
+    rating = str(item.get("rating") or "").lower()
+    is_adult = (
+        bool(item.get("explicit_genres"))
+        or "rx" in rating
+        or "r+" in rating
+        or any(g.lower() in _ADULT_GENRE_NAMES for g in raw_genres)
+    )
+    studios = item.get("studios") or []
+    authors = item.get("authors") or []
+    studio_or_author = None
+    if endpoint == "anime" and studios and isinstance(studios[0], dict):
+        studio_or_author = studios[0].get("name")
+    elif authors and isinstance(authors[0], dict):
+        studio_or_author = authors[0].get("name")
+    raw_score = item.get("score")
+    score = round(raw_score * 10) if isinstance(raw_score, (int, float)) else None
+    trailer_obj = item.get("trailer") or {}
+    trailer_url = trailer_obj.get("url") or None
+    if not trailer_url and trailer_obj.get("youtube_id"):
+        trailer_url = f"https://www.youtube.com/watch?v={trailer_obj['youtube_id']}"
+
+    return {
+        "anilist_id": None,
+        "mal_id": item.get("mal_id"),
+        "title_en": item.get("title_english") or item.get("title") or None,
+        "title_romaji": item.get("title") or None,
+        "title_native": item.get("title_japanese") or None,
+        "format": item.get("type") or None,
+        "episodes": item.get("episodes"),
+        "chapters": item.get("chapters"),
+        "status": item.get("status") or None,
+        "score": score,
+        "studio_or_author": studio_or_author,
+        "cover_image": cover_img,
+        "genres": raw_genres,
+        "is_adult": is_adult,
+        "anilist_url": None,
+        "mal_url": item.get("url") or None,
+        "trailer_url": trailer_url,
+    }
 
 
 def extract_series_title(headline: str) -> str:
@@ -369,37 +545,81 @@ def extract_series_title(headline: str) -> str:
     return text[:90].strip()
 
 
-def fetch_anilist_metadata(title: str, category: str = "anime") -> dict[str, Any] | None:
-    """Query AniList GraphQL for coverImage (extraLarge/large), official genres, and isAdult."""
-    search_title = extract_series_title(title)
-    if not search_title or len(search_title) < 3:
-        return None
-    media_type = "ANIME" if category in ("anime", "donghua") else "MANGA" if category in ("manga", "manhwa", "novel") else None
-    query = """
-    query ($search: String, $type: MediaType) {
-      Page(pageSize: 1) {
-        media(search: $search, type: $type, sort: SEARCH_MATCH) {
-          coverImage { extraLarge large }
-          genres
-          isAdult
-        }
-      }
-    }
-    """
-    variables: dict[str, Any] = {"search": search_title}
-    if media_type:
-        variables["type"] = media_type
+def fetch_anilist_metadata(
+    title: str,
+    category: str = "anime",
+    anilist_id: int | None = None,
+    mal_id: int | None = None,
+    media_type: str | None = None,
+    canonical_title: str | None = None,
+) -> dict[str, Any] | None:
+    """Query AniList GraphQL by direct ID or title for full work_info, genres, and isAdult."""
+    inferred_type = media_type or (
+        "ANIME" if category in ("anime", "donghua") else "MANGA" if category in ("manga", "manhwa", "novel") else None
+    )
+
     try:
-        resp = requests.post(
-            "https://graphql.anilist.co",
-            headers={**HEADERS, "Content-Type": "application/json", "Accept": "application/json"},
-            json={"query": query, "variables": variables},
-            timeout=REQUEST_TIMEOUT,
-        )
-        resp.raise_for_status()
-        media_list = resp.json().get("data", {}).get("Page", {}).get("media", [])
-        if not media_list and media_type:
-            variables.pop("type", None)
+        entry: dict[str, Any] | None = None
+        if anilist_id:
+            query = f"""
+            query ($id: Int, $type: MediaType) {{
+              Media(id: $id, type: $type) {{
+                {_ANILIST_MEDIA_FIELDS}
+              }}
+            }}
+            """
+            variables: dict[str, Any] = {"id": anilist_id}
+            if inferred_type:
+                variables["type"] = inferred_type
+            resp = requests.post(
+                "https://graphql.anilist.co",
+                headers={**HEADERS, "Content-Type": "application/json", "Accept": "application/json"},
+                json={"query": query, "variables": variables},
+                timeout=REQUEST_TIMEOUT,
+            )
+            if resp.status_code == 200:
+                entry = (resp.json().get("data") or {}).get("Media")
+        elif mal_id:
+            query = f"""
+            query ($idMal: Int, $type: MediaType) {{
+              Media(idMal: $idMal, type: $type) {{
+                {_ANILIST_MEDIA_FIELDS}
+              }}
+            }}
+            """
+            variables = {"idMal": mal_id}
+            if inferred_type:
+                variables["type"] = inferred_type
+            resp = requests.post(
+                "https://graphql.anilist.co",
+                headers={**HEADERS, "Content-Type": "application/json", "Accept": "application/json"},
+                json={"query": query, "variables": variables},
+                timeout=REQUEST_TIMEOUT,
+            )
+            if resp.status_code == 200:
+                entry = (resp.json().get("data") or {}).get("Media")
+        else:
+            if canonical_title is not None:
+                search_title = canonical_title.strip()
+                if not search_title:
+                    return None
+            else:
+                search_title = extract_series_title(title)
+            if not search_title or len(search_title) < 3:
+                return None
+
+            query = f"""
+            query ($search: String, $type: MediaType) {{
+              Page(perPage: 1) {{
+                media(search: $search, type: $type, sort: SEARCH_MATCH) {{
+                  {_ANILIST_MEDIA_FIELDS}
+                }}
+              }}
+            }}
+            """
+            variables = {"search": search_title}
+            if inferred_type:
+                variables["type"] = inferred_type
             resp = requests.post(
                 "https://graphql.anilist.co",
                 headers={**HEADERS, "Content-Type": "application/json", "Accept": "application/json"},
@@ -407,28 +627,77 @@ def fetch_anilist_metadata(title: str, category: str = "anime") -> dict[str, Any
                 timeout=REQUEST_TIMEOUT,
             )
             resp.raise_for_status()
-            media_list = resp.json().get("data", {}).get("Page", {}).get("media", [])
-        if media_list:
-            entry = media_list[0]
-            cover = entry.get("coverImage") or {}
-            img = cover.get("extraLarge") or cover.get("large")
+            media_list = (resp.json().get("data") or {}).get("Page", {}).get("media", [])
+            if not media_list and inferred_type:
+                variables.pop("type", None)
+                resp = requests.post(
+                    "https://graphql.anilist.co",
+                    headers={**HEADERS, "Content-Type": "application/json", "Accept": "application/json"},
+                    json={"query": query, "variables": variables},
+                    timeout=REQUEST_TIMEOUT,
+                )
+                resp.raise_for_status()
+                media_list = (resp.json().get("data") or {}).get("Page", {}).get("media", [])
+            if media_list:
+                candidate = media_list[0]
+                t_obj = candidate.get("title") or {}
+                if _is_plausible_title_match(search_title, t_obj.get("english"), t_obj.get("romaji")):
+                    entry = candidate
+
+        if entry:
+            work_info = _build_work_info_from_anilist(entry)
             return {
-                "image": img if is_valid_image_url(img) else None,
-                "genres": entry.get("genres") or [],
-                "is_adult": bool(entry.get("isAdult", False)),
+                "work_info": work_info,
+                "image": work_info["cover_image"],
+                "genres": work_info["genres"],
+                "is_adult": work_info["is_adult"],
             }
     except Exception as exc:
-        logger.debug("AniList metadata lookup failed for '%s': %s", search_title, exc)
+        logger.debug("AniList metadata lookup failed for '%s': %s", title, exc)
     return None
 
 
-def fetch_jikan_metadata(title: str, category: str = "anime") -> dict[str, Any] | None:
-    """Query Jikan API v4 for cover image, genres, and adult rating."""
-    search_title = extract_series_title(title)
-    if not search_title or len(search_title) < 3:
-        return None
-    endpoint = "manga" if category in ("manga", "manhwa", "novel") else "anime"
+def fetch_jikan_metadata(
+    title: str,
+    category: str = "anime",
+    mal_id: int | None = None,
+    media_type: str | None = None,
+    canonical_title: str | None = None,
+) -> dict[str, Any] | None:
+    """Query Jikan API v4 by MAL ID or title for work_info, cover image, genres, and adult rating."""
+    endpoint = (
+        media_type.lower()
+        if media_type and media_type.lower() in ("anime", "manga")
+        else ("manga" if category in ("manga", "manhwa", "novel") else "anime")
+    )
     try:
+        if mal_id:
+            resp = requests.get(
+                f"https://api.jikan.moe/v4/{endpoint}/{mal_id}",
+                headers=HEADERS,
+                timeout=REQUEST_TIMEOUT,
+            )
+            resp.raise_for_status()
+            item = resp.json().get("data")
+            if isinstance(item, dict):
+                work_info = _build_work_info_from_jikan(item, endpoint)
+                return {
+                    "work_info": work_info,
+                    "image": work_info["cover_image"],
+                    "genres": work_info["genres"],
+                    "is_adult": work_info["is_adult"],
+                }
+            return None
+
+        if canonical_title is not None:
+            search_title = canonical_title.strip()
+            if not search_title:
+                return None
+        else:
+            search_title = extract_series_title(title)
+        if not search_title or len(search_title) < 3:
+            return None
+
         resp = requests.get(
             f"https://api.jikan.moe/v4/{endpoint}",
             params={"q": search_title, "limit": 1},
@@ -439,22 +708,16 @@ def fetch_jikan_metadata(title: str, category: str = "anime") -> dict[str, Any] 
         data = resp.json()
         if data.get("data"):
             item = data["data"][0]
-            img = (item.get("images") or {}).get("jpg", {}).get("large_image_url")
-            raw_genres = [
-                g.get("name")
-                for key in ("genres", "themes", "explicit_genres")
-                for g in (item.get(key) or [])
-                if isinstance(g, dict) and g.get("name")
-            ]
-            rating = str(item.get("rating") or "").lower()
-            is_adult = bool(item.get("explicit_genres")) or "rx" in rating or "r+" in rating
-            return {
-                "image": img if is_valid_image_url(img) else None,
-                "genres": raw_genres,
-                "is_adult": is_adult,
-            }
+            if _is_plausible_title_match(search_title, item.get("title_english"), item.get("title")):
+                work_info = _build_work_info_from_jikan(item, endpoint)
+                return {
+                    "work_info": work_info,
+                    "image": work_info["cover_image"],
+                    "genres": work_info["genres"],
+                    "is_adult": work_info["is_adult"],
+                }
     except Exception as exc:
-        logger.debug("Jikan lookup failed for '%s': %s", search_title, exc)
+        logger.debug("Jikan lookup failed for '%s': %s", title, exc)
     return None
 
 
@@ -465,49 +728,97 @@ def _needs_poster_enrichment(image_url: str | None) -> bool:
     return lowered.startswith("data:image") or is_google_image(lowered)
 
 
-def lookup_missing_covers(cached_posters: dict[str, str], items: list[dict[str, Any]]) -> dict[str, str]:
+def resolve_official_metadata(cached_posters: dict[str, str], items: list[dict[str, Any]]) -> dict[str, str]:
+    """Deterministically resolve official work_info, genres, is_adult, and missing covers."""
     lookups_remaining = MAX_ANILIST_LOOKUPS
     new_assignments: dict[str, str] = {}
+    mem_cache: dict[tuple[Any, ...], dict[str, Any] | None] = {}
 
     for item in items:
         article_id = item["id"]
-        if not _needs_poster_enrichment(item.get("image")):
+        if isinstance(item.get("work_info"), dict) and not _needs_poster_enrichment(item.get("image")):
             continue
+
         title = item.get("title_original") or item.get("title") or ""
+        summary = item.get("summary_original") or item.get("summary") or ""
         category = item.get("category", "anime")
-        norm_title = normalize_title_for_cache(extract_series_title(title) or title)
-        if norm_title in cached_posters and not _needs_poster_enrichment(cached_posters[norm_title]):
-            new_assignments[article_id] = cached_posters[norm_title]
+        canonical_title = item.get("canonical_title")
+        media_type, anilist_id, mal_id = extract_official_ids_from_url(item.get("url"))
+
+        search_key = (
+            canonical_title.strip()
+            if isinstance(canonical_title, str) and canonical_title.strip()
+            else extract_series_title(title)
+        )
+        norm_title = normalize_title_for_cache(search_key or title)
+
+        cache_key: tuple[Any, ...] | None = None
+        if anilist_id:
+            cache_key = ("anilist", media_type, anilist_id)
+        elif mal_id:
+            cache_key = ("mal", media_type, mal_id)
+        elif norm_title and not (isinstance(canonical_title, str) and not canonical_title.strip()):
+            cache_key = ("title", category, norm_title)
+
+        if cache_key is None:
+            item.setdefault("work_info", None)
             continue
 
-        if lookups_remaining <= 0:
-            break
+        if cache_key in mem_cache:
+            meta = mem_cache[cache_key]
+        else:
+            if lookups_remaining <= 0:
+                if _needs_poster_enrichment(item.get("image")) and norm_title in cached_posters:
+                    cover_cached = cached_posters[norm_title]
+                    if not _needs_poster_enrichment(cover_cached):
+                        new_assignments[article_id] = cover_cached
+                item.setdefault("work_info", None)
+                continue
 
-        meta = fetch_anilist_metadata(title, category=category)
-        if not meta or not meta.get("image"):
-            jikan_meta = fetch_jikan_metadata(title, category=category)
-            if jikan_meta:
-                if not meta:
-                    meta = jikan_meta
-                else:
-                    meta["image"] = jikan_meta.get("image") or meta.get("image")
-                    if not meta.get("genres"):
-                        meta["genres"] = jikan_meta.get("genres") or []
-                    meta["is_adult"] = meta.get("is_adult", False) or jikan_meta.get("is_adult", False)
+            meta = fetch_anilist_metadata(
+                title,
+                category=category,
+                anilist_id=anilist_id,
+                mal_id=mal_id,
+                media_type=media_type,
+                canonical_title=canonical_title if isinstance(canonical_title, str) else None,
+            )
+            if not meta or not meta.get("image"):
+                jikan_meta = fetch_jikan_metadata(
+                    title,
+                    category=category,
+                    mal_id=mal_id,
+                    media_type=media_type,
+                    canonical_title=canonical_title if isinstance(canonical_title, str) else None,
+                )
+                if jikan_meta:
+                    if not meta:
+                        meta = jikan_meta
+                    else:
+                        meta["image"] = jikan_meta.get("image") or meta.get("image")
+                        if not meta.get("genres"):
+                            meta["genres"] = jikan_meta.get("genres") or []
+                        meta["is_adult"] = meta.get("is_adult", False) or jikan_meta.get("is_adult", False)
+                        if meta.get("work_info") and not meta["work_info"].get("cover_image"):
+                            meta["work_info"]["cover_image"] = jikan_meta.get("image")
 
-        lookups_remaining -= 1
+            mem_cache[cache_key] = meta
+            lookups_remaining -= 1
+            time.sleep(0.35)
+
         if meta:
+            item["work_info"] = meta.get("work_info")
             if meta.get("genres"):
                 item["anilist_genres"] = meta["genres"]
                 item["genres"] = extract_genres(
                     title,
-                    item.get("summary_original") or item.get("summary") or "",
+                    summary,
                     anilist_genres=meta["genres"],
                     category=category,
                 )
             if detect_nsfw(
                 title,
-                item.get("summary_original") or item.get("summary") or "",
+                summary,
                 raw_genres=meta.get("genres"),
                 anilist_is_adult=bool(meta.get("is_adult")),
             ):
@@ -515,9 +826,12 @@ def lookup_missing_covers(cached_posters: dict[str, str], items: list[dict[str, 
                 item["is_adult"] = True
             cover = meta.get("image")
             if cover and is_valid_image_url(cover):
-                cached_posters[norm_title] = cover
-                new_assignments[article_id] = cover
-        time.sleep(0.35)
+                if norm_title:
+                    cached_posters[norm_title] = cover
+                if _needs_poster_enrichment(item.get("image")):
+                    new_assignments[article_id] = cover
+        else:
+            item.setdefault("work_info", None)
 
     return new_assignments
 
@@ -653,65 +967,33 @@ def fetch_rss_source(
 
 def fetch_anilist_announcements() -> list[dict[str, Any]]:
     articles: list[dict[str, Any]] = []
-    query = """
-    query {
-      anime: Page(perPage: 12) {
-        media(sort: ID_DESC, type: ANIME, status_in: [NOT_YET_RELEASED, RELEASING], format_in: [TV, MOVIE, OVA, ONA]) {
-          id
-          siteUrl
-          title { romaji english }
+    query = f"""
+    query {{
+      anime: Page(perPage: 12) {{
+        media(sort: ID_DESC, type: ANIME, status_in: [NOT_YET_RELEASED, RELEASING], format_in: [TV, MOVIE, OVA, ONA]) {{
           description(asHtml: false)
-          coverImage { extraLarge large }
-          averageScore
-          genres
-          isAdult
-          status
-          trailer { id site }
-        }
-      }
-      manhwa: Page(perPage: 10) {
-        media(sort: ID_DESC, type: MANGA, countryOfOrigin: "KR") {
-          id
-          siteUrl
-          title { romaji english }
+          {_ANILIST_MEDIA_FIELDS}
+        }}
+      }}
+      manhwa: Page(perPage: 10) {{
+        media(sort: ID_DESC, type: MANGA, countryOfOrigin: "KR") {{
           description(asHtml: false)
-          coverImage { extraLarge large }
-          averageScore
-          genres
-          isAdult
-          status
-          trailer { id site }
-        }
-      }
-      donghua: Page(perPage: 10) {
-        media(sort: ID_DESC, type: ANIME, countryOfOrigin: "CN") {
-          id
-          siteUrl
-          title { romaji english }
+          {_ANILIST_MEDIA_FIELDS}
+        }}
+      }}
+      donghua: Page(perPage: 10) {{
+        media(sort: ID_DESC, type: ANIME, countryOfOrigin: "CN") {{
           description(asHtml: false)
-          coverImage { extraLarge large }
-          averageScore
-          genres
-          isAdult
-          status
-          trailer { id site }
-        }
-      }
-      novel: Page(perPage: 10) {
-        media(sort: ID_DESC, type: MANGA, format: NOVEL) {
-          id
-          siteUrl
-          title { romaji english }
+          {_ANILIST_MEDIA_FIELDS}
+        }}
+      }}
+      novel: Page(perPage: 10) {{
+        media(sort: ID_DESC, type: MANGA, format: NOVEL) {{
           description(asHtml: false)
-          coverImage { extraLarge large }
-          averageScore
-          genres
-          isAdult
-          status
-          trailer { id site }
-        }
-      }
-    }
+          {_ANILIST_MEDIA_FIELDS}
+        }}
+      }}
+    }}
     """
     try:
         logger.info("Fetching Anime, Manhwa, Donghua & Novel releases from AniList GraphQL")
@@ -766,6 +1048,7 @@ def fetch_anilist_announcements() -> list[dict[str, Any]]:
                     anilist_genres=raw_genres,
                     category=category,
                 )
+                work_info = _build_work_info_from_anilist(media)
                 articles.append({
                     "id": compute_article_id(site_url),
                     "url": site_url,
@@ -781,6 +1064,8 @@ def fetch_anilist_announcements() -> list[dict[str, Any]]:
                     "anilist_genres": raw_genres,
                     "score": media.get("averageScore"),
                     "isNSFW": is_nsfw,
+                    "is_adult": is_nsfw,
+                    "work_info": work_info,
                 })
                 group_count += 1
             logger.info("Source [%s]: fetched %d items", source_label, group_count)
@@ -994,6 +1279,8 @@ def main() -> None:
                 "anilist_genres": item.get("anilist_genres"),
                 "score": item.get("score"),
                 "isNSFW": item.get("isNSFW", False),
+                "is_adult": item.get("is_adult", item.get("isNSFW", False)),
+                "work_info": item.get("work_info"),
             }
             new_count += 1
 
@@ -1003,20 +1290,6 @@ def main() -> None:
                 )
                 if series_key and series_key not in poster_cache:
                     poster_cache[series_key] = image_url
-
-    items_without_image = sorted(
-        [a for a in merged_by_id.values() if _needs_poster_enrichment(a.get("image"))],
-        key=lambda a: a.get("published_epoch", 0),
-        reverse=True,
-    )
-    missing_cover_assignments = lookup_missing_covers(poster_cache, items_without_image)
-    for article_id, cover_url in missing_cover_assignments.items():
-        if article_id in merged_by_id:
-            merged_by_id[article_id]["image"] = cover_url
-    if missing_cover_assignments:
-        logger.info("Enriched %d missing/placeholder posters via AniList/Jikan", len(missing_cover_assignments))
-
-    save_poster_cache(poster_cache)
 
     all_articles = list(merged_by_id.values())
     all_articles.sort(key=lambda a: a.get("published_epoch", 0), reverse=True)
@@ -1031,8 +1304,26 @@ def main() -> None:
         max_translations=MAX_DELTA_TRANSLATIONS,
     )
 
+    items_needing_metadata = sorted(
+        [
+            a for a in sorted_articles
+            if not isinstance(a.get("work_info"), dict) or _needs_poster_enrichment(a.get("image"))
+        ],
+        key=lambda a: a.get("published_epoch", 0),
+        reverse=True,
+    )
+    missing_cover_assignments = resolve_official_metadata(poster_cache, items_needing_metadata)
+    for article_id, cover_url in missing_cover_assignments.items():
+        if article_id in merged_by_id:
+            merged_by_id[article_id]["image"] = cover_url
+    if missing_cover_assignments:
+        logger.info("Enriched %d missing/placeholder posters via AniList/Jikan", len(missing_cover_assignments))
+
+    save_poster_cache(poster_cache)
+
     for art in sorted_articles:
         art.pop("anilist_genres", None)
+        art.pop("canonical_title", None)
 
     stats = publish_outputs(
         sorted_articles,
