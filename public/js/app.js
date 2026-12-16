@@ -106,8 +106,10 @@
       theme_dark: 'داكن',
       theme_light: 'فاتح',
       setting_nsfw: 'محتوى +18',
-      nsfw_blur: 'طمس المحتوى للبالغين (Blur 18+)',
+      nsfw_hide: 'إخفاء تام (Hide 18+)',
+      nsfw_blur: 'تغبيش مع زر كشف (Blur 18+)',
       nsfw_show: 'إظهار الكل (Show All)',
+      nsfw_reveal_btn: 'إظهار المحتوى / Reveal',
       setting_stats: 'إحصائيات التغذية المباشرة',
       stat_loaded: 'الأخبار المحملة',
       stat_months: 'أشهر الأرشيف',
@@ -190,8 +192,10 @@
       theme_dark: 'Dark',
       theme_light: 'Light',
       setting_nsfw: '18+ Content Filter',
+      nsfw_hide: 'Hide 18+',
       nsfw_blur: 'Blur 18+',
       nsfw_show: 'Show All',
+      nsfw_reveal_btn: 'إظهار المحتوى / Reveal',
       setting_stats: 'Live Feed Stats',
       stat_loaded: 'Loaded Articles',
       stat_months: 'Archived Months',
@@ -242,7 +246,7 @@
   const state = {
     lang: readStorage(STORAGE_KEYS.lang, 'ar', ['ar', 'en']),
     themeMode: readStorage(STORAGE_KEYS.theme, 'auto', ['auto', 'dark', 'light']),
-    nsfwMode: readStorage(STORAGE_KEYS.nsfw, 'blur', ['blur', 'show']),
+    nsfwMode: readStorage(STORAGE_KEYS.nsfw, 'hide', ['hide', 'blur', 'show']),
     category: 'all',
     genre: 'all',
     source: 'all',
@@ -442,6 +446,7 @@
 
   function applyNsfw() {
     const isBlur = state.nsfwMode === 'blur';
+    dom.body.setAttribute('data-nsfw-mode', state.nsfwMode);
     dom.body.setAttribute('data-nsfw-blur', isBlur ? 'on' : 'off');
 
     document.querySelectorAll('[data-setting-nsfw]').forEach((btn) => {
@@ -638,11 +643,29 @@
       : 'all';
   }
 
+  function isAdultArticle(article) {
+    if (!article) return false;
+    if (article.is_adult === true) return true;
+    const genres = Array.isArray(article.genres) ? article.genres : [];
+    return genres.some((g) => {
+      const lower = String(g || '').toLowerCase();
+      return lower === 'ecchi' || lower === 'hentai';
+    });
+  }
+
   function populateSourceOptions() {
     if (!dom.filterSource) return;
-    const sources = Array.from(
-      new Set(state.articles.map((a) => (a && a.source ? String(a.source).trim() : '')).filter(Boolean))
-    ).sort((a, b) => a.localeCompare(b));
+    const sourceCounts = new Map();
+    for (const a of state.articles) {
+      if (!a || !a.source) continue;
+      if (state.nsfwMode === 'hide' && isAdultArticle(a)) continue;
+      const src = String(a.source).trim();
+      if (!src) continue;
+      sourceCounts.set(src, (sourceCounts.get(src) || 0) + 1);
+    }
+
+    const sortedSources = Array.from(sourceCounts.entries())
+      .sort((a, b) => (b[1] - a[1]) || a[0].localeCompare(b[0]));
 
     const frag = document.createDocumentFragment();
     const allOpt = document.createElement('option');
@@ -650,15 +673,15 @@
     allOpt.textContent = t('all_sources');
     frag.appendChild(allOpt);
 
-    for (const src of sources) {
+    for (const [src, count] of sortedSources) {
       const opt = document.createElement('option');
       opt.value = src;
-      opt.textContent = src;
+      opt.textContent = `${src} (${count})`;
       frag.appendChild(opt);
     }
 
     dom.filterSource.replaceChildren(frag);
-    dom.filterSource.value = state.source === 'all' || sources.includes(state.source) ? state.source : 'all';
+    dom.filterSource.value = state.source === 'all' || sourceCounts.has(state.source) ? state.source : 'all';
   }
 
   function getArticleTitle(article) {
@@ -704,6 +727,9 @@
   function getFilteredArticles() {
     const q = state.query.trim().toLowerCase();
     return state.articles.filter((article) => {
+      if (state.nsfwMode === 'hide' && isAdultArticle(article)) {
+        return false;
+      }
       if (state.category !== 'all' && article.category !== state.category) {
         return false;
       }
@@ -747,6 +773,14 @@
       const path = document.createElementNS(svgNS, 'path');
       path.setAttribute('d', 'm19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z');
       svg.appendChild(path);
+    } else if (type === 'eye') {
+      const path = document.createElementNS(svgNS, 'path');
+      path.setAttribute('d', 'M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0');
+      const circle = document.createElementNS(svgNS, 'circle');
+      circle.setAttribute('cx', '12');
+      circle.setAttribute('cy', '12');
+      circle.setAttribute('r', '3');
+      svg.append(path, circle);
     } else if (type === 'share') {
       const c1 = document.createElementNS(svgNS, 'circle');
       c1.setAttribute('cx', '18');
@@ -925,7 +959,7 @@
     card.className = 'news-card';
     card.dataset.id = article.id;
 
-    const isNsfw = Boolean(article.is_adult);
+    const isNsfw = isAdultArticle(article);
     if (isNsfw) {
       card.classList.add('is-nsfw');
       if (state.revealedNsfwIds.has(article.id)) {
@@ -955,29 +989,6 @@
     fallbackLabel.textContent = getCategoryLabel(article.category) || 'OTAKU PULSE';
 
     poster.append(img, fallbackLabel);
-
-    if (isNsfw) {
-      const overlay = document.createElement('button');
-      overlay.type = 'button';
-      overlay.className = 'nsfw-overlay';
-      overlay.setAttribute('aria-label', `${t('nsfw_badge')} - ${t('nsfw_tap')}`);
-
-      const pill = document.createElement('span');
-      pill.className = 'nsfw-pill';
-      pill.textContent = t('nsfw_badge');
-
-      const hint = document.createElement('span');
-      hint.className = 'nsfw-tap-hint';
-      hint.textContent = t('nsfw_tap');
-
-      overlay.append(pill, hint);
-      overlay.addEventListener('click', (e) => {
-        e.stopPropagation();
-        state.revealedNsfwIds.add(article.id);
-        card.classList.add('is-revealed');
-      });
-      poster.appendChild(overlay);
-    }
 
     // Card Body
     const body = document.createElement('div');
@@ -1083,6 +1094,36 @@
 
     body.append(meta, titleEl, excerptWrap, footer);
     card.append(poster, body);
+
+    if (isNsfw) {
+      const overlay = document.createElement('div');
+      overlay.className = 'nsfw-overlay';
+
+      const pill = document.createElement('span');
+      pill.className = 'nsfw-pill';
+      pill.textContent = t('nsfw_badge');
+
+      const revealBtn = document.createElement('button');
+      revealBtn.type = 'button';
+      revealBtn.className = 'nsfw-reveal-btn';
+      revealBtn.setAttribute('aria-label', `${t('nsfw_badge')} - ${t('nsfw_reveal_btn')}`);
+
+      const revealLabel = document.createElement('span');
+      revealLabel.textContent = t('nsfw_reveal_btn');
+      revealBtn.append(createSvgIcon('eye'), revealLabel);
+
+      const revealCard = (e) => {
+        e.stopPropagation();
+        state.revealedNsfwIds.add(article.id);
+        card.classList.add('is-revealed');
+      };
+      revealBtn.addEventListener('click', revealCard);
+      overlay.addEventListener('click', revealCard);
+
+      overlay.append(pill, revealBtn);
+      card.appendChild(overlay);
+    }
+
     return card;
   }
 
@@ -1120,13 +1161,13 @@
     }
   }
 
-  const WORK_META_CACHE_PREFIX = 'otaku_work_meta_v1:';
+  const WORK_META_CACHE_PREFIX = 'otaku_work_meta_v2:';
   const ANILIST_GRAPHQL_URL = 'https://graphql.anilist.co';
   const JIKAN_API_URL = 'https://api.jikan.moe/v4';
 
   const ANILIST_MEDIA_QUERY = `
-    query ($id: Int, $search: String, $type: MediaType) {
-      Media(id: $id, search: $search, type: $type, sort: SEARCH_MATCH) {
+    query ($id: Int, $idMal: Int, $search: String, $type: MediaType) {
+      Media(id: $id, idMal: $idMal, search: $search, type: $type, sort: SEARCH_MATCH) {
         id
         idMal
         type
@@ -1179,7 +1220,7 @@
     if (!rawTitle || typeof rawTitle !== 'string') return '';
 
     let cleaned = rawTitle
-      .replace(/^(?:New\s+(?:Anime|Manga|Manhwa|Donghua|Novel)\s+Announcement|Interview|Review|Feature|Report|News|Editorial|Spotlight)\s*:\s*/i, '')
+      .replace(/^(?:New\s+(?:Light\s+Novel|Web\s+Novel|Anime|Manga|Manhwa|Donghua|Novel)\s+(?:Announcement|Release|Adaptation|Series|Season)|Announcement|Interview|Review|Feature|Report|News|Editorial|Spotlight)\s*:\s*/i, '')
       .replace(/\s+(?:-|–|—|\|)\s+(?:Crunchyroll(?:\s+News)?|Anime News Network|ANN|MyAnimeList|MAL|AniList|ComicBook|Polygon|IGN|Kotaku|Siliconera|Gematsu|Natalie).*$/i, '')
       .replace(/[“”"‘’']/g, '');
 
@@ -1189,7 +1230,8 @@
       /\s+(?:Season\s+\d+|Part\s+\d+|Cour\s+\d+|\d+(?:st|nd|rd|th)\s+Season|Final\s+Season)\b.*$/i,
       /\s+(?:TV\s+)?(?:Anime|Manga|Manhwa|Novel|Film|Movie|OVA|ONA)\s+(?:Adaptation\s+)?(?:Announced|Revealed|Confirmed|Scheduled|Set\s+for|Gets|Launches|Premieres|Debuts).*$/i,
       /\s+(?:Official\s+)?(?:Main\s+)?(?:Teaser\s+)?(?:Trailer|PV\s*\d*|Promo\s+Video|Key\s+Visual|Visual|Poster|Cast|Staff|Opening|Ending|Theme\s+Song|Premiere|Release\s+Date)\b.*$/i,
-      /\s+(?:Announced|Revealed|Confirmed|Delayed|Postponed|Resumes|Returns|Ends|Concludes|Enters\s+Final\s+Arc|Goes\s+on\s+Hiatus|Streams|Streaming|Licensed)\b.*$/i,
+      /\s+(?:Gets|Reveals|Announces|Confirms|Launches|Debuts|Premieres)\s+(?:New|Anime|Manga|Season|Part|Teaser|Trailer|PV|Visual|Key|Cast|Staff|Release|Adaptation|Film|Movie|OVA|ONA|Game|Hiatus|End).*$/i,
+      /\s+(?:Ranks\s+#\d+|Announced|Revealed|Confirmed|Delayed|Postponed|Resumes|Returns|Ends|Concludes|Enters\s+Final\s+Arc|Goes\s+on\s+Hiatus|Streams|Streaming|Licensed)\b.*$/i,
       /\s+(?:for|in)\s+(?:Spring|Summer|Fall|Autumn|Winter)\s+\d{4}\b.*$/i,
     ];
 
@@ -1209,25 +1251,46 @@
 
   function extractWorkTarget(article) {
     if (!article) return null;
-    const urlMatch = typeof article.url === 'string'
-      ? article.url.match(/https?:\/\/anilist\.co\/(anime|manga)\/(\d+)/i)
+    const rawEnglishTitle = article.title || article.title_ar || '';
+    const query = extractCleanWorkTitle(rawEnglishTitle);
+    const isAdult = isAdultArticle(article);
+
+    const anilistMatch = typeof article.url === 'string'
+      ? article.url.match(/https?:\/\/(?:www\.)?anilist\.co\/(anime|manga)\/(\d+)/i)
       : null;
 
-    if (urlMatch) {
+    if (anilistMatch) {
       return {
-        anilistId: Number(urlMatch[2]),
-        mediaType: urlMatch[1].toUpperCase(),
-        query: extractCleanWorkTitle(article.title),
+        anilistId: Number(anilistMatch[2]),
+        malId: null,
+        mediaType: anilistMatch[1].toUpperCase(),
+        query,
+        isAdult,
       };
     }
 
-    const query = extractCleanWorkTitle(article.title);
+    const malMatch = typeof article.url === 'string'
+      ? article.url.match(/https?:\/\/(?:www\.)?myanimelist\.net\/(anime|manga)\/(\d+)/i)
+      : null;
+
+    if (malMatch) {
+      return {
+        anilistId: null,
+        malId: Number(malMatch[2]),
+        mediaType: malMatch[1].toUpperCase(),
+        query,
+        isAdult,
+      };
+    }
+
     if (!query) return null;
 
     return {
       anilistId: null,
+      malId: null,
       mediaType: getWorkMediaType(article.category),
       query,
+      isAdult,
     };
   }
 
@@ -1373,9 +1436,14 @@
   }
 
   async function fetchAniListMetadata(target) {
-    const variables = target.anilistId
-      ? { id: target.anilistId }
-      : { search: target.query, ...(target.mediaType ? { type: target.mediaType } : {}) };
+    let variables;
+    if (target.anilistId) {
+      variables = { id: target.anilistId };
+    } else if (target.malId) {
+      variables = { idMal: target.malId, ...(target.mediaType ? { type: target.mediaType } : {}) };
+    } else {
+      variables = { search: target.query, ...(target.mediaType ? { type: target.mediaType } : {}) };
+    }
 
     const res = await fetch(ANILIST_GRAPHQL_URL, {
       method: 'POST',
@@ -1392,13 +1460,23 @@
     if (!res.ok) throw new Error(`AniList HTTP ${res.status}`);
     const payload = await res.json();
     const media = payload?.data?.Media;
-    return normalizeAniListMedia(media, target.anilistId ? '' : target.query);
+    const skipRelevance = Boolean(target.anilistId || target.malId);
+    return normalizeAniListMedia(media, skipRelevance ? '' : target.query);
   }
 
   async function fetchJikanMetadata(target) {
-    if (!target.query) return null;
     const jikanType = target.mediaType === 'MANGA' ? 'manga' : 'anime';
-    const url = `${JIKAN_API_URL}/${jikanType}?q=${encodeURIComponent(target.query)}&limit=1&sfw=true`;
+    if (target.malId) {
+      const url = `${JIKAN_API_URL}/${jikanType}/${target.malId}`;
+      const res = await fetch(url, { headers: { Accept: 'application/json' } });
+      if (!res.ok) throw new Error(`Jikan HTTP ${res.status}`);
+      const payload = await res.json();
+      return normalizeJikanMedia(payload?.data || null, jikanType, '');
+    }
+
+    if (!target.query) return null;
+    const sfwParam = target.isAdult ? '' : '&sfw=true';
+    const url = `${JIKAN_API_URL}/${jikanType}?q=${encodeURIComponent(target.query)}&limit=1${sfwParam}`;
     const res = await fetch(url, { headers: { Accept: 'application/json' } });
     if (!res.ok) throw new Error(`Jikan HTTP ${res.status}`);
     const payload = await res.json();
@@ -1535,7 +1613,9 @@
 
     const cacheKey = target.anilistId
       ? `id:${target.anilistId}`
-      : `${target.mediaType || 'ALL'}:${target.query.toLowerCase()}`;
+      : (target.malId
+        ? `mal:${target.mediaType || 'ALL'}:${target.malId}`
+        : `${target.mediaType || 'ALL'}:${target.query.toLowerCase()}`);
 
     const cached = readWorkMetaCache(cacheKey);
     if (cached !== undefined) {
@@ -1556,7 +1636,7 @@
       result = null;
     }
 
-    if (!result && target.query) {
+    if (!result && (target.query || target.malId)) {
       try {
         result = await fetchJikanMetadata(target);
       } catch {
@@ -1564,7 +1644,9 @@
       }
     }
 
-    writeWorkMetaCache(cacheKey, result);
+    if (result) {
+      writeWorkMetaCache(cacheKey, result);
+    }
 
     if (requestId === state.workMetaRequestId) {
       renderWorkMetadata(result);
@@ -2298,6 +2380,12 @@
         state.nsfwMode = nextNsfw;
         writeStorage(STORAGE_KEYS.nsfw, nextNsfw);
         applyNsfw();
+        populateSourceOptions();
+        state.visibleCount = PAGE_SIZE;
+        render();
+        if (state.viewMode === 'saved') {
+          renderSavedView();
+        }
       });
     });
 
