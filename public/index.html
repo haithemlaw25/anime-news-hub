@@ -118,62 +118,50 @@
     </div>
   </header>
 
-  <!-- Dual-Layer Filter Bar -->
-  <section class="filter-bar" aria-label="تصفية الأخبار" data-i18n-aria="filters_aria">
+  <!-- Unified 3-Dropdown Filter Bar -->
+  <section class="filter-bar" id="filter-bar" aria-label="تصفية الأخبار" data-i18n-aria="filters_aria">
     <div class="container">
-      <!-- Layer 1: Primary Category Tabs -->
-      <nav class="category-tabs" id="category-tabs" role="tablist" aria-label="التصنيفات الرئيسية" data-i18n-aria="categories_aria">
-        <button class="cat-tab is-active" type="button" role="tab" aria-selected="true" data-category="all">
-          <span class="cat-label" data-ar="الكل" data-en="All">الكل</span>
-          <span class="cat-count" id="count-all">0</span>
-        </button>
-        <button class="cat-tab" type="button" role="tab" aria-selected="false" data-category="anime">
-          <span class="cat-label" data-ar="أنمي" data-en="Anime">أنمي</span>
-          <span class="cat-count" id="count-anime">0</span>
-        </button>
-        <button class="cat-tab" type="button" role="tab" aria-selected="false" data-category="manga">
-          <span class="cat-label" data-ar="مانغا" data-en="Manga">مانغا</span>
-          <span class="cat-count" id="count-manga">0</span>
-        </button>
-        <button class="cat-tab" type="button" role="tab" aria-selected="false" data-category="manhwa">
-          <span class="cat-label" data-ar="مانهوا" data-en="Manhwa">مانهوا</span>
-          <span class="cat-count" id="count-manhwa">0</span>
-        </button>
-        <button class="cat-tab" type="button" role="tab" aria-selected="false" data-category="donghua">
-          <span class="cat-label" data-ar="دونغهوا" data-en="Donghua">دونغهوا</span>
-          <span class="cat-count" id="count-donghua">0</span>
-        </button>
-        <button class="cat-tab" type="button" role="tab" aria-selected="false" data-category="novel">
-          <span class="cat-label" data-ar="روايات" data-en="Novels">روايات</span>
-          <span class="cat-count" id="count-novel">0</span>
-        </button>
-      </nav>
-
-      <!-- Layer 2: Horizontal Scrollable Genre Pills -->
-      <div class="genre-bar">
-        <div class="genre-scroll" id="genre-pills" role="group" aria-label="تصفية حسب النوع" data-i18n-aria="genres_aria">
-          <button class="genre-pill" type="button" data-genre="Action" aria-pressed="false"><span data-ar="أكشن" data-en="Action">أكشن</span></button>
-          <button class="genre-pill" type="button" data-genre="Romance" aria-pressed="false"><span data-ar="رومانسي" data-en="Romance">رومانسي</span></button>
-          <button class="genre-pill" type="button" data-genre="Fantasy" aria-pressed="false"><span data-ar="فانتازيا" data-en="Fantasy">فانتازيا</span></button>
-          <button class="genre-pill" type="button" data-genre="Mystery" aria-pressed="false"><span data-ar="غموض" data-en="Mystery">غموض</span></button>
-          <button class="genre-pill" type="button" data-genre="Drama" aria-pressed="false"><span data-ar="دراما" data-en="Drama">دراما</span></button>
-          <button class="genre-pill" type="button" data-genre="Adventure" aria-pressed="false"><span data-ar="مغامرة" data-en="Adventure">مغامرة</span></button>
-          <button class="genre-pill" type="button" data-genre="Sci-Fi" aria-pressed="false"><span data-ar="خيال علمي" data-en="Sci-Fi">خيال علمي</span></button>
-          <button class="genre-pill" type="button" data-genre="Comedy" aria-pressed="false"><span data-ar="كوميديا" data-en="Comedy">كوميديا</span></button>
-          <button class="genre-pill" type="button" data-genre="Horror" aria-pressed="false"><span data-ar="رعب" data-en="Horror">رعب</span></button>
-          <button class="genre-pill" type="button" data-genre="Slice of Life" aria-pressed="false"><span data-ar="شريحة من الحياة" data-en="Slice of Life">شريحة من الحياة</span></button>
-          <button class="genre-pill" type="button" data-genre="Supernatural" aria-pressed="false"><span data-ar="خارق للطبيعة" data-en="Supernatural">خارق للطبيعة</span></button>
-          <button class="genre-pill" type="button" data-genre="Psychological" aria-pressed="false"><span data-ar="نفسي" data-en="Psychological">نفسي</span></button>
-          <button class="genre-pill" type="button" data-genre="Sports" aria-pressed="false"><span data-ar="رياضة" data-en="Sports">رياضة</span></button>
-          <button class="genre-pill" type="button" data-genre="Isekai" aria-pressed="false"><span data-ar="إيسيكاي" data-en="Isekai">إيسيكاي</span></button>
+      <div class="filter-controls">
+        <div class="filter-select-wrap">
+          <label for="filter-category" class="visually-hidden" data-i18n="categories_aria">التصنيفات الرئيسية</label>
+          <select id="filter-category" class="filter-select" aria-label="التصنيفات الرئيسية" data-i18n-aria="categories_aria">
+            <option value="all">كل الأعمال (0)</option>
+            <option value="anime">أنمي (0)</option>
+            <option value="manga">مانغا (0)</option>
+            <option value="manhwa">مانهوا (0)</option>
+            <option value="donghua">دونغهوا (0)</option>
+            <option value="novel">روايات (0)</option>
+          </select>
+          <svg class="icon filter-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"/>
+          </svg>
         </div>
 
-        <button id="reset-filters" class="reset-btn" type="button" hidden>
-          <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <div class="filter-select-wrap">
+          <label for="filter-genre" class="visually-hidden" data-i18n="genres_aria">تصفية حسب النوع</label>
+          <select id="filter-genre" class="filter-select" aria-label="تصفية حسب النوع" data-i18n-aria="genres_aria">
+            <option value="all">كل التصنيفات</option>
+          </select>
+          <svg class="icon filter-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"/>
+          </svg>
+        </div>
+
+        <div class="filter-select-wrap filter-select-source">
+          <label for="filter-source" class="visually-hidden" data-i18n="sources_aria">تصفية حسب المصدر</label>
+          <select id="filter-source" class="filter-select" aria-label="تصفية حسب المصدر" data-i18n-aria="sources_aria">
+            <option value="all">كل المصادر</option>
+          </select>
+          <svg class="icon filter-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"/>
+          </svg>
+        </div>
+
+        <button id="reset-filters" class="reset-btn" type="button" aria-label="إعادة ضبط" data-i18n-aria="reset_filters" title="إعادة ضبط" hidden>
+          <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
             <path d="M3 3v5h5"/>
           </svg>
-          <span data-i18n="reset_filters">إعادة ضبط</span>
         </button>
       </div>
     </div>
@@ -182,8 +170,9 @@
   <!-- Main Content -->
   <main class="main-content" id="main-content">
     <div class="container">
-      <!-- Infinite Archive Search Banner -->
-      <aside class="archive-banner" id="archive-banner" hidden>
+      <div id="feed-view">
+        <!-- Infinite Archive Search Banner -->
+        <aside class="archive-banner" id="archive-banner" hidden>
         <div class="archive-banner-info">
           <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <rect width="20" height="5" x="2" y="3" rx="1"/>
@@ -263,13 +252,80 @@
         <button id="empty-reset-btn" class="empty-reset-btn" type="button" data-i18n="reset_filters">إعادة ضبط</button>
       </div>
 
-      <!-- Load More Pagination -->
-      <div class="pagination-wrap" id="pagination-wrap" hidden>
-        <button id="load-more-btn" class="load-more-btn" type="button">
-          <span data-i18n="load_more">تحميل المزيد</span>
-          <span class="load-more-count" id="load-more-count"></span>
-        </button>
+        <!-- Load More Pagination -->
+        <div class="pagination-wrap" id="pagination-wrap" hidden>
+          <button id="load-more-btn" class="load-more-btn" type="button">
+            <span data-i18n="load_more">تحميل المزيد</span>
+            <span class="load-more-count" id="load-more-count"></span>
+          </button>
+        </div>
       </div>
+
+      <!-- Dedicated Full-Screen Saved Articles Page -->
+      <section class="saved-view" id="saved-view" aria-labelledby="saved-view-title" hidden>
+        <div class="saved-topbar">
+          <div class="saved-topbar-row">
+            <button id="saved-back-btn" class="saved-back-btn" type="button">
+              <svg class="icon saved-back-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m15 18-6-6 6-6"/>
+              </svg>
+              <span data-i18n="back_to_feed">العودة للرئيسية</span>
+            </button>
+
+            <div class="saved-title-group">
+              <h1 class="saved-view-title" id="saved-view-title" data-i18n="saved_page_title">الأخبار المحفوظة</h1>
+              <span class="saved-count-badge" id="saved-total-count">0</span>
+            </div>
+
+            <button id="saved-clear-all-btn" class="saved-clear-all-btn" type="button" hidden>
+              <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 6h18"/>
+                <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/>
+                <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/>
+              </svg>
+              <span data-i18n="clear_all_saved">مسح الكل</span>
+            </button>
+          </div>
+
+          <div class="saved-search-wrap">
+            <label for="saved-search-input" class="visually-hidden" data-i18n="saved_search_placeholder">ابحث في المحفوظات...</label>
+            <svg class="icon saved-search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/>
+              <path d="m21 21-4.3-4.3"/>
+            </svg>
+            <input
+              id="saved-search-input"
+              class="saved-search-input"
+              type="search"
+              autocomplete="off"
+              spellcheck="false"
+              placeholder="ابحث في المحفوظات..."
+              data-i18n-placeholder="saved_search_placeholder"
+            >
+            <button
+              id="saved-search-clear"
+              class="search-clear"
+              type="button"
+              aria-label="مسح البحث"
+              data-i18n-aria="clear_search"
+              hidden
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="news-grid" id="saved-grid" aria-live="polite" hidden></div>
+
+        <div class="empty-state" id="saved-empty-state" hidden>
+          <svg class="icon empty-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/>
+          </svg>
+          <h2 class="empty-title" id="saved-empty-title" data-i18n="saved_empty_title">لا توجد أخبار محفوظة بعد</h2>
+          <p class="empty-desc" id="saved-empty-desc" data-i18n="saved_empty_desc">احفظ الأخبار التي تهمك للرجوع إليها في أي وقت، ومزامنتها عبر حسابك.</p>
+          <button id="saved-empty-back-btn" class="empty-reset-btn" type="button" data-i18n="back_to_feed">العودة للرئيسية</button>
+        </div>
+      </section>
     </div>
   </main>
 
@@ -288,6 +344,59 @@
       </div>
 
       <div class="settings-body">
+        <!-- Google Account Card -->
+        <div class="setting-group">
+          <span class="setting-label" data-i18n="setting_account">الحساب والمزامنة</span>
+          <div class="account-card" id="account-card">
+            <div class="auth-signed-out" id="auth-signed-out">
+              <div class="auth-hint-row">
+                <span class="auth-hint-text" data-i18n="auth_sync_hint">سجّل الدخول لمزامنة محفوظاتك سحابياً عبر أجهزتك.</span>
+              </div>
+              <button type="button" class="google-signin-btn" id="google-signin-btn">
+                <svg class="google-g-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+                  <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z"/>
+                  <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z"/>
+                  <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z"/>
+                </svg>
+                <span data-i18n="google_sign_in">تسجيل الدخول بحساب Google</span>
+              </button>
+            </div>
+
+            <div class="auth-signed-in" id="auth-signed-in" hidden>
+              <div class="auth-user-row">
+                <div class="auth-avatar-wrap">
+                  <img id="auth-avatar" src="" alt="" hidden>
+                  <span class="auth-avatar-fallback" id="auth-avatar-fallback" aria-hidden="true">U</span>
+                </div>
+                <div class="auth-user-meta">
+                  <strong class="auth-user-name" id="auth-name"></strong>
+                  <span class="auth-user-email" id="auth-email"></span>
+                </div>
+              </div>
+              <button type="button" class="auth-signout-btn" id="google-signout-btn" data-i18n="sign_out">تسجيل الخروج</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Navigation Action Card to Saved Page -->
+        <div class="setting-group">
+          <button type="button" class="saved-nav-card" id="open-saved-page-btn">
+            <span class="saved-nav-leading">
+              <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/>
+              </svg>
+              <span class="saved-nav-label" data-i18n="saved_articles_nav">الأخبار المحفوظة</span>
+            </span>
+            <span class="saved-nav-trailing">
+              <span class="saved-nav-count" id="settings-saved-count">0</span>
+              <svg class="icon saved-nav-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m9 18 6-6-6-6"/>
+              </svg>
+            </span>
+          </button>
+        </div>
+
         <!-- Language Switch -->
         <div class="setting-group">
           <span class="setting-label" data-i18n="setting_language">اللغة</span>
@@ -333,6 +442,15 @@
               <dd id="stat-last-sync">--</dd>
             </div>
           </dl>
+          <button type="button" class="refresh-feed-btn" id="refresh-feed-btn">
+            <svg class="icon refresh-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/>
+              <path d="M21 3v5h-5"/>
+              <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/>
+              <path d="M8 16H3v5"/>
+            </svg>
+            <span data-i18n="refresh_feed">تحديث الأخبار الآن</span>
+          </button>
         </div>
       </div>
     </div>
@@ -365,7 +483,69 @@
         <div class="modal-summary" id="modal-summary"></div>
       </div>
 
+      <section class="work-info-card" id="work-info-card" aria-label="معلومات العمل الرسمية" hidden>
+        <div class="work-info-skeleton" id="work-info-skeleton" aria-hidden="true">
+          <div class="work-skel-poster skeleton-shimmer"></div>
+          <div class="work-skel-body">
+            <div class="work-skel-line work-skel-title skeleton-shimmer"></div>
+            <div class="work-skel-line work-skel-sub skeleton-shimmer"></div>
+            <div class="work-skel-line work-skel-meta skeleton-shimmer"></div>
+            <div class="work-skel-pills">
+              <span class="work-skel-pill skeleton-shimmer"></span>
+              <span class="work-skel-pill skeleton-shimmer"></span>
+              <span class="work-skel-pill skeleton-shimmer"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-info-content" id="work-info-content" hidden>
+          <div class="work-info-header">
+            <span class="work-info-eyebrow" id="work-info-eyebrow"></span>
+            <div class="work-info-badges">
+              <span class="work-status-badge" id="work-status-badge" hidden></span>
+              <span class="work-score-badge" id="work-score-badge" hidden>
+                <span class="work-score-value" id="work-score-value"></span>
+                <span class="work-score-source" id="work-score-source"></span>
+              </span>
+            </div>
+          </div>
+
+          <div class="work-info-body">
+            <div class="work-poster-wrap" id="work-poster-wrap">
+              <img id="work-poster" src="" alt="" loading="lazy">
+            </div>
+            <div class="work-details">
+              <h3 class="work-title-main" id="work-title-main"></h3>
+              <p class="work-title-sub" id="work-title-sub" hidden></p>
+              <dl class="work-facts" id="work-facts"></dl>
+              <div class="work-genres" id="work-genres"></div>
+              <div class="work-actions" id="work-actions">
+                <a class="work-action-btn work-action-primary" id="work-anilist-link" href="#" target="_blank" rel="noopener noreferrer" hidden></a>
+                <a class="work-action-btn" id="work-mal-link" href="#" target="_blank" rel="noopener noreferrer" hidden></a>
+                <a class="work-action-btn work-action-trailer" id="work-trailer-link" href="#" target="_blank" rel="noopener noreferrer" hidden></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <div class="modal-footer">
+        <div class="modal-footer-actions">
+          <button id="modal-bookmark-btn" class="card-action-btn card-bookmark-btn" type="button" aria-label="حفظ الخبر" aria-pressed="false">
+            <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/>
+            </svg>
+          </button>
+          <button id="modal-share-btn" class="card-action-btn card-share-btn" type="button" aria-label="مشاركة الخبر">
+            <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="18" cy="5" r="3"/>
+              <circle cx="6" cy="12" r="3"/>
+              <circle cx="18" cy="19" r="3"/>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+            </svg>
+          </button>
+        </div>
         <a id="modal-external-link" class="modal-source-link" href="#" target="_blank" rel="noopener noreferrer">
           <span data-i18n="read_original">قراءة الخبر من المصدر</span>
           <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -377,6 +557,9 @@
       </div>
     </div>
   </dialog>
+
+  <!-- Toast Notification -->
+  <div class="toast-notification" id="toast-notification" role="status" aria-live="polite" hidden></div>
 
   <!-- Minimal Footer -->
   <footer class="site-footer">
@@ -390,6 +573,7 @@
     </div>
   </footer>
 
+  <script src="firebase-config.js" defer></script>
   <script src="js/app.js" defer></script>
 </body>
 </html>

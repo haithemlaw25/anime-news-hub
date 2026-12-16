@@ -5,6 +5,7 @@
     lang: 'otaku_pulse_lang',
     theme: 'otaku_pulse_theme',
     nsfw: 'otaku_pulse_nsfw',
+    bookmarks: 'otaku_bookmarks_v1',
   };
 
   const PAGE_SIZE = 24;
@@ -12,6 +13,7 @@
   const CATEGORIES = ['all', 'anime', 'manga', 'manhwa', 'donghua', 'novel'];
 
   const CATEGORY_LABELS = {
+    all: { ar: 'كل الأعمال', en: 'All Works' },
     anime: { ar: 'أنمي', en: 'Anime' },
     manga: { ar: 'مانغا', en: 'Manga' },
     manhwa: { ar: 'مانهوا', en: 'Manhwa' },
@@ -34,6 +36,36 @@
     'Psychological': { ar: 'نفسي', en: 'Psychological' },
     'Sports': { ar: 'رياضة', en: 'Sports' },
     'Isekai': { ar: 'إيسيكاي', en: 'Isekai' },
+    'Ecchi': { ar: 'إيتشي', en: 'Ecchi' },
+    'Mahou Shoujo': { ar: 'فتيات سحريات', en: 'Mahou Shoujo' },
+    'Mecha': { ar: 'ميكا', en: 'Mecha' },
+    'Music': { ar: 'موسيقى', en: 'Music' },
+    'Thriller': { ar: 'إثارة', en: 'Thriller' },
+    'Shounen': { ar: 'شونين', en: 'Shounen' },
+    'Shoujo': { ar: 'شوجو', en: 'Shoujo' },
+    'Seinen': { ar: 'سينين', en: 'Seinen' },
+    'Josei': { ar: 'جوسي', en: 'Josei' },
+  };
+
+  const WORK_STATUS_LABELS = {
+    RELEASING: { ar: 'مستمر', en: 'Releasing' },
+    FINISHED: { ar: 'مكتمل', en: 'Finished' },
+    NOT_YET_RELEASED: { ar: 'قادم قريباً', en: 'Not Yet Released' },
+    CANCELLED: { ar: 'ملغى', en: 'Cancelled' },
+    HIATUS: { ar: 'متوقف مؤقتاً', en: 'Hiatus' },
+  };
+
+  const WORK_FORMAT_LABELS = {
+    TV: { ar: 'مسلسل تلفزيوني', en: 'TV Series' },
+    TV_SHORT: { ar: 'مسلسل قصير', en: 'TV Short' },
+    MOVIE: { ar: 'فيلم', en: 'Movie' },
+    SPECIAL: { ar: 'حلقة خاصة', en: 'Special' },
+    OVA: { ar: 'أوفا (OVA)', en: 'OVA' },
+    ONA: { ar: 'أونا (ONA)', en: 'ONA' },
+    MUSIC: { ar: 'موسيقي', en: 'Music' },
+    MANGA: { ar: 'مانغا', en: 'Manga' },
+    NOVEL: { ar: 'رواية خفيفة', en: 'Light Novel' },
+    ONE_SHOT: { ar: 'ون شوت', en: 'One-shot' },
   };
 
   const I18N = {
@@ -51,7 +83,14 @@
       filters_aria: 'تصفية الأخبار',
       categories_aria: 'التصنيفات الرئيسية',
       genres_aria: 'تصفية حسب النوع',
+      sources_aria: 'تصفية حسب المصدر',
+      all_genres: 'كل التصنيفات',
+      all_sources: 'كل المصادر',
       reset_filters: 'إعادة ضبط',
+      bookmark_add: 'حفظ الخبر',
+      bookmark_remove: 'إزالة من المحفوظات',
+      share_article: 'مشاركة الخبر',
+      link_copied: 'تم نسخ رابط الخبر',
       archive_prompt: 'تم البحث في الأرشيف الشهري لعرض نتائج أقدم.',
       archive_searching: 'جاري البحث في الأرشيف الشهري...',
       archive_loaded: 'تم تحميل نتائج إضافية من الأرشيف الشهري',
@@ -84,6 +123,35 @@
       nsfw_badge: '+18 محتوى للبالغين',
       nsfw_tap: 'اضغط للإظهار',
       no_summary: 'لا يتوفر ملخص إضافي لهذا الخبر.',
+      work_info_title: 'بطاقة العمل الرسمية',
+      work_format: 'النوع',
+      work_episodes: 'الحلقات',
+      work_chapters: 'الفصول',
+      work_studio: 'الاستوديو',
+      work_author: 'المؤلف',
+      work_view_anilist: 'عرض في AniList',
+      work_view_mal: 'عرض في MyAnimeList',
+      work_watch_trailer: 'مشاهدة العرض الدعائي',
+      setting_account: 'الحساب والمزامنة',
+      auth_sync_hint: 'سجّل الدخول لمزامنة محفوظاتك سحابياً عبر أجهزتك.',
+      google_sign_in: 'تسجيل الدخول بحساب Google',
+      sign_out: 'تسجيل الخروج',
+      signed_in_toast: 'تم تسجيل الدخول ومزامنة المحفوظات',
+      signed_out_toast: 'تم تسجيل الخروج',
+      auth_error_toast: 'تعذر تسجيل الدخول، يرجى المحاولة مرة أخرى',
+      saved_articles_nav: 'الأخبار المحفوظة',
+      saved_page_title: 'الأخبار المحفوظة',
+      back_to_feed: 'العودة للرئيسية',
+      clear_all_saved: 'مسح الكل',
+      saved_search_placeholder: 'ابحث في المحفوظات...',
+      saved_empty_title: 'لا توجد أخبار محفوظة بعد',
+      saved_empty_desc: 'احفظ الأخبار التي تهمك للرجوع إليها في أي وقت، ومزامنتها عبر حسابك.',
+      saved_search_empty_title: 'لا توجد نتائج في المحفوظات',
+      saved_search_empty_desc: 'جرّب كلمة بحث أخرى أو امسح مربع البحث.',
+      saved_cleared_toast: 'تم مسح جميع الأخبار المحفوظة',
+      refresh_feed: 'تحديث الأخبار الآن',
+      refreshing_feed: 'جاري التحديث...',
+      feed_refreshed: 'تم تحديث الأخبار بنجاح',
     },
     en: {
       skip_to_content: 'Skip to content',
@@ -99,7 +167,14 @@
       filters_aria: 'Filter news',
       categories_aria: 'Primary categories',
       genres_aria: 'Filter by genre',
+      sources_aria: 'Filter by source',
+      all_genres: 'All Genres',
+      all_sources: 'All Sources',
       reset_filters: 'Reset Filters',
+      bookmark_add: 'Save article',
+      bookmark_remove: 'Remove bookmark',
+      share_article: 'Share article',
+      link_copied: 'Link copied',
       archive_prompt: 'Searched monthly archive for older matching stories.',
       archive_searching: 'Searching monthly archive...',
       archive_loaded: 'Loaded additional matches from monthly archive',
@@ -132,6 +207,35 @@
       nsfw_badge: '18+ Mature',
       nsfw_tap: 'Tap to reveal',
       no_summary: 'No additional summary available for this article.',
+      work_info_title: 'Official Work Info',
+      work_format: 'Format',
+      work_episodes: 'Episodes',
+      work_chapters: 'Chapters',
+      work_studio: 'Studio',
+      work_author: 'Author',
+      work_view_anilist: 'View on AniList',
+      work_view_mal: 'View on MyAnimeList',
+      work_watch_trailer: 'Watch Trailer',
+      setting_account: 'Account & Sync',
+      auth_sync_hint: 'Sign in to sync your saved articles across devices.',
+      google_sign_in: 'Sign in with Google',
+      sign_out: 'Sign Out',
+      signed_in_toast: 'Signed in & bookmarks synced',
+      signed_out_toast: 'Signed out',
+      auth_error_toast: 'Sign-in failed. Please try again.',
+      saved_articles_nav: 'Saved Articles',
+      saved_page_title: 'Saved Articles',
+      back_to_feed: 'Back to Feed',
+      clear_all_saved: 'Clear All',
+      saved_search_placeholder: 'Search saved articles...',
+      saved_empty_title: 'No saved articles yet',
+      saved_empty_desc: 'Bookmark stories you want to revisit anytime and sync them with your account.',
+      saved_search_empty_title: 'No matching saved articles',
+      saved_search_empty_desc: 'Try a different keyword or clear the search box.',
+      saved_cleared_toast: 'All saved articles cleared',
+      refresh_feed: 'Refresh Feed',
+      refreshing_feed: 'Refreshing...',
+      feed_refreshed: 'Feed refreshed',
     },
   };
 
@@ -140,11 +244,18 @@
     themeMode: readStorage(STORAGE_KEYS.theme, 'auto', ['auto', 'dark', 'light']),
     nsfwMode: readStorage(STORAGE_KEYS.nsfw, 'blur', ['blur', 'show']),
     category: 'all',
-    genres: new Set(),
+    genre: 'all',
+    source: 'all',
     query: '',
     visibleCount: PAGE_SIZE,
     articles: [],
     articleMap: new Map(),
+    bookmarks: readBookmarks(),
+    activeModalArticle: null,
+    workMetaRequestId: 0,
+    deepLinkId: null,
+    deepLinkHandled: false,
+    toastTimer: null,
     lastUpdated: null,
     archiveIndex: null,
     archiveIndexPromise: null,
@@ -153,6 +264,12 @@
     archiveBannerMessage: '',
     expandedIds: new Set(),
     revealedNsfwIds: new Set(),
+    viewMode: 'feed',
+    savedQuery: '',
+    user: null,
+    auth: null,
+    db: null,
+    firebaseInitPromise: null,
   };
 
   const dom = {};
@@ -170,6 +287,32 @@
   function writeStorage(key, value) {
     try {
       localStorage.setItem(key, value);
+    } catch {
+      // Ignore storage quota or private browsing errors
+    }
+  }
+
+  function readBookmarks() {
+    const map = new Map();
+    try {
+      const raw = localStorage.getItem(STORAGE_KEYS.bookmarks);
+      if (!raw) return map;
+      const parsed = JSON.parse(raw);
+      const list = Array.isArray(parsed) ? parsed : Object.values(parsed || {});
+      for (const item of list) {
+        if (item && item.id) {
+          map.set(item.id, item);
+        }
+      }
+    } catch {
+      // Ignore corrupted bookmark storage
+    }
+    return map;
+  }
+
+  function writeBookmarks() {
+    try {
+      localStorage.setItem(STORAGE_KEYS.bookmarks, JSON.stringify(Array.from(state.bookmarks.values())));
     } catch {
       // Ignore storage quota or private browsing errors
     }
@@ -197,8 +340,9 @@
     dom.lastUpdatedTime = document.getElementById('last-updated-time');
     dom.feedSyncState = document.getElementById('feed-sync-state');
 
-    dom.categoryTabs = document.getElementById('category-tabs');
-    dom.genrePills = document.getElementById('genre-pills');
+    dom.filterCategory = document.getElementById('filter-category');
+    dom.filterGenre = document.getElementById('filter-genre');
+    dom.filterSource = document.getElementById('filter-source');
     dom.resetFilters = document.getElementById('reset-filters');
 
     dom.archiveBanner = document.getElementById('archive-banner');
@@ -223,10 +367,58 @@
     dom.modalTags = document.getElementById('modal-tags');
     dom.modalSummary = document.getElementById('modal-summary');
     dom.modalExternalLink = document.getElementById('modal-external-link');
+    dom.modalBookmarkBtn = document.getElementById('modal-bookmark-btn');
+    dom.modalShareBtn = document.getElementById('modal-share-btn');
+    dom.workInfoCard = document.getElementById('work-info-card');
+    dom.workInfoSkeleton = document.getElementById('work-info-skeleton');
+    dom.workInfoContent = document.getElementById('work-info-content');
+    dom.workInfoEyebrow = document.getElementById('work-info-eyebrow');
+    dom.workStatusBadge = document.getElementById('work-status-badge');
+    dom.workScoreBadge = document.getElementById('work-score-badge');
+    dom.workScoreValue = document.getElementById('work-score-value');
+    dom.workScoreSource = document.getElementById('work-score-source');
+    dom.workPosterWrap = document.getElementById('work-poster-wrap');
+    dom.workPoster = document.getElementById('work-poster');
+    dom.workTitleMain = document.getElementById('work-title-main');
+    dom.workTitleSub = document.getElementById('work-title-sub');
+    dom.workFacts = document.getElementById('work-facts');
+    dom.workGenres = document.getElementById('work-genres');
+    dom.workAnilistLink = document.getElementById('work-anilist-link');
+    dom.workMalLink = document.getElementById('work-mal-link');
+    dom.workTrailerLink = document.getElementById('work-trailer-link');
+    dom.toastNotification = document.getElementById('toast-notification');
 
     dom.statLoadedCount = document.getElementById('stat-loaded-count');
     dom.statArchiveMonths = document.getElementById('stat-archive-months');
     dom.statLastSync = document.getElementById('stat-last-sync');
+
+    dom.filterBar = document.getElementById('filter-bar');
+    dom.feedView = document.getElementById('feed-view');
+
+    dom.savedView = document.getElementById('saved-view');
+    dom.savedBackBtn = document.getElementById('saved-back-btn');
+    dom.savedTotalCount = document.getElementById('saved-total-count');
+    dom.savedClearAllBtn = document.getElementById('saved-clear-all-btn');
+    dom.savedSearchInput = document.getElementById('saved-search-input');
+    dom.savedSearchClear = document.getElementById('saved-search-clear');
+    dom.savedGrid = document.getElementById('saved-grid');
+    dom.savedEmptyState = document.getElementById('saved-empty-state');
+    dom.savedEmptyTitle = document.getElementById('saved-empty-title');
+    dom.savedEmptyDesc = document.getElementById('saved-empty-desc');
+    dom.savedEmptyBackBtn = document.getElementById('saved-empty-back-btn');
+
+    dom.authSignedOut = document.getElementById('auth-signed-out');
+    dom.authSignedIn = document.getElementById('auth-signed-in');
+    dom.googleSigninBtn = document.getElementById('google-signin-btn');
+    dom.googleSignoutBtn = document.getElementById('google-signout-btn');
+    dom.authAvatar = document.getElementById('auth-avatar');
+    dom.authAvatarFallback = document.getElementById('auth-avatar-fallback');
+    dom.authName = document.getElementById('auth-name');
+    dom.authEmail = document.getElementById('auth-email');
+
+    dom.openSavedPageBtn = document.getElementById('open-saved-page-btn');
+    dom.settingsSavedCount = document.getElementById('settings-saved-count');
+    dom.refreshFeedBtn = document.getElementById('refresh-feed-btn');
   }
 
   function applyTheme() {
@@ -288,8 +480,15 @@
       btn.setAttribute('aria-pressed', String(active));
     });
 
+    populateCategoryOptions();
+    populateGenreOptions();
+    populateSourceOptions();
     updateLastUpdatedUI();
     updateStatsUI();
+    updateSavedCountUI();
+    if (state.viewMode === 'saved') {
+      renderSavedView();
+    }
   }
 
   function formatRelativeTime(isoString) {
@@ -392,6 +591,11 @@
   }
 
   function updateCategoryCounts() {
+    populateCategoryOptions();
+  }
+
+  function populateCategoryOptions() {
+    if (!dom.filterCategory) return;
     const counts = { all: state.articles.length, anime: 0, manga: 0, manhwa: 0, donghua: 0, novel: 0 };
 
     for (const article of state.articles) {
@@ -401,10 +605,60 @@
       }
     }
 
+    const frag = document.createDocumentFragment();
     for (const cat of CATEGORIES) {
-      const el = document.getElementById(`count-${cat}`);
-      if (el) el.textContent = String(counts[cat]);
+      const opt = document.createElement('option');
+      opt.value = cat;
+      opt.textContent = `${getCategoryLabel(cat)} (${counts[cat]})`;
+      frag.appendChild(opt);
     }
+    dom.filterCategory.replaceChildren(frag);
+    dom.filterCategory.value = CATEGORIES.includes(state.category) ? state.category : 'all';
+  }
+
+  function populateGenreOptions() {
+    if (!dom.filterGenre) return;
+    const frag = document.createDocumentFragment();
+
+    const allOpt = document.createElement('option');
+    allOpt.value = 'all';
+    allOpt.textContent = t('all_genres');
+    frag.appendChild(allOpt);
+
+    for (const genre of Object.keys(GENRE_LABELS)) {
+      const opt = document.createElement('option');
+      opt.value = genre;
+      opt.textContent = getGenreLabel(genre);
+      frag.appendChild(opt);
+    }
+
+    dom.filterGenre.replaceChildren(frag);
+    dom.filterGenre.value = state.genre === 'all' || Object.prototype.hasOwnProperty.call(GENRE_LABELS, state.genre)
+      ? state.genre
+      : 'all';
+  }
+
+  function populateSourceOptions() {
+    if (!dom.filterSource) return;
+    const sources = Array.from(
+      new Set(state.articles.map((a) => (a && a.source ? String(a.source).trim() : '')).filter(Boolean))
+    ).sort((a, b) => a.localeCompare(b));
+
+    const frag = document.createDocumentFragment();
+    const allOpt = document.createElement('option');
+    allOpt.value = 'all';
+    allOpt.textContent = t('all_sources');
+    frag.appendChild(allOpt);
+
+    for (const src of sources) {
+      const opt = document.createElement('option');
+      opt.value = src;
+      opt.textContent = src;
+      frag.appendChild(opt);
+    }
+
+    dom.filterSource.replaceChildren(frag);
+    dom.filterSource.value = state.source === 'all' || sources.includes(state.source) ? state.source : 'all';
   }
 
   function getArticleTitle(article) {
@@ -453,11 +707,12 @@
       if (state.category !== 'all' && article.category !== state.category) {
         return false;
       }
-      if (state.genres.size > 0) {
+      if (state.genre !== 'all') {
         const articleGenres = Array.isArray(article.genres) ? article.genres : [];
-        for (const g of state.genres) {
-          if (!articleGenres.includes(g)) return false;
-        }
+        if (!articleGenres.includes(state.genre)) return false;
+      }
+      if (state.source !== 'all' && article.source !== state.source) {
+        return false;
       }
       if (q && !matchesQuery(article, q)) {
         return false;
@@ -467,8 +722,202 @@
   }
 
   function updateResetButtonVisibility() {
-    const hasFilters = state.category !== 'all' || state.genres.size > 0 || state.query.trim() !== '';
+    const hasFilters = state.category !== 'all'
+      || state.genre !== 'all'
+      || state.source !== 'all'
+      || state.query.trim() !== '';
     dom.resetFilters.hidden = !hasFilters;
+  }
+
+  function createSvgIcon(type) {
+    const svgNS = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('class', 'icon');
+    svg.setAttribute('width', '18');
+    svg.setAttribute('height', '18');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('fill', 'none');
+    svg.setAttribute('stroke', 'currentColor');
+    svg.setAttribute('stroke-width', '1.75');
+    svg.setAttribute('stroke-linecap', 'round');
+    svg.setAttribute('stroke-linejoin', 'round');
+    svg.setAttribute('aria-hidden', 'true');
+
+    if (type === 'bookmark') {
+      const path = document.createElementNS(svgNS, 'path');
+      path.setAttribute('d', 'm19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z');
+      svg.appendChild(path);
+    } else if (type === 'share') {
+      const c1 = document.createElementNS(svgNS, 'circle');
+      c1.setAttribute('cx', '18');
+      c1.setAttribute('cy', '5');
+      c1.setAttribute('r', '3');
+      const c2 = document.createElementNS(svgNS, 'circle');
+      c2.setAttribute('cx', '6');
+      c2.setAttribute('cy', '12');
+      c2.setAttribute('r', '3');
+      const c3 = document.createElementNS(svgNS, 'circle');
+      c3.setAttribute('cx', '18');
+      c3.setAttribute('cy', '19');
+      c3.setAttribute('r', '3');
+      const l1 = document.createElementNS(svgNS, 'line');
+      l1.setAttribute('x1', '8.59');
+      l1.setAttribute('y1', '13.51');
+      l1.setAttribute('x2', '15.42');
+      l1.setAttribute('y2', '17.49');
+      const l2 = document.createElementNS(svgNS, 'line');
+      l2.setAttribute('x1', '15.41');
+      l2.setAttribute('y1', '6.51');
+      l2.setAttribute('x2', '8.59');
+      l2.setAttribute('y2', '10.49');
+      svg.append(c1, c2, c3, l1, l2);
+    }
+
+    return svg;
+  }
+
+  function applyBookmarkButtonState(btn, isSaved) {
+    if (!btn) return;
+    btn.classList.toggle('is-bookmarked', isSaved);
+    btn.setAttribute('aria-pressed', String(isSaved));
+    btn.setAttribute('aria-label', isSaved ? t('bookmark_remove') : t('bookmark_add'));
+  }
+
+  function syncBookmarkButtons(articleId) {
+    const isSaved = state.bookmarks.has(articleId);
+    document.querySelectorAll('.card-bookmark-btn[data-article-id]').forEach((btn) => {
+      if (btn.dataset.articleId === articleId) {
+        applyBookmarkButtonState(btn, isSaved);
+      }
+    });
+    if (state.activeModalArticle && state.activeModalArticle.id === articleId) {
+      applyBookmarkButtonState(dom.modalBookmarkBtn, isSaved);
+    }
+  }
+
+  function updateSavedCountUI() {
+    const count = String(state.bookmarks.size);
+    if (dom.settingsSavedCount) {
+      dom.settingsSavedCount.textContent = count;
+    }
+    if (dom.savedTotalCount) {
+      dom.savedTotalCount.textContent = count;
+    }
+  }
+
+  function toggleBookmark(article) {
+    if (!article || !article.id) return;
+    if (state.bookmarks.has(article.id)) {
+      state.bookmarks.delete(article.id);
+      deleteBookmarkFromFirestore(article.id);
+    } else {
+      const payload = {
+        id: article.id,
+        title: article.title || '',
+        title_ar: article.title_ar || '',
+        summary: article.summary || '',
+        summary_ar: article.summary_ar || '',
+        url: article.url || '',
+        source: article.source || '',
+        category: article.category || '',
+        genres: Array.isArray(article.genres) ? article.genres : [],
+        image: article.image || '',
+        published_at: article.published_at || '',
+        is_adult: Boolean(article.is_adult),
+        saved_at: new Date().toISOString(),
+      };
+      state.bookmarks.set(article.id, payload);
+      pushBookmarkToFirestore(article.id, payload);
+    }
+    writeBookmarks();
+    updateSavedCountUI();
+    syncBookmarkButtons(article.id);
+    if (state.viewMode === 'saved') {
+      renderSavedView();
+    }
+  }
+
+  function showToast(message) {
+    if (!dom.toastNotification) return;
+    clearTimeout(state.toastTimer);
+    dom.toastNotification.textContent = message;
+    dom.toastNotification.hidden = false;
+    requestAnimationFrame(() => {
+      dom.toastNotification.classList.add('is-visible');
+    });
+    state.toastTimer = setTimeout(() => {
+      dom.toastNotification.classList.remove('is-visible');
+      setTimeout(() => {
+        if (!dom.toastNotification.classList.contains('is-visible')) {
+          dom.toastNotification.hidden = true;
+        }
+      }, 220);
+    }, 2400);
+  }
+
+  async function copyToClipboard(text) {
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      await navigator.clipboard.writeText(text);
+      return;
+    }
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    document.body.removeChild(ta);
+  }
+
+  function buildArticleShareUrl(article) {
+    const url = new URL(window.location.href);
+    if (article && article.id) {
+      url.searchParams.set('id', article.id);
+    }
+    url.hash = '';
+    return url.toString();
+  }
+
+  function syncUrlArticleId(articleId) {
+    try {
+      const url = new URL(window.location.href);
+      const current = url.searchParams.get('id');
+      if (articleId) {
+        if (current === articleId) return;
+        url.searchParams.set('id', articleId);
+      } else {
+        if (!url.searchParams.has('id')) return;
+        url.searchParams.delete('id');
+      }
+      window.history.replaceState(null, '', url.toString());
+    } catch {
+      // Ignore history API errors in restricted contexts
+    }
+  }
+
+  async function shareArticle(article) {
+    if (!article) return;
+    const title = getArticleTitle(article);
+    const url = buildArticleShareUrl(article);
+    const text = article.source ? `${title} — ${article.source}` : title;
+
+    if (typeof navigator.share === 'function') {
+      try {
+        await navigator.share({ title, text, url });
+        return;
+      } catch (err) {
+        if (err && err.name === 'AbortError') return;
+      }
+    }
+
+    try {
+      await copyToClipboard(url);
+      showToast(t('link_copied'));
+    } catch {
+      // Ignore clipboard failures in restricted contexts
+    }
   }
 
   function createNewsCard(article) {
@@ -591,7 +1040,7 @@
       excerptWrap.appendChild(expandBtn);
     }
 
-    // Footer: Source + Full Article button
+    // Footer: Source + Actions (Bookmark, Share, Full Article)
     const footer = document.createElement('div');
     footer.className = 'card-footer';
 
@@ -599,13 +1048,38 @@
     sourceEl.className = 'card-source';
     sourceEl.textContent = article.source || '';
 
+    const actionsWrap = document.createElement('div');
+    actionsWrap.className = 'card-footer-actions';
+
+    const bookmarkBtn = document.createElement('button');
+    bookmarkBtn.type = 'button';
+    bookmarkBtn.className = 'card-action-btn card-bookmark-btn';
+    bookmarkBtn.dataset.articleId = article.id;
+    bookmarkBtn.appendChild(createSvgIcon('bookmark'));
+    applyBookmarkButtonState(bookmarkBtn, state.bookmarks.has(article.id));
+    bookmarkBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      toggleBookmark(article);
+    });
+
+    const shareBtn = document.createElement('button');
+    shareBtn.type = 'button';
+    shareBtn.className = 'card-action-btn card-share-btn';
+    shareBtn.setAttribute('aria-label', t('share_article'));
+    shareBtn.appendChild(createSvgIcon('share'));
+    shareBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      shareArticle(article);
+    });
+
     const readBtn = document.createElement('button');
     readBtn.type = 'button';
     readBtn.className = 'card-read-btn';
     readBtn.textContent = t('full_article');
     readBtn.addEventListener('click', () => openArticleModal(article));
 
-    footer.append(sourceEl, readBtn);
+    actionsWrap.append(bookmarkBtn, shareBtn, readBtn);
+    footer.append(sourceEl, actionsWrap);
 
     body.append(meta, titleEl, excerptWrap, footer);
     card.append(poster, body);
@@ -646,11 +1120,468 @@
     }
   }
 
+  const WORK_META_CACHE_PREFIX = 'otaku_work_meta_v1:';
+  const ANILIST_GRAPHQL_URL = 'https://graphql.anilist.co';
+  const JIKAN_API_URL = 'https://api.jikan.moe/v4';
+
+  const ANILIST_MEDIA_QUERY = `
+    query ($id: Int, $search: String, $type: MediaType) {
+      Media(id: $id, search: $search, type: $type, sort: SEARCH_MATCH) {
+        id
+        idMal
+        type
+        format
+        status
+        episodes
+        chapters
+        averageScore
+        siteUrl
+        genres
+        title {
+          romaji
+          english
+          native
+        }
+        coverImage {
+          extraLarge
+          large
+        }
+        trailer {
+          id
+          site
+        }
+        studios(isMain: true) {
+          nodes {
+            name
+          }
+        }
+        staff(perPage: 4, sort: RELEVANCE) {
+          edges {
+            role
+            node {
+              name {
+                full
+              }
+            }
+          }
+        }
+      }
+    }
+  `;
+
+  function getWorkMediaType(category) {
+    if (category === 'anime' || category === 'donghua') return 'ANIME';
+    if (category === 'manga' || category === 'manhwa' || category === 'novel') return 'MANGA';
+    return null;
+  }
+
+  function extractCleanWorkTitle(rawTitle) {
+    if (!rawTitle || typeof rawTitle !== 'string') return '';
+
+    let cleaned = rawTitle
+      .replace(/^(?:New\s+(?:Anime|Manga|Manhwa|Donghua|Novel)\s+Announcement|Interview|Review|Feature|Report|News|Editorial|Spotlight)\s*:\s*/i, '')
+      .replace(/\s+(?:-|–|—|\|)\s+(?:Crunchyroll(?:\s+News)?|Anime News Network|ANN|MyAnimeList|MAL|AniList|ComicBook|Polygon|IGN|Kotaku|Siliconera|Gematsu|Natalie).*$/i, '')
+      .replace(/[“”"‘’']/g, '');
+
+    // Strip episode/chapter/season/announcement suffixes
+    const suffixPatterns = [
+      /\s*(?:-|–|—|:|\()\s*(?:Season\s+\d+|Part\s+\d+|Cour\s+\d+|\d+(?:st|nd|rd|th)\s+Season|Final\s+Season|Episode\s+\d+|Ep\.?\s*\d+|Chapter\s+\d+|Ch\.?\s*\d+|Vol\.?\s*\d+).*$/i,
+      /\s+(?:Season\s+\d+|Part\s+\d+|Cour\s+\d+|\d+(?:st|nd|rd|th)\s+Season|Final\s+Season)\b.*$/i,
+      /\s+(?:TV\s+)?(?:Anime|Manga|Manhwa|Novel|Film|Movie|OVA|ONA)\s+(?:Adaptation\s+)?(?:Announced|Revealed|Confirmed|Scheduled|Set\s+for|Gets|Launches|Premieres|Debuts).*$/i,
+      /\s+(?:Official\s+)?(?:Main\s+)?(?:Teaser\s+)?(?:Trailer|PV\s*\d*|Promo\s+Video|Key\s+Visual|Visual|Poster|Cast|Staff|Opening|Ending|Theme\s+Song|Premiere|Release\s+Date)\b.*$/i,
+      /\s+(?:Announced|Revealed|Confirmed|Delayed|Postponed|Resumes|Returns|Ends|Concludes|Enters\s+Final\s+Arc|Goes\s+on\s+Hiatus|Streams|Streaming|Licensed)\b.*$/i,
+      /\s+(?:for|in)\s+(?:Spring|Summer|Fall|Autumn|Winter)\s+\d{4}\b.*$/i,
+    ];
+
+    for (const pattern of suffixPatterns) {
+      cleaned = cleaned.replace(pattern, '');
+    }
+
+    cleaned = cleaned.replace(/[\s:\-–—,|/]+$/g, '').trim();
+
+    if (cleaned.length < 2 || cleaned.length > 120) return '';
+
+    const genericIndustryPattern = /^(?:crunchyroll|funimation|kodansha|shueisha|kadokawa|toho|netflix|disney|hidive|anime expo|comiket|box office|weekly sales|top \d+|poll|ranking|awards?|obituary)$/i;
+    if (genericIndustryPattern.test(cleaned)) return '';
+
+    return cleaned;
+  }
+
+  function extractWorkTarget(article) {
+    if (!article) return null;
+    const urlMatch = typeof article.url === 'string'
+      ? article.url.match(/https?:\/\/anilist\.co\/(anime|manga)\/(\d+)/i)
+      : null;
+
+    if (urlMatch) {
+      return {
+        anilistId: Number(urlMatch[2]),
+        mediaType: urlMatch[1].toUpperCase(),
+        query: extractCleanWorkTitle(article.title),
+      };
+    }
+
+    const query = extractCleanWorkTitle(article.title);
+    if (!query) return null;
+
+    return {
+      anilistId: null,
+      mediaType: getWorkMediaType(article.category),
+      query,
+    };
+  }
+
+  function isTitleRelevant(query, candidates) {
+    if (!query) return true;
+    const normalize = (str) => String(str || '')
+      .toLowerCase()
+      .replace(/[^a-z0-9\s]/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+
+    const qNorm = normalize(query);
+    if (!qNorm) return false;
+    const qTokens = qNorm.split(' ').filter((tok) => tok.length > 1);
+
+    return candidates.some((cand) => {
+      const cNorm = normalize(cand);
+      if (!cNorm) return false;
+      if (cNorm.includes(qNorm) || qNorm.includes(cNorm)) return true;
+      if (qTokens.length === 0) return false;
+      const matched = qTokens.filter((tok) => cNorm.includes(tok)).length;
+      return matched / qTokens.length >= 0.5;
+    });
+  }
+
+  function readWorkMetaCache(cacheKey) {
+    try {
+      const raw = sessionStorage.getItem(WORK_META_CACHE_PREFIX + cacheKey);
+      if (!raw) return undefined;
+      return JSON.parse(raw);
+    } catch {
+      return undefined;
+    }
+  }
+
+  function writeWorkMetaCache(cacheKey, value) {
+    try {
+      sessionStorage.setItem(WORK_META_CACHE_PREFIX + cacheKey, JSON.stringify(value));
+    } catch {
+      // Ignore sessionStorage quota or private mode errors
+    }
+  }
+
+  function normalizeAniListMedia(media, query) {
+    if (!media) return null;
+    const titles = [media.title?.english, media.title?.romaji, media.title?.native].filter(Boolean);
+    if (query && !isTitleRelevant(query, titles)) return null;
+
+    const titleMain = media.title?.english || media.title?.romaji || media.title?.native || '';
+    const titleSub = media.title?.romaji && media.title.romaji !== titleMain
+      ? media.title.romaji
+      : (media.title?.native && media.title.native !== titleMain ? media.title.native : '');
+
+    let creator = '';
+    let creatorKind = 'studio';
+    if (media.type === 'ANIME' && media.studios?.nodes?.length) {
+      creator = media.studios.nodes[0].name;
+      creatorKind = 'studio';
+    } else if (media.staff?.edges?.length) {
+      const authorEdge = media.staff.edges.find((e) => /story|art|original creator/i.test(e.role || ''))
+        || media.staff.edges[0];
+      if (authorEdge?.node?.name?.full) {
+        creator = authorEdge.node.name.full;
+        creatorKind = 'author';
+      }
+    }
+
+    const trailerUrl = media.trailer?.site === 'youtube' && media.trailer?.id
+      ? `https://www.youtube.com/watch?v=${encodeURIComponent(media.trailer.id)}`
+      : null;
+
+    const malPath = media.type === 'MANGA' ? 'manga' : 'anime';
+
+    return {
+      sourceName: 'AniList',
+      mediaType: media.type,
+      cover: media.coverImage?.extraLarge || media.coverImage?.large || '',
+      titleMain,
+      titleSub,
+      format: media.format || '',
+      episodes: media.episodes || null,
+      chapters: media.chapters || null,
+      creator,
+      creatorKind,
+      genres: Array.isArray(media.genres) ? media.genres.slice(0, 6) : [],
+      score: typeof media.averageScore === 'number' && media.averageScore > 0
+        ? (media.averageScore / 10).toFixed(1)
+        : null,
+      status: media.status || '',
+      anilistUrl: media.siteUrl || null,
+      malUrl: media.idMal ? `https://myanimelist.net/${malPath}/${media.idMal}` : null,
+      trailerUrl,
+    };
+  }
+
+  function mapJikanStatus(status) {
+    const s = String(status || '').toLowerCase();
+    if (s.includes('currently') || s.includes('publishing')) return 'RELEASING';
+    if (s.includes('finished') || s.includes('complete')) return 'FINISHED';
+    if (s.includes('not yet')) return 'NOT_YET_RELEASED';
+    if (s.includes('hiatus')) return 'HIATUS';
+    if (s.includes('discontinued')) return 'CANCELLED';
+    return '';
+  }
+
+  function normalizeJikanMedia(item, jikanType, query) {
+    if (!item) return null;
+    const titles = [item.title_english, item.title, item.title_japanese].filter(Boolean);
+    if (query && !isTitleRelevant(query, titles)) return null;
+
+    const titleMain = item.title_english || item.title || '';
+    const titleSub = item.title_japanese && item.title_japanese !== titleMain
+      ? item.title_japanese
+      : (item.title && item.title !== titleMain ? item.title : '');
+
+    const isAnime = jikanType === 'anime';
+    const creator = isAnime
+      ? (item.studios?.[0]?.name || '')
+      : (item.authors?.[0]?.name || '');
+
+    const trailerUrl = item.trailer?.youtube_id
+      ? `https://www.youtube.com/watch?v=${encodeURIComponent(item.trailer.youtube_id)}`
+      : null;
+
+    return {
+      sourceName: 'MyAnimeList',
+      mediaType: isAnime ? 'ANIME' : 'MANGA',
+      cover: item.images?.jpg?.large_image_url || item.images?.jpg?.image_url || '',
+      titleMain,
+      titleSub,
+      format: item.type ? String(item.type).toUpperCase().replace(/\s+/g, '_') : '',
+      episodes: isAnime ? (item.episodes || null) : null,
+      chapters: !isAnime ? (item.chapters || null) : null,
+      creator,
+      creatorKind: isAnime ? 'studio' : 'author',
+      genres: Array.isArray(item.genres) ? item.genres.map((g) => g.name).filter(Boolean).slice(0, 6) : [],
+      score: typeof item.score === 'number' && item.score > 0 ? item.score.toFixed(1) : null,
+      status: mapJikanStatus(item.status),
+      anilistUrl: null,
+      malUrl: item.url || null,
+      trailerUrl,
+    };
+  }
+
+  async function fetchAniListMetadata(target) {
+    const variables = target.anilistId
+      ? { id: target.anilistId }
+      : { search: target.query, ...(target.mediaType ? { type: target.mediaType } : {}) };
+
+    const res = await fetch(ANILIST_GRAPHQL_URL, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Accept: 'application/json',
+      },
+      body: JSON.stringify({
+        query: ANILIST_MEDIA_QUERY,
+        variables,
+      }),
+    });
+
+    if (!res.ok) throw new Error(`AniList HTTP ${res.status}`);
+    const payload = await res.json();
+    const media = payload?.data?.Media;
+    return normalizeAniListMedia(media, target.anilistId ? '' : target.query);
+  }
+
+  async function fetchJikanMetadata(target) {
+    if (!target.query) return null;
+    const jikanType = target.mediaType === 'MANGA' ? 'manga' : 'anime';
+    const url = `${JIKAN_API_URL}/${jikanType}?q=${encodeURIComponent(target.query)}&limit=1&sfw=true`;
+    const res = await fetch(url, { headers: { Accept: 'application/json' } });
+    if (!res.ok) throw new Error(`Jikan HTTP ${res.status}`);
+    const payload = await res.json();
+    const item = Array.isArray(payload?.data) ? payload.data[0] : null;
+    return normalizeJikanMedia(item, jikanType, target.query);
+  }
+
+  function getLocalizedWorkFormat(format) {
+    if (!format) return '';
+    const entry = WORK_FORMAT_LABELS[format];
+    if (entry) return entry[state.lang] || entry.en;
+    return format.replace(/_/g, ' ');
+  }
+
+  function getLocalizedWorkStatus(status) {
+    if (!status) return '';
+    const entry = WORK_STATUS_LABELS[status];
+    return entry ? `${entry.ar} / ${entry.en}` : '';
+  }
+
+  function renderWorkMetadata(meta) {
+    if (!meta || !dom.workInfoCard) {
+      if (dom.workInfoCard) dom.workInfoCard.hidden = true;
+      return;
+    }
+
+    dom.workInfoCard.hidden = false;
+    dom.workInfoSkeleton.hidden = true;
+    dom.workInfoContent.hidden = false;
+
+    dom.workInfoEyebrow.textContent = t('work_info_title');
+
+    const statusText = getLocalizedWorkStatus(meta.status);
+    if (statusText) {
+      dom.workStatusBadge.hidden = false;
+      dom.workStatusBadge.dataset.status = meta.status;
+      dom.workStatusBadge.textContent = statusText;
+    } else {
+      dom.workStatusBadge.hidden = true;
+    }
+
+    if (meta.score) {
+      dom.workScoreBadge.hidden = false;
+      dom.workScoreValue.textContent = `${meta.score} / 10`;
+      dom.workScoreSource.textContent = meta.sourceName;
+    } else {
+      dom.workScoreBadge.hidden = true;
+    }
+
+    if (meta.cover) {
+      dom.workPosterWrap.hidden = false;
+      dom.workPoster.src = meta.cover;
+      dom.workPoster.alt = meta.titleMain;
+      dom.workPoster.onerror = () => {
+        dom.workPosterWrap.hidden = true;
+      };
+    } else {
+      dom.workPosterWrap.hidden = true;
+      dom.workPoster.src = '';
+    }
+
+    dom.workTitleMain.textContent = meta.titleMain;
+    if (meta.titleSub) {
+      dom.workTitleSub.hidden = false;
+      dom.workTitleSub.textContent = meta.titleSub;
+    } else {
+      dom.workTitleSub.hidden = true;
+    }
+
+    const factsFrag = document.createDocumentFragment();
+    const facts = [];
+    const formatLabel = getLocalizedWorkFormat(meta.format);
+    if (formatLabel) facts.push([t('work_format'), formatLabel]);
+    if (meta.episodes) facts.push([t('work_episodes'), String(meta.episodes)]);
+    if (meta.chapters) facts.push([t('work_chapters'), String(meta.chapters)]);
+    if (meta.creator) {
+      facts.push([t(meta.creatorKind === 'author' ? 'work_author' : 'work_studio'), meta.creator]);
+    }
+
+    for (const [label, val] of facts) {
+      const item = document.createElement('div');
+      item.className = 'work-fact-item';
+      const dt = document.createElement('dt');
+      dt.textContent = label;
+      const dd = document.createElement('dd');
+      dd.textContent = val;
+      item.append(dt, dd);
+      factsFrag.appendChild(item);
+    }
+    dom.workFacts.replaceChildren(factsFrag);
+
+    const genresFrag = document.createDocumentFragment();
+    for (const genre of meta.genres || []) {
+      const tag = document.createElement('span');
+      tag.className = 'work-genre-tag';
+      tag.textContent = getGenreLabel(genre);
+      genresFrag.appendChild(tag);
+    }
+    dom.workGenres.replaceChildren(genresFrag);
+
+    if (meta.anilistUrl) {
+      dom.workAnilistLink.hidden = false;
+      dom.workAnilistLink.href = meta.anilistUrl;
+      dom.workAnilistLink.textContent = t('work_view_anilist');
+    } else {
+      dom.workAnilistLink.hidden = true;
+    }
+
+    if (meta.malUrl) {
+      dom.workMalLink.hidden = false;
+      dom.workMalLink.href = meta.malUrl;
+      dom.workMalLink.textContent = t('work_view_mal');
+    } else {
+      dom.workMalLink.hidden = true;
+    }
+
+    if (meta.trailerUrl) {
+      dom.workTrailerLink.hidden = false;
+      dom.workTrailerLink.href = meta.trailerUrl;
+      dom.workTrailerLink.textContent = t('work_watch_trailer');
+    } else {
+      dom.workTrailerLink.hidden = true;
+    }
+  }
+
+  async function loadWorkMetadata(article) {
+    const requestId = ++state.workMetaRequestId;
+    const target = extractWorkTarget(article);
+
+    if (!target || !dom.workInfoCard) {
+      if (dom.workInfoCard) dom.workInfoCard.hidden = true;
+      return;
+    }
+
+    const cacheKey = target.anilistId
+      ? `id:${target.anilistId}`
+      : `${target.mediaType || 'ALL'}:${target.query.toLowerCase()}`;
+
+    const cached = readWorkMetaCache(cacheKey);
+    if (cached !== undefined) {
+      if (requestId === state.workMetaRequestId) {
+        renderWorkMetadata(cached);
+      }
+      return;
+    }
+
+    dom.workInfoCard.hidden = false;
+    dom.workInfoSkeleton.hidden = false;
+    dom.workInfoContent.hidden = true;
+
+    let result = null;
+    try {
+      result = await fetchAniListMetadata(target);
+    } catch {
+      result = null;
+    }
+
+    if (!result && target.query) {
+      try {
+        result = await fetchJikanMetadata(target);
+      } catch {
+        result = null;
+      }
+    }
+
+    writeWorkMetaCache(cacheKey, result);
+
+    if (requestId === state.workMetaRequestId) {
+      renderWorkMetadata(result);
+    }
+  }
+
   function openArticleModal(article) {
+    state.activeModalArticle = article;
+    syncUrlArticleId(article.id);
     dom.modalSource.textContent = article.source || getCategoryLabel(article.category);
     dom.modalTime.dateTime = article.published_at || '';
     dom.modalTime.textContent = formatAbsoluteTime(article.published_at);
     dom.modalTitle.textContent = getArticleTitle(article);
+    applyBookmarkButtonState(dom.modalBookmarkBtn, state.bookmarks.has(article.id));
+    if (dom.modalShareBtn) {
+      dom.modalShareBtn.setAttribute('aria-label', t('share_article'));
+    }
 
     if (article.image) {
       dom.modalPosterWrap.hidden = false;
@@ -700,10 +1631,14 @@
     }
 
     if (typeof dom.articleModal.showModal === 'function') {
-      dom.articleModal.showModal();
+      if (!dom.articleModal.open) {
+        dom.articleModal.showModal();
+      }
     } else {
       dom.articleModal.setAttribute('open', '');
     }
+
+    loadWorkMetadata(article);
   }
 
   function closeModal(dialog) {
@@ -712,6 +1647,11 @@
       dialog.close();
     } else {
       dialog.removeAttribute('open');
+      if (dialog === dom.articleModal) {
+        state.activeModalArticle = null;
+        state.workMetaRequestId += 1;
+        syncUrlArticleId(null);
+      }
     }
   }
 
@@ -804,6 +1744,7 @@
 
     if (added) {
       updateCategoryCounts();
+      populateSourceOptions();
       updateStatsUI();
       render();
       dom.archiveBanner.hidden = false;
@@ -829,7 +1770,8 @@
 
   function resetAllFilters() {
     state.category = 'all';
-    state.genres.clear();
+    state.genre = 'all';
+    state.source = 'all';
     state.query = '';
     state.visibleCount = PAGE_SIZE;
 
@@ -837,18 +1779,429 @@
     dom.searchClear.hidden = true;
     dom.archiveBanner.hidden = true;
 
-    dom.categoryTabs.querySelectorAll('.cat-tab').forEach((tab) => {
-      const isAll = tab.dataset.category === 'all';
-      tab.classList.toggle('is-active', isAll);
-      tab.setAttribute('aria-selected', String(isAll));
-    });
-
-    dom.genrePills.querySelectorAll('.genre-pill').forEach((pill) => {
-      pill.classList.remove('is-active');
-      pill.setAttribute('aria-pressed', 'false');
-    });
+    if (dom.filterCategory) dom.filterCategory.value = 'all';
+    if (dom.filterGenre) dom.filterGenre.value = 'all';
+    if (dom.filterSource) dom.filterSource.value = 'all';
 
     render();
+  }
+
+  /* ========================================================================
+     Dedicated Full-Screen Saved Articles Page (#saved)
+     ======================================================================== */
+
+  function getSavedArticlesList() {
+    const q = state.savedQuery.trim().toLowerCase();
+    const list = Array.from(state.bookmarks.values())
+      .map((item) => state.articleMap.get(item.id) || item)
+      .sort((a, b) => {
+        const ta = new Date(a.saved_at || a.published_at || 0).getTime();
+        const tb = new Date(b.saved_at || b.published_at || 0).getTime();
+        return tb - ta;
+      });
+
+    if (!q) return list;
+    return list.filter((article) => matchesQuery(article, q));
+  }
+
+  function renderSavedView() {
+    if (!dom.savedView || !dom.savedGrid) return;
+    updateSavedCountUI();
+
+    const totalSaved = state.bookmarks.size;
+    if (dom.savedClearAllBtn) {
+      dom.savedClearAllBtn.hidden = totalSaved === 0;
+    }
+
+    const filtered = getSavedArticlesList();
+    if (filtered.length === 0) {
+      dom.savedGrid.hidden = true;
+      dom.savedGrid.innerHTML = '';
+      if (dom.savedEmptyState) {
+        dom.savedEmptyState.hidden = false;
+        const isSearching = totalSaved > 0 && state.savedQuery.trim() !== '';
+        if (dom.savedEmptyTitle) {
+          dom.savedEmptyTitle.textContent = isSearching ? t('saved_search_empty_title') : t('saved_empty_title');
+        }
+        if (dom.savedEmptyDesc) {
+          dom.savedEmptyDesc.textContent = isSearching ? t('saved_search_empty_desc') : t('saved_empty_desc');
+        }
+      }
+      return;
+    }
+
+    if (dom.savedEmptyState) dom.savedEmptyState.hidden = true;
+    dom.savedGrid.hidden = false;
+
+    const frag = document.createDocumentFragment();
+    for (const article of filtered) {
+      frag.appendChild(createNewsCard(article));
+    }
+    dom.savedGrid.replaceChildren(frag);
+  }
+
+  function openSavedView({ updateHash = true } = {}) {
+    state.viewMode = 'saved';
+    if (dom.filterBar) dom.filterBar.hidden = true;
+    if (dom.feedView) dom.feedView.hidden = true;
+    if (dom.savedView) dom.savedView.hidden = false;
+
+    if (updateHash && window.location.hash !== '#saved') {
+      try {
+        window.history.pushState({ view: 'saved' }, '', `${window.location.pathname}${window.location.search}#saved`);
+      } catch {
+        window.location.hash = 'saved';
+      }
+    }
+
+    renderSavedView();
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }
+
+  function closeSavedView({ updateHash = true } = {}) {
+    state.viewMode = 'feed';
+    if (dom.savedView) dom.savedView.hidden = true;
+    if (dom.filterBar) dom.filterBar.hidden = false;
+    if (dom.feedView) dom.feedView.hidden = false;
+
+    if (updateHash && window.location.hash === '#saved') {
+      try {
+        window.history.replaceState(null, '', `${window.location.pathname}${window.location.search}`);
+      } catch {
+        window.location.hash = '';
+      }
+    }
+
+    render();
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }
+
+  function handleHashRouting() {
+    if (window.location.hash === '#saved') {
+      if (state.viewMode !== 'saved') {
+        openSavedView({ updateHash: false });
+      }
+    } else if (state.viewMode === 'saved') {
+      closeSavedView({ updateHash: false });
+    }
+  }
+
+  async function clearAllBookmarks() {
+    if (state.bookmarks.size === 0) return;
+    const ids = Array.from(state.bookmarks.keys());
+    state.bookmarks.clear();
+    writeBookmarks();
+    updateSavedCountUI();
+
+    for (const id of ids) {
+      syncBookmarkButtons(id);
+    }
+
+    if (state.viewMode === 'saved') {
+      renderSavedView();
+    }
+    showToast(t('saved_cleared_toast'));
+
+    if (state.user && state.db) {
+      try {
+        const colRef = state.db.collection('users').doc(state.user.uid).collection('bookmarks');
+        const snap = await colRef.get();
+        if (!snap.empty) {
+          const batch = state.db.batch();
+          snap.docs.forEach((doc) => batch.delete(doc.ref));
+          await batch.commit();
+        }
+      } catch {
+        // Ignore Firestore cleanup error when offline
+      }
+    }
+  }
+
+  /* ========================================================================
+     Non-Blocking Firebase Auth & Bidirectional Firestore Bookmark Sync
+     ======================================================================== */
+
+  function loadExternalScript(src) {
+    return new Promise((resolve, reject) => {
+      const existing = document.querySelector(`script[src="${src}"]`);
+      if (existing) {
+        if (existing.dataset.loaded === 'true') {
+          resolve();
+        } else {
+          existing.addEventListener('load', () => resolve(), { once: true });
+          existing.addEventListener('error', () => reject(new Error(`Failed to load ${src}`)), { once: true });
+        }
+        return;
+      }
+      const script = document.createElement('script');
+      script.src = src;
+      script.async = true;
+      script.addEventListener('load', () => {
+        script.dataset.loaded = 'true';
+        resolve();
+      }, { once: true });
+      script.addEventListener('error', () => reject(new Error(`Failed to load ${src}`)), { once: true });
+      document.head.appendChild(script);
+    });
+  }
+
+  function updateAuthUI() {
+    if (!dom.authSignedOut || !dom.authSignedIn) return;
+    const user = state.user;
+    if (!user) {
+      dom.authSignedOut.hidden = false;
+      dom.authSignedIn.hidden = true;
+      return;
+    }
+
+    dom.authSignedOut.hidden = true;
+    dom.authSignedIn.hidden = false;
+
+    const displayName = user.displayName || user.email || 'User';
+    if (dom.authName) dom.authName.textContent = displayName;
+    if (dom.authEmail) dom.authEmail.textContent = user.email || '';
+
+    if (user.photoURL && dom.authAvatar) {
+      dom.authAvatar.src = user.photoURL;
+      dom.authAvatar.alt = displayName;
+      dom.authAvatar.hidden = false;
+      if (dom.authAvatarFallback) dom.authAvatarFallback.hidden = true;
+      dom.authAvatar.onerror = () => {
+        dom.authAvatar.hidden = true;
+        if (dom.authAvatarFallback) {
+          dom.authAvatarFallback.hidden = false;
+          dom.authAvatarFallback.textContent = displayName.charAt(0).toUpperCase();
+        }
+      };
+    } else {
+      if (dom.authAvatar) dom.authAvatar.hidden = true;
+      if (dom.authAvatarFallback) {
+        dom.authAvatarFallback.hidden = false;
+        dom.authAvatarFallback.textContent = displayName.charAt(0).toUpperCase();
+      }
+    }
+  }
+
+  async function syncBookmarksWithFirestore(uid) {
+    if (!uid || !state.db) return;
+    try {
+      const colRef = state.db.collection('users').doc(uid).collection('bookmarks');
+      const snap = await colRef.get();
+      const remoteMap = new Map();
+      snap.forEach((doc) => {
+        const data = doc.data();
+        if (data && (data.id || doc.id)) {
+          const item = { ...data, id: data.id || doc.id };
+          remoteMap.set(item.id, item);
+        }
+      });
+
+      let localChanged = false;
+      const toUpload = [];
+
+      // Merge remote into local
+      for (const [id, remoteItem] of remoteMap.entries()) {
+        if (!state.bookmarks.has(id)) {
+          state.bookmarks.set(id, remoteItem);
+          localChanged = true;
+        }
+      }
+
+      // Queue local-only items to upload to Firestore
+      for (const [id, localItem] of state.bookmarks.entries()) {
+        if (!remoteMap.has(id)) {
+          toUpload.push([id, localItem]);
+        }
+      }
+
+      if (toUpload.length > 0) {
+        const batch = state.db.batch();
+        for (const [id, item] of toUpload) {
+          batch.set(colRef.doc(id), item, { merge: true });
+        }
+        await batch.commit();
+      }
+
+      if (localChanged) {
+        writeBookmarks();
+        updateSavedCountUI();
+        for (const id of remoteMap.keys()) {
+          syncBookmarkButtons(id);
+        }
+        if (state.viewMode === 'saved') {
+          renderSavedView();
+        }
+      }
+    } catch {
+      // Ignore transient Firestore sync errors
+    }
+  }
+
+  async function pushBookmarkToFirestore(articleId, payload) {
+    if (!state.user || !state.db || !articleId) return;
+    try {
+      await state.db
+        .collection('users')
+        .doc(state.user.uid)
+        .collection('bookmarks')
+        .doc(articleId)
+        .set(payload, { merge: true });
+    } catch {
+      // Ignore offline write failures
+    }
+  }
+
+  async function deleteBookmarkFromFirestore(articleId) {
+    if (!state.user || !state.db || !articleId) return;
+    try {
+      await state.db
+        .collection('users')
+        .doc(state.user.uid)
+        .collection('bookmarks')
+        .doc(articleId)
+        .delete();
+    } catch {
+      // Ignore offline delete failures
+    }
+  }
+
+  function initFirebaseNonBlocking() {
+    if (state.firebaseInitPromise) return state.firebaseInitPromise;
+
+    state.firebaseInitPromise = (async () => {
+      const config = window.FIREBASE_CONFIG || window.firebaseConfig;
+      if (!config || !config.apiKey) return false;
+
+      try {
+        const base = 'https://www.gstatic.com/firebasejs/10.14.1';
+        await loadExternalScript(`${base}/firebase-app-compat.js`);
+        await Promise.all([
+          loadExternalScript(`${base}/firebase-auth-compat.js`),
+          loadExternalScript(`${base}/firebase-firestore-compat.js`),
+        ]);
+
+        if (!window.firebase) return false;
+        if (!window.firebase.apps.length) {
+          window.firebase.initializeApp(config);
+        }
+
+        state.auth = window.firebase.auth();
+        state.db = window.firebase.firestore();
+
+        state.auth.getRedirectResult().catch(() => null);
+        state.auth.onAuthStateChanged((user) => {
+          const prevUid = state.user ? state.user.uid : null;
+          state.user = user || null;
+          updateAuthUI();
+          if (user && user.uid !== prevUid) {
+            syncBookmarksWithFirestore(user.uid);
+          }
+        });
+
+        return true;
+      } catch {
+        return false;
+      }
+    })();
+
+    return state.firebaseInitPromise;
+  }
+
+  async function handleGoogleSignIn() {
+    if (!dom.googleSigninBtn) return;
+    dom.googleSigninBtn.disabled = true;
+    try {
+      const ready = await initFirebaseNonBlocking();
+      if (!ready || !state.auth || !window.firebase?.auth?.GoogleAuthProvider) {
+        showToast(t('auth_error_toast'));
+        return;
+      }
+
+      const provider = new window.firebase.auth.GoogleAuthProvider();
+      try {
+        await state.auth.signInWithPopup(provider);
+        showToast(t('signed_in_toast'));
+      } catch (err) {
+        const code = err && err.code ? String(err.code) : '';
+        if (
+          code === 'auth/popup-blocked' ||
+          code === 'auth/operation-not-supported-in-this-web-view' ||
+          code === 'auth/cancelled-popup-request'
+        ) {
+          await state.auth.signInWithRedirect(provider);
+        } else if (code !== 'auth/popup-closed-by-user') {
+          showToast(t('auth_error_toast'));
+        }
+      }
+    } catch {
+      showToast(t('auth_error_toast'));
+    } finally {
+      dom.googleSigninBtn.disabled = false;
+    }
+  }
+
+  async function handleGoogleSignOut() {
+    if (!state.auth) return;
+    try {
+      await state.auth.signOut();
+      showToast(t('signed_out_toast'));
+    } catch {
+      showToast(t('auth_error_toast'));
+    }
+  }
+
+  async function refreshFeedNow() {
+    if (!dom.refreshFeedBtn || dom.refreshFeedBtn.disabled) return;
+    dom.refreshFeedBtn.disabled = true;
+    dom.refreshFeedBtn.classList.add('is-refreshing');
+    const labelSpan = dom.refreshFeedBtn.querySelector('span[data-i18n="refresh_feed"]');
+    if (labelSpan) labelSpan.textContent = t('refreshing_feed');
+    dom.feedSyncState.textContent = t('syncing_bg');
+
+    const ts = Date.now();
+    let anySuccess = false;
+
+    try {
+      const [latestRes, feedRes] = await Promise.allSettled([
+        fetch(`data/latest.json?t=${ts}`, { cache: 'no-store' }),
+        fetch(`data/feed.json?t=${ts}`, { cache: 'no-store' }),
+      ]);
+
+      for (const res of [latestRes, feedRes]) {
+        if (res.status === 'fulfilled' && res.value.ok) {
+          const data = await res.value.json();
+          if (data.last_updated) {
+            state.lastUpdated = data.last_updated;
+          }
+          mergeArticles(data.articles);
+          anySuccess = true;
+        }
+      }
+
+      if (anySuccess) {
+        updateCategoryCounts();
+        populateSourceOptions();
+        updateLastUpdatedUI();
+        updateStatsUI();
+        if (state.viewMode === 'saved') {
+          renderSavedView();
+        } else {
+          render();
+        }
+        dom.feedSyncState.textContent = t('sync_complete');
+        showToast(t('feed_refreshed'));
+      } else {
+        dom.feedSyncState.textContent = t('sync_error');
+        showToast(t('sync_error'));
+      }
+    } catch {
+      dom.feedSyncState.textContent = t('sync_error');
+      showToast(t('sync_error'));
+    } finally {
+      dom.refreshFeedBtn.disabled = false;
+      dom.refreshFeedBtn.classList.remove('is-refreshing');
+      if (labelSpan) labelSpan.textContent = t('refresh_feed');
+    }
   }
 
   function bindEvents() {
@@ -910,6 +2263,12 @@
       });
     });
 
+    dom.articleModal.addEventListener('close', () => {
+      state.activeModalArticle = null;
+      state.workMetaRequestId += 1;
+      syncUrlArticleId(null);
+    });
+
     // Settings Controls
     document.querySelectorAll('[data-setting-lang]').forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -951,44 +2310,36 @@
       });
     }
 
-    // Category Tabs
-    dom.categoryTabs.addEventListener('click', (e) => {
-      const tab = e.target.closest('.cat-tab');
-      if (!tab) return;
-      const cat = tab.dataset.category;
-      if (!cat || cat === state.category) return;
-
-      state.category = cat;
+    // 3-Dropdown Filter Controls
+    dom.filterCategory.addEventListener('change', (e) => {
+      state.category = e.target.value || 'all';
       state.visibleCount = PAGE_SIZE;
-
-      dom.categoryTabs.querySelectorAll('.cat-tab').forEach((btn) => {
-        const active = btn === tab;
-        btn.classList.toggle('is-active', active);
-        btn.setAttribute('aria-selected', String(active));
-      });
-
       render();
     });
 
-    // Genre Pills
-    dom.genrePills.addEventListener('click', (e) => {
-      const pill = e.target.closest('.genre-pill');
-      if (!pill) return;
-      const genre = pill.dataset.genre;
-      if (!genre) return;
-
-      if (state.genres.has(genre)) {
-        state.genres.delete(genre);
-        pill.classList.remove('is-active');
-        pill.setAttribute('aria-pressed', 'false');
-      } else {
-        state.genres.add(genre);
-        pill.classList.add('is-active');
-        pill.setAttribute('aria-pressed', 'true');
-      }
-
+    dom.filterGenre.addEventListener('change', (e) => {
+      state.genre = e.target.value || 'all';
       state.visibleCount = PAGE_SIZE;
       render();
+    });
+
+    dom.filterSource.addEventListener('change', (e) => {
+      state.source = e.target.value || 'all';
+      state.visibleCount = PAGE_SIZE;
+      render();
+    });
+
+    // Modal Bookmark & Share
+    dom.modalBookmarkBtn.addEventListener('click', () => {
+      if (state.activeModalArticle) {
+        toggleBookmark(state.activeModalArticle);
+      }
+    });
+
+    dom.modalShareBtn.addEventListener('click', () => {
+      if (state.activeModalArticle) {
+        shareArticle(state.activeModalArticle);
+      }
     });
 
     // Reset Filters
@@ -1000,9 +2351,96 @@
       state.visibleCount += PAGE_SIZE;
       render();
     });
+
+    // Settings: Saved Articles Navigation, Auth & Manual Refresh
+    if (dom.openSavedPageBtn) {
+      dom.openSavedPageBtn.addEventListener('click', () => {
+        closeModal(dom.settingsModal);
+        openSavedView();
+      });
+    }
+
+    if (dom.googleSigninBtn) {
+      dom.googleSigninBtn.addEventListener('click', handleGoogleSignIn);
+    }
+
+    if (dom.googleSignoutBtn) {
+      dom.googleSignoutBtn.addEventListener('click', handleGoogleSignOut);
+    }
+
+    if (dom.refreshFeedBtn) {
+      dom.refreshFeedBtn.addEventListener('click', refreshFeedNow);
+    }
+
+    // Saved Page Controls & Hash Routing
+    if (dom.savedBackBtn) {
+      dom.savedBackBtn.addEventListener('click', () => closeSavedView());
+    }
+    if (dom.savedEmptyBackBtn) {
+      dom.savedEmptyBackBtn.addEventListener('click', () => closeSavedView());
+    }
+    if (dom.savedClearAllBtn) {
+      dom.savedClearAllBtn.addEventListener('click', clearAllBookmarks);
+    }
+    if (dom.savedSearchInput) {
+      dom.savedSearchInput.addEventListener('input', (e) => {
+        state.savedQuery = e.target.value;
+        if (dom.savedSearchClear) {
+          dom.savedSearchClear.hidden = state.savedQuery.length === 0;
+        }
+        renderSavedView();
+      });
+    }
+    if (dom.savedSearchClear) {
+      dom.savedSearchClear.addEventListener('click', () => {
+        state.savedQuery = '';
+        if (dom.savedSearchInput) {
+          dom.savedSearchInput.value = '';
+          dom.savedSearchInput.focus();
+        }
+        dom.savedSearchClear.hidden = true;
+        renderSavedView();
+      });
+    }
+
+    window.addEventListener('hashchange', handleHashRouting);
+    window.addEventListener('popstate', handleHashRouting);
+  }
+
+  async function resolveDeepLinkFromArchive(articleId) {
+    if (!articleId) return null;
+    const index = await ensureArchiveIndex();
+    if (!index || !Array.isArray(index.articles)) return null;
+
+    const entry = index.articles.find((item) => item && item.id === articleId);
+    if (!entry || !entry.month) return null;
+
+    if (!state.loadedMonths.has(entry.month)) {
+      try {
+        const res = await fetch(`data/archive/${entry.month}.json`);
+        if (!res.ok) return null;
+        const data = await res.json();
+        state.loadedMonths.add(entry.month);
+        mergeArticles(data.articles);
+      } catch {
+        return null;
+      }
+    }
+
+    return state.articleMap.get(articleId) || null;
+  }
+
+  function tryOpenDeepLinkedArticle() {
+    if (!state.deepLinkId || state.deepLinkHandled) return false;
+    const match = state.articleMap.get(state.deepLinkId);
+    if (!match) return false;
+    state.deepLinkHandled = true;
+    openArticleModal(match);
+    return true;
   }
 
   async function loadProgressiveFeed() {
+    state.deepLinkId = new URLSearchParams(window.location.search).get('id');
     dom.feedSyncState.textContent = t('syncing_fast');
 
     // Stage 1: Immediate latest.json render
@@ -1015,9 +2453,11 @@
         }
         mergeArticles(latestData.articles);
         updateCategoryCounts();
+        populateSourceOptions();
         updateLastUpdatedUI();
         updateStatsUI();
         render();
+        tryOpenDeepLinkedArticle();
       }
     } catch {
       // Proceed to full feed fallback
@@ -1036,6 +2476,7 @@
 
       const changed = mergeArticles(feedData.articles);
       updateCategoryCounts();
+      populateSourceOptions();
       updateLastUpdatedUI();
       updateStatsUI();
 
@@ -1043,11 +2484,20 @@
         render();
       }
 
+      tryOpenDeepLinkedArticle();
       dom.feedSyncState.textContent = t('sync_complete');
     } catch {
       dom.feedSyncState.textContent = state.articles.length > 0 ? t('sync_complete') : t('sync_error');
       if (state.articles.length === 0) {
         render();
+      }
+    }
+
+    if (state.deepLinkId && !state.deepLinkHandled) {
+      const archived = await resolveDeepLinkFromArchive(state.deepLinkId);
+      if (archived) {
+        state.deepLinkHandled = true;
+        openArticleModal(archived);
       }
     }
   }
@@ -1057,8 +2507,15 @@
     applyTheme();
     applyNsfw();
     applyLanguage();
+    updateSavedCountUI();
+    updateAuthUI();
     bindEvents();
+    handleHashRouting();
     loadProgressiveFeed();
+    // Initialize Firebase asynchronously without blocking initial feed render
+    setTimeout(() => {
+      initFirebaseNonBlocking();
+    }, 0);
   }
 
   if (document.readyState === 'loading') {
