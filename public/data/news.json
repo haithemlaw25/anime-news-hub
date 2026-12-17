@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-17T03:32:51Z",
+  "last_updated": "2026-12-17T04:21:11Z",
   "articles": [
     {
       "id": "2ab30be0a7690bc5d09642e716bf2279",
       "url": "https://anilist.co/manga/221017",
       "source": "Light Novel Releases",
       "category": "novel",
-      "published_at": "2026-12-17T03:22:48Z",
-      "published_epoch": 1797477768,
+      "published_at": "2026-12-17T04:11:24Z",
+      "published_epoch": 1797480684,
       "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221017-aJSoo4XlaM20.jpg",
       "title_original": "New Light Novel Release: Amai Seifuku wo Matotte",
       "summary_original": "Selene Girls' Academy: a private school where sheltered maidens gather. Yura Inukai, newly enrolled in the academy's high school division, wants to change herself and takes her first step toward joining the White Rose Society, led by the revered student council president Ringo Hijirikawa. But just then, a cool, beautiful girl appears before her and proclaims: \"You'll join the Marshmallow Society.\" Still puzzled, Yura knocks on the White Rose Society's door, only to be told they aren't taking new members. That's when the mysterious girl, Hina Miyuki, takes Yura's hand and reveals her radical plan: to take down the White Rose Society, all while posing as a peaceful little society that hands out marshmallows after school. Hina's recruitment attempts are overbearing, nonsensical and...",
@@ -47,6 +47,72 @@
       }
     },
     {
+      "id": "610c8f86af9808f14444ae509db9bf60",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-16/sing-yesterday-for-me-kei-toume-launches-new-aranagi-sama-manga/.244910",
+      "source": "Anime News Network",
+      "category": "manga",
+      "published_at": "2026-12-17T03:41:30Z",
+      "published_epoch": 1797478890,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHF/cms/news.10/244910/aranagisama.jpg",
+      "title_original": "Sing \"Yesterday\" for Me's Kei Toume Launches New Aranagi-sama Manga",
+      "summary_original": "Manga is serialization of earlier 1-shot published in 2016",
+      "title_ar": "يُطلق كاي تومي مانغا جديدة بعنوان Aranagi-sama من سلسلة 'Sing 'Yesterday' for Me'",
+      "summary_ar": "أعلن كاي تومي، كاتب مانغا مشهور، عن إصدار مانغا جديدة بعنوان Aranagi-sama، التي تُستند إلى عمله الأصلي الذي نشر في عام 2016. ستُعرض القصة في سلسلة جديدة تتناول موضوعات الخيال والرومانسية مع لمسة درامية.",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Supernatural"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 107150,
+        "mal_id": 101636,
+        "title_en": null,
+        "title_romaji": "Aranagi-sama",
+        "title_native": "アラナギサマ",
+        "format": "ONE_SHOT",
+        "episodes": null,
+        "chapters": 1,
+        "status": "FINISHED",
+        "score": 53,
+        "studio_or_author": "Kei Toume",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx107150-0uGUD0SyIysh.png",
+        "genres": [
+          "Comedy",
+          "Supernatural"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/107150",
+        "mal_url": "https://myanimelist.net/manga/101636",
+        "trailer_url": null
+      }
+    },
+    {
+      "id": "bb9a5c1924627b190cff5f22730960a6",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-16/real-account-okusho-launches-duel-masters-loop-manga/.244907",
+      "source": "Anime News Network",
+      "category": "manga",
+      "published_at": "2026-12-17T03:37:24Z",
+      "published_epoch": 1797478644,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHE/cms/news.10/244907/duelmastersloop.jpg",
+      "title_original": "Real Account's Okushō Launches Duel Masters Loop Manga",
+      "summary_original": "Story of boy who travels in time from 2027 to Duel Master's launch in 2002",
+      "title_ar": "يُطلق Okushō من Real Account مانغا Duel Masters Loop",
+      "summary_ar": "أطلقت شركة Real Account، تحت اسم Okushō، مانغا جديدة بعنوان Duel Masters Loop. تدور القصة حول شاب يقطع الزمن من عام 2027 إلى إطلاق لعبة Duel Masters في عام 2002، معتمدًا على عناصر الأكشن والمغامرة الخيالية.",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "5548e3b6a4519fa09ca9e768a82a1abb",
       "url": "https://www.animenewsnetwork.com/news/2026-12-16/would-you-like-to-be-a-tanuki-tv-anime-unveils-main-cast-members-july-2027-debut/.244855",
       "source": "Anime News Network",
@@ -60,9 +126,7 @@
       "summary_ar": "يشارك شوجو يانو وسايومي سوزوشيرو في سلسلة إنتاج نيبون أنيمشن",
       "youtube_id": null,
       "genres": [
-        "Fantasy",
-        "Comedy",
-        "Adventure"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -4861,6 +4925,29 @@
       "work_info": null
     },
     {
+      "id": "408963474c4d5b01d67512904e9ae441",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5takFrU2hHNUxtaGtRVUFOcE83dEJPQkZ2Z2ZJWDNYQWpZbVlaQkUzMVV4MnUtVmw3cWtvaGZ6WGdrV3NUYUZWZXNod3JpaXkyS2duLVJadExsVkZyTVViY09SR1BYU0RvN3RkajkwVWl5SHVVTUUySV9jUDl1RUE?oc=5",
+      "source": "Seven Seas Entertainment",
+      "category": "novel",
+      "published_at": "2026-12-15T08:00:00Z",
+      "published_epoch": 1797321600,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Book Silent Reading: Mo Du (Novel) Vol. 5 - Seven Seas Entertainment",
+      "summary_original": "Book Silent Reading: Mo Du (Novel) Vol. 5 Seven Seas Entertainment",
+      "title_ar": "كتاب Silent Reading: Mo Du (رواية) المجلد 5 – Seven Seas Entertainment",
+      "summary_ar": "يُصدر Seven Seas Entertainment المجلد الخامس من سلسلة رواية Mo Du، التي تُعرف بأسلوبها الخيالي المغامر. تتضمن القصة مغامرات فانتازيا مع عناصر إيسكايا، وتستهدف جمهورًا واسعًا من القراء.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Isekai"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "ff59734ab57e07d81e1f8261a663c40d",
       "url": "https://www.animenewsnetwork.com/news/2026-12-14/uru-okabe-teases-yajin-game-based-on-manga/.244748",
       "source": "Anime News Network",
@@ -5989,7 +6076,7 @@
       "published_epoch": 1797218759,
       "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797218749-d7d17b6e9b09897034c219bd4ca79c6b.jpeg",
       "title_original": "Funk-Rock Band BRADIO Announces Hiatus Following 2027 Activities",
-      "summary_original": "Funk rock trio BRADIO announced on Sunday that the band will enter a hiatus at the end of 2027. In a joint statement, the group—consiting of vocalist Takaaki Shingyouji, guitarist Souichi Ooyama, and bassist Ryousuke Sakai—noted that...",
+      "summary_original": "Funk rock trio BRADIO announced on Sunday that the band will enter a hiatus at the end of 2027. In a joint statement, the group—consiting of vocalist Takaaki Shingyouji, guitarist Souichi Ooyama, and bassist Ryousuke Sakai—noted that the pause follows extensive talks between the members and management. While the hiatus is slated for 2027, Sakai mentioned that the final wrap-up appearances could stretch into early 2028. \"Standing at a major crossroads, I thought deeply about the...",
       "title_ar": "تعلن فرقة Funk-Rock BRADIO عن توقف بعد أنشطة عام 2027",
       "summary_ar": "أعلن ثلاثي الفانك روك BRADIO يوم الأحد أن الفرقة ستدخل فترة توقف في نهاية عام 2027. وفي بيان مشترك، أشارت المجموعة - المكونة من المطرب تاكاكي شينغيوجي، وعازف الجيتار سويتشي أوياما، وعازف القيثارة ريوسوكي ساكاي - إلى أن...",
       "youtube_id": null,
@@ -5998,6 +6085,7 @@
       ],
       "score": null,
       "isNSFW": false,
+      "is_adult": false,
       "work_info": null
     },
     {
@@ -6300,6 +6388,28 @@
       "work_info": null
     },
     {
+      "id": "9b587ec033975217d1cdb4e854deb25c",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS2c0clRSZ3JJODR0QUNZdl95R2wxdmFMdU4xcW91czJZZmZSRXFLbHltaDNaVmNQcFlWODJZR0tXMktnZjZuX2N0SG44clRNcmRwbEVURnpFczh6TGQ1SWNGNmZ4M2ltMHV3ZGRwR3ZiSnlaR1Z5ZEZkcU5TSmNIQVk4ZWFTQ3djV0R5R0FLV0VEdXBUUEtZUWZMQjUtbVlWSHFQN0NZZjk?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-13T12:57:00Z",
+      "published_epoch": 1797166620,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Ramen Akaneko Season 2 Anime Adds Two New Cast Members - Crunchyroll",
+      "summary_original": "Ramen Akaneko Season 2 Anime Adds Two New Cast Members Crunchyroll",
+      "title_ar": "يضيف Ramen Akaneko الموسم الثاني أدوارًا جديدة للممثلين",
+      "summary_ar": "أعلنت منصة Crunchyroll أن الموسم الثاني من الأنمي Ramen Akaneko سيضم ممثلين جدد في دورين جديدين، مع استمرار تركيز السلسلة على الطهي والقصص اليومية بروح فكاهية.",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "c6443ef1765d06a41f94655c6410b69d",
       "url": "https://www.animenewsnetwork.com/news/2026-12-13/asato-asato-yaebuki-kikan-novels-get-manga-adaptation/.244739",
       "source": "Anime News Network",
@@ -6311,27 +6421,6 @@
       "summary_original": "Monaga Iwazu draws manga launching on December 25",
       "title_ar": "روايات Asato Asato Yaebuki Kikan مقتبسة من المانجا",
       "summary_ar": "سيتم إطلاق رسم المانغا Monaga Iwazu في 25 ديسمبر",
-      "youtube_id": null,
-      "genres": [
-        "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "f078aa991cb3c1b1d7ae74d102dbcff0",
-      "url": "https://myanimelist.net/news/75051511?_location=rss",
-      "source": "MyAnimeList",
-      "category": "manga",
-      "published_at": "2026-12-13T09:58:26Z",
-      "published_epoch": 1797155906,
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797155819-00cc159d88230d39a6319e03ec0a1fce.jpeg",
-      "title_original": "'Ramen Akaneko 2nd Season' Reveals Additional Cast Pair",
-      "summary_original": "The official website for the Ramen Akaneko (Red Cat Ramen) anime revealed additional cast pair for the 2nd Season on Sunday. The second season adapting Angyaman's comdey manga will premiere on January 10 at 5.30 p.m. on TV Tokyo Network, followed by BS11, AT-X, IBC Iwate Broadcasting, and TV Kochi. Voice actors Show Hayami (Otome Game Sekai wa Mob ni Kibishii Sekai) and Shiori Izawa (Yani Neko) are joining the cast as Ushimitsumaru and Tetra, respectively. Hisatoshi Shimizu (Taisou Zamurai...",
-      "title_ar": "يكشف \"Ramen Akaneko الموسم الثاني\" عن زوج إضافي من الممثلين",
-      "summary_ar": "كشف الموقع الرسمي لأنمي Ramen Akaneko (Red Cat Ramen) عن طاقم إضافي للموسم الثاني يوم الأحد. سيتم عرض الموسم الثاني المقتبس من مانجا Angyaman الكوميدية في 10 يناير الساعة 5.30 مساءً بتوقيت كوريا. على شاشة تلفزيون طوكيو...",
       "youtube_id": null,
       "genres": [
         "Adventure"
@@ -6363,20 +6452,21 @@
       "work_info": null
     },
     {
-      "id": "c0ac9ca800d2aa8f868ddffd6507f6b6",
-      "url": "https://myanimelist.net/news/75051384?_location=rss",
-      "source": "MyAnimeList",
-      "category": "novel",
-      "published_at": "2026-12-13T08:50:15Z",
-      "published_epoch": 1797151815,
+      "id": "8da65e281cbd51469b5327c55c773573",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95b1p0a3FqWHlOdVlMTGhSQ1ZkaVE4ajcwWTdXLTVpN0lRZkF2V3ByQi1ET2hXUVB5RHRzNXp5ekRzNXJmandvQUZlOXJLZw?oc=5",
+      "source": "MAL Manga",
+      "category": "anime",
+      "published_at": "2026-12-13T09:02:55Z",
+      "published_epoch": 1797152575,
       "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797151853-cbbb67a9462c01d1d12831376bd737f5.jpeg",
-      "title_original": "'Matsurika Kanriden' Reveals Supporting Cast Pair, Ending Theme, Second Promo",
-      "summary_original": "The official website for the television anime adaptation of Rinne Ishida's Matsurika Kanriden (The Legend of Bureaucrat Matsurika) light novel announced the supporting cast pair, key visual (pictured), ending theme, and second promotional video on Sunday. The anime series is scheduled to premiere on Tokyo MX on January 5 at 11 p.m., followed by MBS, TV Aichi, AT-X, and BS11. Voice actors Atsushi Tamaru (Nippon Sangoku) and Youko Hikasa (Super no Ura de Yani Suu Futari) are joining in the an...",
-      "title_ar": "\"Matsurika Kanriden\" يكشف عن فريق الممثلين الداعمين، وموضوع النهاية، والعرض الترويجي الثاني",
-      "summary_ar": "أعلن الموقع الرسمي للأنمي التلفزيوني المقتبس من الرواية الخفيفة Matsurika Kanriden (أسطورة البيروقراطيين Matsurika) للمخرج Rinne Ishida، عن الثنائي الداعم والمرئي الرئيسي (في الصورة) وموضوع النهاية والموضوع الثاني...",
+      "title_original": "'Matsurika Kanriden' Reveals Supporting Cast Pair, Ending Theme, Second Promo - MyAnimeList.net",
+      "summary_original": "'Matsurika Kanriden' Reveals Supporting Cast Pair, Ending Theme, Second Promo MyAnimeList.net",
+      "title_ar": "يُكشف عن زوج من أدوار الدعم، واغنية النهاية، والبروما الثانية لـ Matsurika Kanriden",
+      "summary_ar": "أفشيت MyAnimeList.net تفاصيل جديدة حول الأنمي Matsurika Kanriden، بما في ذلك زوج من أدوار الدعم، أغنية النهاية، والبروما الثانية، مع التركيز على عناصر المغامرة والخيال.",
       "youtube_id": null,
       "genres": [
-        "Fantasy"
+        "Fantasy",
+        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
@@ -6639,27 +6729,6 @@
       "work_info": null
     },
     {
-      "id": "9bbf284bb6aaea2d8c0286dfffa2e0aa",
-      "url": "https://myanimelist.net/news/75047425?_location=rss",
-      "source": "MyAnimeList",
-      "category": "manga",
-      "published_at": "2026-12-12T15:00:02Z",
-      "published_epoch": 1797087602,
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797056655-398c1420a5f0a55834389af0b006f21e.jpeg",
-      "title_original": "Web Manga 'Futsuu no Keion-bu' Gets TV Anime in Summer 2027",
-      "summary_original": "Production company Aniplex opened an official website for a television anime adaptation of Kuwahali and Tetsuo Ideuchi's Futsuu no Keion-bu (Girl Meets Rock!) manga on Sunday, revealing the production staff, a teaser visual (pictured), and its July 2027 debut. Staff Director: Takayuki Kikuchi (Kaguya-sama wa Kokurasetai episode director) Assistant Director: Tsuyoshi Tobita (Mashle episode director) Series Composition: Masahiro Yokotani (Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Min...",
-      "title_ar": "مانجا الويب \"Futsuu no Keion-bu\" تحصل على أنمي تلفزيوني في صيف 2027",
-      "summary_ar": "افتتحت شركة الإنتاج Aniplex موقعًا رسميًا على شبكة الإنترنت لأنيمي تلفزيوني مقتبس من مانجا Futsuu no Keion-bu (Girl Meets Rock!) للمانجا Kuwahali وTetsuo Ideuchi يوم الأحد، حيث كشفت عن طاقم الإنتاج، ومرئي تشويقي (في الصورة).",
-      "youtube_id": null,
-      "genres": [
-        "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "849e7915f8d094a2782ae653159959c7",
       "url": "https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-59/.244724",
       "source": "Anime News Network",
@@ -6716,6 +6785,48 @@
       "youtube_id": null,
       "genres": [
         "Adventure"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "7d51a22b4849dcc2fdae0bf98bc3db49",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNmFQODdjeE5vYlhnRHpQcURBVm9oNFZHblhSRzhMQzBwTXlSX1lRUWZnZVQ5dTAzMnoySFBmZ3VLTUR0c3MxaUhKc01zX1BRZm1nbUdiM2ZjbU1zUWJ0YTZHMmlvRUoxNUFmTUlITFdNZzRWT0VvVklVRWZPRG5tVXBhZXRWR2xkaElUSUZ3VkNkYnhBaXA5UE96UTc?oc=5",
+      "source": "Manhwa Community Feed",
+      "category": "manhwa",
+      "published_at": "2026-12-12T13:24:52Z",
+      "published_epoch": 1797081892,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
+      "title_original": "[Eternally Regressing Knight] I really miss them - Reddit",
+      "summary_original": "[Eternally Regressing Knight] I really miss them Reddit",
+      "title_ar": "[الفارس المتراجع إلى الأبد] أنا أفتقدهم حقًا - رديت",
+      "summary_ar": "[الفارس المتراجع إلى الأبد] أفتقدهم حقًا على موقع Reddit",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "559681aa2ca2dc797afe236712a7f6b6",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcUhXcUpTYWtieUE0N1pNdWFtYkZGcEJxTndmQ29XV3dQMWZ2LURRT0xUbGhFUF9kZUdYRDJBVUxoS1BxakxFUWVrUnFKd0tuTElkanlHOF9Zc2h4RVNXblZoendjNUhUeVotWGFkN3VnSUZxMGpoM2JhZEFZTnNsWU9HMm5pV3Zp?oc=5",
+      "source": "Manhwa Community Feed",
+      "category": "manhwa",
+      "published_at": "2026-12-12T11:38:46Z",
+      "published_epoch": 1797075526,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
+      "title_original": "[Murim Psychopath] Aged like milk - Reddit",
+      "summary_original": "[Murim Psychopath] Aged like milk Reddit",
+      "title_ar": "[موريم مريضة نفسيًا] تكبر مثل الحليب - رديت",
+      "summary_ar": "[موريم مختل عقليا] كبار السن مثل الحليب رديت",
+      "youtube_id": null,
+      "genres": [
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -6851,6 +6962,27 @@
       "work_info": null
     },
     {
+      "id": "1feaf2c1d3214962dd2ec61860fb7e56",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTVdMT1p0S0NvcGkyUHJVZEFSekpqb3lhMGowTXF3SDZPd3p0c2Rkbk51V2tqcWxhTUc4Q1pWVklGemhhanVwNnhOOC12Ri1BOU9KLXJQM0k1YkVmdmhnWTNLQW9iWjdSNGsyNE1yaVNjYXdSMXllRlpfbUd2MnNvVUdHMlRWUlg2TEtlWjhtYXl2bW5GRkRaeGNfWUtEaURQ?oc=5",
+      "source": "Donghua Community Feed",
+      "category": "donghua",
+      "published_at": "2026-12-12T07:51:06Z",
+      "published_epoch": 1797061866,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiM4YjVjZjYiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjOGI1Y2Y2IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzhiNWNmNiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5ET05HSFVBPC90ZXh0Pjx0ZXh0IHg9IjQwMCIgeT0iMjc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgbGV0dGVyLXNwYWNpbmc9IjIiPk9UQUtVIE5FV1MgSFVCPC90ZXh0Pjwvc3ZnPg==",
+      "title_original": "Tang San model has been optimized in Soul Land 3 trailer - Reddit",
+      "summary_original": "Tang San model has been optimized in Soul Land 3 trailer Reddit",
+      "title_ar": "تم تحسين نموذج Tang San في المقطع الدعائي لـ Soul Land 3 - Reddit",
+      "summary_ar": "تم تحسين نموذج Tang San في مقطع Reddit للعبة Soul Land 3",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "f4df2d1bfd7bb56cd4d35ac048b3a28b",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTHk4dzExb1ZxTmxwMVU3UktNUVROU1FiUTRGRXN4YmJtRnlSVy1fUzNMTHk3bGZubDJIX0d6UElrcTlGYVhoRmdmNDE3QklGcThieVFrNTNQRVFqOGxXV01Gc2xERWpTTWV6REJrZkN6b21JYmNkNWxMRElmdVdIczROUXZVeUVSUmJiU1o4dWxub1ExWHc3UEVn?oc=5",
       "source": "Crunchyroll News",
@@ -6952,6 +7084,27 @@
       "youtube_id": null,
       "genres": [
         "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "096df8a2d88a65d76db294eac1cbfe33",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT21uVFZnQUFyNktORUtCNF94bVk4NlNJeS00MWRhYWxJT3IyOUZRTkpRaEFFRjJVbW5OUlo5QkNvQWxuNEc2U2VJZTd3cFRZLXFraDlnT0ZVUVUyRkJ0NEN0bHA2REZ4ei1UYzVaX3huX1JaOXFUQU5zdU12TDlHY3F0dXJOMVV2ZE9DR0NIMXJQM3h5akVmRWtDaw?oc=5",
+      "source": "Manhwa Community Feed",
+      "category": "manhwa",
+      "published_at": "2026-12-11T20:21:27Z",
+      "published_epoch": 1797020487,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
+      "title_original": "[News] This is Sad to See But Also Really Funny - Reddit",
+      "summary_original": "[News] This is Sad to See But Also Really Funny Reddit",
+      "title_ar": "[خبر] هذا أمر محزن رؤيته ولكنه مضحك أيضًا - رديت",
+      "summary_ar": "[أخبار] هذا أمر محزن أن نرى ولكن أيضًا من Reddit مضحك حقًا",
+      "youtube_id": null,
+      "genres": [
+        "Comedy"
       ],
       "score": null,
       "isNSFW": false,
@@ -7905,9 +8058,7 @@
       "summary_ar": "أعلن كرانشروول عن أنمي تلفزيوني لسلسلة 'Tsumiki Ogami's Not-So-Ordinary Life' للعام 2027",
       "youtube_id": null,
       "genres": [
-        "Slice of Life",
-        "Comedy",
-        "Drama"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -7926,6 +8077,27 @@
       "summary_original": "The Yen Press 2026 Holiday Gift Guide Yen Press",
       "title_ar": "دليل هدايا عيد الميلاد 2026 من Yen Press",
       "summary_ar": "دليل هدايا عيد الميلاد 2026 من Yen Press.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "76f2e90ef147dbb3d8b054baeeb5aaac",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbE0xSzNBaFhmRDJYU2ZldTdONnZ4OVU0R042VnVWVWdoOEtzaTdnSDF4ZWFHdlZDNkt2UUFjSEJyLU54TU9yZ1BjdENGejFLN21HQTBydkp3ekh4cjNWc1pIRXRQV21fRzhPRWpLcmN1MjdHcDNWM3dLOTJLd1BDaXhwNzctcDBPem4zdnhTc2lMYTNzdFpPTkVqRmxYSWE2?oc=5",
+      "source": "Donghua Community Feed",
+      "category": "donghua",
+      "published_at": "2026-12-09T12:27:19Z",
+      "published_epoch": 1796819239,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiM4YjVjZjYiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjOGI1Y2Y2IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzhiNWNmNiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5ET05HSFVBPC90ZXh0Pjx0ZXh0IHg9IjQwMCIgeT0iMjc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgbGV0dGVyLXNwYWNpbmc9IjIiPk9UQUtVIE5FV1MgSFVCPC90ZXh0Pjwvc3ZnPg==",
+      "title_original": "New Donghua: Desolate Era is coming || Mc: Ji Ning is coming - Reddit",
+      "summary_original": "New Donghua: Desolate Era is coming || Mc: Ji Ning is coming Reddit",
+      "title_ar": "أنيمي صيني جديد: Desolate Era قادم || Mc: Ji Ning قادم - Reddit",
+      "summary_ar": "أنيمي صيني جديد: Desolate Era قادم || Mc: Ji Ning قادم.",
       "youtube_id": null,
       "genres": [
         "Fantasy"
@@ -8107,27 +8279,6 @@
       "work_info": null
     },
     {
-      "id": "7c589f3fcb76cb1a68daf72829135718",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mV3BsOVFCbHAzc2ItUHRlMDRVTDBjWWtnQjlhRU1jeGs0WHFodlp0VVlZN0JMdElpRnZDSmlpOEVHdkhLWkctWG96d0pfdw?oc=5",
-      "source": "MAL Manga",
-      "category": "anime",
-      "published_at": "2026-12-08T10:24:40Z",
-      "published_epoch": 1796725480,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Jun Maeda, Creator of 'Kanon' and 'Clannad', Dies at 51 - MyAnimeList.net",
-      "summary_original": "Jun Maeda, Creator of 'Kanon' and 'Clannad', Dies at 51 MyAnimeList.net",
-      "title_ar": "وفاة جون مايدا، مبتكر مسلسلي \"Kanon\" و\"Clannad\" عن عمر يناهز 51 عامًا - MyAnimeList.net",
-      "summary_ar": "وفاة جون مايدا، مبتكر مسلسلي \"Kanon\" و\"Clannad\" عن عمر يناهز 51 عامًا MyAnimeList.net",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "ce317c4d4fc9af906f5ca49f09ca7e95",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJQTVBGaG5BMzZob1dJU19nbVdvQ3B2b01TU3hURmNpOG55MlREZU5mYUZfdDVvTWdZRm9GZFFtVlBERTBWR0pURDNaVGFKOFpwbkZ2UjRRZ1B2cUdSWXY5MUkyNmFkSHk5a291akQ0bUZldFgyVXJ6Q1RiMFVrT3ZabmlmZnpQWW01VXo5T3Y0WUM4alZnWFRxQUZzaENDOTdqM0h6OVduUXJjV3RuaFZUYlBUR0VIN2VYTmkzTHV4dw?oc=5",
       "source": "Crunchyroll News",
@@ -8202,132 +8353,6 @@
       "summary_original": "Fire Emblem: Fortune’s Weave Expansion Pass Wave 2 DLC Launches December 16 Crunchyroll",
       "title_ar": "Fire Emblem: المحتوى الإضافي الخاص بـFortune’s Weave Expansion Pass Wave 2 يتم إطلاقه في 16 ديسمبر - Crunchyroll",
       "summary_ar": "Fire Emblem: سيتم إطلاق المحتوى الإضافي Wave 2 من Fortune’s Weave Expansion Pass في 16 ديسمبر Crunchyroll",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "5570d452be7ada68f48c95f26c4d2ef4",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaTJDczJoVXJGTVZwSHBJOXlmWktfS3VXdkhwX19BTWNHRk9jRmVPZ0prOGZDLUdPYVdRajNiM05kbGR5WUdmeGJwQmRGNnJWOEtfOWZMNWJKRnlWRjVhTVlOU29nWFViVnJWWTRmZ2VYaWZXTGRhZFJOV2VLNTdZTVhLN1oxNXphUnM2NlJad3VoVlJlX29jWktNaFhqcEN2Yk9DTHdB?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-08T08:00:00Z",
-      "published_epoch": 1796716800,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Game Creator, Screenwriter, Music Composer Jun Maeda Passes Away at 51 - Crunchyroll",
-      "summary_original": "Game Creator, Screenwriter, Music Composer Jun Maeda Passes Away at 51 Crunchyroll",
-      "title_ar": "وفاة صانع الألعاب وكاتب السيناريو والملحن الموسيقي جون مايدا عن عمر يناهز 51 عامًا - Crunchyroll",
-      "summary_ar": "وفاة صانع الألعاب وكاتب السيناريو والملحن الموسيقي جون مايدا في 51 Crunchyroll",
-      "youtube_id": null,
-      "genres": [
-        "Drama"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "b86f7424934d7b782117aa21af63ded9",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSXlLSzJucERXMlRTUnVTakc2c3Ntenhadk5KelRUeVREaWwtRG0tU1VhQURmTm5LRzAtZGFZN3g4eGdJZGtsaVRJZkF4TFJmUU1IcmE3YVRyMHo3SVo5ZW9udWxlZG5iOExGNXRkc014cmg5NlZJajJlQ3Q5VXNXQ3JGeGFjYW5VMVEyOHRjZmNQaTlscmZF?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-08T04:22:00Z",
-      "published_epoch": 1796703720,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Free Fire: Daybreak Anime Announces 3 Main Cast Members - Crunchyroll",
-      "summary_original": "Free Fire: Daybreak Anime Announces 3 Main Cast Members Crunchyroll",
-      "title_ar": "تعلن لعبة Free Fire: Daybreak Anime عن ثلاثة أعضاء رئيسيين في فريق التمثيل - Crunchyroll",
-      "summary_ar": "تعلن لعبة Free Fire: Daybreak Anime عن ثلاثة أعضاء رئيسيين في فريق العمل Crunchyroll",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "ecb8465677d750b0f1eec798db842a97",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcXlxdFdITzNlVGdLSTh0dVljek9Db0tJODR6enA1cktYNXloOGloRUFweFo4djQ0Uldoem9oM1dDVWZ0Y1JNVndFbV9oX204OHhYblJ5UU1TT1V6V3pOVW9kaENCUzF1aFNFZ1hMYm5NcjJSUXJFeG00NFRDeGZZVDhKYnVfbGFJaF9HUkJHbWhFWkhuZWdBSW5WaUl6eml1Ukc0?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-08T01:00:00Z",
-      "published_epoch": 1796691600,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Gachiakuta Season 2 Anime Announces 2027 Premiere in New Trailer - Crunchyroll",
-      "summary_original": "Gachiakuta Season 2 Anime Announces 2027 Premiere in New Trailer Crunchyroll",
-      "title_ar": "يعلن الموسم الثاني من أنمي Gachiakuta عن العرض الأول لعام 2027 في إعلان جديد - Crunchyroll",
-      "summary_ar": "يعلن الموسم الثاني من أنمي Gachiakuta عن العرض الأول لعام 2027 في إعلان جديد على Crunchyroll",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "e9126e7c43d9718982e91fd0392696b9",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMXNJZGNtU3VuVTgzVHd2cTBfMWpRdU8tVHc2b3F4Y0JPTE9lbWFEeVhnT0w2a1dkbEhNVlluZUtwVUplaldFODhCNUdfSVlMVEhsaVo2Q1RDenVyaTdVRmhxQWZpNktXUklTX3EwNlV2SWFsZm85dWNFN0dpaC1rbnVXTHZHT2VzTGQyczV3eE83VjE1bUYzR01FejJGd2QtQkUzZlppZ3dPTWV2MUhDSjRfc3RyN3E0SjFyYUtIZHRqMzN2bkhxMEliMHg2MFZ3SkE?oc=5",
-      "source": "ANN Manga",
-      "category": "anime",
-      "published_at": "2026-12-07T21:00:00Z",
-      "published_epoch": 1796677200,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Japan Times: Japanese Government Confirms Dissolution of Cool Japan Fund by 2028 - Anime News Network",
-      "summary_original": "Japan Times: Japanese Government Confirms Dissolution of Cool Japan Fund by 2028 Anime News Network",
-      "title_ar": "Japan Times: الحكومة اليابانية تؤكد حل صندوق Cool Japan Fund بحلول عام 2028 - شبكة أخبار الأنمي",
-      "summary_ar": "Japan Times: الحكومة اليابانية تؤكد حل صندوق Cool Japan Fund بحلول عام 2028 شبكة أخبار الأنمي",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "c9e61e8019c1a21615f461986c892b3a",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaS14TU5feS1faFR4UjdJZXdabFpJbHgtMmJaTEdlUjFxMEh5aWNiUjlHbDk3d0xFeEI3eE5sd3phNG8tNlczay1MQTVqMnV2dC1oYlJWcVoyWmhTLWFmdU43d1RWSk5Jb0ZwRzBKYnhVZFI2c1pXM0xZdmNiWWRYNHZJWG5NQzU2SEJSbzVjV3FMUGFON3RSdzk2SFVfWkhmSlloNmc0b2hua3NnazJHemFTN21uSFpCVEozekJjMGxuRVh1WjVTTkJ6TEE?oc=5",
-      "source": "ANN Manga",
-      "category": "anime",
-      "published_at": "2026-12-07T19:02:48Z",
-      "published_epoch": 1796670168,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Godzilla Minus Zero, All of a Sudden Films Receive Golden Globes Nominations - Anime News Network",
-      "summary_original": "Godzilla Minus Zero, All of a Sudden Films Receive Golden Globes Nominations Anime News Network",
-      "title_ar": "أفلام Godzilla Minus Zero و All of a Sudden تتلقى ترشيحات لجائزة الغولدن غلوب",
-      "summary_ar": "حصلت أفلام Godzilla Minus Zero و All of a Sudden على ترشيحات لجائزة الغولدن غلوب وفقًا لتقارير Anime News Network.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "c89caa2e3f77838c90f55255f6821386",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPOE5xcENUczE5RXk4d0YwTnhySWNwVGRRY2g3enVJMUVwWlpGVDZQZmdVTFQ2WFRFZFdnWVdkOG5kTTM4REZPdkdEQjBjTnhvU2tRLU5pYXRfbVR5c2ZEX0NTMGtxNWlxanJxSnlpVFcyNThTMnM0elJMYmo4VWdoOElDRGRhT0V3d3VLNnRHWFh3V1JTVHhhTmhsUFJkSC03Sm5jNmYyazZhOEJ1VFJXQXJKRXpuendTX1ZNbFpmMmFWcE5qSTdKSm9XdXRaWEZMQzRWNGFQVHZTcFd4em9MNXlfVzU2VDJQUktYb1V1NUZ1TXpTR2hsbUdB?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-07T09:43:00Z",
-      "published_epoch": 1796636580,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Because I, the True Saint, was Banished, that Country is Done For! Anime Reveals Premiere Date, Theme Songs in New Trailer - Crunchyroll",
-      "summary_original": "Because I, the True Saint, was Banished, that Country is Done For! Anime Reveals Premiere Date, Theme Songs in New Trailer Crunchyroll",
-      "title_ar": "أنمي Because I, the True Saint, was Banished, that Country is Done For! يكشف تاريخ العرض وأغاني الافتتاح في المقطع الدعائي الجديد",
-      "summary_ar": "الإعلان الجديد للأنمي Because I, the True Saint, was Banished, that Country is Done For! يوضح تاريخ البث الأول وأغاني الافتتاح، وفقًا لـ Crunchyroll.",
       "youtube_id": null,
       "genres": [
         "Action"
