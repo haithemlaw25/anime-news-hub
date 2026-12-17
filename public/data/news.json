@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-17T14:40:16Z",
+  "last_updated": "2026-12-17T15:28:38Z",
   "articles": [
     {
       "id": "2ab30be0a7690bc5d09642e716bf2279",
       "url": "https://anilist.co/manga/221017",
       "source": "Light Novel Releases",
       "category": "novel",
-      "published_at": "2026-12-17T14:30:24Z",
-      "published_epoch": 1797517824,
+      "published_at": "2026-12-17T15:19:00Z",
+      "published_epoch": 1797520740,
       "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221017-aJSoo4XlaM20.jpg",
       "title_original": "New Light Novel Release: Amai Seifuku wo Matotte",
       "summary_original": "Selene Girls' Academy: a private school where sheltered maidens gather. Yura Inukai, newly enrolled in the academy's high school division, wants to change herself and takes her first step toward joining the White Rose Society, led by the revered student council president Ringo Hijirikawa. But just then, a cool, beautiful girl appears before her and proclaims: \"You'll join the Marshmallow Society.\" Still puzzled, Yura knocks on the White Rose Society's door, only to be told they aren't taking new members. That's when the mysterious girl, Hina Miyuki, takes Yura's hand and reveals her radical plan: to take down the White Rose Society, all while posing as a peaceful little society that hands out marshmallows after school. Hina's recruitment attempts are overbearing, nonsensical and...",
@@ -60,10 +60,7 @@
       "summary_ar": "أعلن فريق الأنمي Spirit Circle عن مشاركة مشهد الافتتاح الرسمي عبر منصة Crunchyroll.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Comedy",
-        "Romance",
-        "Sci-Fi"
+        "Supernatural"
       ],
       "score": null,
       "isNSFW": false,
@@ -108,8 +105,6 @@
       "summary_ar": "أعلنت شركة Molotov عن بث النسخة الفرنسية من سلسلة Dragon Ball Daima مباشرةً وعلى الإعادة عبر قناة Gulli، وهي النسخة الأولى المدبلجة بالفرنسية للموسم المكوّن من 20 حلقة من إنتاج Toei Animation.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Adventure",
         "Fantasy"
       ],
       "score": null,
@@ -152,10 +147,7 @@
       "summary_ar": "في مؤتمر NYCC، أجرت شبكة Anime News Network مقابلة مع الممثلين مات هيل، صامويل فنسنت، وماثيو إريكسون الذين سيعودون لتقديم الدوبلاج لسلسلة Mobile Suit Gundam SEED FREEDOM، وهو الجزء الأحدث من سلسلة Gundam.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Drama",
-        "Sci-Fi",
-        "Romance"
+        "Sci-Fi"
       ],
       "score": null,
       "isNSFW": false,
@@ -6645,6 +6637,7 @@
       ],
       "score": null,
       "isNSFW": false,
+      "is_adult": false,
       "work_info": null
     },
     {
@@ -6663,47 +6656,6 @@
       "genres": [
         "Drama",
         "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "work_info": {
-        "anilist_id": 200929,
-        "mal_id": 62844,
-        "title_en": "The Apothecary Diaries: The Late Lady’s Treasure",
-        "title_romaji": "Kusuriya no Hitorigoto: Bouhi no Hihou",
-        "title_native": "薬屋のひとりごと 亡妃の秘宝",
-        "format": "MOVIE",
-        "episodes": 1,
-        "chapters": null,
-        "status": "FINISHED",
-        "score": 76,
-        "studio_or_author": "TOHO animation STUDIO",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200929-dx3hnftE7K7C.jpg",
-        "genres": [
-          "Drama",
-          "Mystery"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/anime/200929",
-        "mal_url": "https://myanimelist.net/anime/62844",
-        "trailer_url": "https://www.youtube.com/watch?v=1riTxHHBTX4"
-      }
-    },
-    {
-      "id": "284cb0e055dbfbf79a55ab164dfee3c3",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOazlIaU1GWXo2VEYwVW9ZS0Z3U0ZaajN5cGZJeWl2MnMtbVJ5OFoyRXFoSnE4ejZqWkF5bFlQN3JOWU54QnlMTERWbnJUQVdPbTZkRjdnYWRVajd6azNPdlVvczhEWDRvY1NWX2JKZ3pPU08tSEJkT1dCQ095NThzOFRNN0JCSS1McHBwXzF6S05uNlVQeFVmdjJtUU4?oc=5",
-      "source": "Manhwa Community Feed",
-      "category": "manhwa",
-      "published_at": "2026-12-14T14:32:10Z",
-      "published_epoch": 1797258730,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
-      "title_original": "[Question] Would you rather be a cultivator or a knight? - Reddit",
-      "summary_original": "[Question] Would you rather be a cultivator or a knight? Reddit",
-      "title_ar": "[سؤال] هل تفضل أن تكون مزارعا أم فارسا؟ - رديت",
-      "summary_ar": "[سؤال] هل تفضل أن تكون مزارعا أم فارسا؟ رديت",
-      "youtube_id": null,
-      "genres": [
-        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -7036,7 +6988,7 @@
     {
       "id": "9715d9674adaba3c25ffe704c6c258d1",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HM3E4M1JXV29TWG5KQVE4Z3h3eVVMWUZWQVZJckc0bkdlcTlVaUlZZGI0WlhwWllVek5qTzdlUjltWEU4RlU2LTBpazFxdXE2bGRoNVh6VFUtSWs?oc=5",
-      "source": "Donghua Reviews",
+      "source": "Donghua News",
       "category": "donghua",
       "published_at": "2026-12-14T01:15:00Z",
       "published_epoch": 1797210900,
@@ -7312,27 +7264,6 @@
       "work_info": null
     },
     {
-      "id": "013062bb676e524f63e96d1460d38c25",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4QUdTc25Pem5ud1J5eUFUNy1Xb1pLY0RjN2ZJdjRLY0pMNHg1TC15eXBkdHpsSmY1Sm43dnk0UHBENnlDY3RJTE96N21WZWhleTYxVHBNQ09TQlRWVEx4YXdB?oc=5",
-      "source": "Korean Webtoon News",
-      "category": "manhwa",
-      "published_at": "2026-12-13T13:00:00Z",
-      "published_epoch": 1797166800,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
-      "title_original": "Best Manhwa of All Time: Our Top 25 Korean Webtoons - FuransuJapon",
-      "summary_original": "Best Manhwa of All Time: Our Top 25 Korean Webtoons FuransuJapon",
-      "title_ar": "أفضل مانهوا على الإطلاق: أفضل 25 ويبتون كوري لدينا - FuransuJapon",
-      "summary_ar": "أفضل مانهوا على الإطلاق: أفضل 25 ويبتون كوري لدينا FuransuJapon",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "c6443ef1765d06a41f94655c6410b69d",
       "url": "https://www.animenewsnetwork.com/news/2026-12-13/asato-asato-yaebuki-kikan-novels-get-manga-adaptation/.244739",
       "source": "Anime News Network",
@@ -7396,27 +7327,6 @@
       "work_info": null
     },
     {
-      "id": "8da65e281cbd51469b5327c55c773573",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95b1p0a3FqWHlOdVlMTGhSQ1ZkaVE4ajcwWTdXLTVpN0lRZkF2V3ByQi1ET2hXUVB5RHRzNXp5ekRzNXJmandvQUZlOXJLZw?oc=5",
-      "source": "MAL Manga",
-      "category": "anime",
-      "published_at": "2026-12-13T09:02:55Z",
-      "published_epoch": 1797152575,
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797151853-cbbb67a9462c01d1d12831376bd737f5.jpeg",
-      "title_original": "'Matsurika Kanriden' Reveals Supporting Cast Pair, Ending Theme, Second Promo - MyAnimeList.net",
-      "summary_original": "'Matsurika Kanriden' Reveals Supporting Cast Pair, Ending Theme, Second Promo MyAnimeList.net",
-      "title_ar": "يُكشف عن زوج من أدوار الدعم، واغنية النهاية، والبروما الثانية لـ Matsurika Kanriden",
-      "summary_ar": "أفشيت MyAnimeList.net تفاصيل جديدة حول الأنمي Matsurika Kanriden، بما في ذلك زوج من أدوار الدعم، أغنية النهاية، والبروما الثانية، مع التركيز على عناصر المغامرة والخيال.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "73d17aea9beec6bf1f4ee412132624bf",
       "url": "https://www.animenewsnetwork.com/news/2026-12-13/isshiki-san-wants-to-know-about-love-anime-reveals-ending-theme-artist-january-7-debut/.244730",
       "source": "Anime News Network",
@@ -7431,6 +7341,27 @@
       "youtube_id": null,
       "genres": [
         "Romance"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "9bdd53fce32e4cee1b9bf0f60f9fd012",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWDZBUjFMR1RnWExZd2g5TVFuak5yTFZoNXNQT1gwd2ZkRmR0QzdoMERqbU9JSHJCd2x3VzRjQjIwZy02VXM5d2NPWjctdlNwQkNWdS0yRFFYVW9hNXJ0MEttS2ZKYmR0RDRuQkpiTklGTlBMZnBDR0ljMlVMY0lzS2drN29aZmR6VUtWemlBbHgyblF5WkgtZkJiamtPbkFjSlpIV2JvcEFkQld2bGUydTJQdmxWUlVYOEdoNGYyaDZzZ005T1N5VExvVkVFM3Q4MktGcHVrRjRYWEk?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-13T06:20:00Z",
+      "published_epoch": 1797142800,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Matsurika Kanriden Anime Reveals Premiere Date, Ending Theme Song in New Trailer - Crunchyroll",
+      "summary_original": "Matsurika Kanriden Anime Reveals Premiere Date, Ending Theme Song in New Trailer Crunchyroll",
+      "title_ar": "Matsurika Kanriden Anime يكشف تاريخ العرض، وأغنية النهاية في ترويج جديد - Crunchyroll",
+      "summary_ar": "كشف أنمي Matsurika Kanriden تاريخ العرض، وأغنية النهاية في ترويج جديد على Crunchyroll.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -7727,6 +7658,27 @@
       "youtube_id": null,
       "genres": [
         "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "f4df2d1bfd7bb56cd4d35ac048b3a28b",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTHk4dzExb1ZxTmxwMVU3UktNUVROU1FiUTRGRXN4YmJtRnlSVy1fUzNMTHk3bGZubDJIX0d6UElrcTlGYVhoRmdmNDE3QklGcThieVFrNTNQRVFqOGxXV01Gc2xERWpTTWV6REJrZkN6b21JYmNkNWxMRElmdVdIczROUXZVeUVSUmJiU1o4dWxub1ExWHc3UEVn?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-12T07:00:00Z",
+      "published_epoch": 1797058800,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHA/youtube/tvlnX7dBve0.jpg",
+      "title_original": "YAIBA: Samurai Legend Season 2 Anime Releases Main Trailer - Crunchyroll",
+      "summary_original": "YAIBA: Samurai Legend Season 2 Anime Releases Main Trailer Crunchyroll",
+      "title_ar": "YAIBA: Samurai Legend Season 2 Anime تطلق العرض الرئيسي - Crunchyroll",
+      "summary_ar": "YAIBA: Samurai Legend الموسم الثاني من الأنمي يُصدر العرض الترويجي الرئيسي Crunchyroll",
+      "youtube_id": null,
+      "genres": [
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -8533,9 +8485,7 @@
       "summary_ar": "كشفت سلسلة Nabe ni Tama wo Ukenagara عن إضافة طاقم تمثيلي جديد، وفريق عمل محدث، وأغاني الافتتاح والخاتمة، بالإضافة إلى عرض ترويجي رئيسي جديد على موقع MyAnimeList.net.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Slice of Life",
-        "Romance"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -8575,27 +8525,6 @@
       "summary_original": "KERORO☆ Anime Releases Cour 2 Announcement Video featuring Oisicle Melonpan Ending Song Crunchyroll",
       "title_ar": "أنيمي KERORO☆ يصدر فيديو إعلان الفصل الثاني مع أغنية النهاية 'Oisicle Melonpan' - Crunchyroll",
       "summary_ar": "أنيمي KERORO☆ يطلق فيديو إعلان الفصل الثاني مع أغنية النهاية Oisicle Melonpan على Crunchyroll.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "a6f8db73ca3d197c896ebfa4063d76f2",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vcjFicjFyN05hdDU1a2ppWFFYZFRta2NQUmlZeHltYnpDWGRyT09SbXE0STNNYkhWTzN0bmhVR19pOFFLRVB2UUMtVm1wQWhkb0tOODJMUXA0N0k?oc=5",
-      "source": "Korean Webtoon News",
-      "category": "manhwa",
-      "published_at": "2026-12-10T00:52:28Z",
-      "published_epoch": 1796863948,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
-      "title_original": "Naver Webtoon’s ‘Fogland’ Brings 36 Merchandise Items to Yongsan Pop-Up, Opening on the 10th - 씨네플레이",
-      "summary_original": "Naver Webtoon’s ‘Fogland’ Brings 36 Merchandise Items to Yongsan Pop-Up, Opening on the 10th 씨네플레이",
-      "title_ar": "ويب تون نافر 'Fogland' يطرح 36 منتجًا في متجر يونسون المؤقت، يفتح في العاشر",
-      "summary_ar": "ويب تون نافر 'Fogland' يقدم 36 عنصرًا من البضائع في متجر يونسون المؤقت، يفتح في العاشر حسب سي ني بلاي.",
       "youtube_id": null,
       "genres": [
         "Action"
@@ -8746,6 +8675,48 @@
       "youtube_id": null,
       "genres": [
         "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "58b2e9813c8d8560f55b8c5d433007f3",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByOTNlNFNKZG51S2YtV0VMVEdXTFVLckR4VnhBNUJDZlNfeE52Vm8tbDdOb1RFYVM2UTFodzRoVVFsN291OTcwRUNreFFtOXNQLWl2bFg2a05TTU1ZMnlrSnFUb1NqOE14N3YxN0c1dEZyX19RVjBzdGhn0gGOAUFVX3lxTE03UTRVZXROaEpwanRCaHdaRTJtS3ZsdFNWbWR3U3R5blJxZjlYMm9HUTNGXzlneG1qUGJGX2N2bnR0X2lFNnVNZG1XUFkxZ0dBdUZ3Y3FQQjVvRUFMR1QwS1VUTmNGYTRxMWJjUFNFb1I0N3RlcV9ydzFFeVBOWTUzR0trcFhjNUZacXVpcmc?oc=5",
+      "source": "Korean Webtoon News",
+      "category": "manhwa",
+      "published_at": "2026-12-09T01:16:00Z",
+      "published_epoch": 1796778960,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
+      "title_original": "Naver Webtoon to expand merchandise offerings after pop-ups draw 65,000 - Chosunbiz",
+      "summary_original": "Naver Webtoon to expand merchandise offerings after pop-ups draw 65,000 Chosunbiz",
+      "title_ar": "Naver Webtoon ستوسّع عروض البضائع بعد جذب 65,000 زائر في الفعاليات - Chosunbiz",
+      "summary_ar": "Naver Webtoon ستوسّع عروض البضائع بعد جذب 65,000 زائر في الفعاليات.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "6cf3ecd19e0c31c63f54ccc7eac723b6",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZGVEX0tyZnVXY2RaNFo1bG1hTGJhTTRqUHVWOGx0dWRiWmpCZVRDamM5MWQ1MkdJbVNiUXd1eHdBOU1VendxQ1NLQzRaeGFZVWhKS1lzTVBqWlpwZUlLS3BpeTYxUUt1Q0RZdWN1cnBYTGpDeWVPV1BRYjl6MHFBRm56eHVYOTJxeXZvM3JobVQ1YWMxZURQZldiR3ZVYy0tM0lxZjIzM2NDb0hLRHphcl9EbS1id1JqOUQyN0lJZHdyNjlHMVRyYw?oc=5",
+      "source": "ANN Manga",
+      "category": "manga",
+      "published_at": "2026-12-09T00:00:00Z",
+      "published_epoch": 1796774400,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNjRlM2IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMxMGI5ODEiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMTBiOTgxIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzEwYjk4MSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5HQTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "The Invisible Man and His Soon-to-Be Wife's Iwatobineko Launches New Manga - Anime News Network",
+      "summary_original": "The Invisible Man and His Soon-to-Be Wife's Iwatobineko Launches New Manga Anime News Network",
+      "title_ar": "الرجل الخفي وزوجته المستقبلية إيواتوبينيكو يطلقان مانغا جديدة - شبكة أخبار الأنمي",
+      "summary_ar": "الرجل الخفي وزوجته المستقبلية إيواتوبينيكو يطلقان مانغا جديدة لشبكة أخبار الأنمي",
+      "youtube_id": null,
+      "genres": [
+        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
