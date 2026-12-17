@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-17T13:51:28Z",
+  "last_updated": "2026-12-17T14:40:16Z",
   "articles": [
     {
       "id": "2ab30be0a7690bc5d09642e716bf2279",
       "url": "https://anilist.co/manga/221017",
       "source": "Light Novel Releases",
       "category": "novel",
-      "published_at": "2026-12-17T13:41:54Z",
-      "published_epoch": 1797514914,
+      "published_at": "2026-12-17T14:30:24Z",
+      "published_epoch": 1797517824,
       "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221017-aJSoo4XlaM20.jpg",
       "title_original": "New Light Novel Release: Amai Seifuku wo Matotte",
       "summary_original": "Selene Girls' Academy: a private school where sheltered maidens gather. Yura Inukai, newly enrolled in the academy's high school division, wants to change herself and takes her first step toward joining the White Rose Society, led by the revered student council president Ringo Hijirikawa. But just then, a cool, beautiful girl appears before her and proclaims: \"You'll join the Marshmallow Society.\" Still puzzled, Yura knocks on the White Rose Society's door, only to be told they aren't taking new members. That's when the mysterious girl, Hina Miyuki, takes Yura's hand and reveals her radical plan: to take down the White Rose Society, all while posing as a peaceful little society that hands out marshmallows after school. Hina's recruitment attempts are overbearing, nonsensical and...",
@@ -47,6 +47,146 @@
       }
     },
     {
+      "id": "578914b1387f015c59e37ec3d240d15f",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX2JmWFM0elBBWU0zd0dPT1dQRExMZUZGbjJ1bW5Tak15YmItam1pSjNlUVJJNlZJOWlGaDJaVzZKa1JNRFN5Nl8xUlNrWk1CaEpKMXA2ZnlkQ3FUdWhreGViRXJNU1o1TVRmLVRmTF96eVc1VXdGUVQtWjE2d3J6ZWRaSGR4bDNBUVRxdzJQbEZndw?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-17T14:25:00Z",
+      "published_epoch": 1797517500,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
+      "title_original": "Spirit Circle Anime Shares Opening Animation Sequence - Crunchyroll",
+      "summary_original": "Spirit Circle Anime Shares Opening Animation Sequence Crunchyroll",
+      "title_ar": "مسلسل الأنمي Spirit Circle يشارك مشهد الافتتاح - Crunchyroll",
+      "summary_ar": "أعلن فريق الأنمي Spirit Circle عن مشاركة مشهد الافتتاح الرسمي عبر منصة Crunchyroll.",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 219548,
+        "mal_id": 65323,
+        "title_en": "Spirit Circle",
+        "title_romaji": "Spirit Circle",
+        "title_native": "スピリットサークル",
+        "format": "TV",
+        "episodes": 18,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "studio_or_author": "EOTA",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Romance",
+          "Sci-Fi",
+          "Supernatural"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/219548",
+        "mal_url": "https://myanimelist.net/anime/65323",
+        "trailer_url": "https://www.youtube.com/watch?v=gpmQFJ8Rvh8"
+      }
+    },
+    {
+      "id": "e702c5c440f75bacdf9ec1a3e250b257",
+      "url": "https://www.animenewsnetwork.com/press-release/2026-12-17/molotov-announces-dragon-ball-daima-in-french-live-and-on-replay-through-gulli/.244448",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-17T14:05:00Z",
+      "published_epoch": 1797516300,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHH/cms/press-release.2/244448/animenewsnetwork-r183-molotov-350x200.png.jpg",
+      "title_original": "Molotov Announces Dragon Ball Daima in French, Live and on Replay Through Gulli",
+      "summary_original": "FOR IMMEDIATE RELEASEMolotov Announces Dragon Ball Daima in French, Live and on Replay Through GulliThe first French dub of the 20-episode Toei Animation...",
+      "title_ar": "Molotov تعلن عن بث Dragon Ball Daima بالفرنسية مباشرة وعلى الإعادة عبر قناة Gulli",
+      "summary_ar": "أعلنت شركة Molotov عن بث النسخة الفرنسية من سلسلة Dragon Ball Daima مباشرةً وعلى الإعادة عبر قناة Gulli، وهي النسخة الأولى المدبلجة بالفرنسية للموسم المكوّن من 20 حلقة من إنتاج Toei Animation.",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 170083,
+        "mal_id": 56894,
+        "title_en": "Dragon Ball DAIMA",
+        "title_romaji": "Dragon Ball DAIMA",
+        "title_native": "ドラゴンボールDAIMA",
+        "format": "TV",
+        "episodes": 20,
+        "chapters": null,
+        "status": "FINISHED",
+        "score": 75,
+        "studio_or_author": "Akira Toriyama",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx170083-GTwRrhTApcLR.png",
+        "genres": [
+          "Action",
+          "Adventure"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/170083",
+        "mal_url": "https://myanimelist.net/anime/56894",
+        "trailer_url": "https://www.youtube.com/watch?v=ezbYAglQoxI"
+      }
+    },
+    {
+      "id": "43a39096b4097195d740b8e83f8c450b",
+      "url": "https://www.animenewsnetwork.com/convention/2026/all-the-news-and-reviews-from-new-york-comic-con/getting-the-dub-cast-back-together-for-gundam-seed-freedom-zero/.243537",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-17T14:00:00Z",
+      "published_epoch": 1797516000,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gOD/cms/interview/243537/04-mobile-suit-gundam-seed-freedom-zero-at-nycc.png.jpg",
+      "title_original": "Getting The Dub Cast Back Together For Gundam Seed FREEDOM ZERO",
+      "summary_original": "The newest Gundam installment, Gundam Seed FREEDOM ZERO , will bring back Matt Hill, Samuel Vincent, and Matthew Erickson. At NYCC, Anime News Network sat down with these industry veterans to talk about their past with the franchise and their excitement about returning.",
+      "title_ar": "إعادة جمع طاقم الدوبلاج لسلسلة Gundam Seed FREEDOM ZERO",
+      "summary_ar": "في مؤتمر NYCC، أجرت شبكة Anime News Network مقابلة مع الممثلين مات هيل، صامويل فنسنت، وماثيو إريكسون الذين سيعودون لتقديم الدوبلاج لسلسلة Mobile Suit Gundam SEED FREEDOM، وهو الجزء الأحدث من سلسلة Gundam.",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi",
+        "Romance"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 134761,
+        "mal_id": 49073,
+        "title_en": "Mobile Suit Gundam SEED FREEDOM",
+        "title_romaji": "Kidou Senshi Gundam SEED FREEDOM",
+        "title_native": "機動戦士ガンダムSEED FREEDOM",
+        "format": "MOVIE",
+        "episodes": 1,
+        "chapters": null,
+        "status": "FINISHED",
+        "score": 72,
+        "studio_or_author": "Sunrise",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx134761-UCVG3V6t6gJq.jpg",
+        "genres": [
+          "Action",
+          "Drama",
+          "Mecha",
+          "Romance",
+          "Sci-Fi"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/134761",
+        "mal_url": "https://myanimelist.net/anime/49073",
+        "trailer_url": "https://www.youtube.com/watch?v=Gsj6ToFTGgc"
+      }
+    },
+    {
       "id": "7b10d2df5920a11dcc46bc07423e9a53",
       "url": "https://www.animenewsnetwork.com/review/the-world-strongest-witch/episode-11/.244912",
       "source": "Anime News Network",
@@ -60,10 +200,9 @@
       "summary_ar": "أخيرًا ما توقعت من أنمي LitRPG في عام 2026 هو نكتة مضحكة حقيقية عن درع بنكي، لا تلعب فقط بالتحيز الجنسي الذي يدعي أنه ينتقده.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Comedy",
         "Fantasy",
-        "Adventure"
+        "Adventure",
+        "Comedy"
       ],
       "score": null,
       "isNSFW": false,
@@ -107,8 +246,6 @@
       "youtube_id": null,
       "genres": [
         "Action",
-        "Adventure",
-        "Fantasy",
         "Isekai"
       ],
       "score": null,
@@ -6592,6 +6729,7 @@
       ],
       "score": null,
       "isNSFW": false,
+      "is_adult": false,
       "work_info": null
     },
     {
@@ -6634,6 +6772,7 @@
       ],
       "score": null,
       "isNSFW": false,
+      "is_adult": false,
       "work_info": null
     },
     {
@@ -7574,6 +7713,27 @@
       "work_info": null
     },
     {
+      "id": "1feaf2c1d3214962dd2ec61860fb7e56",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTVdMT1p0S0NvcGkyUHJVZEFSekpqb3lhMGowTXF3SDZPd3p0c2Rkbk51V2tqcWxhTUc4Q1pWVklGemhhanVwNnhOOC12Ri1BOU9KLXJQM0k1YkVmdmhnWTNLQW9iWjdSNGsyNE1yaVNjYXdSMXllRlpfbUd2MnNvVUdHMlRWUlg2TEtlWjhtYXl2bW5GRkRaeGNfWUtEaURQ?oc=5",
+      "source": "Donghua Community Feed",
+      "category": "donghua",
+      "published_at": "2026-12-12T07:51:06Z",
+      "published_epoch": 1797061866,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiM4YjVjZjYiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjOGI1Y2Y2IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzhiNWNmNiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5ET05HSFVBPC90ZXh0Pjx0ZXh0IHg9IjQwMCIgeT0iMjc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgbGV0dGVyLXNwYWNpbmc9IjIiPk9UQUtVIE5FV1MgSFVCPC90ZXh0Pjwvc3ZnPg==",
+      "title_original": "Tang San model has been optimized in Soul Land 3 trailer - Reddit",
+      "summary_original": "Tang San model has been optimized in Soul Land 3 trailer Reddit",
+      "title_ar": "تم تحسين نموذج Tang San في المقطع الدعائي لـ Soul Land 3 - Reddit",
+      "summary_ar": "تم تحسين نموذج Tang San في مقطع Reddit للعبة Soul Land 3",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "d3e5bbaa9ae2a8159d838e352cea57d9",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JS0NWQ0pXTjc4SWxuYjBmR3FJZVZjVkZsc2tHSG9oWi1FbUJWVHlwdkMwWjZ5MmJBMl9VbDBjMzlySF9BUmtjb1NCUndkZw?oc=5",
       "source": "MAL Manga",
@@ -8267,9 +8427,6 @@
       "summary_ar": "يعلن أنمي Cour 2 من سلسلة \"Though I Am an Inept Villainess\" تاريخ العرض الأولي في 10 يناير عبر مقطع جديد على Crunchyroll.",
       "youtube_id": null,
       "genres": [
-        "Romance",
-        "Fantasy",
-        "Comedy",
         "Isekai"
       ],
       "score": null,
@@ -8363,6 +8520,29 @@
       "work_info": null
     },
     {
+      "id": "2cf53d90cbe7f87f03fb651487ab0cca",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1CNmxWQ2JyNWtMRG1BZXYwbWJVQVdXOHR4bVUyTHU4X1REV1RNQkNVUWhYVmJzNk9DeHJPQlNPSU5kUk9pQ1hNZjI0UHo1Zw?oc=5",
+      "source": "MAL Manga",
+      "category": "anime",
+      "published_at": "2026-12-10T09:52:05Z",
+      "published_epoch": 1796896325,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "'Nabe ni Tama wo Ukenagara' Reveals Additional Cast, Staff, Theme Songs, Main Promo - MyAnimeList.net",
+      "summary_original": "'Nabe ni Tama wo Ukenagara' Reveals Additional Cast, Staff, Theme Songs, Main Promo MyAnimeList.net",
+      "title_ar": "'Nabe ni Tama wo Ukenagara' تكشف عن طاقم إضافي، طاقم العمل، أغاني الفتح، والعرض الترويجي الرئيسي",
+      "summary_ar": "كشفت سلسلة Nabe ni Tama wo Ukenagara عن إضافة طاقم تمثيلي جديد، وفريق عمل محدث، وأغاني الافتتاح والخاتمة، بالإضافة إلى عرض ترويجي رئيسي جديد على موقع MyAnimeList.net.",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Romance"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "571dafe97661725444c29b0eac27278b",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY25GZFZVODBfc1pDbHZjNHZTMTliTGU2TUVOQV84b0hZSExDQTh1dG5WZ0pQTXBrUGlXNDNiUDlyRE5nNWpWR0xxRk1uQmx3T2lpM0tMTHNTenlUOUdDRXltRmNXNi1mUmR6Z0J5Vm5tTGViTkdBOUt2X1JKMkRHeGZ4bDQ1QkU5SERHSUxhV0xuMUt4VV9uemdnUGhpV3pCZFpMa0tqWjJOYmtoTXRCSVo4RDVvX002ekRaRw?oc=5",
       "source": "Crunchyroll News",
@@ -8395,6 +8575,27 @@
       "summary_original": "KERORO☆ Anime Releases Cour 2 Announcement Video featuring Oisicle Melonpan Ending Song Crunchyroll",
       "title_ar": "أنيمي KERORO☆ يصدر فيديو إعلان الفصل الثاني مع أغنية النهاية 'Oisicle Melonpan' - Crunchyroll",
       "summary_ar": "أنيمي KERORO☆ يطلق فيديو إعلان الفصل الثاني مع أغنية النهاية Oisicle Melonpan على Crunchyroll.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "a6f8db73ca3d197c896ebfa4063d76f2",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vcjFicjFyN05hdDU1a2ppWFFYZFRta2NQUmlZeHltYnpDWGRyT09SbXE0STNNYkhWTzN0bmhVR19pOFFLRVB2UUMtVm1wQWhkb0tOODJMUXA0N0k?oc=5",
+      "source": "Korean Webtoon News",
+      "category": "manhwa",
+      "published_at": "2026-12-10T00:52:28Z",
+      "published_epoch": 1796863948,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
+      "title_original": "Naver Webtoon’s ‘Fogland’ Brings 36 Merchandise Items to Yongsan Pop-Up, Opening on the 10th - 씨네플레이",
+      "summary_original": "Naver Webtoon’s ‘Fogland’ Brings 36 Merchandise Items to Yongsan Pop-Up, Opening on the 10th 씨네플레이",
+      "title_ar": "ويب تون نافر 'Fogland' يطرح 36 منتجًا في متجر يونسون المؤقت، يفتح في العاشر",
+      "summary_ar": "ويب تون نافر 'Fogland' يقدم 36 عنصرًا من البضائع في متجر يونسون المؤقت، يفتح في العاشر حسب سي ني بلاي.",
       "youtube_id": null,
       "genres": [
         "Action"
@@ -8545,132 +8746,6 @@
       "youtube_id": null,
       "genres": [
         "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "58b2e9813c8d8560f55b8c5d433007f3",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByOTNlNFNKZG51S2YtV0VMVEdXTFVLckR4VnhBNUJDZlNfeE52Vm8tbDdOb1RFYVM2UTFodzRoVVFsN291OTcwRUNreFFtOXNQLWl2bFg2a05TTU1ZMnlrSnFUb1NqOE14N3YxN0c1dEZyX19RVjBzdGhn0gGOAUFVX3lxTE03UTRVZXROaEpwanRCaHdaRTJtS3ZsdFNWbWR3U3R5blJxZjlYMm9HUTNGXzlneG1qUGJGX2N2bnR0X2lFNnVNZG1XUFkxZ0dBdUZ3Y3FQQjVvRUFMR1QwS1VUTmNGYTRxMWJjUFNFb1I0N3RlcV9ydzFFeVBOWTUzR0trcFhjNUZacXVpcmc?oc=5",
-      "source": "Korean Webtoon News",
-      "category": "manhwa",
-      "published_at": "2026-12-09T01:16:00Z",
-      "published_epoch": 1796778960,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
-      "title_original": "Naver Webtoon to expand merchandise offerings after pop-ups draw 65,000 - Chosunbiz",
-      "summary_original": "Naver Webtoon to expand merchandise offerings after pop-ups draw 65,000 Chosunbiz",
-      "title_ar": "Naver Webtoon ستوسّع عروض البضائع بعد جذب 65,000 زائر في الفعاليات - Chosunbiz",
-      "summary_ar": "Naver Webtoon ستوسّع عروض البضائع بعد جذب 65,000 زائر في الفعاليات.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "6cf3ecd19e0c31c63f54ccc7eac723b6",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZGVEX0tyZnVXY2RaNFo1bG1hTGJhTTRqUHVWOGx0dWRiWmpCZVRDamM5MWQ1MkdJbVNiUXd1eHdBOU1VendxQ1NLQzRaeGFZVWhKS1lzTVBqWlpwZUlLS3BpeTYxUUt1Q0RZdWN1cnBYTGpDeWVPV1BRYjl6MHFBRm56eHVYOTJxeXZvM3JobVQ1YWMxZURQZldiR3ZVYy0tM0lxZjIzM2NDb0hLRHphcl9EbS1id1JqOUQyN0lJZHdyNjlHMVRyYw?oc=5",
-      "source": "ANN Manga",
-      "category": "manga",
-      "published_at": "2026-12-09T00:00:00Z",
-      "published_epoch": 1796774400,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNjRlM2IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMxMGI5ODEiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMTBiOTgxIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzEwYjk4MSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5HQTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "The Invisible Man and His Soon-to-Be Wife's Iwatobineko Launches New Manga - Anime News Network",
-      "summary_original": "The Invisible Man and His Soon-to-Be Wife's Iwatobineko Launches New Manga Anime News Network",
-      "title_ar": "الرجل الخفي وزوجته المستقبلية إيواتوبينيكو يطلقان مانغا جديدة - شبكة أخبار الأنمي",
-      "summary_ar": "الرجل الخفي وزوجته المستقبلية إيواتوبينيكو يطلقان مانغا جديدة لشبكة أخبار الأنمي",
-      "youtube_id": null,
-      "genres": [
-        "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "69d4a3dccc67b38364be79fa4349ea2e",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOEVzY2xqYkpleFFYRXZBSG1IaHVRVjlPR041QjhEVGtyM01iZW4tZWtiY3dQcG5sQ2RPT3RveFFMTllBMmJCcUhwMHFLMWVld0gzZUlUNWl2Y3daZkZCSDA4RGZSSzdZdS1nVVRHRkFMWDIyVTg4WkVXd3dhbWNaRzA1SWdfWW50c0xZQ09yV0ZSSEY0emdsc3M1bVVuSk5Td1huZGJwTXJzczlaQTZjaFdDS0VZZ2lSdHptQ3llTXhCSzh5d1JfWkdYcVNOZw?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-08T17:00:00Z",
-      "published_epoch": 1796749200,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "A Returner's Magic Should Be Special Director Taishi Kawaguchi on His Traditional Approach to Directing - Crunchyroll",
-      "summary_original": "A Returner's Magic Should Be Special Director Taishi Kawaguchi on His Traditional Approach to Directing Crunchyroll",
-      "title_ar": "يجب أن يكون سحر العائد هو المخرج الخاص تايشي كاواجوتشي في منهجه التقليدي في الإخراج - Crunchyroll",
-      "summary_ar": "يجب أن يكون سحر العائد هو المخرج الخاص تايشي كاواجوتشي في أسلوبه التقليدي في إخراج Crunchyroll",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "7c589f3fcb76cb1a68daf72829135718",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mV3BsOVFCbHAzc2ItUHRlMDRVTDBjWWtnQjlhRU1jeGs0WHFodlp0VVlZN0JMdElpRnZDSmlpOEVHdkhLWkctWG96d0pfdw?oc=5",
-      "source": "MAL Manga",
-      "category": "anime",
-      "published_at": "2026-12-08T10:24:40Z",
-      "published_epoch": 1796725480,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Jun Maeda, Creator of 'Kanon' and 'Clannad', Dies at 51 - MyAnimeList.net",
-      "summary_original": "Jun Maeda, Creator of 'Kanon' and 'Clannad', Dies at 51 MyAnimeList.net",
-      "title_ar": "وفاة جون مايدا، مبتكر مسلسلي \"Kanon\" و\"Clannad\" عن عمر يناهز 51 عامًا - MyAnimeList.net",
-      "summary_ar": "وفاة جون مايدا، مبتكر مسلسلي \"Kanon\" و\"Clannad\" عن عمر يناهز 51 عامًا MyAnimeList.net",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "ce317c4d4fc9af906f5ca49f09ca7e95",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJQTVBGaG5BMzZob1dJU19nbVdvQ3B2b01TU3hURmNpOG55MlREZU5mYUZfdDVvTWdZRm9GZFFtVlBERTBWR0pURDNaVGFKOFpwbkZ2UjRRZ1B2cUdSWXY5MUkyNmFkSHk5a291akQ0bUZldFgyVXJ6Q1RiMFVrT3ZabmlmZnpQWW01VXo5T3Y0WUM4alZnWFRxQUZzaENDOTdqM0h6OVduUXJjV3RuaFZUYlBUR0VIN2VYTmkzTHV4dw?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-08T09:04:00Z",
-      "published_epoch": 1796720640,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Spirit Circle Anime Premieres on December 27, Will Stream on Crunchyroll - Crunchyroll",
-      "summary_original": "Spirit Circle Anime Premieres on December 27, Will Stream on Crunchyroll Crunchyroll",
-      "title_ar": "سيتم عرض أنمي Spirit Circle لأول مرة في 27 ديسمبر على Crunchyroll - Crunchyroll",
-      "summary_ar": "سيتم عرض أنمي Spirit Circle لأول مرة في 27 ديسمبر على Crunchyroll Crunchyroll",
-      "youtube_id": null,
-      "genres": [
-        "Supernatural"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "023a7b22ddd9c86620a8b66e7b21e4dd",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS1gxaUJFanhlWTc0TF9ac1NhQ0ZuN1cyd29oYjkyTGpCajFkWlU0TGdnT2gxNmVON0Uxa2xiSVdnN2ZkQlhBRXhKY0VPUXBVNWJfOHphMnlRRzh0b0dqU2pGdkJ1Yk9DOWN0UVhTZlQ4WHdwaHR0OFNmeC1sUGZ6UVZDV2J4akUyMUN0WWhCcXZ3Yzc2bVQ3bmpUMnU4UXAxVlFER1RLcDJWSmpkcGc?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-08T08:00:00Z",
-      "published_epoch": 1796716800,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Shangri-La Frontier Season 3 Anime Releases Main Trailer - Crunchyroll",
-      "summary_original": "Shangri-La Frontier Season 3 Anime Releases Main Trailer Crunchyroll",
-      "title_ar": "أنمي Shangri-La Frontier الموسم الثالث يُصدر العرض الترويجي الرئيسي - Crunchyroll",
-      "summary_ar": "Shangri-La Frontier الموسم الثالث من أنمي يُصدر العرض الدعائي الرئيسي لـ Crunchyroll",
-      "youtube_id": null,
-      "genres": [
-        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
