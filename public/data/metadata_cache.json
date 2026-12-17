@@ -283,8 +283,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220224": {
       "title": "One Way or Another 2",
@@ -294,8 +294,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220212": {
       "title": "Hidden Love",
@@ -305,8 +305,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220211": {
       "title": "Three-Body Animated Anthology: Parallel Realms",
@@ -316,8 +316,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220210": {
       "title": "Fei Ren Zai 3 Part 3",
@@ -327,8 +327,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220183": {
       "title": "Lanxi Zhen",
@@ -338,8 +338,8 @@
       "missing": [
         "description"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220182": {
       "title": "Ling Long: Luozi Wu Hui",
@@ -349,8 +349,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220181": {
       "title": "Ever Night 2",
@@ -360,8 +360,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220180": {
       "title": "Xian Wang de Richang Shenghuo 6",
@@ -371,8 +371,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:221141": {
       "title": "Nee Shinyuu. Kyou mo Kiss, Shiyokka?",
@@ -382,8 +382,8 @@
       "missing": [
         "description"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:221126": {
       "title": "Tenshi na Kanojo wa Aisaretai",
@@ -393,8 +393,8 @@
       "missing": [
         "description"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:221018": {
       "title": "Mahou Shoujo Shika Tatakaenai Sekai de, Maryoku Zero no Ore ga Kyuuseisha ni Naru made Mahou \"Shoujo\"  Tsukai no Shonen",
@@ -404,8 +404,8 @@
       "missing": [
         "description"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220991": {
       "title": "Akuyaku Reijou ni Zamaa Saretakunai node, Oshiro Tsutome no Koukyuu-tori wo Mezasu Hazu deshita",
@@ -415,8 +415,8 @@
       "missing": [
         "description"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220990": {
       "title": "Okazari no Sobahi desu ne? Wakarimashita. Douzo Watashi no Koto wa Hanattoite Kudasai!",
@@ -426,8 +426,8 @@
       "missing": [
         "description"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220989": {
       "title": "Ochikobore Dame Reijou wa Dekiai Sarete Umare Kawarimasu!? Homerareru no ga Ureshikute Ganbatte Itara Kikaku-gai no Sainou ga Kaika Shimashita",
@@ -437,8 +437,8 @@
       "missing": [
         "description"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220982": {
       "title": "Kono Yo wa Hito wo Korosu Sousakubutsu Darake",
@@ -447,7 +447,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220981": {
       "title": "Joshikousei ni Gamble wa Mada Hayai!",
@@ -456,7 +458,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220938": {
       "title": "Kifujintachi no Uwasa-banashi wa Kyou mo Tanoshii",
@@ -465,34 +469,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
-    },
-    "al:191656": {
-      "title": "Even the Student Council Has Its Holes!",
-      "category": "anime",
-      "anilist_id": 191656,
-      "mal_id": 61578,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:56125": {
-      "title": "Midori no Makibao",
-      "category": "manga",
-      "anilist_id": 56125,
-      "mal_id": 26125,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:209562": {
-      "title": "VERTEX FORCE",
-      "category": "anime",
-      "anilist_id": 209562,
-      "mal_id": 63764,
-      "missing": [
-        "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221027": {
       "title": "Haru no Arashi to Monster",
@@ -501,7 +480,9 @@
       "mal_id": 65758,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220983": {
       "title": "Exorcist no Kiyoshi-kun",
@@ -510,7 +491,9 @@
       "mal_id": 65737,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220974": {
       "title": "Suieibu Kanojo wa Kashidashi-chuu.",
@@ -519,7 +502,9 @@
       "mal_id": 65739,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220957": {
       "title": "Futsuu no Keionbu",
@@ -528,7 +513,9 @@
       "mal_id": 65712,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220953": {
       "title": "Crayon Shin-chan: Chichin o Puipui! Mahou no Aho New World",
@@ -537,7 +524,9 @@
       "mal_id": 65703,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220876": {
       "title": "Tensei Majo wa Horobi wo Tsugeru",
@@ -546,7 +535,9 @@
       "mal_id": 65693,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220874": {
       "title": "Black Night Parade",
@@ -555,7 +546,9 @@
       "mal_id": 65694,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220827": {
       "title": "Ogami Tsumiki to Kinichijou.",
@@ -564,7 +557,9 @@
       "mal_id": 65680,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220733": {
       "title": "Hinekure Kishi to Fuwafuwa Hime-sama: Kojou Gurashi to Chiisana Ouchi",
@@ -573,7 +568,9 @@
       "mal_id": 65653,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220722": {
       "title": "Kuru Hi mo Neko Me~waku",
@@ -582,7 +579,9 @@
       "mal_id": 65608,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220698": {
       "title": "Douluo Dalu 3: Longwang Chuanshuo",
@@ -591,7 +590,9 @@
       "mal_id": 65641,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220665": {
       "title": "Onegai AiPri 2",
@@ -600,7 +601,9 @@
       "mal_id": 65658,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220625": {
       "title": "Sotsugyou Album no Kanojotachi",
@@ -609,7 +612,9 @@
       "mal_id": 65622,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221177": {
       "title": "Neukdaega Natanatda!",
@@ -618,7 +623,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221176": {
       "title": "Bulsunchwihyang",
@@ -627,7 +634,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221174": {
       "title": "Angnyeoneun Aganimeul Jikyeoyo!",
@@ -636,7 +645,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221168": {
       "title": "THE A-MEN",
@@ -646,7 +657,9 @@
       "missing": [
         "description",
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221152": {
       "title": "Bloody Blush Baby",
@@ -655,7 +668,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221151": {
       "title": "Decompression",
@@ -664,7 +679,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221149": {
       "title": "Cichlid",

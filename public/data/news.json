@@ -1,6 +1,30 @@
 {
-  "last_updated": "2026-12-17T23:10:27Z",
+  "last_updated": "2026-12-17T23:45:52Z",
   "articles": [
+    {
+      "id": "60a7bf4adf308e5589c11da69c4c9bb5",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWWd4WHJFc3dHZHcxVmlqYlFvRGp2c1U2RF91c3o2U3pqWVh6WTN0QTJQRlhPVEJ2MGZWT0hVNmVVTmFtV0t3ZWFfNVZBT0IzbkRZNUxRVXItcjVfSnFLdlZpQlY5a3FoaW1hcVVwc1VjeGJXczQyYjI1T1MtcFl1VUdGcnp1THp5Z3NxQjlfbEE1V3pOMGVWVC15b2Zza3czbU9j?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-17T23:11:00Z",
+      "published_epoch": 1797549060,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Hollywood Attack on Titan Film Taps Jurassic World: Fallen Kingdom’s J.A. Bayona to Direct - Crunchyroll",
+      "summary_original": "Hollywood Attack on Titan Film Taps Jurassic World: Fallen Kingdom’s J.A. Bayona to Direct Crunchyroll",
+      "title_ar": "فيلم هوليوود Attack on Titan يختار مخرج Jurassic World: Fallen Kingdom J.A. Bayona للمخرج",
+      "summary_ar": "أعلن عن اختيار المخرج J.A. Bayona، المعروف بإخراجه لفيلم Jurassic World: Fallen Kingdom، لتولي إخراج فيلم هوليوود المرتقب عن سلسلة Attack on Titan. يمثل هذا القرار خطوة مهمة نحو تحويل السلسلة الشهيرة إلى عمل سينمائي غربي، حيث يُنتظر أن يجلب Bayona رؤيته الإخراجية المميزة إلى عالم الأنمي الشهير.",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Fantasy",
+        "Adventure"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
     {
       "id": "34e40a02080f3d28a174537dad345c41",
       "url": "https://mangabookshelf.com/2026/12/17/manga-the-week-of-12-23-26/",
@@ -15,10 +39,10 @@
       "summary_ar": "سيان: إنه عيد الميلاد، ولا يزال لا يوجد عروض للتمثيل الهزلي! آش: أعني، إذا كنت تريد حقاً، فأنا متأكد من أنني أستطيع ترتيب شيء ما. سيان: Airship، في الطباعة، لديها قصص قصيرة Too Many Losing Heroines! وهو أمر واضح بذاته. للرقمي المبكر لديهم Chronicles of an Aristocrat Reborn in Another World 4 و Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! 17. وللرقمي فقط، نرى Liar’s Journey: Reborn as a False Hero – I’ll Save the Tragic Heroine from Every Death Route! 2. Denpa Books، وفقاً للتجار، تبدأ Girls on the Brain! x4000 (4000-bai no Otoko)، وهو مسلسل Young Animal. رجل يضرب رأسه، وعندما يستيقظ، تضاعفت دوافعه الجنسية 4000 مرة! هل يمكن لصديقه مساعدته في...",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Slice of Life",
         "Adventure",
-        "Action"
+        "Action",
+        "Sci-Fi",
+        "Isekai"
       ],
       "score": null,
       "isNSFW": false,
@@ -2258,6 +2282,29 @@
         "mal_url": null,
         "trailer_url": null
       }
+    },
+    {
+      "id": "fd08c26f9334cc3cc458f4b9d6885383",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbl9GeEF5VUpQblpCeHk5Nm9JWHE2QnVIVlI0NWFIMUJXeUVQUHdON21fOEVDcjNfQ0JXVlRVTFA1a0M2RnZFYTVnbTM3N25KRnNINmZEMHB6Z2o3N05XLTNEUXRCSG1Wd3d6cjU1bmVVRmF4SWp0TWp3ZUhfcjVnSERrZlRZamNTWllsdHBQTzhQeDUwQzJ1MXhRSF9xX2c2WE95eGhWOXhwRWkySVRia09Xc0ljUlREZ3NHTg?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-17T00:54:00Z",
+      "published_epoch": 1797468840,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "JAM Project Earns Guinness World Records Title for Super Robot Wars Theme Songs - Crunchyroll",
+      "summary_original": "JAM Project Earns Guinness World Records Title for Super Robot Wars Theme Songs Crunchyroll",
+      "title_ar": "JAM Project يحصل على لقب من موسوعة غينيس للأرقام القياسية لأغاني Super Robot Wars",
+      "summary_ar": "حصل الفرقة الموسيقية JAM Project على لقب من موسوعة غينيس للأرقام القياسية لكونها الفرقة الأكثر أداءً لأغاني سلسلة Super Robot Wars. يعكس هذا الإنجاز التأثير الكبير الذي تركته الأغاني على مجتمع الأنمي والروبوتات، حيث أصبحت JAM Project مرادفة لموسيقى هذه السلسلة الشهيرة على مر السنين.",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
     },
     {
       "id": "158bde0857d16f7792df6a1b210904eb",
@@ -7061,48 +7108,6 @@
       "work_info": null
     },
     {
-      "id": "3bc6a694dc0ab56ca2c8a8c65d597e0d",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdGpIcU5uREpEZ2g2U2poWEszV3h0Mms1TnJhUE9BQUFYaGw4dXJJMEk1aDdOdjY3QzNzcVdweWlkYzNrWmNRSHR5SkJacEdqVmNwQmRnYk5zbEtnNEhINW9mMDhXekk0QmNIM0hmVFNrTVZOMFN4TVRJSHhUNEM3VUIxOVNKTEw4LVJGX0x1NDFJNE03dHhNVEtnOWo3YVNxcE5r?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-14T23:30:00Z",
-      "published_epoch": 1797291000,
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx161645-QLbzHXiYRgV2.jpg",
-      "title_original": "The Apothecary Diaries Season 3, Episode 11 Recap, “The Banquet” - Crunchyroll",
-      "summary_original": "The Apothecary Diaries Season 3, Episode 11 Recap, “The Banquet” Crunchyroll",
-      "title_ar": "ملخص الحلقة 11 من الموسم الثالث لـ The Apothecary Diaries، “المأدبة” - كرانشي رول",
-      "summary_ar": "ملخص الحلقة الحادية عشرة من الموسم الثالث لسلسلة The Apothecary Diaries، حيث تُعقد مأدبة كبيرة تكشف عن أسرار جديدة وتعمّق العلاقات بين الشخصيات.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "a6d4464f2ec2c6002a0804c2303ba6d2",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNam56VlZPRmtmN3NUcF9FZFMxeGlhUzdQVDkzSEVHM1dZWkdQdzVtN013eXNULWdBM1pYSE5TaHB5UzNqLVEtMzJRc2NidFdRZ1ktOFAwV19HUXYtOWFIbThCLUJaTEpieGZmUkJwUGpNNmxaaUgtTzJseURQRTRtYUNrTnFEdV8tai1WVkdrTng1VkJVa3N0Y2pXVVMxbDVEYW9WMDdqckJTYjhsSW5kcldOaThmdmgwU2RUUFR2Y3ZkUWV5bE54RFV0SlgtV1J6cWpzckFZQjhlczB3VWxZ?oc=5",
-      "source": "Anime Trending",
-      "category": "anime",
-      "published_at": "2026-12-14T23:02:00Z",
-      "published_epoch": 1797289320,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Spring Storm and Monster celebration illustration - Anime Trending",
-      "summary_original": "Spring Storm and Monster celebration illustration Anime Trending",
-      "title_ar": "رسم توضيحي لعاصفة الربيع والاحتفال بالوحش - الرسوم المتحركة الرائجة",
-      "summary_ar": "رسم توضيحي لعاصفة الربيع والاحتفال بالوحش Anime Trending",
-      "youtube_id": null,
-      "genres": [
-        "Horror"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "55c0d977aec09e72d651480803fe9d27",
       "url": "https://www.animenewsnetwork.com/news/2026-12-14/k-manga-adds-downtime-in-the-dragon-belly-manga/.244783",
       "source": "Anime News Network",
@@ -7120,6 +7125,7 @@
       ],
       "score": null,
       "isNSFW": false,
+      "is_adult": false,
       "work_info": null
     },
     {
@@ -7731,27 +7737,6 @@
       "work_info": null
     },
     {
-      "id": "b3acc4a01e0fb3011cbf99efcf10bcc6",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVZZdGxhaHdqUUhwVnNpWGY5UEdNLTRaZ0t3cUE5c2pNVFVyQ2xTa05hZ3I4RWJGVDZ2dDBjMThxZGZqNGJzcFNSSTQ4OXpiVXpEWnRMb3VjelpZc0JtQ0tXS0oxWVhGTUNQR2I3NThtOV83dGVDblhVY1Z6dU94NmNUOVUzNE50YV8xb2Fzb0ZNWW1NVnFfSWdLYXc2TzJ1WE5idw?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-14T07:24:00Z",
-      "published_epoch": 1797233040,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Anjo the Mischievous Gal Anime Adaptation Announced - Crunchyroll",
-      "summary_original": "Anjo the Mischievous Gal Anime Adaptation Announced Crunchyroll",
-      "title_ar": "Anjo the Mischievous Gal Anime Adaptation يعلن Crunchyroll",
-      "summary_ar": "أعلنت Crunchyroll عن تحويل أنجو الغال المشاغبة إلى أنمي.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "77bf834b2793c7311e3f95f0fc08689b",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSURlaXlqTFdrdWtuTzRlajVlWmwzcE1STG1vRVVVd01VcjZGSkdhVTFKQ0gyVzc5b0VRdnhoOU1Vb2xoSzJ5ZGFaMzJDVlNGdV9GQjJTQ2VQOGpKcWQ4RE9WMXFCYndjelpxMjREQmNkd1BHNnc1Y1VyY3pLaXAwTDdwNTdIYy1Cdk91T0thQkl3U3dQb0VQT3FCYW5iUTQ?oc=5",
       "source": "Manhwa Community Feed",
@@ -7765,7 +7750,7 @@
       "summary_ar": "[TBATE] من الحزن حقاً رؤية ما يحدث للمانهوا. رديت",
       "youtube_id": null,
       "genres": [
-        "Drama"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -7914,27 +7899,6 @@
       "youtube_id": null,
       "genres": [
         "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "746b8bb621704720d18f2bb72a0d205a",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOWhyRVp3WDZMWjBjdVNzWVI2SnQzY3N6ZDlKZG8xcFhMWXpfQjVCaXdpOGduT1FUMTRZdmJsOEYtN1VZY01oYzhodG1wMlkwQWwtdEc1eE5OZHZ1YnNOWGFnd2tsNC03MEg3Tmk4WjdCVHRBcHVOLUU2cEc1OTM5cXRPZUJ3MTZ0OTV1MlVPTm9vNmI5WGlGT1F5dw?oc=5",
-      "source": "Donghua Community Feed",
-      "category": "donghua",
-      "published_at": "2026-12-13T17:48:17Z",
-      "published_epoch": 1797184097,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiM4YjVjZjYiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjOGI1Y2Y2IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzhiNWNmNiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5ET05HSFVBPC90ZXh0Pjx0ZXh0IHg9IjQwMCIgeT0iMjc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgbGV0dGVyLXNwYWNpbmc9IjIiPk9UQUtVIE5FV1MgSFVCPC90ZXh0Pjwvc3ZnPg==",
-      "title_original": "Until the very end... 💔 His final words - Ling Cage Season 3 teaser (Russian Fan Dub & Custom Sound Design) - Reddit",
-      "summary_original": "Until the very end... 💔 His final words - Ling Cage Season 3 teaser (Russian Fan Dub & Custom Sound Design) Reddit",
-      "title_ar": "حتى النهاية... 💔 كلماته الأخيرة - مقطع تشويقي للموسم الثالث من Ling Cage (دوب روسي وتصميم صوت مخصص) - Reddit",
-      "summary_ar": "مقطع تشويقي للموسم الثالث من الأنمي Ling Cage مع دوب روسي وتصميم صوت مخصص، نُشر على Reddit.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -8366,6 +8330,27 @@
       "work_info": null
     },
     {
+      "id": "849e7915f8d094a2782ae653159959c7",
+      "url": "https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-59/.244724",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-12T14:30:00Z",
+      "published_epoch": 1797085800,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gBB/cms/episode-review.5/244724/apothecary-59.png.jpg",
+      "title_original": "The Apothecary Diaries Season 3 ‒ Episode 59",
+      "summary_original": "Who is more dangerous, Jinshi or a lion?",
+      "title_ar": "يوميات الصيدلي الموسم 3 – الحلقة 59",
+      "summary_ar": "من هو الأخطر جينشي أم الأسد؟",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "04b82ae9037b780fc0f61218782f0763",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbUZoWjlkXzQ0WXF6RU1SVEVfd0h6UENER1NtT3RsemNKSE5GWXVXR1dsT29xMDEtd1l5SGE4WFBuZUlxNFZwTDdtTjlBM0RoNk5Ec2JHSk9ieGl2SE1FZHp3X0U2cktNTGFxM1JLdlNDMVB4M1praDRFczg5bnQ2WXdZU1ZLaGlJcW5NNnVqV2h0eHBVVzlDbGZETTJhVG1tU1B4T19WLUJ2NmdiLWc?oc=5",
       "source": "Crunchyroll News",
@@ -8493,27 +8478,6 @@
       "work_info": null
     },
     {
-      "id": "1feaf2c1d3214962dd2ec61860fb7e56",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTVdMT1p0S0NvcGkyUHJVZEFSekpqb3lhMGowTXF3SDZPd3p0c2Rkbk51V2tqcWxhTUc4Q1pWVklGemhhanVwNnhOOC12Ri1BOU9KLXJQM0k1YkVmdmhnWTNLQW9iWjdSNGsyNE1yaVNjYXdSMXllRlpfbUd2MnNvVUdHMlRWUlg2TEtlWjhtYXl2bW5GRkRaeGNfWUtEaURQ?oc=5",
-      "source": "Donghua Community Feed",
-      "category": "donghua",
-      "published_at": "2026-12-12T07:51:06Z",
-      "published_epoch": 1797061866,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiM4YjVjZjYiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjOGI1Y2Y2IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzhiNWNmNiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5ET05HSFVBPC90ZXh0Pjx0ZXh0IHg9IjQwMCIgeT0iMjc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgbGV0dGVyLXNwYWNpbmc9IjIiPk9UQUtVIE5FV1MgSFVCPC90ZXh0Pjwvc3ZnPg==",
-      "title_original": "Tang San model has been optimized in Soul Land 3 trailer - Reddit",
-      "summary_original": "Tang San model has been optimized in Soul Land 3 trailer Reddit",
-      "title_ar": "تم تحسين نموذج Tang San في المقطع الدعائي لـ Soul Land 3 - Reddit",
-      "summary_ar": "تم تحسين نموذج Tang San في مقطع Reddit للعبة Soul Land 3",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "f4df2d1bfd7bb56cd4d35ac048b3a28b",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTHk4dzExb1ZxTmxwMVU3UktNUVROU1FiUTRGRXN4YmJtRnlSVy1fUzNMTHk3bGZubDJIX0d6UElrcTlGYVhoRmdmNDE3QklGcThieVFrNTNQRVFqOGxXV01Gc2xERWpTTWV6REJrZkN6b21JYmNkNWxMRElmdVdIczROUXZVeUVSUmJiU1o4dWxub1ExWHc3UEVn?oc=5",
       "source": "Crunchyroll News",
@@ -8573,27 +8537,6 @@
       "youtube_id": null,
       "genres": [
         "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "096df8a2d88a65d76db294eac1cbfe33",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT21uVFZnQUFyNktORUtCNF94bVk4NlNJeS00MWRhYWxJT3IyOUZRTkpRaEFFRjJVbW5OUlo5QkNvQWxuNEc2U2VJZTd3cFRZLXFraDlnT0ZVUVUyRkJ0NEN0bHA2REZ4ei1UYzVaX3huX1JaOXFUQU5zdU12TDlHY3F0dXJOMVV2ZE9DR0NIMXJQM3h5akVmRWtDaw?oc=5",
-      "source": "Manhwa Community Feed",
-      "category": "manhwa",
-      "published_at": "2026-12-11T20:21:27Z",
-      "published_epoch": 1797020487,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
-      "title_original": "[News] This is Sad to See But Also Really Funny - Reddit",
-      "summary_original": "[News] This is Sad to See But Also Really Funny Reddit",
-      "title_ar": "[خبر] هذا أمر محزن رؤيته ولكنه مضحك أيضًا - رديت",
-      "summary_ar": "[أخبار] هذا أمر محزن أن نرى ولكن أيضًا من Reddit مضحك حقًا",
-      "youtube_id": null,
-      "genres": [
-        "Comedy"
       ],
       "score": null,
       "isNSFW": false,
@@ -9082,6 +9025,69 @@
       "youtube_id": null,
       "genres": [
         "Supernatural"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "970539ab05ff07e3057f8530eba44a17",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-10/cygames-to-migrate-5-games-to-amazon-web-services-after-unauthorized-access-incident-at-current-/.244657",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-10T20:00:00Z",
+      "published_epoch": 1796932800,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gQ6/cms/news.10/244657/granblue-fantasy.jpg",
+      "title_original": "Cygames to Migrate 5 Games to Amazon Web Services After Unauthorized Access Incident at Current Server Provider NHN Techorus",
+      "summary_original": "Affected games include Granblue Fantasy , Japanese version of Uma Musume Pretty Derby",
+      "title_ar": "Cygames ستقوم بترحيل 5 ألعاب إلى Amazon Web Services بعد حادث وصول غير مصرح به لدى موفر الخادم الحالي NHN Techorus",
+      "summary_ar": "تشمل الألعاب المتأثرة Granblue Fantasy، النسخة اليابانية من Uma Musume Pretty Derby",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "f7f797008dd0f3389ce7cf97dc40883e",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMERhQlE2a0FlOExPSHRQeXZ6c1VNcnRtRlVBU00tNTZQU1RSQWdhakhaZVpEUVNJN2UwTlpEQ1BDQnZMLUduSUg4anJTbi1hVWJzcE5YYTFfOVY5OVFyUFNSbWdwTXM3cGFmT0E2NHNOUzZFY0dKdi03YkZCTE5nMWFsRnQzOFBCQnE5U2hEZ2dBS0VSSzBVd1VZcnMtRlh0aW1RX1hfbGNVbW1haDM4SG1R?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-10T18:15:00Z",
+      "published_epoch": 1796926500,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Charisma Anime Shares Iori Motohashi, Kei Sarukawa Character Trailers - Crunchyroll",
+      "summary_original": "Charisma Anime Shares Iori Motohashi, Kei Sarukawa Character Trailers Crunchyroll",
+      "title_ar": "Charisma Anime يشارك شخصيات Iori Motohashi وKei Sarukawa - Crunchyroll",
+      "summary_ar": "Charisma Anime تشارك في الإعلان الترويجي لشخصيات Iori Motohashi وKei Sarukawa على Crunchyroll",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "b597e2dbde340e7a8c94dc57317f1a9d",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yb3NZSkFzTUcxRFJ1YS1UTnA0bTFnOHJOdDBabm5ZT2hINnRWd0FUOGZYc2lVLVZMXzh0QW8xaW91LVVFWVB5aVJkbldTR21CMVlkdFVzdmNVeDRUekZLNy1NRkE0RVRtWXExZ2VvS3Z2U2l5UGNn?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-10T16:00:00Z",
+      "published_epoch": 1796918400,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "The 10 Best JRPGs of 2026 Worth Playing - Crunchyroll",
+      "summary_original": "The 10 Best JRPGs of 2026 Worth Playing Crunchyroll",
+      "title_ar": "أفضل 10 ألعاب JRPG تستحق اللعب لعام 2026 - Crunchyroll",
+      "summary_ar": "أفضل 10 ألعاب JRPG لعام 2026 تستحق اللعب على Crunchyroll",
+      "youtube_id": null,
+      "genres": [
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
