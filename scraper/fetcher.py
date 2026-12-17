@@ -51,7 +51,7 @@ try:
         normalize_title_for_dedup,
         publish_outputs,
     )
-    from scraper.translator import translate_articles
+    from scraper.translator import translate_articles, translate_work_descriptions
 except ImportError:
     from classifier import (
         classify_article,
@@ -83,7 +83,7 @@ except ImportError:
         normalize_title_for_dedup,
         publish_outputs,
     )
-    from translator import translate_articles
+    from translator import translate_articles, translate_work_descriptions
 
 # Ignore BeautifulSoup warning about markup
 warnings.filterwarnings("ignore", category=MarkupResemblesLocatorWarning)
@@ -362,6 +362,7 @@ _ANILIST_MEDIA_FIELDS = """
   idMal
   siteUrl
   title { english romaji native }
+  description(asHtml: false)
   format
   episodes
   chapters
@@ -477,6 +478,7 @@ def _build_work_info_from_anilist(media: dict[str, Any]) -> dict[str, Any]:
         "anilist_url": site_url,
         "mal_url": mal_url,
         "trailer_url": trailer_url,
+        "description": clean_summary(media.get("description") or "", max_len=700) or None,
     }
 
 
@@ -505,6 +507,9 @@ def _build_work_info_from_jikan(item: dict[str, Any], endpoint: str) -> dict[str
         studio_or_author = authors[0].get("name")
     raw_score = item.get("score")
     score = round(raw_score * 10) if isinstance(raw_score, (int, float)) else None
+    mal_score = round(float(raw_score), 1) if isinstance(raw_score, (int, float)) else None
+    mal_id = item.get("mal_id")
+    mal_url = item.get("url") or (f"https://myanimelist.net/{endpoint}/{mal_id}" if mal_id else None)
     trailer_obj = item.get("trailer") or {}
     trailer_url = trailer_obj.get("url") or None
     if not trailer_url and trailer_obj.get("youtube_id"):
@@ -512,7 +517,7 @@ def _build_work_info_from_jikan(item: dict[str, Any], endpoint: str) -> dict[str
 
     return {
         "anilist_id": None,
-        "mal_id": item.get("mal_id"),
+        "mal_id": mal_id,
         "title_en": item.get("title_english") or item.get("title") or None,
         "title_romaji": item.get("title") or None,
         "title_native": item.get("title_japanese") or None,
@@ -521,13 +526,15 @@ def _build_work_info_from_jikan(item: dict[str, Any], endpoint: str) -> dict[str
         "chapters": item.get("chapters"),
         "status": item.get("status") or None,
         "score": score,
+        "mal_score": mal_score,
         "studio_or_author": studio_or_author,
         "cover_image": cover_img,
         "genres": raw_genres,
         "is_adult": is_adult,
         "anilist_url": None,
-        "mal_url": item.get("url") or None,
+        "mal_url": mal_url,
         "trailer_url": trailer_url,
+        "description": clean_summary(item.get("synopsis") or "", max_len=700) or None,
     }
 
 
@@ -657,6 +664,41 @@ def fetch_anilist_metadata(
     return None
 
 
+def _request_with_retry(
+    url: str,
+    *,
+    params: dict[str, Any] | None = None,
+    timeout: int = 8,
+    max_retries: int = 2,
+) -> requests.Response | None:
+    """Perform a GET request with 8s timeout and exponential backoff (2s, 4s) on timeout, 429, or 5xx."""
+    for attempt in range(max_retries + 1):
+        try:
+            resp = requests.get(
+                url,
+                params=params,
+                headers=HEADERS,
+                timeout=timeout,
+            )
+            if resp.status_code == 429 or 500 <= resp.status_code < 600:
+                if attempt < max_retries:
+                    delay = 2 ** (attempt + 1)
+                    logger.debug("HTTP %d from %s; retrying in %ds", resp.status_code, url, delay)
+                    time.sleep(delay)
+                    continue
+                return None
+            return resp
+        except (requests.Timeout, requests.ConnectionError, requests.RequestException) as exc:
+            if attempt < max_retries:
+                delay = 2 ** (attempt + 1)
+                logger.debug("Request error for %s (%s); retrying in %ds", url, exc, delay)
+                time.sleep(delay)
+                continue
+            logger.debug("Request failed after %d retries for %s: %s", max_retries, url, exc)
+            return None
+    return None
+
+
 def fetch_jikan_metadata(
     title: str,
     category: str = "anime",
@@ -672,11 +714,9 @@ def fetch_jikan_metadata(
     )
     try:
         if mal_id:
-            resp = requests.get(
-                f"https://api.jikan.moe/v4/{endpoint}/{mal_id}",
-                headers=HEADERS,
-                timeout=REQUEST_TIMEOUT,
-            )
+            resp = _request_with_retry(f"https://api.jikan.moe/v4/{endpoint}/{mal_id}")
+            if resp is None or resp.status_code == 404:
+                return None
             resp.raise_for_status()
             item = resp.json().get("data")
             if isinstance(item, dict):
@@ -698,12 +738,12 @@ def fetch_jikan_metadata(
         if not search_title or len(search_title) < 3:
             return None
 
-        resp = requests.get(
+        resp = _request_with_retry(
             f"https://api.jikan.moe/v4/{endpoint}",
             params={"q": search_title, "limit": 1},
-            headers=HEADERS,
-            timeout=REQUEST_TIMEOUT,
         )
+        if resp is None or resp.status_code == 404:
+            return None
         resp.raise_for_status()
         data = resp.json()
         if data.get("data"):
@@ -721,6 +761,165 @@ def fetch_jikan_metadata(
     return None
 
 
+OMDB_CACHE_PATH = POSTER_CACHE_PATH.parent / "omdb_cache.json"
+METADATA_CACHE_PATH = POSTER_CACHE_PATH.parent / "metadata_cache.json"
+
+
+def load_metadata_cache() -> dict[str, Any]:
+    if not METADATA_CACHE_PATH.exists():
+        return {"pending_retry": {}}
+    try:
+        with METADATA_CACHE_PATH.open("r", encoding="utf-8") as fh:
+            data = json.load(fh)
+        if not isinstance(data, dict):
+            return {"pending_retry": {}}
+        if not isinstance(data.get("pending_retry"), dict):
+            data["pending_retry"] = {}
+        return data
+    except Exception:
+        return {"pending_retry": {}}
+
+
+def save_metadata_cache(cache: dict[str, Any]) -> None:
+    METADATA_CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
+    with METADATA_CACHE_PATH.open("w", encoding="utf-8") as fh:
+        json.dump(cache, fh, ensure_ascii=False, indent=2)
+
+
+def _metadata_work_key(wi: dict[str, Any] | None, fallback_title: str = "") -> str:
+    if isinstance(wi, dict):
+        if wi.get("anilist_id"):
+            return f"al:{wi['anilist_id']}"
+        if wi.get("mal_id"):
+            return f"mal:{wi['mal_id']}"
+        t = wi.get("title_en") or wi.get("title_romaji") or fallback_title
+    else:
+        t = fallback_title
+    return f"title:{normalize_title_for_cache(t)}" if t else ""
+
+
+def _update_pending_retry(
+    metadata_cache: dict[str, Any],
+    wi: dict[str, Any] | None,
+    category: str,
+    omdb_cache: dict[str, dict[str, Any]],
+    fallback_title: str = "",
+) -> bool:
+    """Add work to pending_retry if missing fields after retries, or remove once complete/confirmed non-existent."""
+    pending = metadata_cache.setdefault("pending_retry", {})
+    wkey = _metadata_work_key(wi, fallback_title)
+    if not wkey or not isinstance(wi, dict):
+        return False
+
+    missing: list[str] = []
+    if not wi.get("description"):
+        missing.append("description")
+    if wi.get("mal_id") and wi.get("mal_score") is None:
+        missing.append("mal_score")
+
+    omdb_key_set = bool((os.environ.get("OMDB_API_KEY") or "").strip())
+    omdb_title = wi.get("title_en") or wi.get("title_romaji")
+    if omdb_key_set and omdb_title and wi.get("imdb_score") is None:
+        norm_omdb = normalize_title_for_cache(omdb_title)
+        if norm_omdb not in omdb_cache:
+            missing.append("imdb_score")
+
+    if missing:
+        entry = {
+            "title": omdb_title or fallback_title,
+            "category": category,
+            "anilist_id": wi.get("anilist_id"),
+            "mal_id": wi.get("mal_id"),
+            "missing": missing,
+        }
+        if pending.get(wkey) != entry:
+            pending[wkey] = entry
+            return True
+        return False
+    elif wkey in pending:
+        pending.pop(wkey, None)
+        return True
+    return False
+
+
+def load_omdb_cache() -> dict[str, dict[str, Any]]:
+    if not OMDB_CACHE_PATH.exists():
+        return {}
+    try:
+        with OMDB_CACHE_PATH.open("r", encoding="utf-8") as fh:
+            data = json.load(fh)
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+
+def save_omdb_cache(cache: dict[str, dict[str, Any]]) -> None:
+    OMDB_CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
+    with OMDB_CACHE_PATH.open("w", encoding="utf-8") as fh:
+        json.dump(cache, fh, ensure_ascii=False, indent=2)
+
+
+def fetch_omdb_rating(
+    title: str,
+    year: int | str | None = None,
+    cache: dict[str, dict[str, Any]] | None = None,
+) -> dict[str, Any] | None:
+    """Fetch IMDb rating and URL via OMDb API, cached persistently per canonical title."""
+    api_key = (os.environ.get("OMDB_API_KEY") or "").strip()
+    clean_title = (title or "").strip()
+    if not api_key or not clean_title:
+        return None
+
+    norm_key = normalize_title_for_cache(clean_title)
+    if not norm_key:
+        return None
+
+    own_cache = cache is None
+    if cache is None:
+        cache = load_omdb_cache()
+
+    if norm_key in cache:
+        cached = cache[norm_key]
+        if isinstance(cached, dict) and cached.get("imdb_score") is not None and cached.get("imdb_url"):
+            return {"imdb_score": cached["imdb_score"], "imdb_url": cached["imdb_url"]}
+        return None
+
+    params: dict[str, str] = {"apikey": api_key, "t": clean_title}
+    if year:
+        params["y"] = str(year)
+
+    try:
+        resp = _request_with_retry("https://www.omdbapi.com/", params=params)
+        if resp is None:
+            return None
+        if resp.status_code == 401:
+            logger.debug("OMDb API returned 401 Unauthorized; omitting IMDb rating.")
+            return None
+        resp.raise_for_status()
+        data = resp.json()
+        if data.get("Response") == "True":
+            raw_rating = str(data.get("imdbRating") or "").strip()
+            imdb_id = str(data.get("imdbID") or "").strip()
+            if raw_rating and raw_rating.upper() != "N/A" and imdb_id.startswith("tt"):
+                try:
+                    result = {
+                        "imdb_score": round(float(raw_rating), 1),
+                        "imdb_url": f"https://www.imdb.com/title/{imdb_id}/",
+                    }
+                    cache[norm_key] = result
+                    if own_cache:
+                        save_omdb_cache(cache)
+                    return dict(result)
+                except ValueError:
+                    pass
+        cache[norm_key] = {}
+        if own_cache:
+            save_omdb_cache(cache)
+    except Exception as exc:
+        logger.debug("OMDb lookup failed for '%s': %s", clean_title, exc)
+    return None
+
+
 def _needs_poster_enrichment(image_url: str | None) -> bool:
     if not image_url:
         return True
@@ -733,6 +932,74 @@ def resolve_official_metadata(cached_posters: dict[str, str], items: list[dict[s
     lookups_remaining = MAX_ANILIST_LOOKUPS
     new_assignments: dict[str, str] = {}
     mem_cache: dict[tuple[Any, ...], dict[str, Any] | None] = {}
+    omdb_cache = load_omdb_cache()
+    metadata_cache = load_metadata_cache()
+    omdb_dirty = False
+    meta_dirty = False
+    posters_dirty = False
+    processed_count = 0
+
+    def _checkpoint(force: bool = False) -> None:
+        nonlocal omdb_dirty, meta_dirty, posters_dirty
+        if not force and processed_count % 8 != 0:
+            return
+        if posters_dirty:
+            save_poster_cache(cached_posters)
+            posters_dirty = False
+        if omdb_dirty:
+            save_omdb_cache(omdb_cache)
+            omdb_dirty = False
+        if meta_dirty:
+            save_metadata_cache(metadata_cache)
+            meta_dirty = False
+
+    # Retry queued items from previous runs first
+    pending_retry = metadata_cache.get("pending_retry") or {}
+    if pending_retry:
+        items_by_wkey = {
+            _metadata_work_key(it.get("work_info"), it.get("title_original") or it.get("title") or ""): it
+            for it in items
+            if isinstance(it.get("work_info"), dict)
+        }
+        for wkey, entry in list(pending_retry.items()):
+            if lookups_remaining <= 0:
+                break
+            cat = entry.get("category", "anime")
+            al_id = entry.get("anilist_id")
+            mal_id = entry.get("mal_id")
+            title_q = entry.get("title") or ""
+            target_item = items_by_wkey.get(wkey)
+            wi = dict(target_item["work_info"]) if target_item else {"anilist_id": al_id, "mal_id": mal_id, "title_en": title_q}
+            if not wi.get("description") and al_id:
+                al_meta = fetch_anilist_metadata("", category=cat, anilist_id=al_id)
+                if al_meta and al_meta.get("work_info") and al_meta["work_info"].get("description"):
+                    wi["description"] = al_meta["work_info"]["description"]
+            if mal_id and (wi.get("mal_score") is None or not wi.get("description")):
+                jk_meta = fetch_jikan_metadata("", category=cat, mal_id=mal_id)
+                if jk_meta and jk_meta.get("work_info"):
+                    jwi = jk_meta["work_info"]
+                    if wi.get("mal_score") is None and jwi.get("mal_score") is not None:
+                        wi["mal_score"] = jwi["mal_score"]
+                    if not wi.get("mal_url") and jwi.get("mal_url"):
+                        wi["mal_url"] = jwi["mal_url"]
+                    if not wi.get("description") and jwi.get("description"):
+                        wi["description"] = jwi["description"]
+            omdb_t = wi.get("title_en") or wi.get("title_romaji") or title_q
+            if omdb_t and wi.get("imdb_score") is None:
+                before_len = len(omdb_cache)
+                omdb_res = fetch_omdb_rating(omdb_t, cache=omdb_cache)
+                if len(omdb_cache) != before_len:
+                    omdb_dirty = True
+                if omdb_res:
+                    wi["imdb_score"] = omdb_res["imdb_score"]
+                    wi["imdb_url"] = omdb_res["imdb_url"]
+            if target_item:
+                target_item["work_info"] = wi
+            if _update_pending_retry(metadata_cache, wi, cat, omdb_cache, title_q):
+                meta_dirty = True
+            lookups_remaining -= 1
+            processed_count += 1
+            _checkpoint()
 
     for item in items:
         article_id = item["id"]
@@ -784,10 +1051,11 @@ def resolve_official_metadata(cached_posters: dict[str, str], items: list[dict[s
                 canonical_title=canonical_title if isinstance(canonical_title, str) else None,
             )
             if not meta or not meta.get("image"):
+                wi_mal_id = (meta.get("work_info") or {}).get("mal_id") if meta else None
                 jikan_meta = fetch_jikan_metadata(
                     title,
                     category=category,
-                    mal_id=mal_id,
+                    mal_id=mal_id or wi_mal_id,
                     media_type=media_type,
                     canonical_title=canonical_title if isinstance(canonical_title, str) else None,
                 )
@@ -799,8 +1067,53 @@ def resolve_official_metadata(cached_posters: dict[str, str], items: list[dict[s
                         if not meta.get("genres"):
                             meta["genres"] = jikan_meta.get("genres") or []
                         meta["is_adult"] = meta.get("is_adult", False) or jikan_meta.get("is_adult", False)
-                        if meta.get("work_info") and not meta["work_info"].get("cover_image"):
-                            meta["work_info"]["cover_image"] = jikan_meta.get("image")
+                        if meta.get("work_info") and jikan_meta.get("work_info"):
+                            wi = meta["work_info"]
+                            jwi = jikan_meta["work_info"]
+                            if not wi.get("cover_image"):
+                                wi["cover_image"] = jikan_meta.get("image")
+                            if wi.get("mal_score") is None and jwi.get("mal_score") is not None:
+                                wi["mal_score"] = jwi["mal_score"]
+                            if not wi.get("mal_url") and jwi.get("mal_url"):
+                                wi["mal_url"] = jwi["mal_url"]
+                            if not wi.get("description") and jwi.get("description"):
+                                wi["description"] = jwi["description"]
+            elif meta.get("work_info") and meta["work_info"].get("mal_score") is None:
+                wi = meta["work_info"]
+                wi_fmt = str(wi.get("format") or "").upper()
+                wi_type = "manga" if (wi_fmt in ("MANGA", "NOVEL", "ONE_SHOT") or "/manga/" in str(wi.get("anilist_url") or "")) else "anime"
+                jikan_title = wi.get("title_en") or wi.get("title_romaji") or ""
+                jikan_meta = fetch_jikan_metadata(
+                    jikan_title,
+                    category=category,
+                    mal_id=wi.get("mal_id"),
+                    media_type=wi_type,
+                    canonical_title=jikan_title or None,
+                )
+                if jikan_meta and jikan_meta.get("work_info"):
+                    jwi = jikan_meta["work_info"]
+                    if not wi.get("mal_id") and jwi.get("mal_id"):
+                        wi["mal_id"] = jwi["mal_id"]
+                    if jwi.get("mal_score") is not None:
+                        wi["mal_score"] = jwi["mal_score"]
+                    if not wi.get("mal_url") and jwi.get("mal_url"):
+                        wi["mal_url"] = jwi["mal_url"]
+                    if not wi.get("description") and jwi.get("description"):
+                        wi["description"] = jwi["description"]
+
+            if meta and meta.get("work_info"):
+                wi = meta["work_info"]
+                omdb_title = wi.get("title_en") or wi.get("title_romaji")
+                if omdb_title and wi.get("imdb_score") is None:
+                    before_len = len(omdb_cache)
+                    omdb_res = fetch_omdb_rating(omdb_title, cache=omdb_cache)
+                    if len(omdb_cache) != before_len:
+                        omdb_dirty = True
+                    if omdb_res:
+                        wi["imdb_score"] = omdb_res["imdb_score"]
+                        wi["imdb_url"] = omdb_res["imdb_url"]
+                if _update_pending_retry(metadata_cache, wi, category, omdb_cache, title):
+                    meta_dirty = True
 
             mem_cache[cache_key] = meta
             lookups_remaining -= 1
@@ -828,10 +1141,16 @@ def resolve_official_metadata(cached_posters: dict[str, str], items: list[dict[s
             if cover and is_valid_image_url(cover):
                 if norm_title:
                     cached_posters[norm_title] = cover
+                    posters_dirty = True
                 if _needs_poster_enrichment(item.get("image")):
                     new_assignments[article_id] = cover
         else:
             item.setdefault("work_info", None)
+
+        processed_count += 1
+        _checkpoint()
+
+    _checkpoint(force=True)
 
     return new_assignments
 
@@ -971,25 +1290,21 @@ def fetch_anilist_announcements() -> list[dict[str, Any]]:
     query {{
       anime: Page(perPage: 12) {{
         media(sort: ID_DESC, type: ANIME, status_in: [NOT_YET_RELEASED, RELEASING], format_in: [TV, MOVIE, OVA, ONA]) {{
-          description(asHtml: false)
           {_ANILIST_MEDIA_FIELDS}
         }}
       }}
       manhwa: Page(perPage: 10) {{
         media(sort: ID_DESC, type: MANGA, countryOfOrigin: "KR") {{
-          description(asHtml: false)
           {_ANILIST_MEDIA_FIELDS}
         }}
       }}
       donghua: Page(perPage: 10) {{
         media(sort: ID_DESC, type: ANIME, countryOfOrigin: "CN") {{
-          description(asHtml: false)
           {_ANILIST_MEDIA_FIELDS}
         }}
       }}
       novel: Page(perPage: 10) {{
         media(sort: ID_DESC, type: MANGA, format: NOVEL) {{
-          description(asHtml: false)
           {_ANILIST_MEDIA_FIELDS}
         }}
       }}
@@ -1320,6 +1635,8 @@ def main() -> None:
         logger.info("Enriched %d missing/placeholder posters via AniList/Jikan", len(missing_cover_assignments))
 
     save_poster_cache(poster_cache)
+
+    translate_work_descriptions(sorted_articles, groq_api_key=groq_api_key)
 
     for art in sorted_articles:
         art.pop("anilist_genres", None)

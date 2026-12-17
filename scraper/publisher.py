@@ -275,7 +275,15 @@ def _merge_article(existing: dict[str, Any], incoming: dict[str, Any]) -> dict[s
                 merged["image"] = incoming_img
         elif key == "work_info":
             if isinstance(val, dict):
-                merged["work_info"] = val
+                existing_wi = merged.get("work_info")
+                if isinstance(existing_wi, dict):
+                    combined_wi = dict(existing_wi)
+                    for wi_k, wi_v in val.items():
+                        if wi_v not in (None, "", []):
+                            combined_wi[wi_k] = wi_v
+                    merged["work_info"] = combined_wi
+                else:
+                    merged["work_info"] = val
             elif "work_info" not in merged:
                 merged["work_info"] = None
         elif val not in (None, "", []):

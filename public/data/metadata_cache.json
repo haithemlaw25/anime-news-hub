@@ -1,0 +1,959 @@
+{
+  "pending_retry": {
+    "al:221251": {
+      "title": "Mitame Youjo na Akuyaku Reijou wa, Koori no Koutaishi (Tokidoki Kawaii) no Ude no Naka.",
+      "category": "novel",
+      "anilist_id": 221251,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:221249": {
+      "title": "Renai Fuyou na Konin no Hazu desu ga, Gunjin Koushaku-sama ni Mainichi Amayakasarete mo Yoroshii no Deshou ka?",
+      "category": "novel",
+      "anilist_id": 221249,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:221241": {
+      "title": "Ibeon Saengeun Muyeogwang",
+      "category": "manhwa",
+      "anilist_id": 221241,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:100922": {
+      "title": "Grand Blue Dreaming",
+      "category": "anime",
+      "anilist_id": 100922,
+      "mal_id": 37105,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:221240": {
+      "title": "Badaseon An Doel Geoseul Badabeoryeotda",
+      "category": "manhwa",
+      "anilist_id": 221240,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:187303": {
+      "title": "Giant Ojosama",
+      "category": "anime",
+      "anilist_id": 187303,
+      "mal_id": 61135,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:195571": {
+      "title": "The Vermilion Mask",
+      "category": "anime",
+      "anilist_id": 195571,
+      "mal_id": 61999,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:166910": {
+      "title": "The Fable",
+      "category": "anime",
+      "anilist_id": 166910,
+      "mal_id": 55911,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:219548": {
+      "title": "Spirit Circle",
+      "category": "anime",
+      "anilist_id": 219548,
+      "mal_id": 65323,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:170083": {
+      "title": "Dragon Ball DAIMA",
+      "category": "anime",
+      "anilist_id": 170083,
+      "mal_id": 56894,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:134761": {
+      "title": "Mobile Suit Gundam SEED FREEDOM",
+      "category": "anime",
+      "anilist_id": 134761,
+      "mal_id": 49073,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:211778": {
+      "title": "The World's Strongest Witch",
+      "category": "anime",
+      "anilist_id": 211778,
+      "mal_id": 64084,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:139587": {
+      "title": "Reincarnated as a Sword",
+      "category": "anime",
+      "anilist_id": 139587,
+      "mal_id": 49891,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:195448": {
+      "title": "MONOGATARI Series: OFF & MONSTER Season Wazamonogatari: Karen Ogre",
+      "category": "anime",
+      "anilist_id": 195448,
+      "mal_id": 61968,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:221239": {
+      "title": "Yeoseonsaengui Hyudaeponeul Humchyeobom",
+      "category": "manhwa",
+      "anilist_id": 221239,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:96942": {
+      "title": "The Wrong Way to Use Healing Magic",
+      "category": "novel",
+      "anilist_id": 96942,
+      "mal_id": 97090,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:163571": {
+      "title": "BanG Dream! It's MyGO!!!!!",
+      "category": "anime",
+      "anilist_id": 163571,
+      "mal_id": 54959,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:137908": {
+      "title": "The Wrong Way to Use Healing Magic",
+      "category": "anime",
+      "anilist_id": 137908,
+      "mal_id": 49613,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:221233": {
+      "title": "Hitori Camp Shitara Isekai ni Teni Shita Hanashi",
+      "category": "novel",
+      "anilist_id": 221233,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:221232": {
+      "title": "Zense Seijo Datta Watashi wa Kusushi ni Narimashita",
+      "category": "novel",
+      "anilist_id": 221232,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:210309": {
+      "title": "CHERRY AND VIRGIN",
+      "category": "anime",
+      "anilist_id": 210309,
+      "mal_id": 48832,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:221229": {
+      "title": "Hoshitabi Shounen",
+      "category": "anime",
+      "anilist_id": 221229,
+      "mal_id": 65778,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:221231": {
+      "title": "Tensei Seijo wa Hikikomori Slow Life wo Mezashitai!",
+      "category": "novel",
+      "anilist_id": 221231,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:161645": {
+      "title": "The Apothecary Diaries",
+      "category": "anime",
+      "anilist_id": 161645,
+      "mal_id": 54492,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:221222": {
+      "title": "Window between us",
+      "category": "anime",
+      "anilist_id": 221222,
+      "mal_id": 65775,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:1491": {
+      "title": "Galaxy Express 999",
+      "category": "anime",
+      "anilist_id": 1491,
+      "mal_id": 1491,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:128331": {
+      "title": "Omae, Tanuki ni Naranee ka?",
+      "category": "manga",
+      "anilist_id": 128331,
+      "mal_id": 141434,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:107150": {
+      "title": "Aranagi-sama",
+      "category": "manga",
+      "anilist_id": 107150,
+      "mal_id": 101636,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:221221": {
+      "title": "Naughty Pop Flavor",
+      "category": "manhwa",
+      "anilist_id": 221221,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:221218": {
+      "title": "Eojjeodaga Ireoke?",
+      "category": "manhwa",
+      "anilist_id": 221218,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:221217": {
+      "title": "Jeonyeokbuteo Hago Oseyo",
+      "category": "manhwa",
+      "anilist_id": 221217,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:221216": {
+      "title": "Yanggi Chungjeonhamnida?!",
+      "category": "manhwa",
+      "anilist_id": 221216,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:194213": {
+      "title": "ghost – end of night",
+      "category": "anime",
+      "anilist_id": 194213,
+      "mal_id": 61813,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:221211": {
+      "title": "Saihokuryou no Kaibutsu: Shakkin Jigoku kara Hajimaru Fukoku Kyouhei",
+      "category": "novel",
+      "anilist_id": 221211,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:30539": {
+      "title": "Suppli",
+      "category": "manga",
+      "anilist_id": 30539,
+      "mal_id": 539,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:221209": {
+      "title": "Isekai Guide Map: [Kuchikomi] wo Tayori ni Yuuyuujiteki na Isekai Ryokou Slow Life wo Mankitsu Shimasu",
+      "category": "novel",
+      "anilist_id": 221209,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:221193": {
+      "title": "Gajja Sinyeo",
+      "category": "manhwa",
+      "anilist_id": 221193,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:221192": {
+      "title": "Jogeum Isanghajiman, Romantic: Eojjeoda Geureon Kkumeul Kkwosseul Ppuninde",
+      "category": "manhwa",
+      "anilist_id": 221192,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:221191": {
+      "title": "Wonsu Gateun Sokkupchingu",
+      "category": "manhwa",
+      "anilist_id": 221191,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:220426": {
+      "title": "Shiguang Dailiren III Part Two",
+      "category": "donghua",
+      "anilist_id": 220426,
+      "mal_id": 65516,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:220268": {
+      "title": "The Platinum Tower",
+      "category": "donghua",
+      "anilist_id": 220268,
+      "mal_id": 65524,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:220224": {
+      "title": "One Way or Another 2",
+      "category": "donghua",
+      "anilist_id": 220224,
+      "mal_id": 65518,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:220212": {
+      "title": "Hidden Love",
+      "category": "donghua",
+      "anilist_id": 220212,
+      "mal_id": 65531,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:220211": {
+      "title": "Three-Body Animated Anthology: Parallel Realms",
+      "category": "donghua",
+      "anilist_id": 220211,
+      "mal_id": 65529,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:220210": {
+      "title": "Fei Ren Zai 3 Part 3",
+      "category": "donghua",
+      "anilist_id": 220210,
+      "mal_id": 65527,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:220183": {
+      "title": "Lanxi Zhen",
+      "category": "donghua",
+      "anilist_id": 220183,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:220182": {
+      "title": "Ling Long: Luozi Wu Hui",
+      "category": "donghua",
+      "anilist_id": 220182,
+      "mal_id": 65521,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:220181": {
+      "title": "Ever Night 2",
+      "category": "donghua",
+      "anilist_id": 220181,
+      "mal_id": 65523,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:220180": {
+      "title": "Xian Wang de Richang Shenghuo 6",
+      "category": "donghua",
+      "anilist_id": 220180,
+      "mal_id": 65519,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:221141": {
+      "title": "Nee Shinyuu. Kyou mo Kiss, Shiyokka?",
+      "category": "novel",
+      "anilist_id": 221141,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:221126": {
+      "title": "Tenshi na Kanojo wa Aisaretai",
+      "category": "novel",
+      "anilist_id": 221126,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:221018": {
+      "title": "Mahou Shoujo Shika Tatakaenai Sekai de, Maryoku Zero no Ore ga Kyuuseisha ni Naru made Mahou \"Shoujo\"  Tsukai no Shonen",
+      "category": "novel",
+      "anilist_id": 221018,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:220991": {
+      "title": "Akuyaku Reijou ni Zamaa Saretakunai node, Oshiro Tsutome no Koukyuu-tori wo Mezasu Hazu deshita",
+      "category": "novel",
+      "anilist_id": 220991,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:220990": {
+      "title": "Okazari no Sobahi desu ne? Wakarimashita. Douzo Watashi no Koto wa Hanattoite Kudasai!",
+      "category": "novel",
+      "anilist_id": 220990,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:220989": {
+      "title": "Ochikobore Dame Reijou wa Dekiai Sarete Umare Kawarimasu!? Homerareru no ga Ureshikute Ganbatte Itara Kikaku-gai no Sainou ga Kaika Shimashita",
+      "category": "novel",
+      "anilist_id": 220989,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:220982": {
+      "title": "Kono Yo wa Hito wo Korosu Sousakubutsu Darake",
+      "category": "novel",
+      "anilist_id": 220982,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:220981": {
+      "title": "Joshikousei ni Gamble wa Mada Hayai!",
+      "category": "novel",
+      "anilist_id": 220981,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:220938": {
+      "title": "Kifujintachi no Uwasa-banashi wa Kyou mo Tanoshii",
+      "category": "novel",
+      "anilist_id": 220938,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:191656": {
+      "title": "Even the Student Council Has Its Holes!",
+      "category": "anime",
+      "anilist_id": 191656,
+      "mal_id": 61578,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:56125": {
+      "title": "Midori no Makibao",
+      "category": "manga",
+      "anilist_id": 56125,
+      "mal_id": 26125,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:209562": {
+      "title": "VERTEX FORCE",
+      "category": "anime",
+      "anilist_id": 209562,
+      "mal_id": 63764,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:221027": {
+      "title": "Haru no Arashi to Monster",
+      "category": "anime",
+      "anilist_id": 221027,
+      "mal_id": 65758,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:220983": {
+      "title": "Exorcist no Kiyoshi-kun",
+      "category": "anime",
+      "anilist_id": 220983,
+      "mal_id": 65737,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:220974": {
+      "title": "Suieibu Kanojo wa Kashidashi-chuu.",
+      "category": "anime",
+      "anilist_id": 220974,
+      "mal_id": 65739,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:220957": {
+      "title": "Futsuu no Keionbu",
+      "category": "anime",
+      "anilist_id": 220957,
+      "mal_id": 65712,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:220953": {
+      "title": "Crayon Shin-chan: Chichin o Puipui! Mahou no Aho New World",
+      "category": "anime",
+      "anilist_id": 220953,
+      "mal_id": 65703,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:220876": {
+      "title": "Tensei Majo wa Horobi wo Tsugeru",
+      "category": "anime",
+      "anilist_id": 220876,
+      "mal_id": 65693,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:220874": {
+      "title": "Black Night Parade",
+      "category": "anime",
+      "anilist_id": 220874,
+      "mal_id": 65694,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:220827": {
+      "title": "Ogami Tsumiki to Kinichijou.",
+      "category": "anime",
+      "anilist_id": 220827,
+      "mal_id": 65680,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:220733": {
+      "title": "Hinekure Kishi to Fuwafuwa Hime-sama: Kojou Gurashi to Chiisana Ouchi",
+      "category": "anime",
+      "anilist_id": 220733,
+      "mal_id": 65653,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:220722": {
+      "title": "Kuru Hi mo Neko Me~waku",
+      "category": "anime",
+      "anilist_id": 220722,
+      "mal_id": 65608,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:220698": {
+      "title": "Douluo Dalu 3: Longwang Chuanshuo",
+      "category": "anime",
+      "anilist_id": 220698,
+      "mal_id": 65641,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:220665": {
+      "title": "Onegai AiPri 2",
+      "category": "anime",
+      "anilist_id": 220665,
+      "mal_id": 65658,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:220625": {
+      "title": "Sotsugyou Album no Kanojotachi",
+      "category": "anime",
+      "anilist_id": 220625,
+      "mal_id": 65622,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:221177": {
+      "title": "Neukdaega Natanatda!",
+      "category": "manhwa",
+      "anilist_id": 221177,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:221176": {
+      "title": "Bulsunchwihyang",
+      "category": "manhwa",
+      "anilist_id": 221176,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:221174": {
+      "title": "Angnyeoneun Aganimeul Jikyeoyo!",
+      "category": "manhwa",
+      "anilist_id": 221174,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:221168": {
+      "title": "THE A-MEN",
+      "category": "manhwa",
+      "anilist_id": 221168,
+      "mal_id": 198733,
+      "missing": [
+        "description",
+        "mal_score"
+      ]
+    },
+    "al:221152": {
+      "title": "Bloody Blush Baby",
+      "category": "manhwa",
+      "anilist_id": 221152,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:221151": {
+      "title": "Decompression",
+      "category": "manhwa",
+      "anilist_id": 221151,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:221149": {
+      "title": "Cichlid",
+      "category": "manhwa",
+      "anilist_id": 221149,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:221148": {
+      "title": "Daechung Yeonaehadaga",
+      "category": "manhwa",
+      "anilist_id": 221148,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:221147": {
+      "title": "Sokkupchinguwa Ieojineun Bangbeop",
+      "category": "manhwa",
+      "anilist_id": 221147,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:221146": {
+      "title": "Jillyosirui Yeongeopsawon",
+      "category": "manhwa",
+      "anilist_id": 221146,
+      "mal_id": null,
+      "missing": [
+        "description"
+      ]
+    },
+    "al:206949": {
+      "title": "Nia Liston: The Merciless Maiden",
+      "category": "anime",
+      "anilist_id": 206949,
+      "mal_id": 63382,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:203651": {
+      "title": "Code Geass: Hoshi Oi no Aspal",
+      "category": "anime",
+      "anilist_id": 203651,
+      "mal_id": 63066,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:188940": {
+      "title": "Gifted",
+      "category": "manhwa",
+      "anilist_id": 188940,
+      "mal_id": 186472,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:101686": {
+      "title": "I Shall Survive Using Potions!",
+      "category": "novel",
+      "anilist_id": 101686,
+      "mal_id": 110623,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:185736": {
+      "title": "My Hero Academia: Vigilantes",
+      "category": "anime",
+      "anilist_id": 185736,
+      "mal_id": 60593,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:1": {
+      "title": "Cowboy Bebop",
+      "category": "anime",
+      "anilist_id": 1,
+      "mal_id": 1,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:207191": {
+      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+      "category": "anime",
+      "anilist_id": 207191,
+      "mal_id": 63409,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:209463": {
+      "title": "From Far Away",
+      "category": "anime",
+      "anilist_id": 209463,
+      "mal_id": 63753,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:203275": {
+      "title": "Devils' Crest",
+      "category": "anime",
+      "anilist_id": 203275,
+      "mal_id": 63045,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:204011": {
+      "title": "PSYREN",
+      "category": "anime",
+      "anilist_id": 204011,
+      "mal_id": 63098,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:160803": {
+      "title": "MAGICAL GIRL RAISING PROJECT restart",
+      "category": "anime",
+      "anilist_id": 160803,
+      "mal_id": 54344,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:212888": {
+      "title": "Overgeared",
+      "category": "anime",
+      "anilist_id": 212888,
+      "mal_id": 64340,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:210": {
+      "title": "Ranma ½",
+      "category": "anime",
+      "anilist_id": 210,
+      "mal_id": 210,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:202717": {
+      "title": "CHIIKAWA THE MOVIE: THE SECRET OF THE MERMAID ISLAND",
+      "category": "anime",
+      "anilist_id": 202717,
+      "mal_id": 63011,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:205909": {
+      "title": "Firefly Wedding",
+      "category": "anime",
+      "anilist_id": 205909,
+      "mal_id": 63293,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:180894": {
+      "title": "Romelia War Chronicle",
+      "category": "anime",
+      "anilist_id": 180894,
+      "mal_id": 59787,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:213484": {
+      "title": "Crowned in a Hundred Days",
+      "category": "anime",
+      "anilist_id": 213484,
+      "mal_id": 62957,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:199007": {
+      "title": "#I'm Looking For a Zombie",
+      "category": "anime",
+      "anilist_id": 199007,
+      "mal_id": 62524,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:170942": {
+      "title": "Blue Box",
+      "category": "anime",
+      "anilist_id": 170942,
+      "mal_id": 57181,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:97940": {
+      "title": "Black Clover",
+      "category": "anime",
+      "anilist_id": 97940,
+      "mal_id": 34572,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:186497": {
+      "title": "The Ramparts of Ice",
+      "category": "anime",
+      "anilist_id": 186497,
+      "mal_id": 60852,
+      "missing": [
+        "mal_score"
+      ]
+    },
+    "al:213020": {
+      "title": "Juuheisou-gata Joshikousei",
+      "category": "anime",
+      "anilist_id": 213020,
+      "mal_id": 64354,
+      "missing": [
+        "mal_score"
+      ]
+    }
+  }
+}

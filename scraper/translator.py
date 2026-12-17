@@ -118,7 +118,7 @@ def load_translation_cache() -> dict[str, dict[str, str]]:
         return {
             str(k): v
             for k, v in data.items()
-            if isinstance(v, dict) and (v.get("title_ar") or v.get("summary_ar"))
+            if isinstance(v, dict) and (v.get("title_ar") or v.get("summary_ar") or v.get("description_ar"))
         }
     except Exception as exc:
         logger.warning("Failed to load translation cache (%s); starting empty.", exc)
@@ -849,3 +849,208 @@ def translate_articles(
 
     save_translation_cache(cache)
     return translated_count
+
+
+_SPARSE_ANILIST_RE = re.compile(r"\bNew\s+.+\s+(?:release|announcement)\s+on\s+AniList\b", re.IGNORECASE)
+
+
+def enrich_sparse_summary_ar(article: dict[str, Any]) -> bool:
+    """Enrich sparse feed items' summary_ar with work_info['description_ar'] when available."""
+    work_info = article.get("work_info")
+    if not isinstance(work_info, dict):
+        return False
+    desc_ar = str(work_info.get("description_ar") or "").strip()
+    desc_orig = str(work_info.get("description") or "").strip()
+    if not desc_ar or desc_ar == desc_orig:
+        return False
+    summary_orig = str(article.get("summary_original") or article.get("summary") or "").strip()
+    if len(summary_orig) < 90 or _SPARSE_ANILIST_RE.search(summary_orig):
+        if article.get("summary_ar") != desc_ar:
+            article["summary_ar"] = desc_ar
+            return True
+    return False
+
+
+def _build_description_prompt(batch_payload: list[dict[str, Any]]) -> str:
+    items = [f"ID: {item['id']}\nSynopsis: {item['description']}" for item in batch_payload]
+    joined = "\n---\n".join(items)
+    return (
+        "Translate each anime/manga/manhwa/novel synopsis below into natural, clean Arabic.\n"
+        "Keep character names, proper nouns, and official titles accurate.\n"
+        'Return a JSON array with objects: {"id": int, "description_ar": str}.\n\n'
+        f"{joined}"
+    )
+
+
+def _parse_description_response(
+    content: str,
+    batch_payload: list[dict[str, Any]],
+) -> dict[int, str]:
+    results: dict[int, str] = {}
+    try:
+        json_match = re.search(r"\[.*\]", content, re.DOTALL)
+        if not json_match:
+            return results
+        parsed = json.loads(json_match.group())
+        for item in parsed:
+            idx = item.get("id")
+            desc_ar = str(item.get("description_ar") or "").strip()
+            if isinstance(idx, int) and 0 <= idx < len(batch_payload) and desc_ar:
+                results[idx] = desc_ar
+    except Exception as exc:
+        logger.debug("Failed to parse description translation response: %s", exc)
+    return results
+
+
+def _translate_desc_batch_with_failover(
+    chunk_idx: int,
+    batch_payload: list[dict[str, Any]],
+    active_providers: list[tuple[str, str, list[str]]],
+) -> dict[int, str]:
+    time.sleep(random.uniform(0.2, 0.8))
+    prompt = _build_description_prompt(batch_payload)
+    num_providers = len(active_providers)
+    rotated = [active_providers[(chunk_idx + offset) % num_providers] for offset in range(num_providers)]
+    max_models = max(len(models) for _, _, models in rotated)
+
+    for model_idx in range(max_models):
+        for provider, api_key, models in rotated:
+            if model_idx >= len(models):
+                continue
+            model_id = models[model_idx]
+            if is_model_in_cooldown(provider, model_id):
+                continue
+            try:
+                if provider == "gemini":
+                    content = _call_gemini_batch(api_key, model_id, prompt)
+                elif provider == "groq":
+                    content = _call_openai_compat_batch(GROQ_API_URL, api_key, model_id, prompt)
+                elif provider == "openrouter":
+                    content = _call_openai_compat_batch(
+                        OPENROUTER_API_URL,
+                        api_key,
+                        model_id,
+                        prompt,
+                        extra_headers={
+                            "HTTP-Referer": "https://github.com/anime-news-hub",
+                            "X-Title": "anime-news-hub",
+                        },
+                    )
+                else:
+                    continue
+                parsed = _parse_description_response(content, batch_payload)
+                if parsed:
+                    return parsed
+            except requests.Timeout:
+                mark_model_cooldown(provider, model_id)
+            except requests.HTTPError as exc:
+                status = exc.response.status_code if exc.response is not None else None
+                if status in (429, 503):
+                    mark_model_cooldown(provider, model_id)
+            except Exception as exc:
+                logger.debug("Description batch failed on %s:%s (%s)", provider, model_id, exc)
+    return {}
+
+
+def translate_work_descriptions(
+    articles: list[dict[str, Any]],
+    groq_api_key: str | None = None,
+) -> int:
+    """Translate work_info['description'] into work_info['description_ar'] and enrich sparse summary_ar."""
+    cache = load_translation_cache()
+    cache_dirty = False
+    pending_by_key: dict[str, str] = {}
+
+    for art in articles:
+        wi = art.get("work_info")
+        if not isinstance(wi, dict):
+            continue
+        desc = str(wi.get("description") or "").strip()
+        if not desc:
+            continue
+        desc_ar = str(wi.get("description_ar") or "").strip()
+        key = compute_translation_cache_key("work_desc:" + desc)
+        if desc_ar and desc_ar != desc:
+            if key not in cache:
+                cache[key] = {"description_ar": desc_ar}
+                cache_dirty = True
+            continue
+        cached_entry = cache.get(key)
+        cached_ar = str((cached_entry or {}).get("description_ar") or "").strip()
+        if cached_ar and cached_ar != desc:
+            wi["description_ar"] = cached_ar
+            cache.pop(key, None)
+            cache[key] = cached_entry  # type: ignore[assignment]
+            cache_dirty = True
+        else:
+            pending_by_key[key] = desc
+
+    translated_map: dict[str, str] = {}
+    if pending_by_key:
+        pending_items = list(pending_by_key.items())
+        active_providers = _discover_active_providers(groq_api_key=groq_api_key)
+        if active_providers:
+            total_chunks = (len(pending_items) + BATCH_SIZE - 1) // BATCH_SIZE
+            chunks: list[tuple[int, list[tuple[str, str]], list[dict[str, Any]]]] = []
+            for chunk_idx in range(total_chunks):
+                start = chunk_idx * BATCH_SIZE
+                chunk = pending_items[start : start + BATCH_SIZE]
+                payload = [{"id": idx, "description": desc} for idx, (_, desc) in enumerate(chunk)]
+                chunks.append((chunk_idx, chunk, payload))
+
+            max_workers = min(4, max(1, len(active_providers)))
+            with ThreadPoolExecutor(max_workers=max_workers) as executor:
+                future_to_chunk = {
+                    executor.submit(
+                        _translate_desc_batch_with_failover,
+                        chunk_idx,
+                        payload,
+                        active_providers,
+                    ): chunk
+                    for chunk_idx, chunk, payload in chunks
+                }
+                for future in as_completed(future_to_chunk):
+                    chunk = future_to_chunk[future]
+                    try:
+                        res = future.result()
+                    except Exception:
+                        res = {}
+                    for idx, desc_ar in res.items():
+                        key, orig = chunk[idx]
+                        if desc_ar and desc_ar != orig:
+                            translated_map[key] = desc_ar
+
+        remaining = [(k, d) for k, d in pending_items if k not in translated_map]
+        deepl_key = (os.environ.get("DEEPL_API_KEY") or "").strip()
+        if remaining and deepl_key:
+            results = translate_batch_deepl([d for _, d in remaining], deepl_key)
+            for (key, orig), desc_ar in zip(remaining, results):
+                if desc_ar and desc_ar != orig:
+                    translated_map[key] = desc_ar
+
+        remaining = [(k, d) for k, d in pending_items if k not in translated_map]
+        if remaining:
+            results = translate_batch_google([d for _, d in remaining])
+            for (key, orig), desc_ar in zip(remaining, results):
+                if desc_ar and desc_ar != orig:
+                    translated_map[key] = desc_ar
+
+        for key, desc_ar in translated_map.items():
+            cache.pop(key, None)
+            cache[key] = {"description_ar": desc_ar}
+            cache_dirty = True
+
+    for art in articles:
+        wi = art.get("work_info")
+        if isinstance(wi, dict):
+            desc = str(wi.get("description") or "").strip()
+            if desc:
+                key = compute_translation_cache_key("work_desc:" + desc)
+                if key in translated_map:
+                    wi["description_ar"] = translated_map[key]
+        enrich_sparse_summary_ar(art)
+
+    if cache_dirty:
+        save_translation_cache(cache)
+
+    return len(translated_map)
