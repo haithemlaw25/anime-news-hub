@@ -1,6 +1,51 @@
 {
-  "last_updated": "2026-12-17T05:49:59Z",
+  "last_updated": "2026-12-17T06:35:54Z",
   "articles": [
+    {
+      "id": "2ab30be0a7690bc5d09642e716bf2279",
+      "url": "https://anilist.co/manga/221017",
+      "source": "Light Novel Releases",
+      "category": "novel",
+      "published_at": "2026-12-17T06:25:17Z",
+      "published_epoch": 1797488717,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221017-aJSoo4XlaM20.jpg",
+      "title_original": "New Light Novel Release: Amai Seifuku wo Matotte",
+      "summary_original": "Selene Girls' Academy: a private school where sheltered maidens gather. Yura Inukai, newly enrolled in the academy's high school division, wants to change herself and takes her first step toward joining the White Rose Society, led by the revered student council president Ringo Hijirikawa. But just then, a cool, beautiful girl appears before her and proclaims: \"You'll join the Marshmallow Society.\" Still puzzled, Yura knocks on the White Rose Society's door, only to be told they aren't taking new members. That's when the mysterious girl, Hina Miyuki, takes Yura's hand and reveals her radical plan: to take down the White Rose Society, all while posing as a peaceful little society that hands out marshmallows after school. Hina's recruitment attempts are overbearing, nonsensical and...",
+      "title_ar": "إصدار رواية خفيفة جديدة: Amai Seifuku wo Matotte",
+      "summary_ar": "أكاديمية سيلين للبنات: مدرسة خاصة تتجمع فيها العذارى المحميات. تريد يورا إينوكاي، المسجلة حديثًا في قسم المدرسة الثانوية بالأكاديمية، تغيير نفسها وتتخذ خطوتها الأولى نحو الانضمام إلى جمعية الوردة البيضاء، بقيادة...",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221017,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Amai Seifuku wo Matotte",
+        "title_native": "甘い制服をまとって",
+        "format": "NOVEL",
+        "episodes": null,
+        "chapters": 9,
+        "status": "FINISHED",
+        "score": null,
+        "studio_or_author": "Hikaru Akao",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221017-aJSoo4XlaM20.jpg",
+        "genres": [
+          "Comedy",
+          "Romance",
+          "Slice of Life"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/221017",
+        "mal_url": null,
+        "trailer_url": null
+      }
+    },
     {
       "id": "c96687315f00e78c33e681326ef2c03f",
       "url": "https://anilist.co/anime/221222",
@@ -42,51 +87,6 @@
       }
     },
     {
-      "id": "2ab30be0a7690bc5d09642e716bf2279",
-      "url": "https://anilist.co/manga/221017",
-      "source": "Light Novel Releases",
-      "category": "novel",
-      "published_at": "2026-12-17T05:40:02Z",
-      "published_epoch": 1797486002,
-      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221017-aJSoo4XlaM20.jpg",
-      "title_original": "New Light Novel Release: Amai Seifuku wo Matotte",
-      "summary_original": "Selene Girls' Academy: a private school where sheltered maidens gather. Yura Inukai, newly enrolled in the academy's high school division, wants to change herself and takes her first step toward joining the White Rose Society, led by the revered student council president Ringo Hijirikawa. But just then, a cool, beautiful girl appears before her and proclaims: \"You'll join the Marshmallow Society.\" Still puzzled, Yura knocks on the White Rose Society's door, only to be told they aren't taking new members. That's when the mysterious girl, Hina Miyuki, takes Yura's hand and reveals her radical plan: to take down the White Rose Society, all while posing as a peaceful little society that hands out marshmallows after school. Hina's recruitment attempts are overbearing, nonsensical and...",
-      "title_ar": "إصدار رواية خفيفة جديدة: Amai Seifuku wo Matotte",
-      "summary_ar": "أكاديمية سيلين للبنات: مدرسة خاصة تتجمع فيها العذارى المحميات. تريد يورا إينوكاي، المسجلة حديثًا في قسم المدرسة الثانوية بالأكاديمية، تغيير نفسها وتتخذ خطوتها الأولى نحو الانضمام إلى جمعية الوردة البيضاء، بقيادة...",
-      "youtube_id": null,
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Slice of Life"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": {
-        "anilist_id": 221017,
-        "mal_id": null,
-        "title_en": null,
-        "title_romaji": "Amai Seifuku wo Matotte",
-        "title_native": "甘い制服をまとって",
-        "format": "NOVEL",
-        "episodes": null,
-        "chapters": 9,
-        "status": "FINISHED",
-        "score": null,
-        "studio_or_author": "Hikaru Akao",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221017-aJSoo4XlaM20.jpg",
-        "genres": [
-          "Comedy",
-          "Romance",
-          "Slice of Life"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/manga/221017",
-        "mal_url": null,
-        "trailer_url": null
-      }
-    },
-    {
       "id": "5a8c69f9210ae6a3899152959261ae31",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM1FHTUU2cUFJakc5cDdYLWxwb0YyQURiT3p3ejdJd09yNERQUThOUFVHVGRIVlNoc3RMOG9qUjN0cnFUR1dDMmZ4aF9Ra2JQTG5zNUJvVWlYbWdzSTJjQWFFS3lkLTZQTHVPaHZXYlhIai1FNmpSQm1ORzFUbGl4ZmxtdGJIajU0YzgtVDJraXBMSkhyTHdrelhXQ04zZTNPRzJzeWcxT3NMRURQ?oc=5",
       "source": "Crunchyroll News",
@@ -100,8 +100,7 @@
       "summary_ar": "فيلم مكوتو شينكاي القادم 'Window between us' يكشف عن صورة معاينة، والطاقم على Crunchyroll.",
       "youtube_id": null,
       "genres": [
-        "Romance",
-        "Drama"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -140,9 +139,8 @@
       "summary_ar": "إنهم يأخذونك في رحلة إلى النجوم.",
       "youtube_id": null,
       "genres": [
-        "Adventure",
         "Drama",
-        "Sci-Fi"
+        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
@@ -6186,6 +6184,7 @@
       ],
       "score": null,
       "isNSFW": false,
+      "is_adult": false,
       "work_info": null
     },
     {
@@ -6233,7 +6232,7 @@
     {
       "id": "9715d9674adaba3c25ffe704c6c258d1",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HM3E4M1JXV29TWG5KQVE4Z3h3eVVMWUZWQVZJckc0bkdlcTlVaUlZZGI0WlhwWllVek5qTzdlUjltWEU4RlU2LTBpazFxdXE2bGRoNVh6VFUtSWs?oc=5",
-      "source": "Donghua News",
+      "source": "Donghua Reviews",
       "category": "donghua",
       "published_at": "2026-12-14T01:15:00Z",
       "published_epoch": 1797210900,
@@ -6288,27 +6287,6 @@
       "genres": [
         "Sci-Fi",
         "Comedy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "4a413723ed20f6cd2b9e9386ebb74447",
-      "url": "https://suitablefortreatment.mangabookshelf.com/2026/12/13/the-immortal-witch-would-sacrifice-ten-thousand-lives-to-fulfill-a-simple-wish-vol-1/",
-      "source": "Manga Bookshelf",
-      "category": "novel",
-      "published_at": "2026-12-13T22:31:14Z",
-      "published_epoch": 1797201074,
-      "image": "https://suitablefortreatment.mangabookshelf.com/files/2026/12/immortalwitch1.avif",
-      "title_original": "The Immortal Witch Would Sacrifice Ten Thousand Lives to Fulfill a Simple Wish, Vol. 1",
-      "summary_original": "By Haruichi and ituca. Released in Japan as “Fushi no Majo wa Man no Inochi o Gisei ni Shitemo Arikitari na Negai o Kanaetai” by Dragon Novels. Released in North America by Yen On. Translated by Zoe Womack. This is another one of those “I hadn’t planned on reading this at all, then I heard it was yuri and I made that meme face” titles. I was not sure if I had it in me to shovel down a title where literally almost 50,000 people die, many of them innocents, at the hands of the main character – heroine seems like the wrong term, and I’m sure she’d agree. It’s actually surprisingly good, with a very strong core storyline of “what does it mean to be good or evil?”. Yuurai...",
-      "title_ar": "الساحرة الخالدة ستضحي بعشرة آلاف شخص لتحقيق أمنية بسيطة، المجلد. 1",
-      "summary_ar": "بواسطة هارويتشي وإيتوكا. تم إصداره في اليابان باسم \"Fushi no Majo wa Man no Inochi o Gisei ni Shitemo Arikitari na Negai o Kanaetai\" من تأليف Dragon Novels. تم إصداره في أمريكا الشمالية بواسطة Yen On. تمت الترجمة بواسطة زوي ووماك. وهذا واحد آخر من هؤلاء...",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -6457,28 +6435,6 @@
       "youtube_id": null,
       "genres": [
         "Supernatural"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "5086c8c591318519a6557ac5178334df",
-      "url": "https://suitablefortreatment.mangabookshelf.com/2026/12/13/the-worlds-strongest-rearguard-labyrinth-countrys-novice-seeker-vol-9/",
-      "source": "Manga Bookshelf",
-      "category": "novel",
-      "published_at": "2026-12-13T14:16:35Z",
-      "published_epoch": 1797171395,
-      "image": "https://suitablefortreatment.mangabookshelf.com/files/2026/12/rearguard9.jpg",
-      "title_original": "The World’s Strongest Rearguard: Labyrinth Country’s Novice Seeker, Vol. 9",
-      "summary_original": "By Tôwa and Huuka Kazabana. Released in Japan as “Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha” by Kadokawa Books. Released in North America by Yen On. Translated by Andrew Cunningham. It’s been three and a half years since the last volume of Rearguard dropped in North America. And there’s a new translator, the… third? Fourth? Helpfully, though, there has been an anime in the interim to at least remind us of the start of the story. It was very badly received, which should not surprise anyone, but I felt it did a good job of showing the appeal of this series as well, which is that it’s a male power fantasy but is also self-aware and able to poke fun at itself. There’s a marvelous bit in the prologue...",
-      "title_ar": "أقوى حارس خلفي في العالم: الباحث المبتدئ في بلد المتاهة، المجلد. 9",
-      "summary_ar": "بقلم توا وهووكا كازابانا. تم إصداره في اليابان باسم \"Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha\" من تأليف Kadokawa Books. تم إصداره في أمريكا الشمالية بواسطة Yen On. ترجمه أندرو كننغهام. لقد مرت ثلاث سنوات ونصف..",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy",
-        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
@@ -6806,27 +6762,6 @@
       "work_info": null
     },
     {
-      "id": "2bc62b90d03a8c07338ce9f25badfaf4",
-      "url": "https://animecorner.me/review-the-guy-she-was-interested-in-wasnt-a-guy-at-all-episode-1-an-outstanding-start-for-green-yuri/",
-      "source": "Anime Corner",
-      "category": "anime",
-      "published_at": "2026-12-12T16:23:10Z",
-      "published_epoch": 1797092590,
-      "image": "https://static.animecorner.me/2026/10/1791489920-6ff96eda28da8ee1757f81eab6db5fe6-1024x576.png",
-      "title_original": "Review: The Guy She Was Interested In Wasn’t a Guy At All Episode 1 - An Outstanding Start for Green Yuri",
-      "summary_original": "The Guy She Was Interested in Wasn't a Guy, one of the most anticipated…",
-      "title_ar": "مراجعة: الرجل الذي كانت مهتمة به لم يكن رجلاً على الإطلاق الحلقة 1 – بداية رائعة لـ Green Yuri",
-      "summary_ar": "الرجل الذي كانت مهتمة به لم يكن رجلاً، أحد أكثر الأفلام المتوقعة...",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "605250b71fcda249e83566980ddd263c",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU1BlX1BWalNSdVVjbzdTaWZ4SllNdEk0U2ZsWmp3eExKWVNUY2xwYWw1Y25ieDVUX09YRWNuTll6MXNmcTljZlZSeDVnWVA1U2tNTlBkc2w0Y0ZsXy1veXExTDJ3OHVoekQ0UVdoRUdLZW9oUm5SRVB1aWRMOXFnNC1ELVRubkpu?oc=5",
       "source": "Crunchyroll News",
@@ -6932,69 +6867,6 @@
       "work_info": null
     },
     {
-      "id": "d3dc84a95b750243bdab364b4d440f60",
-      "url": "https://suitablefortreatment.mangabookshelf.com/2026/12/12/accel-world-goddess-of-the-night/",
-      "source": "Manga Bookshelf",
-      "category": "novel",
-      "published_at": "2026-12-12T13:34:16Z",
-      "published_epoch": 1797082456,
-      "image": "https://suitablefortreatment.mangabookshelf.com/files/2026/12/accelworld28.jpg",
-      "title_original": "Accel World: Goddess of the Night",
-      "summary_original": "By Reki Kawahara and Hima. Released in Japan by Dengeki Bunko. Released in North America by Yen On. Translated by Jocelyne Allen. In the beginning, there was the Accel World webnovel in 2007. This was followed by the light novels, which began in 2009 and are still running 17 years later, with the series’ finale just at the end of the black hole the books are currently diving into. There was also a TV anime, in 2012, right after the 10th book came out. And there was a film, Infinite Burst, which came out right after the 20th book. It also spawned two short stories. One was given out at the premiere of the movie, and the other as a Blu-Ray bonus when that came out in September 2016. Unfortunately,...",
-      "title_ar": "عالم أكسل: إلهة الليل",
-      "summary_ar": "بقلم ريكي كاواهارا وهيما. تم إصداره في اليابان بواسطة Dengeki Bunko. تم إصداره في أمريكا الشمالية بواسطة Yen On. ترجمه جوسلين ألين. في البداية، كانت هناك رواية الويب Accel World في عام 2007. وتبعتها الروايات الخفيفة...",
-      "youtube_id": null,
-      "genres": [
-        "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "7d51a22b4849dcc2fdae0bf98bc3db49",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNmFQODdjeE5vYlhnRHpQcURBVm9oNFZHblhSRzhMQzBwTXlSX1lRUWZnZVQ5dTAzMnoySFBmZ3VLTUR0c3MxaUhKc01zX1BRZm1nbUdiM2ZjbU1zUWJ0YTZHMmlvRUoxNUFmTUlITFdNZzRWT0VvVklVRWZPRG5tVXBhZXRWR2xkaElUSUZ3VkNkYnhBaXA5UE96UTc?oc=5",
-      "source": "Manhwa Community Feed",
-      "category": "manhwa",
-      "published_at": "2026-12-12T13:24:52Z",
-      "published_epoch": 1797081892,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
-      "title_original": "[Eternally Regressing Knight] I really miss them - Reddit",
-      "summary_original": "[Eternally Regressing Knight] I really miss them Reddit",
-      "title_ar": "[الفارس المتراجع إلى الأبد] أنا أفتقدهم حقًا - رديت",
-      "summary_ar": "[الفارس المتراجع إلى الأبد] أفتقدهم حقًا على موقع Reddit",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "559681aa2ca2dc797afe236712a7f6b6",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcUhXcUpTYWtieUE0N1pNdWFtYkZGcEJxTndmQ29XV3dQMWZ2LURRT0xUbGhFUF9kZUdYRDJBVUxoS1BxakxFUWVrUnFKd0tuTElkanlHOF9Zc2h4RVNXblZoendjNUhUeVotWGFkN3VnSUZxMGpoM2JhZEFZTnNsWU9HMm5pV3Zp?oc=5",
-      "source": "Manhwa Community Feed",
-      "category": "manhwa",
-      "published_at": "2026-12-12T11:38:46Z",
-      "published_epoch": 1797075526,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
-      "title_original": "[Murim Psychopath] Aged like milk - Reddit",
-      "summary_original": "[Murim Psychopath] Aged like milk Reddit",
-      "title_ar": "[موريم مريضة نفسيًا] تكبر مثل الحليب - رديت",
-      "summary_ar": "[موريم مختل عقليا] كبار السن مثل الحليب رديت",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "7fd636636676a10e91646ea69f79589d",
       "url": "https://www.animenewsnetwork.com/news/2026-12-12/the-cat-and-the-dragon-season-2-2nd-video-unveils-more-cast-january-9-tv-debut/.244718",
       "source": "Anime News Network",
@@ -7006,27 +6878,6 @@
       "summary_original": "Miharu Hanai, Anji Iwata, Kujira, Rikako Aikawa, Ken Narita join cast",
       "title_ar": "يكشف الفيديو الثاني للموسم الثاني من The Cat and the Dragon عن المزيد من الممثلين، وسيُعرض لأول مرة على التلفاز في 9 يناير",
       "summary_ar": "ميهارو هاناي وأنجي إيواتا وكوجيرا وريكاكو أيكاوا وكين ناريتا ينضمون إلى فريق التمثيل",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "b481b70a36e4e51b58e692d542758b37",
-      "url": "https://myanimelist.net/news/75047797?_location=rss",
-      "source": "MyAnimeList",
-      "category": "novel",
-      "published_at": "2026-12-12T10:53:35Z",
-      "published_epoch": 1797072815,
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797072660-c90ec44acd196c1e59d7697865dfd3c8.jpeg",
-      "title_original": "'Neko to Ryuu 2nd Season' Unveils Additional Cast, Ending Theme, Second Promo",
-      "summary_original": "The official website for the Neko to Ryuu (The Cat and the Dragon) television anime unveiled additional cast, ending theme song, and the second promotional video for the Season 2 on Friday. The second season adapting Amara's fantasy light novel will premiere on January 9 at 9.00 p.m. on Tokyo MX, followed by BS NTV, Youmuri Television and AT-X. Cast Mirara: Miharu Hanai (Uma Musume: Pretty Derby Season 2) Gartz: Anji Iwata (Seihantai na Kimi to Boku) Hire: Kujira (Tenmaku no Jaadugar) Koura...",
-      "title_ar": "يكشف الموسم الثاني من \"Neko to Ryuu\" عن طاقم عمل إضافي وموضوع النهاية والعرض الترويجي الثاني",
-      "summary_ar": "كشف الموقع الرسمي لأنمي Neko to Ryuu (The Cat and the Dragon) عن طاقم إضافي وأغنية النهاية والفيديو الترويجي الثاني للموسم الثاني يوم الجمعة. الموسم الثاني مقتبس من خيال عمارة...",
       "youtube_id": null,
       "genres": [
         "Fantasy"
@@ -7223,27 +7074,6 @@
       "youtube_id": null,
       "genres": [
         "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "096df8a2d88a65d76db294eac1cbfe33",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT21uVFZnQUFyNktORUtCNF94bVk4NlNJeS00MWRhYWxJT3IyOUZRTkpRaEFFRjJVbW5OUlo5QkNvQWxuNEc2U2VJZTd3cFRZLXFraDlnT0ZVUVUyRkJ0NEN0bHA2REZ4ei1UYzVaX3huX1JaOXFUQU5zdU12TDlHY3F0dXJOMVV2ZE9DR0NIMXJQM3h5akVmRWtDaw?oc=5",
-      "source": "Manhwa Community Feed",
-      "category": "manhwa",
-      "published_at": "2026-12-11T20:21:27Z",
-      "published_epoch": 1797020487,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
-      "title_original": "[News] This is Sad to See But Also Really Funny - Reddit",
-      "summary_original": "[News] This is Sad to See But Also Really Funny Reddit",
-      "title_ar": "[خبر] هذا أمر محزن رؤيته ولكنه مضحك أيضًا - رديت",
-      "summary_ar": "[أخبار] هذا أمر محزن أن نرى ولكن أيضًا من Reddit مضحك حقًا",
-      "youtube_id": null,
-      "genres": [
-        "Comedy"
       ],
       "score": null,
       "isNSFW": false,
@@ -7611,17 +7441,17 @@
       "work_info": null
     },
     {
-      "id": "364d9a093cceb57754b56de3d4a324da",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVGNXQVNnT3gyT0RteWdETzRMNmNjdlBnRjhvcTdXYnJPYmx1WW1BNHFqdEVaZXNNbzJvUmItZDlrdmJVbXIxRFZRTjl5WVRqcGtobkJwNzBqS3VLVnJSNV9pV1lsSXBzUlV0U0liY2FlajZQdTI2cElaVXZEcjJkc0l0X0EyU3ZEX2UxTHpkS2x3Tm1scGow?oc=5",
-      "source": "Crunchyroll News",
+      "id": "17ca2793479c88f57085588bccdc94b7",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM0cwZEN1Wm1IR2NnMWhLc2VJSldIeU00M3M4cWxwNzBJYW9vY1NoaktOWnJhNjcwOUs5Q0EyQjRnc0ZETm5Cb0gxWTNRLXNCbkJWN3ozSmpKREpETWRyam5UdV9KejJHd0U5eXNhdWFiNV9QSEN1N3d0SEItUjlWclBUT21BenprcGRDdUhEakczbUNGOWllVWdtSEx0c19IeVpNWGswalRKOV92M1hveUhrVmdxdjE2QllWQnloY3NSV3JBcmtR?oc=5",
+      "source": "ANN Manga",
       "category": "anime",
-      "published_at": "2026-12-11T02:04:00Z",
-      "published_epoch": 1796954640,
+      "published_at": "2026-12-11T02:00:34Z",
+      "published_epoch": 1796954434,
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Kingdom Hearts IV Enters Haunted Mansion, Zootopia Worlds in New Trailer - Crunchyroll",
-      "summary_original": "Kingdom Hearts IV Enters Haunted Mansion, Zootopia Worlds in New Trailer Crunchyroll",
-      "title_ar": "Kingdom Hearts IV تدخل القصر المسكون، Zootopia Worlds في العرض الترويجي الجديد - Crunchyroll",
-      "summary_ar": "Kingdom Hearts IV تدخل القصر المسكون، Zootopia Worlds في العرض الترويجي الجديد Crunchyroll",
+      "title_original": "Kingdom Hearts IV Game Reveals Haunted Mansion, Zootopia Worlds in Video - Anime News Network",
+      "summary_original": "Kingdom Hearts IV Game Reveals Haunted Mansion, Zootopia Worlds in Video Anime News Network",
+      "title_ar": "لعبة Kingdom Hearts IV تكشف عن عوالم Haunted Mansion و Zootopia في الفيديو",
+      "summary_ar": "كشف فيديو للعبة Kingdom Hearts IV عن إضافة عوالم Haunted Mansion و Zootopia، وفقًا لتقرير Anime News Network.",
       "youtube_id": null,
       "genres": [
         "Fantasy",
@@ -7675,28 +7505,6 @@
       "work_info": null
     },
     {
-      "id": "e35949049ec0d0912436a40e9fbf8569",
-      "url": "https://suitablefortreatment.mangabookshelf.com/2026/12/10/imperial-reincarnation-i-came-i-saw-i-survived-vol-8/",
-      "source": "Manga Bookshelf",
-      "category": "novel",
-      "published_at": "2026-12-10T23:55:35Z",
-      "published_epoch": 1796946935,
-      "image": "https://suitablefortreatment.mangabookshelf.com/files/2026/12/imperialreincarnation8.avif",
-      "title_original": "Imperial Reincarnation: I Came, I Saw, I Survived, Vol. 8",
-      "summary_original": "By Masekinokatasa and Kaito Shinobu. Released in Japan as “Tenseishitara Koutei deshita: Umarenagara no Koutei wa Konosaki Ikinokoreru ka?” by TO Books. Released in North America by J-Novel Club. Translated by Gwendolyn Warner. I really do enjoy this series, but I am getting the feeling it has one basic bit. The first half shows Carmine ascendant, doing various clever things to try to resolve all the various wars that his empire is involved in and finally get a chance to relax. And then the second half happens, and some horrible disaster comes upon him, and he needs to scramble and figure out how he can possibly get out of this one. This particular disaster is more unforeseen than usual, as even his spymaster doesn’t figure it out. It is very...",
-      "title_ar": "التناسخ الإمبراطوري: جئت، رأيت، نجوت، المجلد. 8",
-      "summary_ar": "بقلم ماسكينوكاتاسا وكايتو شينوبو. تم إصداره في اليابان باسم \"Tenseishitara Koutei deshita: Umarenagara no Koutei wa Konosaki Ikinokoreru ka؟\" بواسطة TO الكتب. تم إصداره في أمريكا الشمالية بواسطة J-Novel Club. ترجمه جويندولين وارنر. أنا...",
-      "youtube_id": null,
-      "genres": [
-        "Slice of Life",
-        "Isekai"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "f0961c5103321a7e5d11836c3bfe9c89",
       "url": "https://www.animenewsnetwork.com/feature/2026-12-10/spirit-circle-anime-promises-redemption-for-fans-of-lucifer-and-the-biscuit-hammer/.244664",
       "source": "Anime News Network",
@@ -7715,27 +7523,6 @@
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "0db263ef3b205db8b003313440133eca",
-      "url": "https://mangabookshelf.com/2026/12/10/manga-the-week-of-12-16-26/",
-      "source": "Manga Bookshelf",
-      "category": "novel",
-      "published_at": "2026-12-10T23:06:16Z",
-      "published_epoch": 1796943976,
-      "image": "https://mangabookshelf.com/wp-content/uploads/2026/12/afterschoolduty1.avif",
-      "title_original": "Manga the Week of 12/16/26",
-      "summary_original": "SEAN: Everyone continues to try to pile the books out before the holidays. ASH: I am currently in denial that it’s even December and this is not helping. Yen On has some December stragglers, as we see Gods’ Games We Play 7, I’ve Been Killing Slimes for 300 Years and Maxed Out My Level 19, and Orc Eroica 7. MICHELLE: I initially read that as “Orc Erotica.” ANNA: I’m confident that is out there too! ASH: You would be correct. SEAN: Yen Press has a whoooooole lot. After-School Duty (Houkagogakari) is a horror title from Comp Ace. Based on an as-yet unlicensed light novel, this features a bunch of schoolchildren trapped in a school with the corpses piling up. ASH: I didn’t realize that was a subgenre unto itself! SEAN:...",
-      "title_ar": "مانجا اسبوع 16/12/26",
-      "summary_ar": "شون: يواصل الجميع محاولة تكديس الكتب قبل العطلة. آش: أنا حاليًا أنكر أنه حتى شهر ديسمبر وهذا لا يساعد. لدى Yen On بعض المتطرفين في شهر ديسمبر، كما نرى \"ألعاب الآلهة التي نلعبها 7\"، لقد كنت...",
-      "youtube_id": null,
-      "genres": [
-        "Horror"
-      ],
-      "score": null,
-      "isNSFW": true,
-      "is_adult": true,
       "work_info": null
     },
     {
@@ -7952,28 +7739,6 @@
       "work_info": null
     },
     {
-      "id": "2627a00c36ea9d9911083076f69099ac",
-      "url": "https://suitablefortreatment.mangabookshelf.com/2026/12/10/lacey-longs-for-freedom-the-dawn-witchs-low-key-life-after-defeating-the-demon-king-vol-4/",
-      "source": "Manga Bookshelf",
-      "category": "novel",
-      "published_at": "2026-12-10T11:31:29Z",
-      "published_epoch": 1796902289,
-      "image": "https://suitablefortreatment.mangabookshelf.com/files/2026/12/laceylongsforfreedom4.avif",
-      "title_original": "Lacey Longs for Freedom: The Dawn Witch’s Low-Key Life after Defeating the Demon King, Vol. 4",
-      "summary_original": "By Hyogo Amagasa and Kyouichi. Released in Japan as “Akatsuki no Majo Lacey wa Jiyū ni Ikitai” by Overlap Novels f. Released in North America by J-Novel Heart. Translated by Amanogawa Tenri. There was a long wait between the third book and this fourth and final volume in the series, and I was worried that I would forget what made this series so charming. But no, it’s fine. We see Lacey doing what Lacey does: brilliant things after stressing out about it all. Lacey invents the record player (and records). Lacey invents the pocket watch. Lacey does not, admittedly, invest the summer festival, that’s already a thing, but she does help out with some magic lighting. And Lacey still struggles to ask for help, preferring to take on everything because...",
-      "title_ar": "لاسي يتوق إلى الحرية: الحياة البسيطة لساحرة الفجر بعد هزيمة ملك الشياطين، المجلد. 4",
-      "summary_ar": "بقلم هيوغو أماجاسا وكيويتشي. تم إصداره في اليابان باسم \"قصة الرائد لاسي وإيكيتاي\" من تأليف Overlap Novels f. تم إصداره في أمريكا الشمالية بواسطة J-Novel Heart. ترجمة أمانوجاوا تينري. كان هناك انتظار طويل بين الكتاب الثالث ...",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy",
-        "Supernatural"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "857ef35bb10150557b6f1b04ef79e9e4",
       "url": "https://www.animenewsnetwork.com/news/2026-12-10/nabe-ni-tama-wo-ukenagara-anime-new-video-reveals-more-cast-and-staff-theme-songs-january-5-debut/.244651",
       "source": "Anime News Network",
@@ -8100,6 +7865,30 @@
       "work_info": null
     },
     {
+      "id": "a90bc9ec1cb03ec95c875dc7b3f01d2e",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZlVLRUcxVk85Ylp4eDlaQk5qclltSXVVMWxMVlZ2M3h0SUhGZVRfakQyV2dPZXZDYWU0bUZIcVM5Yzh6THIzNmExenBoMWpSRTVVYkJHajktSVI0TkZqMFVBdC0xT0UxT0hNWjJyVkJ3dzhQekhhcXRZWnRBc3YyODZ4MnVEVm02ZUFvMGUzZF9reDB6TjNEY1NXeU9JMkZwQUZOZW1EQlRtU3RacWhDX0dSY2JWLUNrTTRjMHhlM1RhQ2k4dUpMaHNMY21pMUZ4?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-10T04:03:00Z",
+      "published_epoch": 1796875380,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Tales of Reincarnation in Maydare: This World's Worst Witch Anime Adaptation Announced - Crunchyroll",
+      "summary_original": "Tales of Reincarnation in Maydare: This World's Worst Witch Anime Adaptation Announced Crunchyroll",
+      "title_ar": "أخبار 'Tales of Reincarnation in Maydare': تم الإعلان عن تحويل الأنمي لأقوى ساحرة في هذا العالم",
+      "summary_ar": "أعلنت Crunchyroll عن تحويل الأنمي لسلسلة 'Tales of Reincarnation in Maydare' التي تتناول أقوى ساحرة في العالم، مع تفاصيل حول موعد العرض والمنتج.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Drama",
+        "Isekai"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "c6da5312cd987ae92ae4c0d43326e34b",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcGp5VmZDc2FnREtIRXdwRlZlZ0lGZVhXblVWTGV4eHZpSDVjMVFyTHYzMzhLMVluUkFMcENmQWtlZm5wWHFZdGJOTVhabmJvNmZHOFctNmFrZXR1T3Jaczh3UGtaREVvYjZHOU5pRVNZMkxMUlpnQ1RBWUlKb2ZqODBYVnpWbE9JNkhfZU9XdjB1QnB6NXU5UUQxc3Y5eF9xcmU1aXlQOE1CVlZ1MjFB?oc=5",
       "source": "ANN Manga",
@@ -8111,6 +7900,27 @@
       "summary_original": "Anjo the Mischievous Gal Manga Has Anime in the Works Anime News Network",
       "title_ar": "أنجو الفتاة المشاغبة: مانجا يحصل على أنيمي قيد التطوير - Anime News Network",
       "summary_ar": "مانجا Anjo the Mischievous Gal ستحصل على أنيمي قيد التطوير - Anime News Network.",
+      "youtube_id": null,
+      "genres": [
+        "Adventure"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "b1b02d24250cf97f64d289d846f916d3",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbms3RThyUS1OdnREZXp3SzczQkUxYktKcUREZTZuQm1odUhyZUQ0VXpkTmpGS3NHWGxDWU45SS00TlBPM0dDTUNGUUJXSHU0a1R0YWpYZlk0MFUxZExMNjlnUk9Uelh4VVl5TGdpV1diaC1oTVNxMGs0c0ZwTXFjTkZMQmpKTU9NSlZMcWtjV2ZjaHl5dmRUMkl6NnlLSDhRNmFSaVF1ODVleXZ2QXd5ZElndEYyTGpxNHI0?oc=5",
+      "source": "ANN Manga",
+      "category": "manga",
+      "published_at": "2026-12-10T01:14:34Z",
+      "published_epoch": 1796865274,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGI/youtube/eDZv3v3qkvY.jpg",
+      "title_original": "Tsumiki Ogami's Not-So-Ordinary Life Manga Gets TV Anime in 2027 - Anime News Network",
+      "summary_original": "Tsumiki Ogami's Not-So-Ordinary Life Manga Gets TV Anime in 2027 Anime News Network",
+      "title_ar": "حياة Tsumiki Ogami غير العادية: مانجا يحصل على أنيمي تلفزيوني في 2027 - Anime News Network",
+      "summary_ar": "مانجا Not-So-Ordinary Life للكاتب Tsumiki Ogami ستحصل على أنيمي تلفزيوني في عام 2027 - Anime News Network.",
       "youtube_id": null,
       "genres": [
         "Adventure"
@@ -8163,27 +7973,6 @@
       "work_info": null
     },
     {
-      "id": "afccb14838f67db034680abe134e6202",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnYwalJZaGhITU14aFM2SGIyemxNaFFzMTZHSDZ1MVdscGIySk12V0RScjNGWUx2R3FLSkUzRWxUTGFUQm1QVEw3ZnBic1B3V3p1aktsOV85dUVfU1paQjlOd3htUnMtZmxuamZ6eS1mWnRfWk8xTWtwRzBubkpOaTJycnB1R0dhVnRkT0lfbzQ0T1RyeHNsN0JmSUFSZUdVeVB1NXpGSXh3dloz?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-09T23:37:00Z",
-      "published_epoch": 1796859420,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Tsumiki Ogami's Not-So-Ordinary Life TV Anime Announced for 2027 - Crunchyroll",
-      "summary_original": "Tsumiki Ogami's Not-So-Ordinary Life TV Anime Announced for 2027 Crunchyroll",
-      "title_ar": "أعلن عن أنمي تلفزيوني لسلسلة 'Tsumiki Ogami's Not-So-Ordinary Life' للعام 2027 - كرانشروول",
-      "summary_ar": "أعلن كرانشروول عن أنمي تلفزيوني لسلسلة 'Tsumiki Ogami's Not-So-Ordinary Life' للعام 2027",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "1e2d277227d37c09628f8a906f18d0cb",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83UzA0bDN3dmZsWGZ6RHFHZUdHUFBhMFRseVFrcUVGaUNJUEFSNXRUcjR6N0VWSncydjh4OVJNb3kzdnlQRkU3a05tUkVmNzhFTDdvUDlTc0Y5cXptdXd1QzI0bEQzRGJQam9wMFJqOXk?oc=5",
       "source": "Yen Press",
@@ -8226,17 +8015,40 @@
       "work_info": null
     },
     {
-      "id": "de573bf45d68d262ec9ce004f4749dba",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRG9VZ3VUS1YxTllNTVhmeXZKOWVfc3RSQUZUZHZ5Ry1veEhVTm1aa2hBbXYzcWxDMy1pSm9Qd0lhUW1VMEJkSFU0WXgtS0NiSUZTU3VYZTJRVkNqNUp6eERGbi1EY0RTMHBSRlhoSlIzT0JlaDhEeWRyV2pYbGltNHdOMnBfa1QxUkMwdS1RODAxUTVvanhTZGZZVEJaOVZrbDh4N053T2tvdTkyLVhaa3lLdTNNZw?oc=5",
-      "source": "Crunchyroll News",
+      "id": "be9f0d1eb3cfa0b40e7c8c24c2f3591b",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oTDk2eE5VczBvbTBQWUhsZXdnQmstT3UxSjh6ZzdhUm5iTEZXcHdKbUJvRGIzWVBjLV9fRnAyQ3ZKaW1uc3UwbFU3dUp2UQ?oc=5",
+      "source": "MAL Manga",
       "category": "anime",
-      "published_at": "2026-12-09T11:54:00Z",
-      "published_epoch": 1796817240,
+      "published_at": "2026-12-09T10:25:44Z",
+      "published_epoch": 1796811944,
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "SSS-Class Revival Hunter Unveils Opening Theme Song, Premiere Date in New Trailer - Crunchyroll",
-      "summary_original": "SSS-Class Revival Hunter Unveils Opening Theme Song, Premiere Date in New Trailer Crunchyroll",
-      "title_ar": "SSS‑Class Revival Hunter يكشف عن أغنية الفتح وتاريخ العرض في المقطع الدعائي الجديد - Crunchyroll",
-      "summary_ar": "SSS‑Class Revival Hunter يكشف عن أغنية الفتح وتاريخ العرض في المقطع الدعائي الجديد.",
+      "title_original": "'Shishite Ikiru SSS-kyuu Hunter' Unveils Additional Staff, Opening Theme, Third Promo - MyAnimeList.net",
+      "summary_original": "'Shishite Ikiru SSS-kyuu Hunter' Unveils Additional Staff, Opening Theme, Third Promo MyAnimeList.net",
+      "title_ar": "'Shishite Ikiru SSS-kyuu Hunter' يكشف عن طاقم إضافي، وموضوع افتتاحي، وترويج ثالث",
+      "summary_ar": "أفلام 'Shishite Ikiru SSS-kyuu Hunter' تكشف عن طاقم إضافي، موضوع افتتاحي، وترويج ثالث، مع تفاصيل حول الموسيقى والأنشطة.",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "d61187874ec7b24c874fa42c79b235f1",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNT0VWWEVTOTUzN3RrQ0RDN1VHRnI5SDZzSmZPajBGYjM1cnR6d3RNYlZWVGhpX0FUV1hnbW5pRUpNUll2dDg1TkZKSi1pMUwxV1RBSmxCWmkyOE1vYkJBV2lhd2lpc29yVmhGU051YWFYNThOeFNVa3dQTmxhRXpPcjRqcEIyQ3JJZlpPR19kRFBnZUlza25BTHZOZ3p1VEZiSXRlOExKTGh1bkNhT1NVLW9CY0E0VEE1QVl4dGFwWkowUUs1WHlYXzlOT3BWTFJ3TDlaUkhXNEl6bURNUGc?oc=5",
+      "source": "ANN Manga",
+      "category": "anime",
+      "published_at": "2026-12-09T09:53:11Z",
+      "published_epoch": 1796809991,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "SSS-Class Revival Hunter Anime's New Video Unveils More Staff, Opening Song, January 6 Debut - Anime News Network",
+      "summary_original": "SSS-Class Revival Hunter Anime's New Video Unveils More Staff, Opening Song, January 6 Debut Anime News Network",
+      "title_ar": "أنمي SSS-Class Revival Hunter يُصدر فيديو جديد يكشف عن المزيد من الطاقم، أغنية الافتتاح، وموعد البث في 6 يناير",
+      "summary_ar": "الفيديو الجديد للأنمي SSS-Class Revival Hunter يكشف عن طاقم إضافي، أغنية الافتتاح، وتحديد تاريخ العرض لأول مرة في 6 يناير، حسب Anime News Network.",
       "youtube_id": null,
       "genres": [
         "Action"
@@ -8303,30 +8115,6 @@
       "youtube_id": null,
       "genres": [
         "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "98803cf7a754e7de333e33dbe82c8094",
-      "url": "https://suitablefortreatment.mangabookshelf.com/2026/12/08/legend-of-the-accidental-sword-saint-playing-the-mentor-from-the-sidelines-vol-1/",
-      "source": "Manga Bookshelf",
-      "category": "novel",
-      "published_at": "2026-12-08T23:23:50Z",
-      "published_epoch": 1796772230,
-      "image": "https://suitablefortreatment.mangabookshelf.com/files/2026/12/accidentalswordsaint1.avif",
-      "title_original": "Legend of the Accidental Sword Saint: Playing the Mentor from the Sidelines, Vol. 1",
-      "summary_original": "By TATAL and Masuda Mikio. Released in Japan as “Kouhou Shishou Zura Shitai Kei Tenseisha: Jikaku Naki Kensei no Kanchigai Saikyoutan” by Overlap Novels. Released in North America digitally by Airship. Translated by Bill Flanagan. Adapted by RFD. How much you love this book will depend heavily on how much you love its main conceit, which is another light novel favorite. Our isekai’d hero is using his own standards of what’s strong and what isn’t, and cannot get past the fact that he’s a weak guy taking on mediocre monsters. Actually, he’s an amazing sword saint and those monsters are terrifying to almost everyone else in the world. But he doesn’t get that. If that sort of thing makes you groan, feel free to give this a miss. If you...",
-      "title_ar": "أسطورة قديس السيف العرضي: لعب دور المرشد من الخطوط الجانبية، المجلد. 1",
-      "summary_ar": "بواسطة تاتال وماسودا ميكيو. تم إصداره في اليابان باسم \"Kouhou Shishou Zura Shitai Kei Tenseisha: Jikaku Naki Kensei no Kanchigai Saikyoutan\" من تأليف Overlap Novels. تم إصداره في أمريكا الشمالية رقميًا بواسطة Airship. ترجمه بيل فلاناغان. تم تكييفها بواسطة تكتل القوى الديمقراطية. مدى حبك لهذا الكتاب سيعتمد بشكل كبير على مدى حبك لتصوره الرئيسي، وهو رواية مفضلة أخرى. يستخدم بطلنا في لعبة isekai معاييره الخاصة فيما يتعلق بما هو قوي وما هو ليس قويًا، ولا يمكنه تجاوز حقيقة أنه رجل ضعيف يواجه وحوشًا متواضعة. في الواقع، إنه قديس سيف مذهل وهذه الوحوش مرعبة لأي شخص آخر في العالم تقريبًا. لكنه لا يفهم ذلك. إذا كان هذا النوع من الأشياء يجعلك تتأوه، فلا تتردد في تفويت هذا الأمر. إذا كنت...",
-      "youtube_id": null,
-      "genres": [
-        "Action",
-        "Romance",
-        "Adventure",
-        "Isekai"
       ],
       "score": null,
       "isNSFW": false,
@@ -8411,6 +8199,216 @@
       "youtube_id": null,
       "genres": [
         "Supernatural"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "bc9e0929a06a299ccb1ce8971996b5eb",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVm5naDdON09IcWRidkZocVRSMW9yY1poSlFiQ2t2aW4zTUh5NXV4LUJlQ1ZnOHZLV0I2TXJEN3hOWDJMMkZ3VWl1SklHTFpSXzVrRTY3cFJlampIQXV0eUhOWVhHWFR2MnhqcXZBTVpscENlWnBzeFZaZUcxWU82SmY3cENELU9jOUdUbTZnU1pKX3A5QmZLUFZmTWl3LUR4QmVNV1BkbnpmNkRHLTRaYkJudU5vOHdQaU41UFVUYllQTWo0TWJUMW9XTG43ODA?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-08T08:00:00Z",
+      "published_epoch": 1796716800,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Rascal Does Not Dream of a Dear Friend Anime Film Scores Franchise's Highest Box Office Gross - Crunchyroll",
+      "summary_original": "Rascal Does Not Dream of a Dear Friend Anime Film Scores Franchise's Highest Box Office Gross Crunchyroll",
+      "title_ar": "فيلم الرسوم المتحركة Rascal لا يحلم بصديق عزيز يحقق أعلى إيرادات في شباك التذاكر - Crunchyroll",
+      "summary_ar": "فيلم الرسوم المتحركة Rascal لا يحلم بصديق عزيز يحقق أعلى إيرادات في تاريخ السلسلة كرانشي رول",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "023a7b22ddd9c86620a8b66e7b21e4dd",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS1gxaUJFanhlWTc0TF9ac1NhQ0ZuN1cyd29oYjkyTGpCajFkWlU0TGdnT2gxNmVON0Uxa2xiSVdnN2ZkQlhBRXhKY0VPUXBVNWJfOHphMnlRRzh0b0dqU2pGdkJ1Yk9DOWN0UVhTZlQ4WHdwaHR0OFNmeC1sUGZ6UVZDV2J4akUyMUN0WWhCcXZ3Yzc2bVQ3bmpUMnU4UXAxVlFER1RLcDJWSmpkcGc?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-08T08:00:00Z",
+      "published_epoch": 1796716800,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Shangri-La Frontier Season 3 Anime Releases Main Trailer - Crunchyroll",
+      "summary_original": "Shangri-La Frontier Season 3 Anime Releases Main Trailer Crunchyroll",
+      "title_ar": "أنمي Shangri-La Frontier الموسم الثالث يُصدر العرض الترويجي الرئيسي - Crunchyroll",
+      "summary_ar": "Shangri-La Frontier الموسم الثالث من أنمي يُصدر العرض الدعائي الرئيسي لـ Crunchyroll",
+      "youtube_id": null,
+      "genres": [
+        "Adventure"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "12ca6e9c4407e1b2d66a8c04c32d41f7",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWmFUdHhOdGw5UG91Ymg4ekM3RHYwTGRSOTBYYTRqM281T21IMDEzWHBGSTVPeGVraU9oT2dTVmdCd3EwWHJ2V0pTM3dJdFIwb29ObFBFcXZxSC1tNkw1UjBpS0tMaENKN1pEdnd3anRkYzZrVWZPa0FVX3NHNC1LVXg4MnYyRHJBcU5QMTVtRXdTZzhUclBraU1GaHRwbW9tcWFFVTBuaTd0NU5acjAxRFlucGc?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-08T08:00:00Z",
+      "published_epoch": 1796716800,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Fire Emblem: Fortune’s Weave Expansion Pass Wave 2 DLC Launches December 16 - Crunchyroll",
+      "summary_original": "Fire Emblem: Fortune’s Weave Expansion Pass Wave 2 DLC Launches December 16 Crunchyroll",
+      "title_ar": "Fire Emblem: المحتوى الإضافي الخاص بـFortune’s Weave Expansion Pass Wave 2 يتم إطلاقه في 16 ديسمبر - Crunchyroll",
+      "summary_ar": "Fire Emblem: سيتم إطلاق المحتوى الإضافي Wave 2 من Fortune’s Weave Expansion Pass في 16 ديسمبر Crunchyroll",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "5570d452be7ada68f48c95f26c4d2ef4",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaTJDczJoVXJGTVZwSHBJOXlmWktfS3VXdkhwX19BTWNHRk9jRmVPZ0prOGZDLUdPYVdRajNiM05kbGR5WUdmeGJwQmRGNnJWOEtfOWZMNWJKRnlWRjVhTVlOU29nWFViVnJWWTRmZ2VYaWZXTGRhZFJOV2VLNTdZTVhLN1oxNXphUnM2NlJad3VoVlJlX29jWktNaFhqcEN2Yk9DTHdB?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-08T08:00:00Z",
+      "published_epoch": 1796716800,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Game Creator, Screenwriter, Music Composer Jun Maeda Passes Away at 51 - Crunchyroll",
+      "summary_original": "Game Creator, Screenwriter, Music Composer Jun Maeda Passes Away at 51 Crunchyroll",
+      "title_ar": "وفاة صانع الألعاب وكاتب السيناريو والملحن الموسيقي جون مايدا عن عمر يناهز 51 عامًا - Crunchyroll",
+      "summary_ar": "وفاة صانع الألعاب وكاتب السيناريو والملحن الموسيقي جون مايدا في 51 Crunchyroll",
+      "youtube_id": null,
+      "genres": [
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "b86f7424934d7b782117aa21af63ded9",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSXlLSzJucERXMlRTUnVTakc2c3Ntenhadk5KelRUeVREaWwtRG0tU1VhQURmTm5LRzAtZGFZN3g4eGdJZGtsaVRJZkF4TFJmUU1IcmE3YVRyMHo3SVo5ZW9udWxlZG5iOExGNXRkc014cmg5NlZJajJlQ3Q5VXNXQ3JGeGFjYW5VMVEyOHRjZmNQaTlscmZF?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-08T04:22:00Z",
+      "published_epoch": 1796703720,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Free Fire: Daybreak Anime Announces 3 Main Cast Members - Crunchyroll",
+      "summary_original": "Free Fire: Daybreak Anime Announces 3 Main Cast Members Crunchyroll",
+      "title_ar": "تعلن لعبة Free Fire: Daybreak Anime عن ثلاثة أعضاء رئيسيين في فريق التمثيل - Crunchyroll",
+      "summary_ar": "تعلن لعبة Free Fire: Daybreak Anime عن ثلاثة أعضاء رئيسيين في فريق العمل Crunchyroll",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "e9126e7c43d9718982e91fd0392696b9",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMXNJZGNtU3VuVTgzVHd2cTBfMWpRdU8tVHc2b3F4Y0JPTE9lbWFEeVhnT0w2a1dkbEhNVlluZUtwVUplaldFODhCNUdfSVlMVEhsaVo2Q1RDenVyaTdVRmhxQWZpNktXUklTX3EwNlV2SWFsZm85dWNFN0dpaC1rbnVXTHZHT2VzTGQyczV3eE83VjE1bUYzR01FejJGd2QtQkUzZlppZ3dPTWV2MUhDSjRfc3RyN3E0SjFyYUtIZHRqMzN2bkhxMEliMHg2MFZ3SkE?oc=5",
+      "source": "ANN Manga",
+      "category": "anime",
+      "published_at": "2026-12-07T21:00:00Z",
+      "published_epoch": 1796677200,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Japan Times: Japanese Government Confirms Dissolution of Cool Japan Fund by 2028 - Anime News Network",
+      "summary_original": "Japan Times: Japanese Government Confirms Dissolution of Cool Japan Fund by 2028 Anime News Network",
+      "title_ar": "Japan Times: الحكومة اليابانية تؤكد حل صندوق Cool Japan Fund بحلول عام 2028 - شبكة أخبار الأنمي",
+      "summary_ar": "Japan Times: الحكومة اليابانية تؤكد حل صندوق Cool Japan Fund بحلول عام 2028 شبكة أخبار الأنمي",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "c9e61e8019c1a21615f461986c892b3a",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaS14TU5feS1faFR4UjdJZXdabFpJbHgtMmJaTEdlUjFxMEh5aWNiUjlHbDk3d0xFeEI3eE5sd3phNG8tNlczay1MQTVqMnV2dC1oYlJWcVoyWmhTLWFmdU43d1RWSk5Jb0ZwRzBKYnhVZFI2c1pXM0xZdmNiWWRYNHZJWG5NQzU2SEJSbzVjV3FMUGFON3RSdzk2SFVfWkhmSlloNmc0b2hua3NnazJHemFTN21uSFpCVEozekJjMGxuRVh1WjVTTkJ6TEE?oc=5",
+      "source": "ANN Manga",
+      "category": "anime",
+      "published_at": "2026-12-07T19:02:48Z",
+      "published_epoch": 1796670168,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Godzilla Minus Zero, All of a Sudden Films Receive Golden Globes Nominations - Anime News Network",
+      "summary_original": "Godzilla Minus Zero, All of a Sudden Films Receive Golden Globes Nominations Anime News Network",
+      "title_ar": "أفلام Godzilla Minus Zero و All of a Sudden تتلقى ترشيحات لجائزة الغولدن غلوب",
+      "summary_ar": "حصلت أفلام Godzilla Minus Zero و All of a Sudden على ترشيحات لجائزة الغولدن غلوب وفقًا لتقارير Anime News Network.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "c89caa2e3f77838c90f55255f6821386",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPOE5xcENUczE5RXk4d0YwTnhySWNwVGRRY2g3enVJMUVwWlpGVDZQZmdVTFQ2WFRFZFdnWVdkOG5kTTM4REZPdkdEQjBjTnhvU2tRLU5pYXRfbVR5c2ZEX0NTMGtxNWlxanJxSnlpVFcyNThTMnM0elJMYmo4VWdoOElDRGRhT0V3d3VLNnRHWFh3V1JTVHhhTmhsUFJkSC03Sm5jNmYyazZhOEJ1VFJXQXJKRXpuendTX1ZNbFpmMmFWcE5qSTdKSm9XdXRaWEZMQzRWNGFQVHZTcFd4em9MNXlfVzU2VDJQUktYb1V1NUZ1TXpTR2hsbUdB?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-07T09:43:00Z",
+      "published_epoch": 1796636580,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Because I, the True Saint, was Banished, that Country is Done For! Anime Reveals Premiere Date, Theme Songs in New Trailer - Crunchyroll",
+      "summary_original": "Because I, the True Saint, was Banished, that Country is Done For! Anime Reveals Premiere Date, Theme Songs in New Trailer Crunchyroll",
+      "title_ar": "أنمي Because I, the True Saint, was Banished, that Country is Done For! يكشف تاريخ العرض وأغاني الافتتاح في المقطع الدعائي الجديد",
+      "summary_ar": "الإعلان الجديد للأنمي Because I, the True Saint, was Banished, that Country is Done For! يوضح تاريخ البث الأول وأغاني الافتتاح، وفقًا لـ Crunchyroll.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "182a6835c0c288181e55fa24546abfd5",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZGVJS0pFN05ZNjRmdE1SaURJRjlqV0gtb3pHMWNXaC1pT25haUI0ejNyR0NzZU1YMEpLZFdoS05keHZqTzVad2NXTEtOYzhMM3ZUUG5xN1BQcFprUmdGOUo1djkzRzB3elBqc2xvTl9PeUtDd0NiRW43ZFpBWWpQZ2hIc2RqUnE4R1JjQ2laaDNmUQ?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-07T08:00:00Z",
+      "published_epoch": 1796630400,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "BLESS Anime Previews tuki. Opening Theme Song in New Trailer - Crunchyroll",
+      "summary_original": "BLESS Anime Previews tuki. Opening Theme Song in New Trailer Crunchyroll",
+      "title_ar": "أنمي BLESS يعرض مقدمة tuki. لأغنية الافتتاح في المقطع الدعائي الجديد",
+      "summary_ar": "المقطع الدعائي الجديد للأنمي BLESS يقدّم مقدمة tuki. لأغنية الافتتاح، بحسب إعلان Crunchyroll.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "edf9082052ed348e841f046d1e9da589",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRVZ6Q3NKcWV2REgzSmp2TE9FQ1RwSnhPcTFiVjc0SklqakFGVEwtWFhENnp0b1paN0lIeHR5cXRtanVwaUotMzRzQmVIMTlWdDU5QThFbjc0Njh1QnFmYkExTHBsNFB5X0VENjZ4Q25TMXlLVUloTHU1akdRUzg2NHV2WVRBTms4dzZGNUFZZHVNSlJRdTZ2T09uZnRkQkk?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-06T17:34:00Z",
+      "published_epoch": 1796578440,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "New Galaxy Express 999 Anime Film Reveals Teaser Visual - Crunchyroll",
+      "summary_original": "New Galaxy Express 999 Anime Film Reveals Teaser Visual Crunchyroll",
+      "title_ar": "فيلم الأنمي الجديد Galaxy Express 999 يكشف عن صورة تمهيدية",
+      "summary_ar": "الصورة التمهيدية لفيلم الأنمي الجديد Galaxy Express 999 تم الكشف عنها عبر Crunchyroll، مع تفاصيل بصرية أولية.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
