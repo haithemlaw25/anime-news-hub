@@ -8,7 +8,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221249": {
@@ -19,7 +19,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221241": {
@@ -30,7 +30,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221240": {
@@ -41,7 +41,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:187303": {
@@ -52,7 +52,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:219548": {
@@ -63,7 +63,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:195448": {
@@ -74,7 +74,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221239": {
@@ -85,7 +85,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221233": {
@@ -96,7 +96,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221232": {
@@ -107,7 +107,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:210309": {
@@ -118,7 +118,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221229": {
@@ -129,7 +129,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221231": {
@@ -140,7 +140,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221222": {
@@ -151,7 +151,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221221": {
@@ -162,7 +162,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221218": {
@@ -173,7 +173,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221217": {
@@ -184,7 +184,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221216": {
@@ -195,7 +195,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:194213": {
@@ -206,7 +206,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221211": {
@@ -217,7 +217,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221209": {
@@ -228,7 +228,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221193": {
@@ -239,7 +239,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221192": {
@@ -250,7 +250,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221191": {
@@ -261,7 +261,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:220426": {
@@ -272,7 +272,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:220268": {
@@ -282,7 +282,9 @@
       "mal_id": 65524,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220224": {
       "title": "One Way or Another 2",
@@ -291,7 +293,9 @@
       "mal_id": 65518,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220212": {
       "title": "Hidden Love",
@@ -300,7 +304,9 @@
       "mal_id": 65531,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220211": {
       "title": "Three-Body Animated Anthology: Parallel Realms",
@@ -309,7 +315,9 @@
       "mal_id": 65529,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220210": {
       "title": "Fei Ren Zai 3 Part 3",
@@ -318,7 +326,9 @@
       "mal_id": 65527,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220183": {
       "title": "Lanxi Zhen",
@@ -327,7 +337,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220182": {
       "title": "Ling Long: Luozi Wu Hui",
@@ -336,7 +348,9 @@
       "mal_id": 65521,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220181": {
       "title": "Ever Night 2",
@@ -345,7 +359,9 @@
       "mal_id": 65523,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220180": {
       "title": "Xian Wang de Richang Shenghuo 6",
@@ -354,7 +370,9 @@
       "mal_id": 65519,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221141": {
       "title": "Nee Shinyuu. Kyou mo Kiss, Shiyokka?",
@@ -363,7 +381,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221126": {
       "title": "Tenshi na Kanojo wa Aisaretai",
@@ -372,7 +392,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221018": {
       "title": "Mahou Shoujo Shika Tatakaenai Sekai de, Maryoku Zero no Ore ga Kyuuseisha ni Naru made Mahou \"Shoujo\"  Tsukai no Shonen",
@@ -381,7 +403,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220991": {
       "title": "Akuyaku Reijou ni Zamaa Saretakunai node, Oshiro Tsutome no Koukyuu-tori wo Mezasu Hazu deshita",
@@ -390,7 +414,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220990": {
       "title": "Okazari no Sobahi desu ne? Wakarimashita. Douzo Watashi no Koto wa Hanattoite Kudasai!",
@@ -399,7 +425,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220989": {
       "title": "Ochikobore Dame Reijou wa Dekiai Sarete Umare Kawarimasu!? Homerareru no ga Ureshikute Ganbatte Itara Kikaku-gai no Sainou ga Kaika Shimashita",
@@ -408,7 +436,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220982": {
       "title": "Kono Yo wa Hito wo Korosu Sousakubutsu Darake",

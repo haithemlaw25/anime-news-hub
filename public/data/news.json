@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T22:04:32Z",
+  "last_updated": "2026-12-17T22:37:29Z",
   "articles": [
     {
       "id": "7387ca144f09b096ac9b0ed049f31b27",
@@ -15,9 +15,7 @@
       "summary_ar": "إصدار جديد للمانغا الخفيفة على AniList.",
       "youtube_id": null,
       "genres": [
-        "Fantasy",
-        "Comedy",
-        "Romance"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -60,10 +58,7 @@
       "summary_ar": "إصدار جديد للمانغا الخفيفة على AniList.",
       "youtube_id": null,
       "genres": [
-        "Drama",
-        "Fantasy",
-        "Romance",
-        "Comedy"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -151,8 +146,6 @@
       "summary_ar": "مقاطع فيديو أنمي Spirit Circle تُعرض أغنية افتتاحية بدون ائتمانات قبل العرض الأول على Anime News Network.",
       "youtube_id": null,
       "genres": [
-        "Fantasy",
-        "Adventure",
         "Supernatural"
       ],
       "score": null,
@@ -7180,7 +7173,7 @@
       "published_epoch": 1797286078,
       "image": "https://mangabookshelf.com/wp-content/uploads/2026/12/gustsandbeats.avif",
       "title_original": "Pick of the Week: Gusty Picks",
-      "summary_original": "MICHELLE: How could I possibly not pick Gusts and Beats, from Karuho Shiina? I would read anything created by her, but the “excitable ghosts” also sound quite fun. ASH: That it does! And in a similar yet completely different vein, I’d...",
+      "summary_original": "MICHELLE: How could I possibly not pick Gusts and Beats, from Karuho Shiina? I would read anything created by her, but the “excitable ghosts” also sound quite fun. ASH: That it does! And in a similar yet completely different vein, I’d like to highlight Non and Akari, which seems like it should be ridiculous in a good way. (I can also appreciate that it’s being released in a single volume.) ANNA: I’ve also got to go with Gusts and Beats, I am hyped for this series! SEAN: Sounds good to me, too!",
       "title_ar": "اختيار الأسبوع: اختيارات عاصفة",
       "summary_ar": "ميشيل: كيف لا يمكنني اختيار النبضات والإيقاعات من كاروهو شينا؟ كنت سأقرأ أي شيء أنشأته، لكن \"الأشباح المثيرة\" تبدو أيضًا ممتعة جدًا. آش: هذا هو الحال! وعلى نفس المنوال ولكن مختلف تمامًا، أود...",
       "youtube_id": null,
@@ -7189,6 +7182,7 @@
       ],
       "score": null,
       "isNSFW": false,
+      "is_adult": false,
       "work_info": null
     },
     {
@@ -7209,6 +7203,7 @@
       ],
       "score": null,
       "isNSFW": false,
+      "is_adult": false,
       "work_info": null
     },
     {
@@ -7301,6 +7296,28 @@
       "work_info": null
     },
     {
+      "id": "8a6fafafa815f214b53df8369793f425",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90RFlKMWhXWTZkN1pURTNzTjVDZTdHRTJaeklETktHVWJKaDNxSXFaTG5HQ1Q5VkgyZ2RRMC1YWE51RThlTEFjb2lrNzI1dw?oc=5",
+      "source": "MAL Manga",
+      "category": "manga",
+      "published_at": "2026-12-14T18:07:04Z",
+      "published_epoch": 1797271624,
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797267890-b82fe5edfed7ff1f3418c18bd278ebed.jpeg",
+      "title_original": "Web Manga 'Fantasy Bishoujo Juniku Ojisan to' Concludes Serialization - MyAnimeList.net",
+      "summary_original": "Web Manga 'Fantasy Bishoujo Juniku Ojisan to' Concludes Serialization MyAnimeList.net",
+      "title_ar": "مانها ويب 'فانتازي بيوشوجو جونيكو أوجيسان تو' ينهي النشر",
+      "summary_ar": "أعلن موقع MyAnimeList.net عن انتهاء نشر المانها الويب 'فانتازي بيوشوجو جونيكو أوجيسان تو' رسمياً، مما يضع حداً لسلسلة القصص التي حظيت بمتابعة واسعة بين القراء.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy",
+        "Comedy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "8b25a174ff0acd92ea12e61cb425db63",
       "url": "https://www.animenewsnetwork.com/news/2026-12-14/kocca-survey-reveals-72.7-percent-of-koreans-read-webtoons-at-least-once-a-week/.244768",
       "source": "Anime News Network",
@@ -7315,29 +7332,6 @@
       "youtube_id": null,
       "genres": [
         "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "b0a2883e2e485a72b9989b62602aa817",
-      "url": "https://myanimelist.net/news/75055936?_location=rss",
-      "source": "MyAnimeList",
-      "category": "manga",
-      "published_at": "2026-12-14T17:08:27Z",
-      "published_epoch": 1797268107,
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797267890-b82fe5edfed7ff1f3418c18bd278ebed.jpeg",
-      "title_original": "Web Manga 'Fantasy Bishoujo Juniku Ojisan to' Concludes Serialization",
-      "summary_original": "Yuu Tsurusaki and Chibimaru's Fantasy Bishoujo Juniku Ojisan to (Life with an Ordinary Guy Who Reincarnated into a Total Fantasy Knockout) manga ended its serialization on Monday. The 277th and final chapter marked the end of its over eighth-year run. Tsurusaki also revealed that an epilogue-like final chapter is scheduled to be released on December 21. The manga will conclude with its 20th volume. Tsurusaki and Chibimaru began serializing the adventure fantasy manga on the Cycomics platfo...",
-      "title_ar": "مانجا الويب \"Fantasy Bishoujo Juniku Ojisan to\" تختتم تسلسلها",
-      "summary_ar": "أنهت مانغا Yuu Tsurusaki وChibimaru's Fantasy Bishoujo Juniku Ojisan إلى (الحياة مع رجل عادي تجسد من جديد في ضربة Total Fantasy Knockout) تسلسلها يوم الاثنين. كان الفصل 277 والأخير بمثابة نهاية لانتهاءه.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy",
-        "Adventure",
-        "Isekai"
       ],
       "score": null,
       "isNSFW": false,
@@ -7691,49 +7685,6 @@
       "work_info": null
     },
     {
-      "id": "6013a9c32ecf589f214012992c6a96af",
-      "url": "https://myanimelist.net/news/75055087?_location=rss",
-      "source": "MyAnimeList",
-      "category": "manga",
-      "published_at": "2026-12-14T09:15:14Z",
-      "published_epoch": 1797239714,
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797239635-5f0efad969e62e0c8e9c2bc35da1528f.jpeg",
-      "title_original": "'Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made' Unveils Supporting Cast Pair",
-      "summary_original": "The official website of the Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made (Magical Buffs: The Support Caster Is Stronger Than He Realized!) television anime unveiled supporting cast pair on Monday. The anime series adapting Haka Tokura and Shin Arakawa's action fantasy manga is scheduled to premiere on January 4 at 10:00 p.m. on Tokyo MX, followed by BS11, Hokkaido Broadcasting, and other stations. Voice actors Ryouta Takeuchi (Nippon Sangoku) and Niina Nakabayashi (Yani Neko)...",
-      "title_ar": "فيلم \"Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made\" يكشف عن زوج الممثلين الداعمين",
-      "summary_ar": "كشف الموقع الرسمي للأنمي التلفزيوني Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku (Magical Buffs: The Support Caster Is Stronger Than He Realized!) عن طاقم الممثلين الداعمين يوم الاثنين. مسلسل الانمي مقتبس...",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy",
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "b3acc4a01e0fb3011cbf99efcf10bcc6",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVZZdGxhaHdqUUhwVnNpWGY5UEdNLTRaZ0t3cUE5c2pNVFVyQ2xTa05hZ3I4RWJGVDZ2dDBjMThxZGZqNGJzcFNSSTQ4OXpiVXpEWnRMb3VjelpZc0JtQ0tXS0oxWVhGTUNQR2I3NThtOV83dGVDblhVY1Z6dU94NmNUOVUzNE50YV8xb2Fzb0ZNWW1NVnFfSWdLYXc2TzJ1WE5idw?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-14T07:24:00Z",
-      "published_epoch": 1797233040,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Anjo the Mischievous Gal Anime Adaptation Announced - Crunchyroll",
-      "summary_original": "Anjo the Mischievous Gal Anime Adaptation Announced Crunchyroll",
-      "title_ar": "Anjo the Mischievous Gal Anime Adaptation يعلن Crunchyroll",
-      "summary_ar": "أعلنت Crunchyroll عن تحويل أنجو الغال المشاغبة إلى أنمي.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "10bfe5638603233172a4cd60d4b94806",
       "url": "https://www.animenewsnetwork.com/news/2026-12-14/breakers-performs-detective-conan-anime-new-opening-song/.244759",
       "source": "Anime News Network",
@@ -7769,27 +7720,6 @@
       "youtube_id": null,
       "genres": [
         "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "f7345425b17c889e4e90130864e1dbd1",
-      "url": "https://myanimelist.net/news/75054200?_location=rss",
-      "source": "MyAnimeList",
-      "category": "anime",
-      "published_at": "2026-12-14T03:25:59Z",
-      "published_epoch": 1797218759,
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797218749-d7d17b6e9b09897034c219bd4ca79c6b.jpeg",
-      "title_original": "Funk-Rock Band BRADIO Announces Hiatus Following 2027 Activities",
-      "summary_original": "Funk rock trio BRADIO announced on Sunday that the band will enter a hiatus at the end of 2027. In a joint statement, the group—consiting of vocalist Takaaki Shingyouji, guitarist Souichi Ooyama, and bassist Ryousuke Sakai—noted that the pause follows extensive talks between the members and management. While the hiatus is slated for 2027, Sakai mentioned that the final wrap-up appearances could stretch into early 2028. \"Standing at a major crossroads, I thought deeply about the...",
-      "title_ar": "تعلن فرقة Funk-Rock BRADIO عن توقف بعد أنشطة عام 2027",
-      "summary_ar": "أعلن ثلاثي الفانك روك BRADIO يوم الأحد أن الفرقة ستدخل فترة توقف في نهاية عام 2027. وفي بيان مشترك، أشارت المجموعة - المكونة من المطرب تاكاكي شينغيوجي، وعازف الجيتار سويتشي أوياما، وعازف القيثارة ريوسوكي ساكاي - إلى أن...",
-      "youtube_id": null,
-      "genres": [
-        "Drama"
       ],
       "score": null,
       "isNSFW": false,
@@ -8085,27 +8015,6 @@
       "summary_original": "Monaga Iwazu draws manga launching on December 25",
       "title_ar": "روايات Asato Asato Yaebuki Kikan مقتبسة من المانجا",
       "summary_ar": "سيتم إطلاق رسم المانغا Monaga Iwazu في 25 ديسمبر",
-      "youtube_id": null,
-      "genres": [
-        "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "f078aa991cb3c1b1d7ae74d102dbcff0",
-      "url": "https://myanimelist.net/news/75051511?_location=rss",
-      "source": "MyAnimeList",
-      "category": "manga",
-      "published_at": "2026-12-13T09:58:26Z",
-      "published_epoch": 1797155906,
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797155819-00cc159d88230d39a6319e03ec0a1fce.jpeg",
-      "title_original": "'Ramen Akaneko 2nd Season' Reveals Additional Cast Pair",
-      "summary_original": "The official website for the Ramen Akaneko (Red Cat Ramen) anime revealed additional cast pair for the 2nd Season on Sunday. The second season adapting Angyaman's comdey manga will premiere on January 10 at 5.30 p.m. on TV Tokyo Network, followed by BS11, AT-X, IBC Iwate Broadcasting, and TV Kochi. Voice actors Show Hayami (Otome Game Sekai wa Mob ni Kibishii Sekai) and Shiori Izawa (Yani Neko) are joining the cast as Ushimitsumaru and Tetra, respectively. Hisatoshi Shimizu (Taisou Zamurai...",
-      "title_ar": "يكشف \"Ramen Akaneko الموسم الثاني\" عن زوج إضافي من الممثلين",
-      "summary_ar": "كشف الموقع الرسمي لأنمي Ramen Akaneko (Red Cat Ramen) عن طاقم إضافي للموسم الثاني يوم الأحد. سيتم عرض الموسم الثاني المقتبس من مانجا Angyaman الكوميدية في 10 يناير الساعة 5.30 مساءً بتوقيت كوريا. على شاشة تلفزيون طوكيو...",
       "youtube_id": null,
       "genres": [
         "Adventure"
@@ -8901,17 +8810,17 @@
       "work_info": null
     },
     {
-      "id": "364d9a093cceb57754b56de3d4a324da",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVGNXQVNnT3gyT0RteWdETzRMNmNjdlBnRjhvcTdXYnJPYmx1WW1BNHFqdEVaZXNNbzJvUmItZDlrdmJVbXIxRFZRTjl5WVRqcGtobkJwNzBqS3VLVnJSNV9pV1lsSXBzUlV0U0liY2FlajZQdTI2cElaVXZEcjJkc0l0X0EyU3ZEX2UxTHpkS2x3Tm1scGow?oc=5",
-      "source": "Crunchyroll News",
+      "id": "17ca2793479c88f57085588bccdc94b7",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM0cwZEN1Wm1IR2NnMWhLc2VJSldIeU00M3M4cWxwNzBJYW9vY1NoaktOWnJhNjcwOUs5Q0EyQjRnc0ZETm5Cb0gxWTNRLXNCbkJWN3ozSmpKREpETWRyam5UdV9KejJHd0U5eXNhdWFiNV9QSEN1N3d0SEItUjlWclBUT21BenprcGRDdUhEakczbUNGOWllVWdtSEx0c19IeVpNWGswalRKOV92M1hveUhrVmdxdjE2QllWQnloY3NSV3JBcmtR?oc=5",
+      "source": "ANN Manga",
       "category": "anime",
-      "published_at": "2026-12-11T02:04:00Z",
-      "published_epoch": 1796954640,
+      "published_at": "2026-12-11T02:00:34Z",
+      "published_epoch": 1796954434,
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Kingdom Hearts IV Enters Haunted Mansion, Zootopia Worlds in New Trailer - Crunchyroll",
-      "summary_original": "Kingdom Hearts IV Enters Haunted Mansion, Zootopia Worlds in New Trailer Crunchyroll",
-      "title_ar": "Kingdom Hearts IV تدخل القصر المسكون، Zootopia Worlds في العرض الترويجي الجديد - Crunchyroll",
-      "summary_ar": "Kingdom Hearts IV تدخل القصر المسكون، Zootopia Worlds في العرض الترويجي الجديد Crunchyroll",
+      "title_original": "Kingdom Hearts IV Game Reveals Haunted Mansion, Zootopia Worlds in Video - Anime News Network",
+      "summary_original": "Kingdom Hearts IV Game Reveals Haunted Mansion, Zootopia Worlds in Video Anime News Network",
+      "title_ar": "لعبة Kingdom Hearts IV تكشف عن عوالم Haunted Mansion و Zootopia في الفيديو",
+      "summary_ar": "كشف فيديو للعبة Kingdom Hearts IV عن إضافة عوالم Haunted Mansion و Zootopia، وفقًا لتقرير Anime News Network.",
       "youtube_id": null,
       "genres": [
         "Fantasy",
@@ -9106,6 +9015,91 @@
       "youtube_id": null,
       "genres": [
         "Isekai"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "3bcb622447dca96f51407bf774f536b2",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbHVBd3FlcG9wbXAwbElsZ0JJM0YwQzFfQjhfT2tRTHQ3S0pScDNwQmRkRFQ3cldrRVBzaDIzb1FoVE9uN3V2em91VlBuY25tOXZjZmp5bXAxSkF1cTZnTHVRYVBZRU9aNjR2TjZmZmlmTlQyWnpMdkdnSzJHbnhfbjFNWlZoblR3TzFDTWxMTmcwWjFWMG5uNkxkZFhoY3U2S2ozdm9wNDFxOTU0bzg5cEMxNEdzUQ?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-10T13:21:00Z",
+      "published_epoch": 1796908860,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Seven Sleeping Beauties Anime Reveals Protagonist Character Trailer, Visual and Cast - Crunchyroll",
+      "summary_original": "Seven Sleeping Beauties Anime Reveals Protagonist Character Trailer, Visual and Cast Crunchyroll",
+      "title_ar": "أنمي Seven Sleeping Beauties يكشف عن العرض الترويجي لشخصية بطل الرواية، مرئيًا وطاقم الممثلين - Crunchyroll",
+      "summary_ar": "يكشف أنمي Seven Sleeping Beauties عن العرض الترويجي لشخصية بطل الرواية والمرئية وطاقم الممثلين على Crunchyroll",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "63aa06b2530977e2c8561d052d925066",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQVdqaUJHTDNJdkhWRWstZFc4ak56Qy1yVjhOWWtVaU9TRjdaclFlalhONnVsRzNGNUZ2N3FOUFFFMWplQjVyWkluTjJRRzBFSk5VWGhLZkZHZGVBVFJUNWM1b3FOV2Y1UEhLQ3VEZ0RZOFRxQ2haQTFjMEpSazgwQ0Jpb2ZvbmZGcFRwdlFyemlkc3RHekJQOVpiNEEybzBfSXlDa3p3czlYSHZsRGZncTBHeDlXOEY0Z3dhTTNzR1F2S2NVeUE?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-10T13:13:00Z",
+      "published_epoch": 1796908380,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Nabe ni Tama o Ukenagara Anime Reveals January 5 Premiere Date in New Trailer - Crunchyroll",
+      "summary_original": "Nabe ni Tama o Ukenagara Anime Reveals January 5 Premiere Date in New Trailer Crunchyroll",
+      "title_ar": "Nabe ni Tama o Ukenagara Anime يكشف تاريخ العرض في 5 يناير في ترويج جديد - Crunchyroll",
+      "summary_ar": "كشف أنمي Nabe ni Tama o Ukenagara تاريخ العرض في 5 يناير في ترويج جديد على Crunchyroll.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "50e42248425b4515289e138b293dd2a6",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdGloRXVJLXhZQ2dDa0s4U3dpUF83NExHZE1kcEplY1FrMXRGSjNadjM3MU1Db3lMSXdnajJESG44aTdxOHFsSkZ6VG9WRFlQODk4OXB0OGlMTHJZb213OG1JZWlwRHBiUHlQUzJhQ1ozMHlTYlhHdWNFX21PQjktTWN1NG5lMkgyS3g0c2pSXzFfREFkaWJxS1pSTHpyVGpqS09FQmhCNDZ1X3Ro?oc=5",
+      "source": "ANN Manga",
+      "category": "anime",
+      "published_at": "2026-12-10T11:46:39Z",
+      "published_epoch": 1796903199,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG1/cms/news.10/244652/seven.jpg",
+      "title_original": "Seven Sleeping Beauties Anime Casts Toshiki Kumagai - Anime News Network",
+      "summary_original": "Seven Sleeping Beauties Anime Casts Toshiki Kumagai Anime News Network",
+      "title_ar": "أنمي Seven Sleeping Beauties يضيف توشيكي كوماغاي إلى طاقم التمثيل",
+      "summary_ar": "أنمي Seven Sleeping Beauties يضيف الممثل توشيكي كوماغاي إلى طاقم التمثيل، وفقًا لتقارير Anime News Network.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "2627a00c36ea9d9911083076f69099ac",
+      "url": "https://suitablefortreatment.mangabookshelf.com/2026/12/10/lacey-longs-for-freedom-the-dawn-witchs-low-key-life-after-defeating-the-demon-king-vol-4/",
+      "source": "Manga Bookshelf",
+      "category": "novel",
+      "published_at": "2026-12-10T11:31:29Z",
+      "published_epoch": 1796902289,
+      "image": "https://suitablefortreatment.mangabookshelf.com/files/2026/12/laceylongsforfreedom4.avif",
+      "title_original": "Lacey Longs for Freedom: The Dawn Witch’s Low-Key Life after Defeating the Demon King, Vol. 4",
+      "summary_original": "By Hyogo Amagasa and Kyouichi. Released in Japan as “Akatsuki no Majo Lacey wa Jiyū ni Ikitai” by Overlap Novels f. Released in North America by J-Novel Heart. Translated by Amanogawa Tenri. There was a long wait between the third book and this fourth and final volume in the series, and I was worried that I would forget what made this series so charming. But no, it’s fine. We see Lacey doing what Lacey does: brilliant things after stressing out about it all. Lacey invents the record player (and records). Lacey invents the pocket watch. Lacey does not, admittedly, invest the summer festival, that’s already a thing, but she does help out with some magic lighting. And Lacey still struggles to ask for help, preferring to take on everything because...",
+      "title_ar": "لاسي يتوق إلى الحرية: الحياة البسيطة لساحرة الفجر بعد هزيمة ملك الشياطين، المجلد. 4",
+      "summary_ar": "بقلم هيوغو أماجاسا وكيويتشي. تم إصداره في اليابان باسم \"قصة الرائد لاسي وإيكيتاي\" من تأليف Overlap Novels f. تم إصداره في أمريكا الشمالية بواسطة J-Novel Heart. ترجمة أمانوجاوا تينري. كان هناك انتظار طويل بين الكتاب الثالث ...",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy",
+        "Supernatural"
       ],
       "score": null,
       "isNSFW": false,
