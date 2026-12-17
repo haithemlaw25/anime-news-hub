@@ -1,13 +1,57 @@
 {
-  "last_updated": "2026-12-16T23:35:37Z",
+  "last_updated": "2026-12-17T00:08:41Z",
   "articles": [
+    {
+      "id": "5a7fdd4a5051ded2bd1057a1d9cc9091",
+      "url": "https://anilist.co/manga/221209",
+      "source": "Light Novel Releases",
+      "category": "novel",
+      "published_at": "2026-12-16T23:58:32Z",
+      "published_epoch": 1797465512,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221209-PAo4zK6Ph6s0.jpg",
+      "title_original": "New Light Novel Release: Isekai Guide Map: [Kuchikomi] wo Tayori ni Yuuyuujiteki na Isekai Ryokou Slow Life wo Mankitsu Shimasu",
+      "summary_original": "New Light Novel Release on AniList.",
+      "title_ar": "إصدار جديد للونغ نوفل: Isekai Guide Map: [Kuchikomi] wo Tayori ni Yuuyuujiteki na Isekai Ryokou Slow Life wo Mankitsu Shimasu",
+      "summary_ar": "إصدار جديد للونغ نوفل على AniList.",
+      "youtube_id": null,
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Isekai"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221209,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Isekai Guide Map: [Kuchikomi] wo Tayori ni Yuuyuujiteki na Isekai Ryokou Slow Life wo Mankitsu Shimasu",
+        "title_native": "異世界ガイドマップ　【クチコミ】を頼りに悠々自適な異世界旅行スローライフを満喫します",
+        "format": "NOVEL",
+        "episodes": null,
+        "chapters": null,
+        "status": "RELEASING",
+        "score": null,
+        "studio_or_author": "Kaisei Kikuchi",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221209-PAo4zK6Ph6s0.jpg",
+        "genres": [
+          "Adventure",
+          "Fantasy"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/221209",
+        "mal_url": null,
+        "trailer_url": null
+      }
+    },
     {
       "id": "2ab30be0a7690bc5d09642e716bf2279",
       "url": "https://anilist.co/manga/221017",
       "source": "Light Novel Releases",
       "category": "novel",
-      "published_at": "2026-12-16T23:25:37Z",
-      "published_epoch": 1797463537,
+      "published_at": "2026-12-16T23:58:32Z",
+      "published_epoch": 1797465512,
       "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221017-aJSoo4XlaM20.jpg",
       "title_original": "New Light Novel Release: Amai Seifuku wo Matotte",
       "summary_original": "Selene Girls' Academy: a private school where sheltered maidens gather. Yura Inukai, newly enrolled in the academy's high school division, wants to change herself and takes her first step toward joining the White Rose Society, led by the revered student council president Ringo Hijirikawa. But just then, a cool, beautiful girl appears before her and proclaims: \"You'll join the Marshmallow Society.\" Still puzzled, Yura knocks on the White Rose Society's door, only to be told they aren't taking new members. That's when the mysterious girl, Hina Miyuki, takes Yura's hand and reveals her radical plan: to take down the White Rose Society, all while posing as a peaceful little society that hands out marshmallows after school. Hina's recruitment attempts are overbearing, nonsensical and...",
@@ -60,9 +104,6 @@
       "summary_ar": "سلسلة موكاشي نو هاناشي: أي نو إيغاتاشي أُطلقت في 11 ديسمبر.",
       "youtube_id": null,
       "genres": [
-        "Drama",
-        "Romance",
-        "Slice of Life",
         "Sci-Fi"
       ],
       "score": null,
@@ -4218,13 +4259,13 @@
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
       "title_original": "أنمي Necromancer Isekai: How I Went from Abandoned Villager to the Emperor's Favorite يكشف عن مقطع تشويقي جديد - Crunchyroll",
       "summary_original": "أنمي Necromancer Isekai: How I Went from Abandoned Villager to the Emperor's Favorite يكشف عن مقطع تشويقي جديد Crunchyroll",
-      "title_ar": "أنمي Necromancer Isekai: How I Went from Abandoned Villager to the Emperor's Favorite يكشف عن مقطع تشويقي جديد - Crunchyroll",
-      "summary_ar": "أنمي Necromancer Isekai: How I Went from Abandoned Villager to the Emperor's Favorite يكشف عن مقطع تشويقي جديد على منصة Crunchyroll.",
+      "title_ar": "أنمي Necromancer Isekai: How I Went from Abandoned Villager to the Emperor's Favorite يعلن عن مقطع تشويقي جديد على Crunchyroll",
+      "summary_ar": "يعلن أنمي Necromancer Isekai: How I Went from Abandoned Villager to the Emperor's Favorite عن مقطع تشويقي جديد على Crunchyroll.",
       "youtube_id": null,
       "genres": [
-        "Fantasy",
-        "Adventure",
+        "Isekai",
         "Action",
+        "Fantasy",
         "Psychological"
       ],
       "score": null,
@@ -4858,14 +4899,13 @@
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
       "title_original": "الموسم الثاني من أنمي The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat يكشف عن موعد العرض وتفاصيل الشارات الرئيسية في أحدث مقطع دعائي - Crunchyroll",
       "summary_original": "الموسم الثاني من أنمي The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat يكشف عن موعد العرض وتفاصيل الشارات الرئيسية في أحدث مقطع دعائي Crunchyroll",
-      "title_ar": "الموسم الثاني من أنمي The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat يكشف عن موعد العرض وتفاصيل الشارات الرئيسية في أحدث مقطع دعائي - Crunchyroll",
-      "summary_ar": "الموسم الثاني من أنمي The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat يعلن عن تاريخ العرض وتفاصيل الشارات في أحدث مقطع دعائي على Crunchyroll.",
+      "title_ar": "الموسم الثاني من أنمي The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat يعلن عن موعد العرض وتفاصيل الشارات الرئيسية في أحدث مقطع دعائي على Crunchyroll",
+      "summary_ar": "الموسم الثاني من أنمي The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat يعلن عن موعد العرض وتفاصيل الشارات الرئيسية في أحدث مقطع دعائي على Crunchyroll.",
       "youtube_id": null,
       "genres": [
-        "Fantasy",
-        "Adventure",
+        "Isekai",
         "Action",
-        "Isekai"
+        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
@@ -5089,8 +5129,8 @@
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
       "title_original": "المقطع الجديد لأنمي Zeikin de Katta Hon يشوق لموعد عرضه في أبريل 2027 - Crunchyroll",
       "summary_original": "المقطع الجديد لأنمي Zeikin de Katta Hon يشوق لموعد عرضه في أبريل 2027 Crunchyroll",
-      "title_ar": "المقطع الجديد لأنمي Zeikin de Katta Hon يشوق لموعد عرضه في أبريل 2027 - Crunchyroll",
-      "summary_ar": "المقطع الجديد للأنمي Zeikin de Katta Hon يثير الحماس لإصداره في أبريل 2027 عبر Crunchyroll.",
+      "title_ar": "المقطع الجديد لأنمي Zeikin de Katta Hon يثير حماس الجمهور لموعد عرضه في أبريل 2027 على Crunchyroll",
+      "summary_ar": "المقطع الجديد لأنمي Zeikin de Katta Hon يثير حماس الجمهور لموعد عرضه في أبريل 2027 على Crunchyroll.",
       "youtube_id": null,
       "genres": [
         "Comedy",
@@ -5742,27 +5782,6 @@
         "Action",
         "Isekai",
         "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "013062bb676e524f63e96d1460d38c25",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4QUdTc25Pem5ud1J5eUFUNy1Xb1pLY0RjN2ZJdjRLY0pMNHg1TC15eXBkdHpsSmY1Sm43dnk0UHBENnlDY3RJTE96N21WZWhleTYxVHBNQ09TQlRWVEx4YXdB?oc=5",
-      "source": "Korean Webtoon News",
-      "category": "manhwa",
-      "published_at": "2026-12-13T13:00:00Z",
-      "published_epoch": 1797166800,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
-      "title_original": "Best Manhwa of All Time: Our Top 25 Korean Webtoons - FuransuJapon",
-      "summary_original": "Best Manhwa of All Time: Our Top 25 Korean Webtoons FuransuJapon",
-      "title_ar": "أفضل مانهوا على الإطلاق: أفضل 25 ويبتون كوري لدينا - FuransuJapon",
-      "summary_ar": "أفضل مانهوا على الإطلاق: أفضل 25 ويبتون كوري لدينا FuransuJapon",
-      "youtube_id": null,
-      "genres": [
-        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -6937,27 +6956,6 @@
       "work_info": null
     },
     {
-      "id": "2e4bce8b6012204f01328fa37a405cf6",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaXNKMTVqZi15Ujc4Yk5xd0hnM0diYXZ4OHdsTk1IUy1QUy1SVlhUYkRDS21mQ0Uta1lKVTlZdEx6SlBMVTYzSEsyNjdKeW9LWG5zQUlmOTNGREltSHU3NVRzUmt6VDB4d09OLU1ldC1JZHdoaktkZEZkbHdkTjFZM3FkVnEzNzFjckg1azF0XzFJS19lb0trcjdicXV6YnJfRWExN2J3eC10ZTg?oc=5",
-      "source": "ANN Manga",
-      "category": "anime",
-      "published_at": "2026-12-11T01:22:03Z",
-      "published_epoch": 1796952123,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Tales of the Abyss Reprise Game Announced for 2027 (Updated) - Anime News Network",
-      "summary_original": "Tales of the Abyss Reprise Game Announced for 2027 (Updated) Anime News Network",
-      "title_ar": "الإعلان عن لعبة Tales of the Abyss Reprise لعام 2027 (محدثة) - شبكة أخبار الأنمي",
-      "summary_ar": "الإعلان عن لعبة Tales of the Abyss Reprise لعام 2027 (محدثة) شبكة أخبار الأنمي",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "f36e1df84bc1738da3aacd8dc1438c72",
       "url": "https://www.animenewsnetwork.com/news/2026-12-10/monster-hunter-wilds-game-ascendance-expansion-launches-open-beta-today/.244666",
       "source": "Anime News Network",
@@ -7333,8 +7331,7 @@
       "summary_ar": "مسلسل Nabetama: Getting Shots on a Frying Pan سيبدأ عرضه في 5 يناير 2027 حسب Anime Trending.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Slice of Life"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -7657,27 +7654,6 @@
       "work_info": null
     },
     {
-      "id": "6cf3ecd19e0c31c63f54ccc7eac723b6",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZGVEX0tyZnVXY2RaNFo1bG1hTGJhTTRqUHVWOGx0dWRiWmpCZVRDamM5MWQ1MkdJbVNiUXd1eHdBOU1VendxQ1NLQzRaeGFZVWhKS1lzTVBqWlpwZUlLS3BpeTYxUUt1Q0RZdWN1cnBYTGpDeWVPV1BRYjl6MHFBRm56eHVYOTJxeXZvM3JobVQ1YWMxZURQZldiR3ZVYy0tM0lxZjIzM2NDb0hLRHphcl9EbS1id1JqOUQyN0lJZHdyNjlHMVRyYw?oc=5",
-      "source": "ANN Manga",
-      "category": "manga",
-      "published_at": "2026-12-09T00:00:00Z",
-      "published_epoch": 1796774400,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNjRlM2IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMxMGI5ODEiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMTBiOTgxIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzEwYjk4MSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5HQTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "The Invisible Man and His Soon-to-Be Wife's Iwatobineko Launches New Manga - Anime News Network",
-      "summary_original": "The Invisible Man and His Soon-to-Be Wife's Iwatobineko Launches New Manga Anime News Network",
-      "title_ar": "الرجل الخفي وزوجته المستقبلية إيواتوبينيكو يطلقان مانغا جديدة - شبكة أخبار الأنمي",
-      "summary_ar": "الرجل الخفي وزوجته المستقبلية إيواتوبينيكو يطلقان مانغا جديدة لشبكة أخبار الأنمي",
-      "youtube_id": null,
-      "genres": [
-        "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "98803cf7a754e7de333e33dbe82c8094",
       "url": "https://suitablefortreatment.mangabookshelf.com/2026/12/08/legend-of-the-accidental-sword-saint-playing-the-mentor-from-the-sidelines-vol-1/",
       "source": "Manga Bookshelf",
@@ -7779,6 +7755,27 @@
       "youtube_id": null,
       "genres": [
         "Adventure"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "7c589f3fcb76cb1a68daf72829135718",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mV3BsOVFCbHAzc2ItUHRlMDRVTDBjWWtnQjlhRU1jeGs0WHFodlp0VVlZN0JMdElpRnZDSmlpOEVHdkhLWkctWG96d0pfdw?oc=5",
+      "source": "MAL Manga",
+      "category": "anime",
+      "published_at": "2026-12-08T10:24:40Z",
+      "published_epoch": 1796725480,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Jun Maeda, Creator of 'Kanon' and 'Clannad', Dies at 51 - MyAnimeList.net",
+      "summary_original": "Jun Maeda, Creator of 'Kanon' and 'Clannad', Dies at 51 MyAnimeList.net",
+      "title_ar": "وفاة جون مايدا، مبتكر مسلسلي \"Kanon\" و\"Clannad\" عن عمر يناهز 51 عامًا - MyAnimeList.net",
+      "summary_ar": "وفاة جون مايدا، مبتكر مسلسلي \"Kanon\" و\"Clannad\" عن عمر يناهز 51 عامًا MyAnimeList.net",
+      "youtube_id": null,
+      "genres": [
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -8010,6 +8007,28 @@
       "youtube_id": null,
       "genres": [
         "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "99a5be7bd1bd03cc35dd02a0a5c8e126",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNY0M2a0ZJTWtLeVU4Qm45X25ROGRGTTdIMmFsOTBISHJEVFhJMW5jVjQ0clRoa1NlRVVyNFItY3hqbkxDYTFsRUhkSnUyWDZLR25yNXYyQkt6dERkOHEtS1Uyd3hndzVRUnZNQWFyMmN2V0hTcTVsVkN3bVNpWEx0NlY3QW03RXBYS2tPNjJEY05wekxuM2g5M0ZjVGlqeDdOajdmVG10dWlJelpmLXNsSm9fMnFxb2MybzJaa0g4aXRxWWRSWWdCRkk1RQ?oc=5",
+      "source": "ANN Manga",
+      "category": "manga",
+      "published_at": "2026-12-07T03:00:00Z",
+      "published_epoch": 1796612400,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNjRlM2IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMxMGI5ODEiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMTBiOTgxIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzEwYjk4MSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5HQTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "The Cynical Knight and Gentle Princess Fantasy Romance Manga Gets TV Anime - Anime News Network",
+      "summary_original": "The Cynical Knight and Gentle Princess Fantasy Romance Manga Gets TV Anime Anime News Network",
+      "title_ar": "مانجا الفانتازيا الرومانسية The Cynical Knight and Gentle Princess ستحصل على أنمي تلفزيوني",
+      "summary_ar": "المانجا الفانتازية الرومانسية The Cynical Knight and Gentle Princess ستحصل على أنمي تلفزيوني، وفقًا لتقارير Anime News Network.",
+      "youtube_id": null,
+      "genres": [
+        "Romance",
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
