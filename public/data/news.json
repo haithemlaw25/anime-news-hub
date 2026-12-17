@@ -1,6 +1,51 @@
 {
-  "last_updated": "2026-12-17T17:38:12Z",
+  "last_updated": "2026-12-17T18:13:17Z",
   "articles": [
+    {
+      "id": "2ab30be0a7690bc5d09642e716bf2279",
+      "url": "https://anilist.co/manga/221017",
+      "source": "Light Novel Releases",
+      "category": "novel",
+      "published_at": "2026-12-17T18:03:20Z",
+      "published_epoch": 1797530600,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221017-aJSoo4XlaM20.jpg",
+      "title_original": "New Light Novel Release: Amai Seifuku wo Matotte",
+      "summary_original": "Selene Girls' Academy: a private school where sheltered maidens gather. Yura Inukai, newly enrolled in the academy's high school division, wants to change herself and takes her first step toward joining the White Rose Society, led by the revered student council president Ringo Hijirikawa. But just then, a cool, beautiful girl appears before her and proclaims: \"You'll join the Marshmallow Society.\" Still puzzled, Yura knocks on the White Rose Society's door, only to be told they aren't taking new members. That's when the mysterious girl, Hina Miyuki, takes Yura's hand and reveals her radical plan: to take down the White Rose Society, all while posing as a peaceful little society that hands out marshmallows after school. Hina's recruitment attempts are overbearing, nonsensical and...",
+      "title_ar": "إصدار رواية خفيفة جديدة: Amai Seifuku wo Matotte",
+      "summary_ar": "أكاديمية سيلين للبنات: مدرسة خاصة تتجمع فيها العذارى المحميات. تريد يورا إينوكاي، المسجلة حديثًا في قسم المدرسة الثانوية بالأكاديمية، تغيير نفسها وتتخذ خطوتها الأولى نحو الانضمام إلى جمعية الوردة البيضاء، بقيادة...",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221017,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Amai Seifuku wo Matotte",
+        "title_native": "甘い制服をまとって",
+        "format": "NOVEL",
+        "episodes": null,
+        "chapters": 9,
+        "status": "FINISHED",
+        "score": null,
+        "studio_or_author": "Hikaru Akao",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221017-aJSoo4XlaM20.jpg",
+        "genres": [
+          "Comedy",
+          "Romance",
+          "Slice of Life"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/221017",
+        "mal_url": null,
+        "trailer_url": null
+      }
+    },
     {
       "id": "f17ea60f1a81c829cf4289bf09887bc7",
       "url": "https://anilist.co/manga/221242",
@@ -87,51 +132,6 @@
       }
     },
     {
-      "id": "2ab30be0a7690bc5d09642e716bf2279",
-      "url": "https://anilist.co/manga/221017",
-      "source": "Light Novel Releases",
-      "category": "novel",
-      "published_at": "2026-12-17T17:27:46Z",
-      "published_epoch": 1797528466,
-      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221017-aJSoo4XlaM20.jpg",
-      "title_original": "New Light Novel Release: Amai Seifuku wo Matotte",
-      "summary_original": "Selene Girls' Academy: a private school where sheltered maidens gather. Yura Inukai, newly enrolled in the academy's high school division, wants to change herself and takes her first step toward joining the White Rose Society, led by the revered student council president Ringo Hijirikawa. But just then, a cool, beautiful girl appears before her and proclaims: \"You'll join the Marshmallow Society.\" Still puzzled, Yura knocks on the White Rose Society's door, only to be told they aren't taking new members. That's when the mysterious girl, Hina Miyuki, takes Yura's hand and reveals her radical plan: to take down the White Rose Society, all while posing as a peaceful little society that hands out marshmallows after school. Hina's recruitment attempts are overbearing, nonsensical and...",
-      "title_ar": "إصدار رواية خفيفة جديدة: Amai Seifuku wo Matotte",
-      "summary_ar": "أكاديمية سيلين للبنات: مدرسة خاصة تتجمع فيها العذارى المحميات. تريد يورا إينوكاي، المسجلة حديثًا في قسم المدرسة الثانوية بالأكاديمية، تغيير نفسها وتتخذ خطوتها الأولى نحو الانضمام إلى جمعية الوردة البيضاء، بقيادة...",
-      "youtube_id": null,
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Slice of Life"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": {
-        "anilist_id": 221017,
-        "mal_id": null,
-        "title_en": null,
-        "title_romaji": "Amai Seifuku wo Matotte",
-        "title_native": "甘い制服をまとって",
-        "format": "NOVEL",
-        "episodes": null,
-        "chapters": 9,
-        "status": "FINISHED",
-        "score": null,
-        "studio_or_author": "Hikaru Akao",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221017-aJSoo4XlaM20.jpg",
-        "genres": [
-          "Comedy",
-          "Romance",
-          "Slice of Life"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/manga/221017",
-        "mal_url": null,
-        "trailer_url": null
-      }
-    },
-    {
       "id": "5a1e448a4bd305a5de4e3100203646b9",
       "url": "https://www.animenewsnetwork.com/review/grand-blue-dreaming-season-3/anime-series/.243617",
       "source": "Anime News Network",
@@ -145,9 +145,7 @@
       "summary_ar": "إذا كنت تعتقد أن هذا المسلسل كان ساذجًا وفاحشًا من قبل، فهو لا يزال كذلك. وبشكل عام، قد شاهدته مرتين الآن.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Slice of Life",
-        "Sports"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -234,10 +232,7 @@
       "summary_ar": "أنمي Giant Ojosama يكشف عن عضو جديد في طاقم التمثيل وأغنية النهاية. هيروكِي توتشِي سيؤدي دور أوريهيتو فوجيدو في عرض 11 يناير.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Comedy",
-        "Fantasy",
-        "Sci-Fi"
+        "Action"
       ],
       "score": null,
       "isNSFW": true,
@@ -6742,27 +6737,6 @@
       "work_info": null
     },
     {
-      "id": "be1e840eacb66486cb111d8a530cfef1",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-14/walking-home-with-you-anime-reveals-teaser-trailer-main-cast-staff/.244778",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-14T17:36:40Z",
-      "published_epoch": 1797269800,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gB8/youtube/n-Xstr2Puk4.jpg",
-      "title_original": "Walking Home with You Anime Reveals Teaser Trailer, Main Cast, Staff",
-      "summary_original": "Anime stars Konomi Kohara as Naoki, Junya Enoki as Shun",
-      "title_ar": "أنمي Walking Home with You يكشف عن المقطع الدعائي، الطاقم الرئيسي، والموظفين",
-      "summary_ar": "يشارك في الأنمي كونو مي كوهارا بدور ناوكي، وجونيا إنوكي بدور شون",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "8b25a174ff0acd92ea12e61cb425db63",
       "url": "https://www.animenewsnetwork.com/news/2026-12-14/kocca-survey-reveals-72.7-percent-of-koreans-read-webtoons-at-least-once-a-week/.244768",
       "source": "Anime News Network",
@@ -6936,6 +6910,27 @@
       "work_info": null
     },
     {
+      "id": "284cb0e055dbfbf79a55ab164dfee3c3",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOazlIaU1GWXo2VEYwVW9ZS0Z3U0ZaajN5cGZJeWl2MnMtbVJ5OFoyRXFoSnE4ejZqWkF5bFlQN3JOWU54QnlMTERWbnJUQVdPbTZkRjdnYWRVajd6azNPdlVvczhEWDRvY1NWX2JKZ3pPU08tSEJkT1dCQ095NThzOFRNN0JCSS1McHBwXzF6S05uNlVQeFVmdjJtUU4?oc=5",
+      "source": "Manhwa Community Feed",
+      "category": "manhwa",
+      "published_at": "2026-12-14T14:32:10Z",
+      "published_epoch": 1797258730,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
+      "title_original": "[Question] Would you rather be a cultivator or a knight? - Reddit",
+      "summary_original": "[Question] Would you rather be a cultivator or a knight? Reddit",
+      "title_ar": "[سؤال] هل تفضل أن تكون مزارعا أم فارسا؟ - رديت",
+      "summary_ar": "[سؤال] هل تفضل أن تكون مزارعا أم فارسا؟ رديت",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "1722299604cafc6e65879a71be51f4e8",
       "url": "https://www.animenewsnetwork.com/news/2026-12-14/spy-family-tops-oricon-comic-ranking-for-november/.244741",
       "source": "Anime News Network",
@@ -7060,6 +7055,27 @@
       "youtube_id": null,
       "genres": [
         "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "373dfe11341c30518fb3deb1fd961aed",
+      "url": "https://animecorner.me/walking-home-with-you-reveals-teaser-visual-trailer-main-cast-and-staff/",
+      "source": "Anime Corner",
+      "category": "anime",
+      "published_at": "2026-12-14T11:42:26Z",
+      "published_epoch": 1797248546,
+      "image": "https://static.animecorner.me/2026/12/1797248449-b763dee697900ec4df98bf3fa31c6ad3.png",
+      "title_original": "Walking Home with You Reveals Teaser Visual, Trailer, Main Cast and Staff",
+      "summary_original": "The previously announced Walking Home with You anime revealed a teaser visual and trailer…",
+      "title_ar": "يكشف فيلم Walking Home with You عن مقطع دعائي ومقطع دعائي وطاقم الممثلين الرئيسيين وطاقم العمل",
+      "summary_ar": "كشف أنمي Walking Home with You المُعلن عنه سابقًا عن عرض تشويقي ومقطع دعائي…",
+      "youtube_id": null,
+      "genres": [
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -7536,6 +7552,27 @@
       "work_info": null
     },
     {
+      "id": "c387b54309d1d4f9eca431170e115a44",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdHMzNkYwSkJMRnJCT1o4RUJWdGhZblhrQXo5bmRMdU9mXzdKdXdDSDhONGdTX21Ka2dRa0ZCYTRobmFOaVZlRVV2alJrZjg2VXAweVV0LUVkMmxtY2xrVy1COHVYd2kyOTlzTFE0OXRRQ3A0em1OM3A0YXFCSlhleG9hankzWk1saU9Z?oc=5",
+      "source": "Manhwa Community Feed",
+      "category": "manhwa",
+      "published_at": "2026-12-13T07:29:52Z",
+      "published_epoch": 1797146992,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
+      "title_original": "[news] Genuinely who is Webtoon for? - Reddit",
+      "summary_original": "[news] Genuinely who is Webtoon for? Reddit",
+      "title_ar": "[خبر] لمن يستهدف الويبتون حقًا؟ - رديت",
+      "summary_ar": "[خبر] لمن يستهدف الويبتون حقًا؟ رديت",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "73d17aea9beec6bf1f4ee412132624bf",
       "url": "https://www.animenewsnetwork.com/news/2026-12-13/isshiki-san-wants-to-know-about-love-anime-reveals-ending-theme-artist-january-7-debut/.244730",
       "source": "Anime News Network",
@@ -7761,6 +7798,27 @@
       "youtube_id": null,
       "genres": [
         "Adventure"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "559681aa2ca2dc797afe236712a7f6b6",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcUhXcUpTYWtieUE0N1pNdWFtYkZGcEJxTndmQ29XV3dQMWZ2LURRT0xUbGhFUF9kZUdYRDJBVUxoS1BxakxFUWVrUnFKd0tuTElkanlHOF9Zc2h4RVNXblZoendjNUhUeVotWGFkN3VnSUZxMGpoM2JhZEFZTnNsWU9HMm5pV3Zp?oc=5",
+      "source": "Manhwa Community Feed",
+      "category": "manhwa",
+      "published_at": "2026-12-12T11:38:46Z",
+      "published_epoch": 1797075526,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
+      "title_original": "[Murim Psychopath] Aged like milk - Reddit",
+      "summary_original": "[Murim Psychopath] Aged like milk Reddit",
+      "title_ar": "[موريم مريضة نفسيًا] تكبر مثل الحليب - رديت",
+      "summary_ar": "[موريم مختل عقليا] كبار السن مثل الحليب رديت",
+      "youtube_id": null,
+      "genres": [
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -8609,9 +8667,7 @@
       "summary_ar": "أنمي Seven Sleeping Beauties يضيف الممثل توشيكي كوماغاي إلى طاقم التمثيل، وفقًا لتقارير Anime News Network.",
       "youtube_id": null,
       "genres": [
-        "Fantasy",
-        "Romance",
-        "Drama"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -8781,69 +8837,6 @@
       "youtube_id": null,
       "genres": [
         "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "0e37d1cd1b3c5758374ae417c60459df",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBOdDJyT1hOWDE2dTZkaXFWVXVnRzE5YUwzR1RwZzVUNF9JR3ZyWFBwVzZhQlJyaDh5Q1ZmaEJHejZldw?oc=5",
-      "source": "Korean Webtoon News",
-      "category": "manhwa",
-      "published_at": "2026-12-09T23:00:35Z",
-      "published_epoch": 1796857235,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
-      "title_original": "Reborn Proves Brother Innocent | Villain's Little Brother 3 | Manhwa Recap - YouTube",
-      "summary_original": "Reborn Proves Brother Innocent | Villain's Little Brother 3 | Manhwa Recap YouTube",
-      "title_ar": "ملخص يوتيوب: ريبورن يثبت براءة الأخ في \"Villain's Little Brother\" الجزء الثالث",
-      "summary_ar": "ملخص الحلقة الثالثة من مانغا \"Villain's Little Brother\" على يوتيوب يوضح كيف يثبت ريبورن براءة شقيقه، مع تسليط الضوء على تطورات القصة.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "2b9810c731a29798286052d6c9688b44",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWHVMeXBzWks1bXJHWkl2d21jd3l5Rl8zQzBZaE5WZl9MNk5Ta3JQV2dNMkNrcXcxZDRUajRqTE9GWXZxNUNUV2JnMWhsSDNET21uUXhvXzJUdDBkbGR6cUpUMU5YbElEOFRuZGJHZFdnYlRsUzFHMkhGUzd5MTZyM1l3T2o2WWc3MDE2aFhRRV9HNW5uQzBsYmw1SHg3RG9pcmhxV2pKbUxsNVlsczZR?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-09T17:22:00Z",
-      "published_epoch": 1796836920,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Echoes of Aincrad: Sword Art Online Genesis Maidens DLC Dated - Crunchyroll",
-      "summary_original": "Echoes of Aincrad: Sword Art Online Genesis Maidens DLC Dated Crunchyroll",
-      "title_ar": "تم تحديد موعد إصدار DLC \"Echoes of Aincrad: Maidens\" للعبة \"Sword Art Online: Genesis\"",
-      "summary_ar": "تم الإعلان عن موعد إصدار DLC \"Echoes of Aincrad: Maidens\" للعبة \"Sword Art Online: Genesis\"، الذي يضيف محتوى جديدًا ومغامرات خيالية في عالم Aincrad.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "1e2d277227d37c09628f8a906f18d0cb",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83UzA0bDN3dmZsWGZ6RHFHZUdHUFBhMFRseVFrcUVGaUNJUEFSNXRUcjR6N0VWSncydjh4OVJNb3kzdnlQRkU3a05tUkVmNzhFTDdvUDlTc0Y5cXptdXd1QzI0bEQzRGJQam9wMFJqOXk?oc=5",
-      "source": "Yen Press",
-      "category": "novel",
-      "published_at": "2026-12-09T14:03:43Z",
-      "published_epoch": 1796825023,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "The Yen Press 2026 Holiday Gift Guide - Yen Press",
-      "summary_original": "The Yen Press 2026 Holiday Gift Guide Yen Press",
-      "title_ar": "دليل هدايا عيد الميلاد 2026 من Yen Press",
-      "summary_ar": "دليل هدايا عيد الميلاد 2026 من Yen Press.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
