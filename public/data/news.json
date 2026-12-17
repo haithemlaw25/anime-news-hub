@@ -1,6 +1,99 @@
 {
-  "last_updated": "2026-12-17T21:16:20Z",
+  "last_updated": "2026-12-17T22:04:32Z",
   "articles": [
+    {
+      "id": "7387ca144f09b096ac9b0ed049f31b27",
+      "url": "https://anilist.co/manga/221263",
+      "source": "Light Novel Releases",
+      "category": "novel",
+      "published_at": "2026-12-17T21:49:10Z",
+      "published_epoch": 1797544150,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221263-04REUNuOlL4f.jpg",
+      "title_original": "New Light Novel Release: Watashi no Kazoku wa High Spec desu! Ochikobore Tensei Suehime desu ga Dekiai saretsutsu Sekai Sukucchaimasu!",
+      "summary_original": "New Light Novel Release on AniList.",
+      "title_ar": "إصدار جديد للمانغا الخفيفة: Watashi no Kazoku wa High Spec desu! Ochikobore Tensei Suehime desu ga Dekiai saretsutsu Sekai Sukucchaimasu!",
+      "summary_ar": "إصدار جديد للمانغا الخفيفة على AniList.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy",
+        "Comedy",
+        "Romance"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221263,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Watashi no Kazoku wa High Spec desu! Ochikobore Tensei Suehime desu ga Dekiai saretsutsu Sekai Sukucchaimasu!",
+        "title_native": "私の家族はハイスペックです! 落ちこぼれ転生末姫ですが溺愛されつつ世界救っちゃいます!",
+        "format": "NOVEL",
+        "episodes": null,
+        "chapters": null,
+        "status": "RELEASING",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Rii-san",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221263-04REUNuOlL4f.jpg",
+        "genres": [
+          "Fantasy"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/221263",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null
+      }
+    },
+    {
+      "id": "bf33be329e7b672c70b07f30f3e07a01",
+      "url": "https://anilist.co/manga/221262",
+      "source": "Light Novel Releases",
+      "category": "novel",
+      "published_at": "2026-12-17T21:49:10Z",
+      "published_epoch": 1797544150,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221262-tkFhiP5s72aj.jpg",
+      "title_original": "New Light Novel Release: Botsuraku Reijou no Oki ni Mesu Mama: Konyaku Haki Sareta node Houseki Kanteishi to Shite Dokuritsu Shimasu",
+      "summary_original": "New Light Novel Release on AniList.",
+      "title_ar": "إصدار جديد للمانغا الخفيفة: Botsuraku Reijou no Oki ni Mesu Mama: Konyaku Haki Sareta node Houseki Kanteishi to Shite Dokuritsu Shimasu",
+      "summary_ar": "إصدار جديد للمانغا الخفيفة على AniList.",
+      "youtube_id": null,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Comedy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221262,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Botsuraku Reijou no Oki ni Mesu Mama: Konyaku Haki Sareta node Houseki Kanteishi to Shite Dokuritsu Shimasu",
+        "title_native": "没落令嬢のお気に召すまま　～婚約破棄されたので宝石鑑定士として独立します～",
+        "format": "NOVEL",
+        "episodes": null,
+        "chapters": null,
+        "status": "RELEASING",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Yuto Yotsuba",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221262-tkFhiP5s72aj.jpg",
+        "genres": [
+          "Drama",
+          "Fantasy",
+          "Romance"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/221262",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null
+      }
+    },
     {
       "id": "48a626677848810c4b3c5c60dd90fac2",
       "url": "https://anilist.co/manga/221259",
@@ -15,9 +108,6 @@
       "summary_ar": "تم تسجيل إصدار رواية خفيفة جديدة بعنوان Kakushigo? Ie, Tsuma desu!: Danna-sama, Sono Kahogo na to Ai wa Chotto Gokai wo Maneku to Omou no عبر منصة AniList.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Fantasy",
-        "Romance",
         "Sci-Fi"
       ],
       "score": null,
@@ -46,6 +136,29 @@
         "mal_url": null,
         "trailer_url": null
       }
+    },
+    {
+      "id": "d0405efbf15dde807b055818aaf25bdd",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZm9rUFVDV2NGQ0dZR3RHeWI0anYyeXp3UE1uYXZXRWdYbVJYbzdIQThmWVdPRnRlOV9JT3lQdmtDalh2NXRRUTNtc3g1ZHNGYmJ2cHZXWG4wNnVSUWl0ZFRRb2hZQ0djd3kyWmQ1cE9sOXN4a0t5MmtiTlZxaXlnYkFDS2IzakJKRVI0dVNPangyOHBqel9sTDZkcVREZWxzbnFEaElrOWdVcGpOMEd6TTlmSzYxcjViRHRZam51R2JVZ21hdnRNYkc4aE0tX09a?oc=5",
+      "source": "ANN Manga",
+      "category": "anime",
+      "published_at": "2026-12-17T20:00:00Z",
+      "published_epoch": 1797537600,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
+      "title_original": "Spirit Circle TV Anime Streams Creditless Opening Theme Song Ahead of Premiere - Anime News Network",
+      "summary_original": "Spirit Circle TV Anime Streams Creditless Opening Theme Song Ahead of Premiere Anime News Network",
+      "title_ar": "مقاطع فيديو أنمي Spirit Circle تُعرض أغنية افتتاحية بدون ائتمانات قبل العرض الأول - شبكة أخبار الأنمي",
+      "summary_ar": "مقاطع فيديو أنمي Spirit Circle تُعرض أغنية افتتاحية بدون ائتمانات قبل العرض الأول على Anime News Network.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Supernatural"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
     },
     {
       "id": "f2e5ce8daaf5b90c10fafa305b26f0b8",
@@ -7099,26 +7212,6 @@
       "work_info": null
     },
     {
-      "id": "003d7f9c73c4a028e6982e91f5ad4ddd",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdTFucFNFZklfV3JfajMxdkhsZVRIX2IxV3ZCaTB1ZG5Rcm5acV9uUEpZX3JsaFgwdnlNeVZCOGswajlqNnV3b0JkbnN1eFN5S2p6UGdhQ0dtY1JtSzkySFlib1lLd1R2UEM0Z0VQWjltOElOdnNnaWxEZm50RFhFSGNMSXpiSDM1bWRRbDdZQQ?oc=5",
-      "source": "Arabic Anime News",
-      "category": "anime",
-      "published_at": "2026-12-14T21:09:49Z",
-      "published_epoch": 1797282589,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "يجري العمل على مسلسل أنمي مشتق من مسلسل \"الموتى السائرون\". - Animation Magazine",
-      "summary_original": "يجري العمل على مسلسل أنمي مشتق من مسلسل \"الموتى السائرون\". Animation Magazine",
-      "title_ar": "جارٍ العمل على مسلسل أنمي مشتق من مسلسل \"The Walking Dead\" - Animation Magazine",
-      "summary_ar": "تجري حالياً عملية تطوير مسلسل أنمي مستوحى من مسلسل \"The Walking Dead\" وفقًا لمجلة Animation Magazine.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "work_info": null
-    },
-    {
       "id": "337a8d0d55927e9fcc7f1a6e25420baf",
       "url": "https://www.animenewsnetwork.com/news/2026-12-14/kono-manga-ga-sugoi-editors-unveil-full-list-of-top-2027-manga/.244728",
       "source": "Anime News Network",
@@ -7381,27 +7474,6 @@
       "work_info": null
     },
     {
-      "id": "284cb0e055dbfbf79a55ab164dfee3c3",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOazlIaU1GWXo2VEYwVW9ZS0Z3U0ZaajN5cGZJeWl2MnMtbVJ5OFoyRXFoSnE4ejZqWkF5bFlQN3JOWU54QnlMTERWbnJUQVdPbTZkRjdnYWRVajd6azNPdlVvczhEWDRvY1NWX2JKZ3pPU08tSEJkT1dCQ095NThzOFRNN0JCSS1McHBwXzF6S05uNlVQeFVmdjJtUU4?oc=5",
-      "source": "Manhwa Community Feed",
-      "category": "manhwa",
-      "published_at": "2026-12-14T14:32:10Z",
-      "published_epoch": 1797258730,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
-      "title_original": "[Question] Would you rather be a cultivator or a knight? - Reddit",
-      "summary_original": "[Question] Would you rather be a cultivator or a knight? Reddit",
-      "title_ar": "[سؤال] هل تفضل أن تكون مزارعا أم فارسا؟ - رديت",
-      "summary_ar": "[سؤال] هل تفضل أن تكون مزارعا أم فارسا؟ رديت",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "1722299604cafc6e65879a71be51f4e8",
       "url": "https://www.animenewsnetwork.com/news/2026-12-14/spy-family-tops-oricon-comic-ranking-for-november/.244741",
       "source": "Anime News Network",
@@ -7633,6 +7705,27 @@
       "youtube_id": null,
       "genres": [
         "Fantasy",
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "b3acc4a01e0fb3011cbf99efcf10bcc6",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVZZdGxhaHdqUUhwVnNpWGY5UEdNLTRaZ0t3cUE5c2pNVFVyQ2xTa05hZ3I4RWJGVDZ2dDBjMThxZGZqNGJzcFNSSTQ4OXpiVXpEWnRMb3VjelpZc0JtQ0tXS0oxWVhGTUNQR2I3NThtOV83dGVDblhVY1Z6dU94NmNUOVUzNE50YV8xb2Fzb0ZNWW1NVnFfSWdLYXc2TzJ1WE5idw?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-14T07:24:00Z",
+      "published_epoch": 1797233040,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Anjo the Mischievous Gal Anime Adaptation Announced - Crunchyroll",
+      "summary_original": "Anjo the Mischievous Gal Anime Adaptation Announced Crunchyroll",
+      "title_ar": "Anjo the Mischievous Gal Anime Adaptation يعلن Crunchyroll",
+      "summary_ar": "أعلنت Crunchyroll عن تحويل أنجو الغال المشاغبة إلى أنمي.",
+      "youtube_id": null,
+      "genres": [
         "Action"
       ],
       "score": null,
@@ -8044,27 +8137,6 @@
       "work_info": null
     },
     {
-      "id": "c387b54309d1d4f9eca431170e115a44",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdHMzNkYwSkJMRnJCT1o4RUJWdGhZblhrQXo5bmRMdU9mXzdKdXdDSDhONGdTX21Ka2dRa0ZCYTRobmFOaVZlRVV2alJrZjg2VXAweVV0LUVkMmxtY2xrVy1COHVYd2kyOTlzTFE0OXRRQ3A0em1OM3A0YXFCSlhleG9hankzWk1saU9Z?oc=5",
-      "source": "Manhwa Community Feed",
-      "category": "manhwa",
-      "published_at": "2026-12-13T07:29:52Z",
-      "published_epoch": 1797146992,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
-      "title_original": "[news] Genuinely who is Webtoon for? - Reddit",
-      "summary_original": "[news] Genuinely who is Webtoon for? Reddit",
-      "title_ar": "[خبر] لمن يستهدف الويبتون حقًا؟ - رديت",
-      "summary_ar": "[خبر] لمن يستهدف الويبتون حقًا؟ رديت",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "73d17aea9beec6bf1f4ee412132624bf",
       "url": "https://www.animenewsnetwork.com/news/2026-12-13/isshiki-san-wants-to-know-about-love-anime-reveals-ending-theme-artist-january-7-debut/.244730",
       "source": "Anime News Network",
@@ -8441,27 +8513,6 @@
       "youtube_id": null,
       "genres": [
         "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "096df8a2d88a65d76db294eac1cbfe33",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT21uVFZnQUFyNktORUtCNF94bVk4NlNJeS00MWRhYWxJT3IyOUZRTkpRaEFFRjJVbW5OUlo5QkNvQWxuNEc2U2VJZTd3cFRZLXFraDlnT0ZVUVUyRkJ0NEN0bHA2REZ4ei1UYzVaX3huX1JaOXFUQU5zdU12TDlHY3F0dXJOMVV2ZE9DR0NIMXJQM3h5akVmRWtDaw?oc=5",
-      "source": "Manhwa Community Feed",
-      "category": "manhwa",
-      "published_at": "2026-12-11T20:21:27Z",
-      "published_epoch": 1797020487,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
-      "title_original": "[News] This is Sad to See But Also Really Funny - Reddit",
-      "summary_original": "[News] This is Sad to See But Also Really Funny Reddit",
-      "title_ar": "[خبر] هذا أمر محزن رؤيته ولكنه مضحك أيضًا - رديت",
-      "summary_ar": "[أخبار] هذا أمر محزن أن نرى ولكن أيضًا من Reddit مضحك حقًا",
-      "youtube_id": null,
-      "genres": [
-        "Comedy"
       ],
       "score": null,
       "isNSFW": false,
@@ -8850,17 +8901,17 @@
       "work_info": null
     },
     {
-      "id": "17ca2793479c88f57085588bccdc94b7",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM0cwZEN1Wm1IR2NnMWhLc2VJSldIeU00M3M4cWxwNzBJYW9vY1NoaktOWnJhNjcwOUs5Q0EyQjRnc0ZETm5Cb0gxWTNRLXNCbkJWN3ozSmpKREpETWRyam5UdV9KejJHd0U5eXNhdWFiNV9QSEN1N3d0SEItUjlWclBUT21BenprcGRDdUhEakczbUNGOWllVWdtSEx0c19IeVpNWGswalRKOV92M1hveUhrVmdxdjE2QllWQnloY3NSV3JBcmtR?oc=5",
-      "source": "ANN Manga",
+      "id": "364d9a093cceb57754b56de3d4a324da",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVGNXQVNnT3gyT0RteWdETzRMNmNjdlBnRjhvcTdXYnJPYmx1WW1BNHFqdEVaZXNNbzJvUmItZDlrdmJVbXIxRFZRTjl5WVRqcGtobkJwNzBqS3VLVnJSNV9pV1lsSXBzUlV0U0liY2FlajZQdTI2cElaVXZEcjJkc0l0X0EyU3ZEX2UxTHpkS2x3Tm1scGow?oc=5",
+      "source": "Crunchyroll News",
       "category": "anime",
-      "published_at": "2026-12-11T02:00:34Z",
-      "published_epoch": 1796954434,
+      "published_at": "2026-12-11T02:04:00Z",
+      "published_epoch": 1796954640,
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Kingdom Hearts IV Game Reveals Haunted Mansion, Zootopia Worlds in Video - Anime News Network",
-      "summary_original": "Kingdom Hearts IV Game Reveals Haunted Mansion, Zootopia Worlds in Video Anime News Network",
-      "title_ar": "لعبة Kingdom Hearts IV تكشف عن عوالم Haunted Mansion و Zootopia في الفيديو",
-      "summary_ar": "كشف فيديو للعبة Kingdom Hearts IV عن إضافة عوالم Haunted Mansion و Zootopia، وفقًا لتقرير Anime News Network.",
+      "title_original": "Kingdom Hearts IV Enters Haunted Mansion, Zootopia Worlds in New Trailer - Crunchyroll",
+      "summary_original": "Kingdom Hearts IV Enters Haunted Mansion, Zootopia Worlds in New Trailer Crunchyroll",
+      "title_ar": "Kingdom Hearts IV تدخل القصر المسكون، Zootopia Worlds في العرض الترويجي الجديد - Crunchyroll",
+      "summary_ar": "Kingdom Hearts IV تدخل القصر المسكون، Zootopia Worlds في العرض الترويجي الجديد Crunchyroll",
       "youtube_id": null,
       "genres": [
         "Fantasy",

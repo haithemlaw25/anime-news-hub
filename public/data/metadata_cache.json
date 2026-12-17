@@ -7,7 +7,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221249": {
       "title": "Renai Fuyou na Konin no Hazu desu ga, Gunjin Koushaku-sama ni Mainichi Amayakasarete mo Yoroshii no Deshou ka?",
@@ -16,7 +18,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221241": {
       "title": "Ibeon Saengeun Muyeogwang",
@@ -25,16 +29,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
-    },
-    "al:100922": {
-      "title": "Grand Blue Dreaming",
-      "category": "anime",
-      "anilist_id": 100922,
-      "mal_id": 37105,
-      "missing": [
-        "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221240": {
       "title": "Badaseon An Doel Geoseul Badabeoryeotda",
@@ -43,7 +40,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:187303": {
       "title": "Giant Ojosama",
@@ -52,25 +51,9 @@
       "mal_id": 61135,
       "missing": [
         "mal_score"
-      ]
-    },
-    "al:195571": {
-      "title": "The Vermilion Mask",
-      "category": "anime",
-      "anilist_id": 195571,
-      "mal_id": 61999,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:166910": {
-      "title": "The Fable",
-      "category": "anime",
-      "anilist_id": 166910,
-      "mal_id": 55911,
-      "missing": [
-        "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:219548": {
       "title": "Spirit Circle",
@@ -79,43 +62,9 @@
       "mal_id": 65323,
       "missing": [
         "mal_score"
-      ]
-    },
-    "al:170083": {
-      "title": "Dragon Ball DAIMA",
-      "category": "anime",
-      "anilist_id": 170083,
-      "mal_id": 56894,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:134761": {
-      "title": "Mobile Suit Gundam SEED FREEDOM",
-      "category": "anime",
-      "anilist_id": 134761,
-      "mal_id": 49073,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:211778": {
-      "title": "The World's Strongest Witch",
-      "category": "anime",
-      "anilist_id": 211778,
-      "mal_id": 64084,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:139587": {
-      "title": "Reincarnated as a Sword",
-      "category": "anime",
-      "anilist_id": 139587,
-      "mal_id": 49891,
-      "missing": [
-        "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:195448": {
       "title": "MONOGATARI Series: OFF & MONSTER Season Wazamonogatari: Karen Ogre",
@@ -124,7 +73,9 @@
       "mal_id": 61968,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221239": {
       "title": "Yeoseonsaengui Hyudaeponeul Humchyeobom",
@@ -133,34 +84,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
-    },
-    "al:96942": {
-      "title": "The Wrong Way to Use Healing Magic",
-      "category": "novel",
-      "anilist_id": 96942,
-      "mal_id": 97090,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:163571": {
-      "title": "BanG Dream! It's MyGO!!!!!",
-      "category": "anime",
-      "anilist_id": 163571,
-      "mal_id": 54959,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:137908": {
-      "title": "The Wrong Way to Use Healing Magic",
-      "category": "anime",
-      "anilist_id": 137908,
-      "mal_id": 49613,
-      "missing": [
-        "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221233": {
       "title": "Hitori Camp Shitara Isekai ni Teni Shita Hanashi",
@@ -169,7 +95,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221232": {
       "title": "Zense Seijo Datta Watashi wa Kusushi ni Narimashita",
@@ -178,7 +106,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:210309": {
       "title": "CHERRY AND VIRGIN",
@@ -187,7 +117,9 @@
       "mal_id": 48832,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221229": {
       "title": "Hoshitabi Shounen",
@@ -196,7 +128,9 @@
       "mal_id": 65778,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221231": {
       "title": "Tensei Seijo wa Hikikomori Slow Life wo Mezashitai!",
@@ -205,16 +139,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
-    },
-    "al:161645": {
-      "title": "The Apothecary Diaries",
-      "category": "anime",
-      "anilist_id": 161645,
-      "mal_id": 54492,
-      "missing": [
-        "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221222": {
       "title": "Window between us",
@@ -223,34 +150,9 @@
       "mal_id": 65775,
       "missing": [
         "mal_score"
-      ]
-    },
-    "al:1491": {
-      "title": "Galaxy Express 999",
-      "category": "anime",
-      "anilist_id": 1491,
-      "mal_id": 1491,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:128331": {
-      "title": "Omae, Tanuki ni Naranee ka?",
-      "category": "manga",
-      "anilist_id": 128331,
-      "mal_id": 141434,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:107150": {
-      "title": "Aranagi-sama",
-      "category": "manga",
-      "anilist_id": 107150,
-      "mal_id": 101636,
-      "missing": [
-        "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221221": {
       "title": "Naughty Pop Flavor",
@@ -259,7 +161,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221218": {
       "title": "Eojjeodaga Ireoke?",
@@ -268,7 +172,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221217": {
       "title": "Jeonyeokbuteo Hago Oseyo",
@@ -277,7 +183,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221216": {
       "title": "Yanggi Chungjeonhamnida?!",
@@ -286,7 +194,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:194213": {
       "title": "ghost – end of night",
@@ -295,7 +205,9 @@
       "mal_id": 61813,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221211": {
       "title": "Saihokuryou no Kaibutsu: Shakkin Jigoku kara Hajimaru Fukoku Kyouhei",
@@ -304,16 +216,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
-    },
-    "al:30539": {
-      "title": "Suppli",
-      "category": "manga",
-      "anilist_id": 30539,
-      "mal_id": 539,
-      "missing": [
-        "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221209": {
       "title": "Isekai Guide Map: [Kuchikomi] wo Tayori ni Yuuyuujiteki na Isekai Ryokou Slow Life wo Mankitsu Shimasu",
@@ -322,7 +227,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221193": {
       "title": "Gajja Sinyeo",
@@ -331,7 +238,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221192": {
       "title": "Jogeum Isanghajiman, Romantic: Eojjeoda Geureon Kkumeul Kkwosseul Ppuninde",
@@ -340,7 +249,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221191": {
       "title": "Wonsu Gateun Sokkupchingu",
@@ -349,7 +260,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220426": {
       "title": "Shiguang Dailiren III Part Two",
@@ -358,7 +271,9 @@
       "mal_id": 65516,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:220268": {
       "title": "The Platinum Tower",
