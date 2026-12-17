@@ -1,13 +1,55 @@
 {
-  "last_updated": "2026-12-17T11:19:36Z",
+  "last_updated": "2026-12-17T11:59:50Z",
   "articles": [
+    {
+      "id": "385f3dc15e0dc55fb354070e4c73a1ff",
+      "url": "https://anilist.co/manga/221239",
+      "source": "AniList Manhwa Releases",
+      "category": "manhwa",
+      "published_at": "2026-12-17T11:50:05Z",
+      "published_epoch": 1797508205,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b221239-1Rc77q6j42Lk.jpg",
+      "title_original": "New Manhwa Announcement: Yeoseonsaengui Hyudaeponeul Humchyeobom",
+      "summary_original": "New Manhwa Announcement on AniList.",
+      "title_ar": "إعلان مانهاو جديد: Yeoseonsaengui Hyudaeponeul Humchyeobom",
+      "summary_ar": "إعلان مانهاو جديد على AniList.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy",
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": true,
+      "is_adult": true,
+      "work_info": {
+        "anilist_id": 221239,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Yeoseonsaengui Hyudaeponeul Humchyeobom",
+        "title_native": "여선생의 휴대폰을 훔쳐봄",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "studio_or_author": "benP",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b221239-1Rc77q6j42Lk.jpg",
+        "genres": [
+          "Hentai"
+        ],
+        "is_adult": true,
+        "anilist_url": "https://anilist.co/manga/221239",
+        "mal_url": null,
+        "trailer_url": null
+      }
+    },
     {
       "id": "2ab30be0a7690bc5d09642e716bf2279",
       "url": "https://anilist.co/manga/221017",
       "source": "Light Novel Releases",
       "category": "novel",
-      "published_at": "2026-12-17T11:09:52Z",
-      "published_epoch": 1797505792,
+      "published_at": "2026-12-17T11:50:05Z",
+      "published_epoch": 1797508205,
       "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221017-aJSoo4XlaM20.jpg",
       "title_original": "New Light Novel Release: Amai Seifuku wo Matotte",
       "summary_original": "Selene Girls' Academy: a private school where sheltered maidens gather. Yura Inukai, newly enrolled in the academy's high school division, wants to change herself and takes her first step toward joining the White Rose Society, led by the revered student council president Ringo Hijirikawa. But just then, a cool, beautiful girl appears before her and proclaims: \"You'll join the Marshmallow Society.\" Still puzzled, Yura knocks on the White Rose Society's door, only to be told they aren't taking new members. That's when the mysterious girl, Hina Miyuki, takes Yura's hand and reveals her radical plan: to take down the White Rose Society, all while posing as a peaceful little society that hands out marshmallows after school. Hina's recruitment attempts are overbearing, nonsensical and...",
@@ -47,6 +89,79 @@
       }
     },
     {
+      "id": "895f79e293ea0bb06135dcd059d561ad",
+      "url": "https://myanimelist.net/news/75063997?_location=rss",
+      "source": "MyAnimeList",
+      "category": "novel",
+      "published_at": "2026-12-17T11:45:17Z",
+      "published_epoch": 1797507917,
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797507360-643fbcb3baeb9386f74db30d38d7a6cc.jpeg",
+      "title_original": "'Chiyu Mahou no Machigatta Tsukaikata 2nd Season' Reveals New Cast, Staff, Teaser Promo, Summer 2027",
+      "summary_original": "The official website of the Chiyu Mahou no Machigatta Tsukaikata 2nd Season (The Wrong Way to Use Healing Magic Season 2) television anime revealed new cast, staff, a teaser visual (pictured) and a teaser promotional video on Thursday. The anime adapting Kurokata's adventure fantasy light novel is scheduled to premiere in July 2027. Cast Ken Usato: Shouga Sakata (Chainsaw Man) Suzune Inukami: Ayaka Nanase (Megami-ryou no Ryoubo-kun.) Kazuki Ryuusen: Kengo Takanashi (Dorohedoro) Amako: Saya...",
+      "title_ar": "كشف الموسم الثاني من 'Chiyu Mahou no Machigatta Tsukaikata' عن طاقم جديد، فريق عمل، فيديو ترويجي، صيف 2027",
+      "summary_ar": "كشف الموقع الرسمي للموسم الثاني من أنمي 'Chiyu Mahou no Machigatta Tsukaikata' (الطريقة الخاطئة لاستخدام السحر الشافي) تفاصيل حول طاقم جديد، فريق عمل، صورة ترويجية (كما هو موضح) وفيديو ترويجي قصير يوم الخميس. يُتوقع أن يُعرض هذا الأنمي، الذي يُستند إلى رواية خفيفة مغامرات من كوروكاتا، في يوليو 2027. تم الإعلان عن أدوار مثل Ken Usato: Shouga Sakata (Chainsaw Man)، Suzune Inukami: Ayaka Nanase (Megami-ryou no Ryoubo-kun)، Kazuki Ryuusen: Kengo Takanashi (Dorohedoro)، Amako: Saya...",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 96942,
+        "mal_id": 97090,
+        "title_en": "The Wrong Way to Use Healing Magic",
+        "title_romaji": "Chiyu Mahou no Machigatta Tsukaikata",
+        "title_native": "治癒魔法の間違った使い方",
+        "format": "NOVEL",
+        "episodes": null,
+        "chapters": 152,
+        "status": "FINISHED",
+        "score": 69,
+        "studio_or_author": "Kurokata",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx96942-QIyOmOcSRNAV.jpg",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy",
+          "Drama",
+          "Fantasy",
+          "Romance"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/96942",
+        "mal_url": "https://myanimelist.net/manga/97090",
+        "trailer_url": null
+      }
+    },
+    {
+      "id": "b1c9fac0eea82e53b33cd5d4652d3a3f",
+      "url": "https://suitablefortreatment.mangabookshelf.com/2026/12/17/re-zero-starting-life-in-another-world-vol-30/",
+      "source": "Manga Bookshelf",
+      "category": "novel",
+      "published_at": "2026-12-17T11:28:25Z",
+      "published_epoch": 1797506905,
+      "image": "https://suitablefortreatment.mangabookshelf.com/files/2026/12/rezero30.avif",
+      "title_original": "Re: ZERO ~Starting Life in Another World~, Vol. 30",
+      "summary_original": "By Tappei Nagatsuki and Shinichirou Otsuka. Released in Japan as “Re: Zero Kara Hajimeru Isekai Seikatsu” by MF Bunko J. Released in North America by Yen On. Translated by Dale DeLucia. If you’re a fan of Subaru, I have some bad news about this volume for you: he’s barely in it. Well, technically he’s in the bulk of the first third or so, but that’s as the center of a giant ball of killer shadow. And he’s entirely absent from the back half. So we have to rely on the very large supporting cast. Fortunately, some of our favorite supporting cast return in this book. Given that Re: Zero can occasionally be, well dark and edgy, it’s always wonderful to me when the bright, shiny, optimistic characters get their moment...",
+      "title_ar": "رد: صفر ~بدء الحياة في عالم آخر~، المجلد. 30",
+      "summary_ar": "بقلم تابي ناجاتسوكي وشينيتشيرو أوتسوكا. تم إصداره في اليابان باسم \"Re: Zero Kara Hajimeru Isekai Seikatsu\" بواسطة MF Bunko J. تم إصداره في أمريكا الشمالية بواسطة Yen On. ترجمه ديل ديلوسيا. إذا كنت من محبي سوبارو، لدي بعض الأخبار السيئة لك حول هذا المجلد: فهو بالكاد موجود فيه. حسنًا، من الناحية الفنية، فهو موجود في الجزء الأكبر من الثلث الأول أو نحو ذلك، ولكن هذا يمثل مركز كرة عملاقة من الظل القاتل. وهو غائب تمامًا عن النصف الخلفي. لذلك علينا أن نعتمد على فريق دعم كبير جدًا. لحسن الحظ، يعود بعض الممثلين الداعمين المفضلين لدينا في هذا الكتاب. نظرًا لأن Re: Zero يمكن أن يكون في بعض الأحيان مظلمًا ومنفعلًا، فمن الرائع دائمًا بالنسبة لي أن تحصل الشخصيات المشرقة اللامعة والمتفائلة على لحظتها...",
+      "youtube_id": null,
+      "genres": [
+        "Isekai",
+        "Fantasy",
+        "Drama",
+        "Adventure"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "106916fdb1375723f3772cf53b7f8fe0",
       "url": "https://www.animenewsnetwork.com/news/2026-12-17/the-wrong-way-to-use-healing-magic-season-2-anime-unveils-teaser-trailer-visual-july-2027-premiere/.244870",
       "source": "Anime News Network",
@@ -60,7 +175,6 @@
       "summary_ar": "كوكوكو إينوي تحل محل أتسوكو تانكا الراحلة في دور روز في الموسم الثاني من أنمي \"The Wrong Way to Use Healing Magic\"، الذي سيُعرض في يوليو 2027 بعد كشف المقطع الدعائي والصورة الرسمية.",
       "youtube_id": null,
       "genres": [
-        "Action",
         "Fantasy"
       ],
       "score": null,
@@ -186,8 +300,7 @@
       "summary_ar": "يُظهر المقطع الدعائي لفيلم الأنمي \"Cherry and Virgin\" تاريخ عرضه في 19 مارس، وقد فاز الفيلم مسبقًا بجوائز في مهرجان فانتازيا الدولي للأفلام ومهرجان ناغويا الدولي للرسوم المتحركة.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Romance"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -6319,9 +6432,7 @@
       "summary_ar": "يُعلن أنمي \"Magical Buffs: The Support Caster is Stronger Than He Realized!\" عن انضمام عضوين جديدين إلى طاقم الصوت، في تحديث جديد على منصة كرانشي رول.",
       "youtube_id": null,
       "genres": [
-        "Fantasy",
-        "Action",
-        "Comedy"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -6449,6 +6560,7 @@
       ],
       "score": null,
       "isNSFW": false,
+      "is_adult": false,
       "work_info": null
     },
     {
@@ -6458,7 +6570,7 @@
       "category": "anime",
       "published_at": "2026-12-14T11:42:26Z",
       "published_epoch": 1797248546,
-      "image": "https://static.animecorner.me/2026/12/1797248449-b763dee697900ec4df98bf3fa31c6ad3.png",
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
       "title_original": "Walking Home with You Reveals Teaser Visual, Trailer, Main Cast and Staff",
       "summary_original": "The previously announced Walking Home with You anime revealed a teaser visual and trailer…",
       "title_ar": "يكشف فيلم Walking Home with You عن مقطع دعائي ومقطع دعائي وطاقم الممثلين الرئيسيين وطاقم العمل",
@@ -6469,71 +6581,8 @@
       ],
       "score": null,
       "isNSFW": false,
-      "work_info": {
-        "anilist_id": 173062,
-        "mal_id": 165876,
-        "title_en": "Walking Home with You",
-        "title_romaji": "Houkago Kitaku Biyori",
-        "title_native": "放課後帰宅びより",
-        "format": "MANGA",
-        "episodes": null,
-        "chapters": null,
-        "status": "RELEASING",
-        "score": 82,
-        "studio_or_author": "Mai Matsuda",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx173062-PH1Lix703MdU.jpg",
-        "genres": [
-          "Comedy",
-          "Romance",
-          "Slice of Life"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/manga/173062",
-        "mal_url": "https://myanimelist.net/manga/165876",
-        "trailer_url": null
-      }
-    },
-    {
-      "id": "f4ab4df41aea0a66debf3d66332dd965",
-      "url": "https://myanimelist.net/news/75055299?_location=rss",
-      "source": "MyAnimeList",
-      "category": "manga",
-      "published_at": "2026-12-14T11:26:40Z",
-      "published_epoch": 1797247600,
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797247493-36bfc4cc6c83af2c60110b24772ce32e.jpeg",
-      "title_original": "'Houkago Kitaku Biyori' Reveals Main Cast, Staff, Teaser Promo",
-      "summary_original": "The official website for the television anime adaptation of Mai Matsuda's Houkago Kitaku Biyori (Journey Home After School) manga revealed main cast, staff, a second teaser visual (pictured), and a teaser promotional video on Monday....",
-      "title_ar": "\"Houkago Kitaku Biyori\" يكشف عن طاقم العمل والعرض الترويجي الرئيسي",
-      "summary_ar": "كشف الموقع الرسمي للأنمي التلفزيوني المقتبس من مانجا Houkago Kitaku Biyori (رحلة إلى المنزل بعد المدرسة) للمانجاكا ماي ماتسودا، عن الممثلين الرئيسيين وطاقم العمل والمرئي التشويقي الثاني (في الصورة) والفيديو الترويجي التشويقي يوم الاثنين.",
-      "youtube_id": null,
-      "genres": [
-        "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "work_info": {
-        "anilist_id": 173062,
-        "mal_id": 165876,
-        "title_en": "Walking Home with You",
-        "title_romaji": "Houkago Kitaku Biyori",
-        "title_native": "放課後帰宅びより",
-        "format": "MANGA",
-        "episodes": null,
-        "chapters": null,
-        "status": "RELEASING",
-        "score": 82,
-        "studio_or_author": "Mai Matsuda",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx173062-PH1Lix703MdU.jpg",
-        "genres": [
-          "Comedy",
-          "Romance",
-          "Slice of Life"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/manga/173062",
-        "mal_url": "https://myanimelist.net/manga/165876",
-        "trailer_url": null
-      }
+      "is_adult": false,
+      "work_info": null
     },
     {
       "id": "feece5de53eb3a9948267b3f86f20635",
@@ -6553,6 +6602,7 @@
       ],
       "score": null,
       "isNSFW": false,
+      "is_adult": false,
       "work_info": null
     },
     {
@@ -6687,7 +6737,7 @@
     {
       "id": "9715d9674adaba3c25ffe704c6c258d1",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HM3E4M1JXV29TWG5KQVE4Z3h3eVVMWUZWQVZJckc0bkdlcTlVaUlZZGI0WlhwWllVek5qTzdlUjltWEU4RlU2LTBpazFxdXE2bGRoNVh6VFUtSWs?oc=5",
-      "source": "Donghua News",
+      "source": "Donghua Reviews",
       "category": "donghua",
       "published_at": "2026-12-14T01:15:00Z",
       "published_epoch": 1797210900,
@@ -7068,6 +7118,27 @@
       "work_info": null
     },
     {
+      "id": "c387b54309d1d4f9eca431170e115a44",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdHMzNkYwSkJMRnJCT1o4RUJWdGhZblhrQXo5bmRMdU9mXzdKdXdDSDhONGdTX21Ka2dRa0ZCYTRobmFOaVZlRVV2alJrZjg2VXAweVV0LUVkMmxtY2xrVy1COHVYd2kyOTlzTFE0OXRRQ3A0em1OM3A0YXFCSlhleG9hankzWk1saU9Z?oc=5",
+      "source": "Manhwa Community Feed",
+      "category": "manhwa",
+      "published_at": "2026-12-13T07:29:52Z",
+      "published_epoch": 1797146992,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
+      "title_original": "[news] Genuinely who is Webtoon for? - Reddit",
+      "summary_original": "[news] Genuinely who is Webtoon for? Reddit",
+      "title_ar": "[خبر] لمن يستهدف الويبتون حقًا؟ - رديت",
+      "summary_ar": "[خبر] لمن يستهدف الويبتون حقًا؟ رديت",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "73d17aea9beec6bf1f4ee412132624bf",
       "url": "https://www.animenewsnetwork.com/news/2026-12-13/isshiki-san-wants-to-know-about-love-anime-reveals-ending-theme-artist-january-7-debut/.244730",
       "source": "Anime News Network",
@@ -7209,29 +7280,6 @@
       "youtube_id": null,
       "genres": [
         "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "7cdaf34d2aab3fbfc701f02454ca6eb6",
-      "url": "https://myanimelist.net/news/75048919?_location=rss",
-      "source": "MyAnimeList",
-      "category": "manga",
-      "published_at": "2026-12-12T17:41:11Z",
-      "published_epoch": 1797097271,
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797097203-78da810f46c7a8ec3bd34e30a0e7c963.jpeg",
-      "title_original": "'Marronnier Oukoku no Shichinin no Kishi' Unveils Supporting Cast",
-      "summary_original": "The official X (formerly Twitter) account for the television anime adaptation of Nao Iwamoto’s Marronnier Oukoku no Shichinin no Kishi (The Seven Knights of the Marronnier Kingdom) manga unveiled the supporting cast on Saturday. The anime premiered on October 3 and is currently airing on NHK E-Tele. Cast Samson: Tomokazu Sugita (Black Clover) Luca: Aoi Ichikawa (Silent Witch: Chinmoku no Majo no Kakushigoto) Sironen: Fairouz Ai (Re:Zero kara Hajimeru Isekai Seikatsu 4th Season) Kiyoko Saya...",
-      "title_ar": "\"Marronnier Oukoku no Shichinin no Kishi\" يكشف عن طاقم الممثلين الداعمين",
-      "summary_ar": "كشف حساب X الرسمي (تويتر سابقًا) للأنمي التلفزيوني المقتبس عن مانجا Marronnier Oukoku no Shichinin no Kishi (الفرسان السبعة في مملكة Marronnier) عن طاقم الممثلين يوم السبت. ال...",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy",
-        "Sci-Fi",
-        "Isekai"
       ],
       "score": null,
       "isNSFW": false,
@@ -7551,27 +7599,6 @@
       "youtube_id": null,
       "genres": [
         "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "096df8a2d88a65d76db294eac1cbfe33",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT21uVFZnQUFyNktORUtCNF94bVk4NlNJeS00MWRhYWxJT3IyOUZRTkpRaEFFRjJVbW5OUlo5QkNvQWxuNEc2U2VJZTd3cFRZLXFraDlnT0ZVUVUyRkJ0NEN0bHA2REZ4ei1UYzVaX3huX1JaOXFUQU5zdU12TDlHY3F0dXJOMVV2ZE9DR0NIMXJQM3h5akVmRWtDaw?oc=5",
-      "source": "Manhwa Community Feed",
-      "category": "manhwa",
-      "published_at": "2026-12-11T20:21:27Z",
-      "published_epoch": 1797020487,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
-      "title_original": "[News] This is Sad to See But Also Really Funny - Reddit",
-      "summary_original": "[News] This is Sad to See But Also Really Funny Reddit",
-      "title_ar": "[خبر] هذا أمر محزن رؤيته ولكنه مضحك أيضًا - رديت",
-      "summary_ar": "[أخبار] هذا أمر محزن أن نرى ولكن أيضًا من Reddit مضحك حقًا",
-      "youtube_id": null,
-      "genres": [
-        "Comedy"
       ],
       "score": null,
       "isNSFW": false,
@@ -8462,29 +8489,6 @@
       "summary_ar": "ويب تون نافر 'Fogland' يقدم 36 عنصرًا من البضائع في متجر يونسون المؤقت، يفتح في العاشر حسب سي ني بلاي.",
       "youtube_id": null,
       "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "0e37d1cd1b3c5758374ae417c60459df",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBOdDJyT1hOWDE2dTZkaXFWVXVnRzE5YUwzR1RwZzVUNF9JR3ZyWFBwVzZhQlJyaDh5Q1ZmaEJHejZldw?oc=5",
-      "source": "Korean Webtoon News",
-      "category": "manhwa",
-      "published_at": "2026-12-09T23:00:35Z",
-      "published_epoch": 1796857235,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
-      "title_original": "Reborn Proves Brother Innocent | Villain's Little Brother 3 | Manhwa Recap - YouTube",
-      "summary_original": "Reborn Proves Brother Innocent | Villain's Little Brother 3 | Manhwa Recap YouTube",
-      "title_ar": "ملخص يوتيوب: ريبورن يثبت براءة الأخ في \"Villain's Little Brother\" الجزء الثالث",
-      "summary_ar": "ملخص الحلقة الثالثة من مانغا \"Villain's Little Brother\" على يوتيوب يوضح كيف يثبت ريبورن براءة شقيقه، مع تسليط الضوء على تطورات القصة.",
-      "youtube_id": null,
-      "genres": [
-        "Drama",
-        "Mystery",
         "Action"
       ],
       "score": null,
