@@ -1,6 +1,185 @@
 {
-  "last_updated": "2026-12-17T09:40:11Z",
+  "last_updated": "2026-12-17T10:28:12Z",
   "articles": [
+    {
+      "id": "0b58429a292ec48bb2147f6d9b51b175",
+      "url": "https://anilist.co/manga/221233",
+      "source": "Light Novel Releases",
+      "category": "novel",
+      "published_at": "2026-12-17T10:17:31Z",
+      "published_epoch": 1797502651,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221233-nq4Hikl1QGcg.jpg",
+      "title_original": "New Light Novel Release: Hitori Camp Shitara Isekai ni Teni Shita Hanashi",
+      "summary_original": "New Light Novel Release on AniList.",
+      "title_ar": "إصدار جديد للروائي الخفيف: Hitori Camp Shitara Isekai ni Teni Shita Hanashi",
+      "summary_ar": "إصدار جديد للروائي الخفيف على AniList.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy",
+        "Slice of Life",
+        "Isekai",
+        "Comedy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221233,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Hitori Camp Shitara Isekai ni Teni Shita Hanashi",
+        "title_native": "一人キャンプしたら異世界に転移した話",
+        "format": "NOVEL",
+        "episodes": null,
+        "chapters": null,
+        "status": "FINISHED",
+        "score": null,
+        "studio_or_author": "Toroneko",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221233-nq4Hikl1QGcg.jpg",
+        "genres": [
+          "Fantasy",
+          "Slice of Life"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/221233",
+        "mal_url": null,
+        "trailer_url": null
+      }
+    },
+    {
+      "id": "def070c155aa72925abaf51b569ce5c7",
+      "url": "https://anilist.co/manga/221232",
+      "source": "Light Novel Releases",
+      "category": "novel",
+      "published_at": "2026-12-17T10:17:31Z",
+      "published_epoch": 1797502651,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221232-djM0HWplzAsQ.jpg",
+      "title_original": "New Light Novel Release: Zense Seijo Datta Watashi wa Kusushi ni Narimashita",
+      "summary_original": "New Light Novel Release on AniList.",
+      "title_ar": "إصدار جديد للروائي الخفيف: Zense Seijo Datta Watashi wa Kusushi ni Narimashita",
+      "summary_ar": "إصدار جديد للروائي الخفيف على AniList.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy",
+        "Drama",
+        "Romance"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221232,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Zense Seijo Datta Watashi wa Kusushi ni Narimashita",
+        "title_native": "前世聖女だった私は薬師になりました",
+        "format": "NOVEL",
+        "episodes": null,
+        "chapters": 15,
+        "status": "FINISHED",
+        "score": null,
+        "studio_or_author": "Sora Hinokage",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221232-djM0HWplzAsQ.jpg",
+        "genres": [
+          "Fantasy"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/221232",
+        "mal_url": null,
+        "trailer_url": null
+      }
+    },
+    {
+      "id": "2ab30be0a7690bc5d09642e716bf2279",
+      "url": "https://anilist.co/manga/221017",
+      "source": "Light Novel Releases",
+      "category": "novel",
+      "published_at": "2026-12-17T10:17:31Z",
+      "published_epoch": 1797502651,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221017-aJSoo4XlaM20.jpg",
+      "title_original": "New Light Novel Release: Amai Seifuku wo Matotte",
+      "summary_original": "Selene Girls' Academy: a private school where sheltered maidens gather. Yura Inukai, newly enrolled in the academy's high school division, wants to change herself and takes her first step toward joining the White Rose Society, led by the revered student council president Ringo Hijirikawa. But just then, a cool, beautiful girl appears before her and proclaims: \"You'll join the Marshmallow Society.\" Still puzzled, Yura knocks on the White Rose Society's door, only to be told they aren't taking new members. That's when the mysterious girl, Hina Miyuki, takes Yura's hand and reveals her radical plan: to take down the White Rose Society, all while posing as a peaceful little society that hands out marshmallows after school. Hina's recruitment attempts are overbearing, nonsensical and...",
+      "title_ar": "إصدار رواية خفيفة جديدة: Amai Seifuku wo Matotte",
+      "summary_ar": "أكاديمية سيلين للبنات: مدرسة خاصة تتجمع فيها العذارى المحميات. تريد يورا إينوكاي، المسجلة حديثًا في قسم المدرسة الثانوية بالأكاديمية، تغيير نفسها وتتخذ خطوتها الأولى نحو الانضمام إلى جمعية الوردة البيضاء، بقيادة...",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221017,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Amai Seifuku wo Matotte",
+        "title_native": "甘い制服をまとって",
+        "format": "NOVEL",
+        "episodes": null,
+        "chapters": 9,
+        "status": "FINISHED",
+        "score": null,
+        "studio_or_author": "Hikaru Akao",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221017-aJSoo4XlaM20.jpg",
+        "genres": [
+          "Comedy",
+          "Romance",
+          "Slice of Life"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/221017",
+        "mal_url": null,
+        "trailer_url": null
+      }
+    },
+    {
+      "id": "477fcab4defe9973a21a1f5812db69d9",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-17/sakana-sakatsuki-star-tripper-manga-gets-tv-anime-in-2027/.244922",
+      "source": "Anime News Network",
+      "category": "manga",
+      "published_at": "2026-12-17T09:40:47Z",
+      "published_epoch": 1797500447,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gL5/cms/news.10/244922/star-tripper.jfif.jpeg",
+      "title_original": "Sakana Sakatsuki's Star Tripper Manga Gets TV Anime in 2027",
+      "summary_original": "Megumi Han stars in series at studio Ajiado",
+      "title_ar": "مغزّات Sakana Sakatsuki: مانغا Star Tripper تتحول إلى أنمي تلفزيوني في عام 2027",
+      "summary_ar": "تؤدي Megumi Han دور البطولة في السلسلة في استوديو Ajiado.",
+      "youtube_id": null,
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Comedy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "c2257e0a874d3a48e85c902d6ff717e3",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX0RtMFJrc3hiQU95ZGdLc0hsVjFQdTJUNVRsdjNabEMwc2VZVVBSemJCbExhZHNJZFdIRXRnQlhFR194NW9SLWdjaWJOTkVrenJaa18zc0drbXMtVkZnaU9mX3BrQUc5WFRFdHhjaXdxRnFGTmYzTHZSU0otVUVCV1ZzYkIxUWVCTzlKblZYa1hFeFNIMDZ2SFhrd1lMeVZQVm5FQ0hGRkxRQkZlYjU3dmpYMWVuRVdRV2sxVGh6WUFJdkpU?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-17T09:30:00Z",
+      "published_epoch": 1797499800,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Star Tripper Anime Adaptation Announced for 2027 - Crunchyroll",
+      "summary_original": "Star Tripper Anime Adaptation Announced for 2027 Crunchyroll",
+      "title_ar": "تم الإعلان عن تحويل أنمي Star Tripper لعام 2027 على Crunchyroll",
+      "summary_ar": "تم الإعلان عن تحويل أنمي Star Tripper لعام 2027 على Crunchyroll.",
+      "youtube_id": null,
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Comedy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
     {
       "id": "595608e04657046a316efb39c915df63",
       "url": "https://anilist.co/anime/221229",
@@ -60,10 +239,7 @@
       "summary_ar": "إصدار جديد لرواية خفيفة على منصة AniList.",
       "youtube_id": null,
       "genres": [
-        "Fantasy",
-        "Romance",
-        "Slice of Life",
-        "Isekai"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -93,51 +269,6 @@
       }
     },
     {
-      "id": "2ab30be0a7690bc5d09642e716bf2279",
-      "url": "https://anilist.co/manga/221017",
-      "source": "Light Novel Releases",
-      "category": "novel",
-      "published_at": "2026-12-17T09:29:03Z",
-      "published_epoch": 1797499743,
-      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221017-aJSoo4XlaM20.jpg",
-      "title_original": "New Light Novel Release: Amai Seifuku wo Matotte",
-      "summary_original": "Selene Girls' Academy: a private school where sheltered maidens gather. Yura Inukai, newly enrolled in the academy's high school division, wants to change herself and takes her first step toward joining the White Rose Society, led by the revered student council president Ringo Hijirikawa. But just then, a cool, beautiful girl appears before her and proclaims: \"You'll join the Marshmallow Society.\" Still puzzled, Yura knocks on the White Rose Society's door, only to be told they aren't taking new members. That's when the mysterious girl, Hina Miyuki, takes Yura's hand and reveals her radical plan: to take down the White Rose Society, all while posing as a peaceful little society that hands out marshmallows after school. Hina's recruitment attempts are overbearing, nonsensical and...",
-      "title_ar": "إصدار رواية خفيفة جديدة: Amai Seifuku wo Matotte",
-      "summary_ar": "أكاديمية سيلين للبنات: مدرسة خاصة تتجمع فيها العذارى المحميات. تريد يورا إينوكاي، المسجلة حديثًا في قسم المدرسة الثانوية بالأكاديمية، تغيير نفسها وتتخذ خطوتها الأولى نحو الانضمام إلى جمعية الوردة البيضاء، بقيادة...",
-      "youtube_id": null,
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Slice of Life"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": {
-        "anilist_id": 221017,
-        "mal_id": null,
-        "title_en": null,
-        "title_romaji": "Amai Seifuku wo Matotte",
-        "title_native": "甘い制服をまとって",
-        "format": "NOVEL",
-        "episodes": null,
-        "chapters": 9,
-        "status": "FINISHED",
-        "score": null,
-        "studio_or_author": "Hikaru Akao",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221017-aJSoo4XlaM20.jpg",
-        "genres": [
-          "Comedy",
-          "Romance",
-          "Slice of Life"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/manga/221017",
-        "mal_url": null,
-        "trailer_url": null
-      }
-    },
-    {
       "id": "1ed769df8d84fbc78dceddf21f1c7103",
       "url": "https://animecorner.me/mygo-and-ave-mujica-anime-sequel-reveals-main-trailer-key-visual-theme-songs/",
       "source": "Anime Corner",
@@ -151,8 +282,31 @@
       "summary_ar": "تم الكشف عن المقطورة الرئيسية، الصورة المفتاحية، وأغاني السمة للجزء الثاني من أنيمي MyGO و Ave Mujica.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Adventure"
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "26b5d2c386e3dc75039a561b22131c87",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-17/monogatari-off-and-monster-season-anime-new-episode-previewed-in-video/.244920",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-17T09:06:11Z",
+      "published_epoch": 1797498371,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH9/youtube/81NKxsWgdvM.jpg",
+      "title_original": "Monogatari Off & Monster Season Anime's New Episode Previewed in Video",
+      "summary_original": "Eri Kitamura performs opening theme for episode airing on December 31",
+      "title_ar": "تم عرض فيديو لمقاطع جديدة من حلقة جديدة في أنمي Monogatari Off و Monster Season",
+      "summary_ar": "تؤدي Eri Kitamura أغنية الافتتاح للحلقة التي ستُبث في 31 ديسمبر.",
+      "youtube_id": null,
+      "genres": [
+        "Supernatural",
+        "Mystery",
+        "Drama",
+        "Horror"
       ],
       "score": null,
       "isNSFW": false,
@@ -173,10 +327,8 @@
       "summary_ar": "أعلنت أنيمي Mera×Death: Shinigami to Boku no Ijō na Koi عن فنان أغنية النهاية \"Shinu Kurai ni\" الذي سيؤديها Kvi Baba.",
       "youtube_id": null,
       "genres": [
-        "Romance",
-        "Supernatural",
-        "Action",
-        "Horror"
+        "Horror",
+        "Supernatural"
       ],
       "score": null,
       "isNSFW": false,
@@ -7072,27 +7224,6 @@
       "work_info": null
     },
     {
-      "id": "9bbf284bb6aaea2d8c0286dfffa2e0aa",
-      "url": "https://myanimelist.net/news/75047425?_location=rss",
-      "source": "MyAnimeList",
-      "category": "manga",
-      "published_at": "2026-12-12T15:00:02Z",
-      "published_epoch": 1797087602,
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797056655-398c1420a5f0a55834389af0b006f21e.jpeg",
-      "title_original": "Web Manga 'Futsuu no Keion-bu' Gets TV Anime in Summer 2027",
-      "summary_original": "Production company Aniplex opened an official website for a television anime adaptation of Kuwahali and Tetsuo Ideuchi's Futsuu no Keion-bu (Girl Meets Rock!) manga on Sunday, revealing the production staff, a teaser visual (pictured), and its July 2027 debut. Staff Director: Takayuki Kikuchi (Kaguya-sama wa Kokurasetai episode director) Assistant Director: Tsuyoshi Tobita (Mashle episode director) Series Composition: Masahiro Yokotani (Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Min...",
-      "title_ar": "مانجا الويب \"Futsuu no Keion-bu\" تحصل على أنمي تلفزيوني في صيف 2027",
-      "summary_ar": "افتتحت شركة الإنتاج Aniplex موقعًا رسميًا على شبكة الإنترنت لأنيمي تلفزيوني مقتبس من مانجا Futsuu no Keion-bu (Girl Meets Rock!) للمانجا Kuwahali وTetsuo Ideuchi يوم الأحد، حيث كشفت عن طاقم الإنتاج، ومرئي تشويقي (في الصورة).",
-      "youtube_id": null,
-      "genres": [
-        "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "849e7915f8d094a2782ae653159959c7",
       "url": "https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-59/.244724",
       "source": "Anime News Network",
@@ -7425,9 +7556,7 @@
       "summary_ar": "تم إصدار مقطع دعائي للدوبلاج الإنجليزي لفيلم الأنمي Witch on the Holy Night، مع الإعلان عن طاقم الأصوات بما في ذلك Abby Trott، Emi Lo، Caleb Yen وغيرهم، وسيُعرض في الولايات المتحدة وكندا في 29 يناير.",
       "youtube_id": null,
       "genres": [
-        "Fantasy",
-        "Drama",
-        "Supernatural"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -8179,27 +8308,6 @@
       "work_info": null
     },
     {
-      "id": "0456db79662692e1807e563c0efe78a2",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-10/koma-dori-mofmof-parade-stop-motion-anime-reveals-promo-video-more-staff-january-10-debut/.244648",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-10T09:12:10Z",
-      "published_epoch": 1796893930,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKB/youtube/RghB387JEVQ.jpg",
-      "title_original": "Koma-Dori Mofmof Parade Stop-Motion Anime Reveals Promo Video, More Staff, January 10 Debut",
-      "summary_original": "Anime to run for 2 consecutive cours",
-      "title_ar": "Koma-Dori Mofmof Parade Stop-Motion Anime يكشف عن فيديو ترويجي، المزيد من الموظفين، لاول مرة في 10 يناير",
-      "summary_ar": "سيتم تشغيل الأنمي لدورتين متتاليتين",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "a90bc9ec1cb03ec95c875dc7b3f01d2e",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZlVLRUcxVk85Ylp4eDlaQk5qclltSXVVMWxMVlZ2M3h0SUhGZVRfakQyV2dPZXZDYWU0bUZIcVM5Yzh6THIzNmExenBoMWpSRTVVYkJHajktSVI0TkZqMFVBdC0xT0UxT0hNWjJyVkJ3dzhQekhhcXRZWnRBc3YyODZ4MnVEVm02ZUFvMGUzZF9reDB6TjNEY1NXeU9JMkZwQUZOZW1EQlRtU3RacWhDX0dSY2JWLUNrTTRjMHhlM1RhQ2k4dUpMaHNMY21pMUZ4?oc=5",
       "source": "Crunchyroll News",
@@ -8426,72 +8534,6 @@
       "youtube_id": null,
       "genres": [
         "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "58b2e9813c8d8560f55b8c5d433007f3",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByOTNlNFNKZG51S2YtV0VMVEdXTFVLckR4VnhBNUJDZlNfeE52Vm8tbDdOb1RFYVM2UTFodzRoVVFsN291OTcwRUNreFFtOXNQLWl2bFg2a05TTU1ZMnlrSnFUb1NqOE14N3YxN0c1dEZyX19RVjBzdGhn0gGOAUFVX3lxTE03UTRVZXROaEpwanRCaHdaRTJtS3ZsdFNWbWR3U3R5blJxZjlYMm9HUTNGXzlneG1qUGJGX2N2bnR0X2lFNnVNZG1XUFkxZ0dBdUZ3Y3FQQjVvRUFMR1QwS1VUTmNGYTRxMWJjUFNFb1I0N3RlcV9ydzFFeVBOWTUzR0trcFhjNUZacXVpcmc?oc=5",
-      "source": "Korean Webtoon News",
-      "category": "manhwa",
-      "published_at": "2026-12-09T01:16:00Z",
-      "published_epoch": 1796778960,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
-      "title_original": "Naver Webtoon to expand merchandise offerings after pop-ups draw 65,000 - Chosunbiz",
-      "summary_original": "Naver Webtoon to expand merchandise offerings after pop-ups draw 65,000 Chosunbiz",
-      "title_ar": "Naver Webtoon ستوسّع عروض البضائع بعد جذب 65,000 زائر في الفعاليات - Chosunbiz",
-      "summary_ar": "Naver Webtoon ستوسّع عروض البضائع بعد جذب 65,000 زائر في الفعاليات.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "6cf3ecd19e0c31c63f54ccc7eac723b6",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZGVEX0tyZnVXY2RaNFo1bG1hTGJhTTRqUHVWOGx0dWRiWmpCZVRDamM5MWQ1MkdJbVNiUXd1eHdBOU1VendxQ1NLQzRaeGFZVWhKS1lzTVBqWlpwZUlLS3BpeTYxUUt1Q0RZdWN1cnBYTGpDeWVPV1BRYjl6MHFBRm56eHVYOTJxeXZvM3JobVQ1YWMxZURQZldiR3ZVYy0tM0lxZjIzM2NDb0hLRHphcl9EbS1id1JqOUQyN0lJZHdyNjlHMVRyYw?oc=5",
-      "source": "ANN Manga",
-      "category": "manga",
-      "published_at": "2026-12-09T00:00:00Z",
-      "published_epoch": 1796774400,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNjRlM2IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMxMGI5ODEiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMTBiOTgxIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzEwYjk4MSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5HQTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "The Invisible Man and His Soon-to-Be Wife's Iwatobineko Launches New Manga - Anime News Network",
-      "summary_original": "The Invisible Man and His Soon-to-Be Wife's Iwatobineko Launches New Manga Anime News Network",
-      "title_ar": "الرجل الخفي وزوجته المستقبلية إيواتوبينيكو يطلقان مانغا جديدة - شبكة أخبار الأنمي",
-      "summary_ar": "الرجل الخفي وزوجته المستقبلية إيواتوبينيكو يطلقان مانغا جديدة لشبكة أخبار الأنمي",
-      "youtube_id": null,
-      "genres": [
-        "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "98803cf7a754e7de333e33dbe82c8094",
-      "url": "https://suitablefortreatment.mangabookshelf.com/2026/12/08/legend-of-the-accidental-sword-saint-playing-the-mentor-from-the-sidelines-vol-1/",
-      "source": "Manga Bookshelf",
-      "category": "novel",
-      "published_at": "2026-12-08T23:23:50Z",
-      "published_epoch": 1796772230,
-      "image": "https://suitablefortreatment.mangabookshelf.com/files/2026/12/accidentalswordsaint1.avif",
-      "title_original": "Legend of the Accidental Sword Saint: Playing the Mentor from the Sidelines, Vol. 1",
-      "summary_original": "By TATAL and Masuda Mikio. Released in Japan as “Kouhou Shishou Zura Shitai Kei Tenseisha: Jikaku Naki Kensei no Kanchigai Saikyoutan” by Overlap Novels. Released in North America digitally by Airship. Translated by Bill Flanagan. Adapted by RFD. How much you love this book will depend heavily on how much you love its main conceit, which is another light novel favorite. Our isekai’d hero is using his own standards of what’s strong and what isn’t, and cannot get past the fact that he’s a weak guy taking on mediocre monsters. Actually, he’s an amazing sword saint and those monsters are terrifying to almost everyone else in the world. But he doesn’t get that. If that sort of thing makes you groan, feel free to give this a miss. If you...",
-      "title_ar": "أسطورة قديس السيف العرضي: لعب دور المرشد من الخطوط الجانبية، المجلد. 1",
-      "summary_ar": "بواسطة تاتال وماسودا ميكيو. تم إصداره في اليابان باسم \"Kouhou Shishou Zura Shitai Kei Tenseisha: Jikaku Naki Kensei no Kanchigai Saikyoutan\" من تأليف Overlap Novels. تم إصداره في أمريكا الشمالية رقميًا بواسطة Airship. ترجمه بيل فلاناغان. تم تكييفها بواسطة تكتل القوى الديمقراطية. مدى حبك لهذا الكتاب سيعتمد بشكل كبير على مدى حبك لتصوره الرئيسي، وهو رواية مفضلة أخرى. يستخدم بطلنا في لعبة isekai معاييره الخاصة فيما يتعلق بما هو قوي وما هو ليس قويًا، ولا يمكنه تجاوز حقيقة أنه رجل ضعيف يواجه وحوشًا متواضعة. في الواقع، إنه قديس سيف مذهل وهذه الوحوش مرعبة لأي شخص آخر في العالم تقريبًا. لكنه لا يفهم ذلك. إذا كان هذا النوع من الأشياء يجعلك تتأوه، فلا تتردد في تفويت هذا الأمر. إذا كنت...",
-      "youtube_id": null,
-      "genres": [
-        "Action",
-        "Romance",
-        "Adventure",
-        "Isekai"
       ],
       "score": null,
       "isNSFW": false,
