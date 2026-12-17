@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-17T04:21:11Z",
+  "last_updated": "2026-12-17T05:07:23Z",
   "articles": [
     {
       "id": "2ab30be0a7690bc5d09642e716bf2279",
       "url": "https://anilist.co/manga/221017",
       "source": "Light Novel Releases",
       "category": "novel",
-      "published_at": "2026-12-17T04:11:24Z",
-      "published_epoch": 1797480684,
+      "published_at": "2026-12-17T04:57:22Z",
+      "published_epoch": 1797483442,
       "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221017-aJSoo4XlaM20.jpg",
       "title_original": "New Light Novel Release: Amai Seifuku wo Matotte",
       "summary_original": "Selene Girls' Academy: a private school where sheltered maidens gather. Yura Inukai, newly enrolled in the academy's high school division, wants to change herself and takes her first step toward joining the White Rose Society, led by the revered student council president Ringo Hijirikawa. But just then, a cool, beautiful girl appears before her and proclaims: \"You'll join the Marshmallow Society.\" Still puzzled, Yura knocks on the White Rose Society's door, only to be told they aren't taking new members. That's when the mysterious girl, Hina Miyuki, takes Yura's hand and reveals her radical plan: to take down the White Rose Society, all while posing as a peaceful little society that hands out marshmallows after school. Hina's recruitment attempts are overbearing, nonsensical and...",
@@ -47,6 +47,50 @@
       }
     },
     {
+      "id": "9b1ad2326c7f310a8cfe9df61f216444",
+      "url": "https://myanimelist.net/news/75063379?_location=rss",
+      "source": "MyAnimeList",
+      "category": "manga",
+      "published_at": "2026-12-17T04:32:39Z",
+      "published_epoch": 1797481959,
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797481927-014ad02bc5683e92ec81ea8c83853de3.jpeg",
+      "title_original": "'Omae, Tanuki ni Naranee ka?' Announces Main Cast Pair, Summer 2027 Premiere",
+      "summary_original": "The official website for the television anime adaptation of Tomo Nagawa's Omae, Tanuki ni Naranee ka? (Would You like to Be a Tanuki?) manga revealed the main cast and first key visual (pictured) on Thursday. The anime is scheduled to premiere in July 2027. Voice actors Shougo Yano (Given) and Sayumi Suzushiro (Seihantai na Kimi to Boku) are starring as Koganemaru and Yuki Nonohara, respectively. Jun Kamiya (Kingdom) is directing the anime at Nippon Animation. Masaki Wachi (Garo: Guren no T...",
+      "title_ar": "«Omae, Tanuki ni Naranee ka?» يعلن عن طاقم التمثيل الرئيسي، عرض صيف 2027",
+      "summary_ar": "كشفت الموقع الرسمي للأنمي التلفزيوني المستند إلى مانجا تومو ناغاوا «Omae, Tanuki ni Naranee ka?» (هل تريد أن تصبح تانكي؟) عن طاقم التمثيل الرئيسي والصورة المفتاحية الأولى (المرفقة) يوم الخميس. من المقرر أن يبدأ عرض الأنمي في يوليو 2027. سيؤدي الممثلون الصوتيون شوجو يانو (من مسلسل «Given») وسايومي سوزوشيرو (من «Seihantai na Kimi to Boku») أدوار كوجانيمارو ويوكي نونوهارا على التوالي. يوجه الأنمي المخرج جون كاميا (من «Kingdom») في استوديو نيبون أنيميشن. يشارك ماساكي واتشي (من «Garo: Guren no T…»).",
+      "youtube_id": null,
+      "genres": [
+        "Drama",
+        "Supernatural",
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 128331,
+        "mal_id": 141434,
+        "title_en": null,
+        "title_romaji": "Omae, Tanuki ni Naranee ka?",
+        "title_native": "お前、タヌキにならねーか?",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": null,
+        "status": "RELEASING",
+        "score": 65,
+        "studio_or_author": "Tomo Nagawa",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx128331-e56wvoK91DBC.png",
+        "genres": [
+          "Drama",
+          "Supernatural"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/128331",
+        "mal_url": "https://myanimelist.net/manga/141434",
+        "trailer_url": "https://www.youtube.com/watch?v=H4SWI9MDsLw"
+      }
+    },
+    {
       "id": "610c8f86af9808f14444ae509db9bf60",
       "url": "https://www.animenewsnetwork.com/news/2026-12-16/sing-yesterday-for-me-kei-toume-launches-new-aranagi-sama-manga/.244910",
       "source": "Anime News Network",
@@ -60,8 +104,7 @@
       "summary_ar": "أعلن كاي تومي، كاتب مانغا مشهور، عن إصدار مانغا جديدة بعنوان Aranagi-sama، التي تُستند إلى عمله الأصلي الذي نشر في عام 2016. ستُعرض القصة في سلسلة جديدة تتناول موضوعات الخيال والرومانسية مع لمسة درامية.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Supernatural"
+        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
@@ -103,9 +146,7 @@
       "summary_ar": "أطلقت شركة Real Account، تحت اسم Okushō، مانغا جديدة بعنوان Duel Masters Loop. تدور القصة حول شاب يقطع الزمن من عام 2027 إلى إطلاق لعبة Duel Masters في عام 2002، معتمدًا على عناصر الأكشن والمغامرة الخيالية.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
+        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
@@ -4938,9 +4979,7 @@
       "summary_ar": "يُصدر Seven Seas Entertainment المجلد الخامس من سلسلة رواية Mo Du، التي تُعرف بأسلوبها الخيالي المغامر. تتضمن القصة مغامرات فانتازيا مع عناصر إيسكايا، وتستهدف جمهورًا واسعًا من القراء.",
       "youtube_id": null,
       "genres": [
-        "Fantasy",
-        "Adventure",
-        "Isekai"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -6043,29 +6082,8 @@
       ],
       "score": null,
       "isNSFW": false,
-      "work_info": {
-        "anilist_id": 151801,
-        "mal_id": 52211,
-        "title_en": "MASHLE: MAGIC AND MUSCLES",
-        "title_romaji": "MASHLE",
-        "title_native": "マッシュル-MASHLE-",
-        "format": "TV",
-        "episodes": 12,
-        "chapters": null,
-        "status": "FINISHED",
-        "score": 76,
-        "studio_or_author": "A-1 Pictures",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx151801-XxVf22Le6C8o.png",
-        "genres": [
-          "Action",
-          "Comedy",
-          "Fantasy"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/anime/151801",
-        "mal_url": "https://myanimelist.net/anime/52211",
-        "trailer_url": "https://www.youtube.com/watch?v=zl0Kiv0kuQQ"
-      }
+      "is_adult": false,
+      "work_info": null
     },
     {
       "id": "f7345425b17c889e4e90130864e1dbd1",
@@ -6388,28 +6406,6 @@
       "work_info": null
     },
     {
-      "id": "9b587ec033975217d1cdb4e854deb25c",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS2c0clRSZ3JJODR0QUNZdl95R2wxdmFMdU4xcW91czJZZmZSRXFLbHltaDNaVmNQcFlWODJZR0tXMktnZjZuX2N0SG44clRNcmRwbEVURnpFczh6TGQ1SWNGNmZ4M2ltMHV3ZGRwR3ZiSnlaR1Z5ZEZkcU5TSmNIQVk4ZWFTQ3djV0R5R0FLV0VEdXBUUEtZUWZMQjUtbVlWSHFQN0NZZjk?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-13T12:57:00Z",
-      "published_epoch": 1797166620,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Ramen Akaneko Season 2 Anime Adds Two New Cast Members - Crunchyroll",
-      "summary_original": "Ramen Akaneko Season 2 Anime Adds Two New Cast Members Crunchyroll",
-      "title_ar": "يضيف Ramen Akaneko الموسم الثاني أدوارًا جديدة للممثلين",
-      "summary_ar": "أعلنت منصة Crunchyroll أن الموسم الثاني من الأنمي Ramen Akaneko سيضم ممثلين جدد في دورين جديدين، مع استمرار تركيز السلسلة على الطهي والقصص اليومية بروح فكاهية.",
-      "youtube_id": null,
-      "genres": [
-        "Comedy",
-        "Slice of Life"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "c6443ef1765d06a41f94655c6410b69d",
       "url": "https://www.animenewsnetwork.com/news/2026-12-13/asato-asato-yaebuki-kikan-novels-get-manga-adaptation/.244739",
       "source": "Anime News Network",
@@ -6421,6 +6417,27 @@
       "summary_original": "Monaga Iwazu draws manga launching on December 25",
       "title_ar": "روايات Asato Asato Yaebuki Kikan مقتبسة من المانجا",
       "summary_ar": "سيتم إطلاق رسم المانغا Monaga Iwazu في 25 ديسمبر",
+      "youtube_id": null,
+      "genres": [
+        "Adventure"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "f078aa991cb3c1b1d7ae74d102dbcff0",
+      "url": "https://myanimelist.net/news/75051511?_location=rss",
+      "source": "MyAnimeList",
+      "category": "manga",
+      "published_at": "2026-12-13T09:58:26Z",
+      "published_epoch": 1797155906,
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797155819-00cc159d88230d39a6319e03ec0a1fce.jpeg",
+      "title_original": "'Ramen Akaneko 2nd Season' Reveals Additional Cast Pair",
+      "summary_original": "The official website for the Ramen Akaneko (Red Cat Ramen) anime revealed additional cast pair for the 2nd Season on Sunday. The second season adapting Angyaman's comdey manga will premiere on January 10 at 5.30 p.m. on TV Tokyo Network, followed by BS11, AT-X, IBC Iwate Broadcasting, and TV Kochi. Voice actors Show Hayami (Otome Game Sekai wa Mob ni Kibishii Sekai) and Shiori Izawa (Yani Neko) are joining the cast as Ushimitsumaru and Tetra, respectively. Hisatoshi Shimizu (Taisou Zamurai...",
+      "title_ar": "يكشف \"Ramen Akaneko الموسم الثاني\" عن زوج إضافي من الممثلين",
+      "summary_ar": "كشف الموقع الرسمي لأنمي Ramen Akaneko (Red Cat Ramen) عن طاقم إضافي للموسم الثاني يوم الأحد. سيتم عرض الموسم الثاني المقتبس من مانجا Angyaman الكوميدية في 10 يناير الساعة 5.30 مساءً بتوقيت كوريا. على شاشة تلفزيون طوكيو...",
       "youtube_id": null,
       "genres": [
         "Adventure"
@@ -6452,21 +6469,20 @@
       "work_info": null
     },
     {
-      "id": "8da65e281cbd51469b5327c55c773573",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95b1p0a3FqWHlOdVlMTGhSQ1ZkaVE4ajcwWTdXLTVpN0lRZkF2V3ByQi1ET2hXUVB5RHRzNXp5ekRzNXJmandvQUZlOXJLZw?oc=5",
-      "source": "MAL Manga",
-      "category": "anime",
-      "published_at": "2026-12-13T09:02:55Z",
-      "published_epoch": 1797152575,
+      "id": "c0ac9ca800d2aa8f868ddffd6507f6b6",
+      "url": "https://myanimelist.net/news/75051384?_location=rss",
+      "source": "MyAnimeList",
+      "category": "novel",
+      "published_at": "2026-12-13T08:50:15Z",
+      "published_epoch": 1797151815,
       "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797151853-cbbb67a9462c01d1d12831376bd737f5.jpeg",
-      "title_original": "'Matsurika Kanriden' Reveals Supporting Cast Pair, Ending Theme, Second Promo - MyAnimeList.net",
-      "summary_original": "'Matsurika Kanriden' Reveals Supporting Cast Pair, Ending Theme, Second Promo MyAnimeList.net",
-      "title_ar": "يُكشف عن زوج من أدوار الدعم، واغنية النهاية، والبروما الثانية لـ Matsurika Kanriden",
-      "summary_ar": "أفشيت MyAnimeList.net تفاصيل جديدة حول الأنمي Matsurika Kanriden، بما في ذلك زوج من أدوار الدعم، أغنية النهاية، والبروما الثانية، مع التركيز على عناصر المغامرة والخيال.",
+      "title_original": "'Matsurika Kanriden' Reveals Supporting Cast Pair, Ending Theme, Second Promo",
+      "summary_original": "The official website for the television anime adaptation of Rinne Ishida's Matsurika Kanriden (The Legend of Bureaucrat Matsurika) light novel announced the supporting cast pair, key visual (pictured), ending theme, and second promotional video on Sunday. The anime series is scheduled to premiere on Tokyo MX on January 5 at 11 p.m., followed by MBS, TV Aichi, AT-X, and BS11. Voice actors Atsushi Tamaru (Nippon Sangoku) and Youko Hikasa (Super no Ura de Yani Suu Futari) are joining in the an...",
+      "title_ar": "\"Matsurika Kanriden\" يكشف عن فريق الممثلين الداعمين، وموضوع النهاية، والعرض الترويجي الثاني",
+      "summary_ar": "أعلن الموقع الرسمي للأنمي التلفزيوني المقتبس من الرواية الخفيفة Matsurika Kanriden (أسطورة البيروقراطيين Matsurika) للمخرج Rinne Ishida، عن الثنائي الداعم والمرئي الرئيسي (في الصورة) وموضوع النهاية والموضوع الثاني...",
       "youtube_id": null,
       "genres": [
-        "Fantasy",
-        "Adventure"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -6729,6 +6745,27 @@
       "work_info": null
     },
     {
+      "id": "9bbf284bb6aaea2d8c0286dfffa2e0aa",
+      "url": "https://myanimelist.net/news/75047425?_location=rss",
+      "source": "MyAnimeList",
+      "category": "manga",
+      "published_at": "2026-12-12T15:00:02Z",
+      "published_epoch": 1797087602,
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797056655-398c1420a5f0a55834389af0b006f21e.jpeg",
+      "title_original": "Web Manga 'Futsuu no Keion-bu' Gets TV Anime in Summer 2027",
+      "summary_original": "Production company Aniplex opened an official website for a television anime adaptation of Kuwahali and Tetsuo Ideuchi's Futsuu no Keion-bu (Girl Meets Rock!) manga on Sunday, revealing the production staff, a teaser visual (pictured), and its July 2027 debut. Staff Director: Takayuki Kikuchi (Kaguya-sama wa Kokurasetai episode director) Assistant Director: Tsuyoshi Tobita (Mashle episode director) Series Composition: Masahiro Yokotani (Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Min...",
+      "title_ar": "مانجا الويب \"Futsuu no Keion-bu\" تحصل على أنمي تلفزيوني في صيف 2027",
+      "summary_ar": "افتتحت شركة الإنتاج Aniplex موقعًا رسميًا على شبكة الإنترنت لأنيمي تلفزيوني مقتبس من مانجا Futsuu no Keion-bu (Girl Meets Rock!) للمانجا Kuwahali وTetsuo Ideuchi يوم الأحد، حيث كشفت عن طاقم الإنتاج، ومرئي تشويقي (في الصورة).",
+      "youtube_id": null,
+      "genres": [
+        "Adventure"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "849e7915f8d094a2782ae653159959c7",
       "url": "https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-59/.244724",
       "source": "Anime News Network",
@@ -6912,28 +6949,6 @@
       "youtube_id": null,
       "genres": [
         "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "9324bc247e1b9a95f18888c42975384e",
-      "url": "https://myanimelist.net/news/75047616?_location=rss",
-      "source": "MyAnimeList",
-      "category": "manga",
-      "published_at": "2026-12-12T08:48:30Z",
-      "published_epoch": 1797065310,
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797065152-4e93c24ce1b97b09fcab6e337596f703.jpeg",
-      "title_original": "'Kono Manga ga Sugoi!' 2027 Rankings Revealed",
-      "summary_original": "The Kono Manga ga Sugoi! (This Manga is Amazing!) magazine has revealed its annual manga rankings for 2027. This list includes the 20 most popular manga titles among the male and female audience as polled by its readers. Male Readers' Top 20 1. 999-goushitsu 2. Hitoner 3. Wavers 4. Kanrekihime 5. Susume! Hakubishin 6. Maryoku Kare no Dark Elf 7. Jikan Chouyakushiki Kanzen Murekka Tensou Souchi 8. Someone Hertz 9. Madoi no Ikimono: Ginga...",
-      "title_ar": "\"كونو مانغا جا سوغوي!\" تم الكشف عن تصنيفات 2027",
-      "summary_ar": "كونو مانغا جا سوغوي! كشفت مجلة (This Manga is Amazing!) عن تصنيفاتها السنوية للمانجا لعام 2027. تتضمن هذه القائمة أكثر 20 عنوان مانغا شهرة بين الجمهور من الذكور والإناث حسب استطلاع رأي قرائها. القراء الذكور...",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy",
-        "Psychological"
       ],
       "score": null,
       "isNSFW": false,
@@ -7423,27 +7438,6 @@
       "youtube_id": null,
       "genres": [
         "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "00238e69156bd43acf0a649d16e41b45",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNFJWem9IZllmUGJndEIxSDVuNWl4cUlRRC1EbU0tVkw0UHp0VXVxeXkzdWNQWTdzM3ZhS0lWQ1ZfcERuZVBPcXRXd1J2aVdiUFRSenlZVzdKZGdSYkhQLVJhXzlab3ZNaVVtY2FldEhHOXlEbloydkJhNHV4M3lLdWRHVktoRkU3NEpLVmx6ckZFb1psZUlIeVU2OFpiT1k?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-11T04:17:00Z",
-      "published_epoch": 1796962620,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Next Ace Attorney Game Officially in Development - Crunchyroll",
-      "summary_original": "Next Ace Attorney Game Officially in Development Crunchyroll",
-      "title_ar": "لعبة Next Ace Attorney رسميًا قيد التطوير - Crunchyroll",
-      "summary_ar": "لعبة Next Ace Attorney رسميًا في مرحلة التطوير على Crunchyroll",
-      "youtube_id": null,
-      "genres": [
-        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -8279,6 +8273,27 @@
       "work_info": null
     },
     {
+      "id": "7c589f3fcb76cb1a68daf72829135718",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mV3BsOVFCbHAzc2ItUHRlMDRVTDBjWWtnQjlhRU1jeGs0WHFodlp0VVlZN0JMdElpRnZDSmlpOEVHdkhLWkctWG96d0pfdw?oc=5",
+      "source": "MAL Manga",
+      "category": "anime",
+      "published_at": "2026-12-08T10:24:40Z",
+      "published_epoch": 1796725480,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Jun Maeda, Creator of 'Kanon' and 'Clannad', Dies at 51 - MyAnimeList.net",
+      "summary_original": "Jun Maeda, Creator of 'Kanon' and 'Clannad', Dies at 51 MyAnimeList.net",
+      "title_ar": "وفاة جون مايدا، مبتكر مسلسلي \"Kanon\" و\"Clannad\" عن عمر يناهز 51 عامًا - MyAnimeList.net",
+      "summary_ar": "وفاة جون مايدا، مبتكر مسلسلي \"Kanon\" و\"Clannad\" عن عمر يناهز 51 عامًا MyAnimeList.net",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "ce317c4d4fc9af906f5ca49f09ca7e95",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJQTVBGaG5BMzZob1dJU19nbVdvQ3B2b01TU3hURmNpOG55MlREZU5mYUZfdDVvTWdZRm9GZFFtVlBERTBWR0pURDNaVGFKOFpwbkZ2UjRRZ1B2cUdSWXY5MUkyNmFkSHk5a291akQ0bUZldFgyVXJ6Q1RiMFVrT3ZabmlmZnpQWW01VXo5T3Y0WUM4alZnWFRxQUZzaENDOTdqM0h6OVduUXJjV3RuaFZUYlBUR0VIN2VYTmkzTHV4dw?oc=5",
       "source": "Crunchyroll News",
@@ -8335,27 +8350,6 @@
       "youtube_id": null,
       "genres": [
         "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "12ca6e9c4407e1b2d66a8c04c32d41f7",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWmFUdHhOdGw5UG91Ymg4ekM3RHYwTGRSOTBYYTRqM281T21IMDEzWHBGSTVPeGVraU9oT2dTVmdCd3EwWHJ2V0pTM3dJdFIwb29ObFBFcXZxSC1tNkw1UjBpS0tMaENKN1pEdnd3anRkYzZrVWZPa0FVX3NHNC1LVXg4MnYyRHJBcU5QMTVtRXdTZzhUclBraU1GaHRwbW9tcWFFVTBuaTd0NU5acjAxRFlucGc?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-08T08:00:00Z",
-      "published_epoch": 1796716800,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Fire Emblem: Fortune’s Weave Expansion Pass Wave 2 DLC Launches December 16 - Crunchyroll",
-      "summary_original": "Fire Emblem: Fortune’s Weave Expansion Pass Wave 2 DLC Launches December 16 Crunchyroll",
-      "title_ar": "Fire Emblem: المحتوى الإضافي الخاص بـFortune’s Weave Expansion Pass Wave 2 يتم إطلاقه في 16 ديسمبر - Crunchyroll",
-      "summary_ar": "Fire Emblem: سيتم إطلاق المحتوى الإضافي Wave 2 من Fortune’s Weave Expansion Pass في 16 ديسمبر Crunchyroll",
-      "youtube_id": null,
-      "genres": [
-        "Action"
       ],
       "score": null,
       "isNSFW": false,
