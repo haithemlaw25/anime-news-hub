@@ -1,13 +1,53 @@
 {
-  "last_updated": "2026-12-17T05:07:23Z",
+  "last_updated": "2026-12-17T05:49:59Z",
   "articles": [
+    {
+      "id": "c96687315f00e78c33e681326ef2c03f",
+      "url": "https://anilist.co/anime/221222",
+      "source": "AniList Anime Releases",
+      "category": "anime",
+      "published_at": "2026-12-17T05:40:02Z",
+      "published_epoch": 1797486002,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221222-GtK7iULfcpkf.jpg",
+      "title_original": "New Anime Announcement: Window between us",
+      "summary_original": "Makoto Shinkai's latest film, Mado .",
+      "title_ar": "إعلان أنمي جديد: Window between us",
+      "summary_ar": "أحدث فيلم لمكوتو شينكاي، مادو.",
+      "youtube_id": null,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221222,
+        "mal_id": null,
+        "title_en": "Window between us",
+        "title_romaji": "Mado (2027)",
+        "title_native": "窓 (2027)",
+        "format": "MOVIE",
+        "episodes": 1,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "studio_or_author": "CoMix Wave",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221222-GtK7iULfcpkf.jpg",
+        "genres": [],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/221222",
+        "mal_url": null,
+        "trailer_url": null
+      }
+    },
     {
       "id": "2ab30be0a7690bc5d09642e716bf2279",
       "url": "https://anilist.co/manga/221017",
       "source": "Light Novel Releases",
       "category": "novel",
-      "published_at": "2026-12-17T04:57:22Z",
-      "published_epoch": 1797483442,
+      "published_at": "2026-12-17T05:40:02Z",
+      "published_epoch": 1797486002,
       "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221017-aJSoo4XlaM20.jpg",
       "title_original": "New Light Novel Release: Amai Seifuku wo Matotte",
       "summary_original": "Selene Girls' Academy: a private school where sheltered maidens gather. Yura Inukai, newly enrolled in the academy's high school division, wants to change herself and takes her first step toward joining the White Rose Society, led by the revered student council president Ringo Hijirikawa. But just then, a cool, beautiful girl appears before her and proclaims: \"You'll join the Marshmallow Society.\" Still puzzled, Yura knocks on the White Rose Society's door, only to be told they aren't taking new members. That's when the mysterious girl, Hina Miyuki, takes Yura's hand and reveals her radical plan: to take down the White Rose Society, all while posing as a peaceful little society that hands out marshmallows after school. Hina's recruitment attempts are overbearing, nonsensical and...",
@@ -47,6 +87,92 @@
       }
     },
     {
+      "id": "5a8c69f9210ae6a3899152959261ae31",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM1FHTUU2cUFJakc5cDdYLWxwb0YyQURiT3p3ejdJd09yNERQUThOUFVHVGRIVlNoc3RMOG9qUjN0cnFUR1dDMmZ4aF9Ra2JQTG5zNUJvVWlYbWdzSTJjQWFFS3lkLTZQTHVPaHZXYlhIai1FNmpSQm1ORzFUbGl4ZmxtdGJIajU0YzgtVDJraXBMSkhyTHdrelhXQ04zZTNPRzJzeWcxT3NMRURQ?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-17T05:03:00Z",
+      "published_epoch": 1797483780,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221222-GtK7iULfcpkf.jpg",
+      "title_original": "Makoto Shinkai's Next Movie \"Window between us\" Reveals Teaser Visual, Cast - Crunchyroll",
+      "summary_original": "Makoto Shinkai's Next Movie \"Window between us\" Reveals Teaser Visual, Cast Crunchyroll",
+      "title_ar": "فيلم مكوتو شينكاي القادم 'Window between us' يكشف عن صورة معاينة، والطاقم على Crunchyroll",
+      "summary_ar": "فيلم مكوتو شينكاي القادم 'Window between us' يكشف عن صورة معاينة، والطاقم على Crunchyroll.",
+      "youtube_id": null,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221222,
+        "mal_id": null,
+        "title_en": "Window between us",
+        "title_romaji": "Mado (2027)",
+        "title_native": "窓 (2027)",
+        "format": "MOVIE",
+        "episodes": 1,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "studio_or_author": "CoMix Wave",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221222-GtK7iULfcpkf.jpg",
+        "genres": [],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/221222",
+        "mal_url": null,
+        "trailer_url": null
+      }
+    },
+    {
+      "id": "61e6c2276eb047010c913404b766321b",
+      "url": "https://www.animenewsnetwork.com/interest/2026-12-16/galaxy-express-999-celebrated-with-next-film-visual-and-godiego-rock-band-cover/.244679",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-17T04:59:00Z",
+      "published_epoch": 1797483540,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY5/cms/interest.3/244679/galaxy-express-999-visual-2026.jpg",
+      "title_original": "Galaxy Express 999 Celebrated With Next Film's Visual & GODIEGO Rock Band's Cover",
+      "summary_original": "They're taking you on a journey to the stars",
+      "title_ar": "يحتفل Galaxy Express 999 بصورة الفيلم القادم وتغطية فرقة GODIEGO Rock",
+      "summary_ar": "إنهم يأخذونك في رحلة إلى النجوم.",
+      "youtube_id": null,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 1491,
+        "mal_id": 1491,
+        "title_en": "Galaxy Express 999",
+        "title_romaji": "Ginga Tetsudou 999",
+        "title_native": "銀河鉄道９９９",
+        "format": "TV",
+        "episodes": 113,
+        "chapters": null,
+        "status": "FINISHED",
+        "score": 75,
+        "studio_or_author": "Toei Animation",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1491-XfYiHNYKDR2P.jpg",
+        "genres": [
+          "Adventure",
+          "Drama",
+          "Mecha",
+          "Sci-Fi"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/1491",
+        "mal_url": "https://myanimelist.net/anime/1491",
+        "trailer_url": null
+      }
+    },
+    {
       "id": "9b1ad2326c7f310a8cfe9df61f216444",
       "url": "https://myanimelist.net/news/75063379?_location=rss",
       "source": "MyAnimeList",
@@ -60,8 +186,6 @@
       "summary_ar": "كشفت الموقع الرسمي للأنمي التلفزيوني المستند إلى مانجا تومو ناغاوا «Omae, Tanuki ni Naranee ka?» (هل تريد أن تصبح تانكي؟) عن طاقم التمثيل الرئيسي والصورة المفتاحية الأولى (المرفقة) يوم الخميس. من المقرر أن يبدأ عرض الأنمي في يوليو 2027. سيؤدي الممثلون الصوتيون شوجو يانو (من مسلسل «Given») وسايومي سوزوشيرو (من «Seihantai na Kimi to Boku») أدوار كوجانيمارو ويوكي نونوهارا على التوالي. يوجه الأنمي المخرج جون كاميا (من «Kingdom») في استوديو نيبون أنيميشن. يشارك ماساكي واتشي (من «Garo: Guren no T…»).",
       "youtube_id": null,
       "genres": [
-        "Drama",
-        "Supernatural",
         "Fantasy"
       ],
       "score": null,
@@ -6109,7 +6233,7 @@
     {
       "id": "9715d9674adaba3c25ffe704c6c258d1",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HM3E4M1JXV29TWG5KQVE4Z3h3eVVMWUZWQVZJckc0bkdlcTlVaUlZZGI0WlhwWllVek5qTzdlUjltWEU4RlU2LTBpazFxdXE2bGRoNVh6VFUtSWs?oc=5",
-      "source": "Donghua Reviews",
+      "source": "Donghua News",
       "category": "donghua",
       "published_at": "2026-12-14T01:15:00Z",
       "published_epoch": 1797210900,
@@ -8210,27 +8334,6 @@
       "work_info": null
     },
     {
-      "id": "dfdde1f74bec06e9e69a358b34512faf",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU2pidkhjS0g0V1pmM2lwdmxqeVFoSGV6ZGN3eGZmdGJKSE5nbmNlSmQ3SVlvSEdoRzBYRjdnblFIT21pWnIwcERSdFlIWHJWSmVLNGJmbHFwWWtnTW9ZNjUySzNPN29MRVFKN1h5dEVuS01ZTG1PclB2c25ZRkFHQlhpVEZDb2xraF9sQmtKbTRPQWYyNVlfbWxVNHByU0ZobkY5UklvVTJSa0ZhbV93?oc=5",
-      "source": "ANN Manga",
-      "category": "anime",
-      "published_at": "2026-12-08T20:45:00Z",
-      "published_epoch": 1796762700,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Godzilla x Kong: Supernova Film Unveils Teaser Trailer - Anime News Network",
-      "summary_original": "Godzilla x Kong: Supernova Film Unveils Teaser Trailer Anime News Network",
-      "title_ar": "Godzilla x Kong: فيلم Supernova يكشف عن العرض التشويقي - شبكة أخبار الأنمي",
-      "summary_ar": "Godzilla x Kong: فيلم Supernova يكشف عن مقطع دعائي لشبكة أخبار الأنمي",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "69d4a3dccc67b38364be79fa4349ea2e",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOEVzY2xqYkpleFFYRXZBSG1IaHVRVjlPR041QjhEVGtyM01iZW4tZWtiY3dQcG5sQ2RPT3RveFFMTllBMmJCcUhwMHFLMWVld0gzZUlUNWl2Y3daZkZCSDA4RGZSSzdZdS1nVVRHRkFMWDIyVTg4WkVXd3dhbWNaRzA1SWdfWW50c0xZQ09yV0ZSSEY0emdsc3M1bVVuSk5Td1huZGJwTXJzczlaQTZjaFdDS0VZZ2lSdHptQ3llTXhCSzh5d1JfWkdYcVNOZw?oc=5",
       "source": "Crunchyroll News",
@@ -8308,48 +8411,6 @@
       "youtube_id": null,
       "genres": [
         "Supernatural"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "bc9e0929a06a299ccb1ce8971996b5eb",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVm5naDdON09IcWRidkZocVRSMW9yY1poSlFiQ2t2aW4zTUh5NXV4LUJlQ1ZnOHZLV0I2TXJEN3hOWDJMMkZ3VWl1SklHTFpSXzVrRTY3cFJlampIQXV0eUhOWVhHWFR2MnhqcXZBTVpscENlWnBzeFZaZUcxWU82SmY3cENELU9jOUdUbTZnU1pKX3A5QmZLUFZmTWl3LUR4QmVNV1BkbnpmNkRHLTRaYkJudU5vOHdQaU41UFVUYllQTWo0TWJUMW9XTG43ODA?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-08T08:00:00Z",
-      "published_epoch": 1796716800,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Rascal Does Not Dream of a Dear Friend Anime Film Scores Franchise's Highest Box Office Gross - Crunchyroll",
-      "summary_original": "Rascal Does Not Dream of a Dear Friend Anime Film Scores Franchise's Highest Box Office Gross Crunchyroll",
-      "title_ar": "فيلم الرسوم المتحركة Rascal لا يحلم بصديق عزيز يحقق أعلى إيرادات في شباك التذاكر - Crunchyroll",
-      "summary_ar": "فيلم الرسوم المتحركة Rascal لا يحلم بصديق عزيز يحقق أعلى إيرادات في تاريخ السلسلة كرانشي رول",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "023a7b22ddd9c86620a8b66e7b21e4dd",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS1gxaUJFanhlWTc0TF9ac1NhQ0ZuN1cyd29oYjkyTGpCajFkWlU0TGdnT2gxNmVON0Uxa2xiSVdnN2ZkQlhBRXhKY0VPUXBVNWJfOHphMnlRRzh0b0dqU2pGdkJ1Yk9DOWN0UVhTZlQ4WHdwaHR0OFNmeC1sUGZ6UVZDV2J4akUyMUN0WWhCcXZ3Yzc2bVQ3bmpUMnU4UXAxVlFER1RLcDJWSmpkcGc?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-08T08:00:00Z",
-      "published_epoch": 1796716800,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Shangri-La Frontier Season 3 Anime Releases Main Trailer - Crunchyroll",
-      "summary_original": "Shangri-La Frontier Season 3 Anime Releases Main Trailer Crunchyroll",
-      "title_ar": "أنمي Shangri-La Frontier الموسم الثالث يُصدر العرض الترويجي الرئيسي - Crunchyroll",
-      "summary_ar": "Shangri-La Frontier الموسم الثالث من أنمي يُصدر العرض الدعائي الرئيسي لـ Crunchyroll",
-      "youtube_id": null,
-      "genres": [
-        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
