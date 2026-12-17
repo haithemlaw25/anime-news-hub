@@ -1,46 +1,44 @@
 {
-  "last_updated": "2026-12-17T00:08:41Z",
+  "last_updated": "2026-12-17T01:04:17Z",
   "articles": [
     {
-      "id": "5a7fdd4a5051ded2bd1057a1d9cc9091",
-      "url": "https://anilist.co/manga/221209",
+      "id": "127ab9945118aa6155ba10771187ca9a",
+      "url": "https://anilist.co/manga/221211",
       "source": "Light Novel Releases",
       "category": "novel",
-      "published_at": "2026-12-16T23:58:32Z",
-      "published_epoch": 1797465512,
-      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221209-PAo4zK6Ph6s0.jpg",
-      "title_original": "New Light Novel Release: Isekai Guide Map: [Kuchikomi] wo Tayori ni Yuuyuujiteki na Isekai Ryokou Slow Life wo Mankitsu Shimasu",
+      "published_at": "2026-12-17T00:54:33Z",
+      "published_epoch": 1797468873,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221211-17G6VlRrXRaR.jpg",
+      "title_original": "New Light Novel Release: Saihokuryou no Kaibutsu: Shakkin Jigoku kara Hajimaru Fukoku Kyouhei",
       "summary_original": "New Light Novel Release on AniList.",
-      "title_ar": "إصدار جديد للونغ نوفل: Isekai Guide Map: [Kuchikomi] wo Tayori ni Yuuyuujiteki na Isekai Ryokou Slow Life wo Mankitsu Shimasu",
-      "summary_ar": "إصدار جديد للونغ نوفل على AniList.",
+      "title_ar": "إصدار رواية خفيفة جديدة: Saihokuryou no Kaibutsu: Shakkin Jigoku kara Hajimaru Fukoku Kyouhei",
+      "summary_ar": "إصدار رواية خفيفة جديدة على AniList.",
       "youtube_id": null,
       "genres": [
-        "Adventure",
         "Fantasy",
-        "Isekai"
+        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
       "work_info": {
-        "anilist_id": 221209,
+        "anilist_id": 221211,
         "mal_id": null,
         "title_en": null,
-        "title_romaji": "Isekai Guide Map: [Kuchikomi] wo Tayori ni Yuuyuujiteki na Isekai Ryokou Slow Life wo Mankitsu Shimasu",
-        "title_native": "異世界ガイドマップ　【クチコミ】を頼りに悠々自適な異世界旅行スローライフを満喫します",
+        "title_romaji": "Saihokuryou no Kaibutsu: Shakkin Jigoku kara Hajimaru Fukoku Kyouhei",
+        "title_native": "最北領の怪物 ~借金地獄から始まる富国強兵~",
         "format": "NOVEL",
         "episodes": null,
         "chapters": null,
         "status": "RELEASING",
         "score": null,
-        "studio_or_author": "Kaisei Kikuchi",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221209-PAo4zK6Ph6s0.jpg",
+        "studio_or_author": "Nanjamonja",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221211-17G6VlRrXRaR.jpg",
         "genres": [
-          "Adventure",
           "Fantasy"
         ],
         "is_adult": false,
-        "anilist_url": "https://anilist.co/manga/221209",
+        "anilist_url": "https://anilist.co/manga/221211",
         "mal_url": null,
         "trailer_url": null
       }
@@ -50,8 +48,8 @@
       "url": "https://anilist.co/manga/221017",
       "source": "Light Novel Releases",
       "category": "novel",
-      "published_at": "2026-12-16T23:58:32Z",
-      "published_epoch": 1797465512,
+      "published_at": "2026-12-17T00:54:33Z",
+      "published_epoch": 1797468873,
       "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221017-aJSoo4XlaM20.jpg",
       "title_original": "New Light Novel Release: Amai Seifuku wo Matotte",
       "summary_original": "Selene Girls' Academy: a private school where sheltered maidens gather. Yura Inukai, newly enrolled in the academy's high school division, wants to change herself and takes her first step toward joining the White Rose Society, led by the revered student council president Ringo Hijirikawa. But just then, a cool, beautiful girl appears before her and proclaims: \"You'll join the Marshmallow Society.\" Still puzzled, Yura knocks on the White Rose Society's door, only to be told they aren't taking new members. That's when the mysterious girl, Hina Miyuki, takes Yura's hand and reveals her radical plan: to take down the White Rose Society, all while posing as a peaceful little society that hands out marshmallows after school. Hina's recruitment attempts are overbearing, nonsensical and...",
@@ -86,6 +84,91 @@
         ],
         "is_adult": false,
         "anilist_url": "https://anilist.co/manga/221017",
+        "mal_url": null,
+        "trailer_url": null
+      }
+    },
+    {
+      "id": "158bde0857d16f7792df6a1b210904eb",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-16/mari-okazaki-suppli-manga-gets-crossover-sequel-1-shot-with-uber-eats/.244785",
+      "source": "Anime News Network",
+      "category": "manga",
+      "published_at": "2026-12-17T00:00:00Z",
+      "published_epoch": 1797465600,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJA/cms/news.10/244785/hzd4hyoawaaqpb.jpg",
+      "title_original": "Mari Okazaki's Suppli Manga Gets Crossover Sequel 1-Shot with Uber Eats",
+      "summary_original": "Manga set after events of original story",
+      "title_ar": "مانجا Suppli للكاتبة ماري أوكازاكي تحصل على تكملة تقاطع قصير مع أوبر إيتس",
+      "summary_ar": "مانجا تدور أحداثها بعد أحداث القصة الأصلية.",
+      "youtube_id": null,
+      "genres": [
+        "Romance",
+        "Slice of Life"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 30539,
+        "mal_id": 539,
+        "title_en": "Suppli",
+        "title_romaji": "Sapuri",
+        "title_native": "サプリ",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": 57,
+        "status": "FINISHED",
+        "score": 66,
+        "studio_or_author": "Mari Okazaki",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30539-3K8XziNyqUvb.jpg",
+        "genres": [
+          "Romance",
+          "Slice of Life"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/30539",
+        "mal_url": "https://myanimelist.net/manga/539",
+        "trailer_url": null
+      }
+    },
+    {
+      "id": "5a7fdd4a5051ded2bd1057a1d9cc9091",
+      "url": "https://anilist.co/manga/221209",
+      "source": "Light Novel Releases",
+      "category": "novel",
+      "published_at": "2026-12-16T23:58:32Z",
+      "published_epoch": 1797465512,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221209-PAo4zK6Ph6s0.jpg",
+      "title_original": "New Light Novel Release: Isekai Guide Map: [Kuchikomi] wo Tayori ni Yuuyuujiteki na Isekai Ryokou Slow Life wo Mankitsu Shimasu",
+      "summary_original": "New Light Novel Release on AniList.",
+      "title_ar": "إصدار جديد للونغ نوفل: Isekai Guide Map: [Kuchikomi] wo Tayori ni Yuuyuujiteki na Isekai Ryokou Slow Life wo Mankitsu Shimasu",
+      "summary_ar": "إصدار جديد للونغ نوفل على AniList.",
+      "youtube_id": null,
+      "genres": [
+        "Isekai"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221209,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Isekai Guide Map: [Kuchikomi] wo Tayori ni Yuuyuujiteki na Isekai Ryokou Slow Life wo Mankitsu Shimasu",
+        "title_native": "異世界ガイドマップ　【クチコミ】を頼りに悠々自適な異世界旅行スローライフを満喫します",
+        "format": "NOVEL",
+        "episodes": null,
+        "chapters": null,
+        "status": "RELEASING",
+        "score": null,
+        "studio_or_author": "Kaisei Kikuchi",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221209-PAo4zK6Ph6s0.jpg",
+        "genres": [
+          "Adventure",
+          "Fantasy"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/221209",
         "mal_url": null,
         "trailer_url": null
       }
@@ -4263,10 +4346,8 @@
       "summary_ar": "يعلن أنمي Necromancer Isekai: How I Went from Abandoned Villager to the Emperor's Favorite عن مقطع تشويقي جديد على Crunchyroll.",
       "youtube_id": null,
       "genres": [
-        "Isekai",
-        "Action",
-        "Fantasy",
-        "Psychological"
+        "Psychological",
+        "Isekai"
       ],
       "score": null,
       "isNSFW": false,
@@ -5133,8 +5214,7 @@
       "summary_ar": "المقطع الجديد لأنمي Zeikin de Katta Hon يثير حماس الجمهور لموعد عرضه في أبريل 2027 على Crunchyroll.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Slice of Life"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -5551,6 +5631,7 @@
       ],
       "score": null,
       "isNSFW": false,
+      "is_adult": false,
       "work_info": null
     },
     {
@@ -5572,6 +5653,7 @@
       ],
       "score": null,
       "isNSFW": false,
+      "is_adult": false,
       "work_info": null
     },
     {
@@ -5782,6 +5864,27 @@
         "Action",
         "Isekai",
         "Adventure"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "013062bb676e524f63e96d1460d38c25",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4QUdTc25Pem5ud1J5eUFUNy1Xb1pLY0RjN2ZJdjRLY0pMNHg1TC15eXBkdHpsSmY1Sm43dnk0UHBENnlDY3RJTE96N21WZWhleTYxVHBNQ09TQlRWVEx4YXdB?oc=5",
+      "source": "Korean Webtoon News",
+      "category": "manhwa",
+      "published_at": "2026-12-13T13:00:00Z",
+      "published_epoch": 1797166800,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
+      "title_original": "Best Manhwa of All Time: Our Top 25 Korean Webtoons - FuransuJapon",
+      "summary_original": "Best Manhwa of All Time: Our Top 25 Korean Webtoons FuransuJapon",
+      "title_ar": "أفضل مانهوا على الإطلاق: أفضل 25 ويبتون كوري لدينا - FuransuJapon",
+      "summary_ar": "أفضل مانهوا على الإطلاق: أفضل 25 ويبتون كوري لدينا FuransuJapon",
+      "youtube_id": null,
+      "genres": [
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -6934,21 +7037,42 @@
       "work_info": null
     },
     {
-      "id": "17ca2793479c88f57085588bccdc94b7",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM0cwZEN1Wm1IR2NnMWhLc2VJSldIeU00M3M4cWxwNzBJYW9vY1NoaktOWnJhNjcwOUs5Q0EyQjRnc0ZETm5Cb0gxWTNRLXNCbkJWN3ozSmpKREpETWRyam5UdV9KejJHd0U5eXNhdWFiNV9QSEN1N3d0SEItUjlWclBUT21BenprcGRDdUhEakczbUNGOWllVWdtSEx0c19IeVpNWGswalRKOV92M1hveUhrVmdxdjE2QllWQnloY3NSV3JBcmtR?oc=5",
-      "source": "ANN Manga",
+      "id": "364d9a093cceb57754b56de3d4a324da",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVGNXQVNnT3gyT0RteWdETzRMNmNjdlBnRjhvcTdXYnJPYmx1WW1BNHFqdEVaZXNNbzJvUmItZDlrdmJVbXIxRFZRTjl5WVRqcGtobkJwNzBqS3VLVnJSNV9pV1lsSXBzUlV0U0liY2FlajZQdTI2cElaVXZEcjJkc0l0X0EyU3ZEX2UxTHpkS2x3Tm1scGow?oc=5",
+      "source": "Crunchyroll News",
       "category": "anime",
-      "published_at": "2026-12-11T02:00:34Z",
-      "published_epoch": 1796954434,
+      "published_at": "2026-12-11T02:04:00Z",
+      "published_epoch": 1796954640,
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Kingdom Hearts IV Game Reveals Haunted Mansion, Zootopia Worlds in Video - Anime News Network",
-      "summary_original": "Kingdom Hearts IV Game Reveals Haunted Mansion, Zootopia Worlds in Video Anime News Network",
-      "title_ar": "لعبة Kingdom Hearts IV تكشف عن عوالم Haunted Mansion و Zootopia في الفيديو",
-      "summary_ar": "كشف فيديو للعبة Kingdom Hearts IV عن إضافة عوالم Haunted Mansion و Zootopia، وفقًا لتقرير Anime News Network.",
+      "title_original": "Kingdom Hearts IV Enters Haunted Mansion, Zootopia Worlds in New Trailer - Crunchyroll",
+      "summary_original": "Kingdom Hearts IV Enters Haunted Mansion, Zootopia Worlds in New Trailer Crunchyroll",
+      "title_ar": "Kingdom Hearts IV تدخل القصر المسكون، Zootopia Worlds في العرض الترويجي الجديد - Crunchyroll",
+      "summary_ar": "Kingdom Hearts IV تدخل القصر المسكون، Zootopia Worlds في العرض الترويجي الجديد Crunchyroll",
       "youtube_id": null,
       "genres": [
         "Fantasy",
         "Horror"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "2e4bce8b6012204f01328fa37a405cf6",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaXNKMTVqZi15Ujc4Yk5xd0hnM0diYXZ4OHdsTk1IUy1QUy1SVlhUYkRDS21mQ0Uta1lKVTlZdEx6SlBMVTYzSEsyNjdKeW9LWG5zQUlmOTNGREltSHU3NVRzUmt6VDB4d09OLU1ldC1JZHdoaktkZEZkbHdkTjFZM3FkVnEzNzFjckg1azF0XzFJS19lb0trcjdicXV6YnJfRWExN2J3eC10ZTg?oc=5",
+      "source": "ANN Manga",
+      "category": "anime",
+      "published_at": "2026-12-11T01:22:03Z",
+      "published_epoch": 1796952123,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Tales of the Abyss Reprise Game Announced for 2027 (Updated) - Anime News Network",
+      "summary_original": "Tales of the Abyss Reprise Game Announced for 2027 (Updated) Anime News Network",
+      "title_ar": "الإعلان عن لعبة Tales of the Abyss Reprise لعام 2027 (محدثة) - شبكة أخبار الأنمي",
+      "summary_ar": "الإعلان عن لعبة Tales of the Abyss Reprise لعام 2027 (محدثة) شبكة أخبار الأنمي",
+      "youtube_id": null,
+      "genres": [
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -7507,20 +7631,21 @@
       "work_info": null
     },
     {
-      "id": "8c21429617162bfc2c5a8f4ec883e54a",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-09/strategic-lovers-manga-ends-with-13th-volume/.244635",
-      "source": "Anime News Network",
+      "id": "41d88c88737e997b7786f782160b0990",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQjJ1ZWFlUGk3NDd2ZXVjR0pFNm5nb1JQdmQ3Rkp1N2hjXzhfNzVKbjlwYndnOWNraHRmWFQtRmdQa2ZFUFpWWXVNcDJ1dkpWTlpSeXJvVkQ1RFRsbGVxZ0wtY2tPRUdwMFJoNHhaVkhWMmN2cW9way1vNkoyS0pGMDhybDVFMDR3bGRqdTdOaXRRVEtFZjNMV1RfVnFIa0JqR3k0?oc=5",
+      "source": "ANN Manga",
       "category": "manga",
       "published_at": "2026-12-09T23:30:00Z",
       "published_epoch": 1796859000,
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH5/cms/news.7/207927/strategic-lovers.jpg",
-      "title_original": "Strategic Lovers Manga Ends with 13th Volume",
-      "summary_original": "Series debuted in 2021; 12th volume shipped on Wednesday",
-      "title_ar": "مانجا 'Strategic Lovers' تنتهي مع المجلد الـ13",
-      "summary_ar": "السلسلة التي بدأت في 2021 انتهت، تم شحن المجلد الـ12 يوم الأربعاء.",
+      "title_original": "Strategic Lovers Manga Ends with 13th Volume - Anime News Network",
+      "summary_original": "Strategic Lovers Manga Ends with 13th Volume Anime News Network",
+      "title_ar": "انتهاء مانجا Strategic Lovers مع المجلد الـ13 - Anime News Network",
+      "summary_ar": "انتهاء مانجا Strategic Lovers مع المجلد الـ13.",
       "youtube_id": null,
       "genres": [
-        "Adventure"
+        "Romance",
+        "Comedy"
       ],
       "score": null,
       "isNSFW": false,
@@ -7570,17 +7695,17 @@
       "work_info": null
     },
     {
-      "id": "d61187874ec7b24c874fa42c79b235f1",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNT0VWWEVTOTUzN3RrQ0RDN1VHRnI5SDZzSmZPajBGYjM1cnR6d3RNYlZWVGhpX0FUV1hnbW5pRUpNUll2dDg1TkZKSi1pMUwxV1RBSmxCWmkyOE1vYkJBV2lhd2lpc29yVmhGU051YWFYNThOeFNVa3dQTmxhRXpPcjRqcEIyQ3JJZlpPR19kRFBnZUlza25BTHZOZ3p1VEZiSXRlOExKTGh1bkNhT1NVLW9CY0E0VEE1QVl4dGFwWkowUUs1WHlYXzlOT3BWTFJ3TDlaUkhXNEl6bURNUGc?oc=5",
-      "source": "ANN Manga",
+      "id": "de573bf45d68d262ec9ce004f4749dba",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRG9VZ3VUS1YxTllNTVhmeXZKOWVfc3RSQUZUZHZ5Ry1veEhVTm1aa2hBbXYzcWxDMy1pSm9Qd0lhUW1VMEJkSFU0WXgtS0NiSUZTU3VYZTJRVkNqNUp6eERGbi1EY0RTMHBSRlhoSlIzT0JlaDhEeWRyV2pYbGltNHdOMnBfa1QxUkMwdS1RODAxUTVvanhTZGZZVEJaOVZrbDh4N053T2tvdTkyLVhaa3lLdTNNZw?oc=5",
+      "source": "Crunchyroll News",
       "category": "anime",
-      "published_at": "2026-12-09T09:53:11Z",
-      "published_epoch": 1796809991,
+      "published_at": "2026-12-09T11:54:00Z",
+      "published_epoch": 1796817240,
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "SSS-Class Revival Hunter Anime's New Video Unveils More Staff, Opening Song, January 6 Debut - Anime News Network",
-      "summary_original": "SSS-Class Revival Hunter Anime's New Video Unveils More Staff, Opening Song, January 6 Debut Anime News Network",
-      "title_ar": "أنمي SSS-Class Revival Hunter يُصدر فيديو جديد يكشف عن المزيد من الطاقم، أغنية الافتتاح، وموعد البث في 6 يناير",
-      "summary_ar": "الفيديو الجديد للأنمي SSS-Class Revival Hunter يكشف عن طاقم إضافي، أغنية الافتتاح، وتحديد تاريخ العرض لأول مرة في 6 يناير، حسب Anime News Network.",
+      "title_original": "SSS-Class Revival Hunter Unveils Opening Theme Song, Premiere Date in New Trailer - Crunchyroll",
+      "summary_original": "SSS-Class Revival Hunter Unveils Opening Theme Song, Premiere Date in New Trailer Crunchyroll",
+      "title_ar": "SSS‑Class Revival Hunter يكشف عن أغنية الفتح وتاريخ العرض في المقطع الدعائي الجديد - Crunchyroll",
+      "summary_ar": "SSS‑Class Revival Hunter يكشف عن أغنية الفتح وتاريخ العرض في المقطع الدعائي الجديد.",
       "youtube_id": null,
       "genres": [
         "Action"
@@ -7647,6 +7772,27 @@
       "youtube_id": null,
       "genres": [
         "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "6cf3ecd19e0c31c63f54ccc7eac723b6",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZGVEX0tyZnVXY2RaNFo1bG1hTGJhTTRqUHVWOGx0dWRiWmpCZVRDamM5MWQ1MkdJbVNiUXd1eHdBOU1VendxQ1NLQzRaeGFZVWhKS1lzTVBqWlpwZUlLS3BpeTYxUUt1Q0RZdWN1cnBYTGpDeWVPV1BRYjl6MHFBRm56eHVYOTJxeXZvM3JobVQ1YWMxZURQZldiR3ZVYy0tM0lxZjIzM2NDb0hLRHphcl9EbS1id1JqOUQyN0lJZHdyNjlHMVRyYw?oc=5",
+      "source": "ANN Manga",
+      "category": "manga",
+      "published_at": "2026-12-09T00:00:00Z",
+      "published_epoch": 1796774400,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNjRlM2IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMxMGI5ODEiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMTBiOTgxIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzEwYjk4MSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5HQTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "The Invisible Man and His Soon-to-Be Wife's Iwatobineko Launches New Manga - Anime News Network",
+      "summary_original": "The Invisible Man and His Soon-to-Be Wife's Iwatobineko Launches New Manga Anime News Network",
+      "title_ar": "الرجل الخفي وزوجته المستقبلية إيواتوبينيكو يطلقان مانغا جديدة - شبكة أخبار الأنمي",
+      "summary_ar": "الرجل الخفي وزوجته المستقبلية إيواتوبينيكو يطلقان مانغا جديدة لشبكة أخبار الأنمي",
+      "youtube_id": null,
+      "genres": [
+        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
@@ -7986,113 +8132,6 @@
       "youtube_id": null,
       "genres": [
         "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "182a6835c0c288181e55fa24546abfd5",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZGVJS0pFN05ZNjRmdE1SaURJRjlqV0gtb3pHMWNXaC1pT25haUI0ejNyR0NzZU1YMEpLZFdoS05keHZqTzVad2NXTEtOYzhMM3ZUUG5xN1BQcFprUmdGOUo1djkzRzB3elBqc2xvTl9PeUtDd0NiRW43ZFpBWWpQZ2hIc2RqUnE4R1JjQ2laaDNmUQ?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-07T08:00:00Z",
-      "published_epoch": 1796630400,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "BLESS Anime Previews tuki. Opening Theme Song in New Trailer - Crunchyroll",
-      "summary_original": "BLESS Anime Previews tuki. Opening Theme Song in New Trailer Crunchyroll",
-      "title_ar": "أنمي BLESS يعرض مقدمة tuki. لأغنية الافتتاح في المقطع الدعائي الجديد",
-      "summary_ar": "المقطع الدعائي الجديد للأنمي BLESS يقدّم مقدمة tuki. لأغنية الافتتاح، بحسب إعلان Crunchyroll.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "99a5be7bd1bd03cc35dd02a0a5c8e126",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNY0M2a0ZJTWtLeVU4Qm45X25ROGRGTTdIMmFsOTBISHJEVFhJMW5jVjQ0clRoa1NlRVVyNFItY3hqbkxDYTFsRUhkSnUyWDZLR25yNXYyQkt6dERkOHEtS1Uyd3hndzVRUnZNQWFyMmN2V0hTcTVsVkN3bVNpWEx0NlY3QW03RXBYS2tPNjJEY05wekxuM2g5M0ZjVGlqeDdOajdmVG10dWlJelpmLXNsSm9fMnFxb2MybzJaa0g4aXRxWWRSWWdCRkk1RQ?oc=5",
-      "source": "ANN Manga",
-      "category": "manga",
-      "published_at": "2026-12-07T03:00:00Z",
-      "published_epoch": 1796612400,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNjRlM2IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMxMGI5ODEiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMTBiOTgxIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzEwYjk4MSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5HQTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "The Cynical Knight and Gentle Princess Fantasy Romance Manga Gets TV Anime - Anime News Network",
-      "summary_original": "The Cynical Knight and Gentle Princess Fantasy Romance Manga Gets TV Anime Anime News Network",
-      "title_ar": "مانجا الفانتازيا الرومانسية The Cynical Knight and Gentle Princess ستحصل على أنمي تلفزيوني",
-      "summary_ar": "المانجا الفانتازية الرومانسية The Cynical Knight and Gentle Princess ستحصل على أنمي تلفزيوني، وفقًا لتقارير Anime News Network.",
-      "youtube_id": null,
-      "genres": [
-        "Romance",
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "edf9082052ed348e841f046d1e9da589",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRVZ6Q3NKcWV2REgzSmp2TE9FQ1RwSnhPcTFiVjc0SklqakFGVEwtWFhENnp0b1paN0lIeHR5cXRtanVwaUotMzRzQmVIMTlWdDU5QThFbjc0Njh1QnFmYkExTHBsNFB5X0VENjZ4Q25TMXlLVUloTHU1akdRUzg2NHV2WVRBTms4dzZGNUFZZHVNSlJRdTZ2T09uZnRkQkk?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-06T17:34:00Z",
-      "published_epoch": 1796578440,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "New Galaxy Express 999 Anime Film Reveals Teaser Visual - Crunchyroll",
-      "summary_original": "New Galaxy Express 999 Anime Film Reveals Teaser Visual Crunchyroll",
-      "title_ar": "فيلم الأنمي الجديد Galaxy Express 999 يكشف عن صورة تمهيدية",
-      "summary_ar": "الصورة التمهيدية لفيلم الأنمي الجديد Galaxy Express 999 تم الكشف عنها عبر Crunchyroll، مع تفاصيل بصرية أولية.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "9da0f5ceab9e33e7320d68fc67c7d3d7",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VV3Z5WXJSLTF0V1l0aE5zTHd0YVdMLXU1MjFGZ0lGdVptZHFoRFpCUl9UbnpzNkRZSFlnZzZUSGZqMXM5RHExalVfQm1XZjBxZUNQWmZ3?oc=5",
-      "source": "Kodansha News",
-      "category": "manga",
-      "published_at": "2026-12-06T16:56:36Z",
-      "published_epoch": 1796576196,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNjRlM2IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMxMGI5ODEiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMTBiOTgxIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzEwYjk4MSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5HQTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Witch Hat Atelier – Book Series - Kodansha",
-      "summary_original": "Witch Hat Atelier – Book Series Kodansha",
-      "title_ar": "سلسلة كتب Witch Hat Atelier – كودانشا",
-      "summary_ar": "سلسلة كتب Witch Hat Atelier من كودانشا.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "b8433007ca4bd888b71844b0c858bb90",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMXgxUnpLN1pmZkhOUnpfY0MtYUNTVmNBWUhVZnJoTGNVd0VEWVF3b1JhanVwODdsWUhLVEhhY3FTSktJR1daMmlrb3BGYVFWQzZta2VneDdEUGdDdUkzUFpNYWRzY3hoZElOd1ZUQjhBQVRoblhCZnFfRmQwY0VLZ3U2eDdBdGlLbkc0OGV3ZnUxRDdGT1lOZUJNNm9RVUl3a2ZraHFMOHVRQzh1end5d1JLWXRNWS1RTElyaXgzcW96R3EtUy1EbzJkUnltVGlpVUxaX2toT0xJdw?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-06T11:50:00Z",
-      "published_epoch": 1796557800,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "The Fledgling Demon Lord's Starter Shop Anime Reveals Premiere Date, Theme Songs in New Trailer - Crunchyroll",
-      "summary_original": "The Fledgling Demon Lord's Starter Shop Anime Reveals Premiere Date, Theme Songs in New Trailer Crunchyroll",
-      "title_ar": "أنمي The Fledgling Demon Lord's Starter Shop يكشف تاريخ البث وأغاني الافتتاح في إعلان جديد",
-      "summary_ar": "تم الكشف عن تاريخ عرض أنمي The Fledgling Demon Lord's Starter Shop وأغانيه الافتتاحية في مقطع دعائي جديد عبر Crunchyroll.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy",
-        "Supernatural"
       ],
       "score": null,
       "isNSFW": false,
