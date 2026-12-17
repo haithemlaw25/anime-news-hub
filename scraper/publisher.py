@@ -278,9 +278,13 @@ def _merge_article(existing: dict[str, Any], incoming: dict[str, Any]) -> dict[s
                 existing_wi = merged.get("work_info")
                 if isinstance(existing_wi, dict):
                     combined_wi = dict(existing_wi)
+                    protected = {"mal_score", "anilist_score", "description", "description_ar", "imdb_score", "imdb_url"}
                     for wi_k, wi_v in val.items():
-                        if wi_v not in (None, "", []):
-                            combined_wi[wi_k] = wi_v
+                        if wi_v in (None, "", []):
+                            continue
+                        if wi_k in protected and combined_wi.get(wi_k) not in (None, "", []):
+                            continue
+                        combined_wi[wi_k] = wi_v
                     merged["work_info"] = combined_wi
                 else:
                     merged["work_info"] = val
