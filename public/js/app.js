@@ -9,7 +9,6 @@
   };
 
   const PAGE_SIZE = 24;
-  const SUMMARY_LIMIT = 140;
   const CATEGORIES = ['all', 'anime', 'manga', 'manhwa', 'donghua', 'novel'];
 
   const CATEGORY_LABELS = {
@@ -48,7 +47,7 @@
   };
 
   const WORK_STATUS_LABELS = {
-    RELEASING: { ar: 'مستمر', en: 'Releasing' },
+    RELEASING: { ar: 'يُعرض حالياً', en: 'Releasing' },
     FINISHED: { ar: 'مكتمل', en: 'Finished' },
     NOT_YET_RELEASED: { ar: 'قادم قريباً', en: 'Not Yet Released' },
     CANCELLED: { ar: 'ملغى', en: 'Cancelled' },
@@ -56,14 +55,16 @@
   };
 
   const WORK_FORMAT_LABELS = {
-    TV: { ar: 'مسلسل تلفزيوني', en: 'TV Series' },
+    TV: { ar: 'أنمي تلفزيوني', en: 'TV Series' },
     TV_SHORT: { ar: 'مسلسل قصير', en: 'TV Short' },
     MOVIE: { ar: 'فيلم', en: 'Movie' },
     SPECIAL: { ar: 'حلقة خاصة', en: 'Special' },
-    OVA: { ar: 'أوفا (OVA)', en: 'OVA' },
-    ONA: { ar: 'أونا (ONA)', en: 'ONA' },
+    OVA: { ar: 'حلقة خاصة', en: 'OVA' },
+    ONA: { ar: 'حلقة خاصة', en: 'ONA' },
     MUSIC: { ar: 'موسيقي', en: 'Music' },
     MANGA: { ar: 'مانغا', en: 'Manga' },
+    MANHWA: { ar: 'مانهوا', en: 'Manhwa' },
+    MANHUA: { ar: 'مانها', en: 'Manhua' },
     NOVEL: { ar: 'رواية خفيفة', en: 'Light Novel' },
     ONE_SHOT: { ar: 'ون شوت', en: 'One-shot' },
   };
@@ -126,6 +127,7 @@
       nsfw_tap: 'اضغط للإظهار',
       no_summary: 'لا يتوفر ملخص إضافي لهذا الخبر.',
       work_info_title: 'بطاقة العمل الرسمية',
+      work_synopsis_title: 'نبذة عن العمل',
       work_format: 'النوع',
       work_episodes: 'الحلقات',
       work_chapters: 'الفصول',
@@ -212,6 +214,7 @@
       nsfw_tap: 'Tap to reveal',
       no_summary: 'No additional summary available for this article.',
       work_info_title: 'Official Work Info',
+      work_synopsis_title: 'Synopsis',
       work_format: 'Format',
       work_episodes: 'Episodes',
       work_chapters: 'Chapters',
@@ -1016,45 +1019,6 @@
     titleEl.className = 'card-title';
     titleEl.textContent = getArticleTitle(article);
 
-    // Expandable Summary
-    const fullSummary = getArticleSummary(article).trim();
-    const excerptWrap = document.createElement('div');
-    excerptWrap.className = 'card-excerpt-wrap';
-
-    const excerptEl = document.createElement('p');
-    excerptEl.className = 'card-excerpt';
-
-    const isLong = fullSummary.length > SUMMARY_LIMIT;
-    const isExpanded = state.expandedIds.has(article.id);
-    const shortSummary = isLong
-      ? `${fullSummary.slice(0, SUMMARY_LIMIT).trimEnd()}...`
-      : fullSummary;
-
-    excerptEl.textContent = isExpanded || !isLong ? fullSummary : shortSummary;
-    excerptWrap.appendChild(excerptEl);
-
-    if (isLong) {
-      const expandBtn = document.createElement('button');
-      expandBtn.type = 'button';
-      expandBtn.className = 'card-expand-btn';
-      expandBtn.setAttribute('aria-expanded', String(isExpanded));
-      expandBtn.textContent = isExpanded ? t('show_less') : t('read_more');
-
-      expandBtn.addEventListener('click', () => {
-        const nowExpanded = !state.expandedIds.has(article.id);
-        if (nowExpanded) {
-          state.expandedIds.add(article.id);
-        } else {
-          state.expandedIds.delete(article.id);
-        }
-        excerptEl.textContent = nowExpanded ? fullSummary : shortSummary;
-        expandBtn.textContent = nowExpanded ? t('show_less') : t('read_more');
-        expandBtn.setAttribute('aria-expanded', String(nowExpanded));
-      });
-
-      excerptWrap.appendChild(expandBtn);
-    }
-
     // Footer: Source + Actions (Bookmark, Share, Full Article)
     const footer = document.createElement('div');
     footer.className = 'card-footer';
@@ -1096,8 +1060,13 @@
     actionsWrap.append(bookmarkBtn, shareBtn, readBtn);
     footer.append(sourceEl, actionsWrap);
 
-    body.append(meta, titleEl, excerptWrap, footer);
+    body.append(meta, titleEl, footer);
     card.append(poster, body);
+
+    card.addEventListener('click', (e) => {
+      if (e.target.closest('button, a, .nsfw-overlay')) return;
+      openArticleModal(article);
+    });
 
     if (isNsfw) {
       const overlay = document.createElement('div');
@@ -1498,7 +1467,16 @@
   function getLocalizedWorkStatus(status) {
     if (!status) return '';
     const entry = WORK_STATUS_LABELS[status];
-    return entry ? `${entry.ar} / ${entry.en}` : '';
+    if (!entry) return '';
+    return state.lang === 'ar' ? entry.ar : entry.en;
+  }
+
+  function formatValidScore(val) {
+    if (val === null || val === undefined || val === '') return null;
+    const num = Number(val);
+    if (!Number.isFinite(num) || num <= 0) return null;
+    const normalized = num > 10 ? num / 10 : num;
+    return normalized.toFixed(1);
   }
 
   function normalizePrelinkedWorkInfo(article) {
@@ -1512,16 +1490,34 @@
 
     const format = wi.format ? String(wi.format).toUpperCase() : '';
     const isManga = format === 'MANGA'
+      || format === 'MANHWA'
+      || format === 'MANHUA'
       || format === 'ONE_SHOT'
       || format === 'NOVEL'
       || article.category === 'manga'
       || article.category === 'manhwa'
       || article.category === 'novel';
 
-    const rawScore = Number(wi.score);
-    const score = Number.isFinite(rawScore) && rawScore > 0
-      ? (rawScore > 10 ? (rawScore / 10).toFixed(1) : rawScore.toFixed(1))
-      : null;
+    let malScore = formatValidScore(wi.mal_score);
+    let anilistScore = formatValidScore(wi.anilist_score);
+    const imdbScore = formatValidScore(wi.imdb_score);
+
+    if (!malScore && !anilistScore) {
+      const legacyScore = formatValidScore(wi.score);
+      if (legacyScore) {
+        if ((wi.mal_url || wi.mal_id) && !(wi.anilist_url || wi.anilist_id)) {
+          malScore = legacyScore;
+        } else {
+          anilistScore = legacyScore;
+        }
+      }
+    }
+
+    const rawDescAr = typeof wi.description_ar === 'string' ? wi.description_ar.trim() : '';
+    const rawDescEn = typeof wi.description === 'string' ? wi.description.trim() : '';
+    const description = state.lang === 'ar'
+      ? (rawDescAr || rawDescEn)
+      : (rawDescEn || rawDescAr);
 
     const sourceName = (wi.anilist_url || wi.anilist_id)
       ? 'AniList'
@@ -1539,12 +1535,62 @@
       creator: wi.studio_or_author || '',
       creatorKind: isManga ? 'author' : 'studio',
       genres: Array.isArray(wi.genres) ? wi.genres.slice(0, 6) : [],
-      score,
+      malScore,
+      anilistScore,
+      imdbScore,
+      score: malScore || anilistScore || imdbScore || null,
+      description,
       status: wi.status || '',
       anilistUrl: wi.anilist_url || null,
       malUrl: wi.mal_url || null,
       trailerUrl: wi.trailer_url || null,
     };
+  }
+
+  function renderWorkScorePills(meta) {
+    if (!dom.workScoreBadge) return;
+    const badgesContainer = dom.workScoreBadge.parentElement;
+    if (!badgesContainer) return;
+
+    badgesContainer.querySelectorAll('.work-score-badge-extra').forEach((el) => el.remove());
+
+    const pills = [];
+    if (meta.malScore) pills.push({ score: meta.malScore, source: 'MAL', primary: true });
+    if (meta.anilistScore) pills.push({ score: meta.anilistScore, source: 'AniList', primary: !meta.malScore });
+    if (meta.imdbScore) pills.push({ score: meta.imdbScore, source: 'IMDb', primary: !meta.malScore && !meta.anilistScore });
+
+    if (pills.length === 0 && meta.score) {
+      pills.push({ score: meta.score, source: meta.sourceName || 'Score', primary: true });
+    }
+
+    if (pills.length === 0) {
+      dom.workScoreBadge.hidden = true;
+      dom.workScoreBadge.classList.remove('work-score-secondary');
+      return;
+    }
+
+    const first = pills[0];
+    dom.workScoreBadge.hidden = false;
+    dom.workScoreBadge.classList.toggle('work-score-secondary', !first.primary);
+    dom.workScoreValue.textContent = `${first.score} / 10`;
+    dom.workScoreSource.textContent = first.source;
+
+    for (let i = 1; i < pills.length; i++) {
+      const p = pills[i];
+      const badge = document.createElement('span');
+      badge.className = 'work-score-badge work-score-badge-extra work-score-secondary';
+
+      const valSpan = document.createElement('span');
+      valSpan.className = 'work-score-value';
+      valSpan.textContent = `${p.score} / 10`;
+
+      const srcSpan = document.createElement('span');
+      srcSpan.className = 'work-score-source';
+      srcSpan.textContent = p.source;
+
+      badge.append(valSpan, srcSpan);
+      badgesContainer.appendChild(badge);
+    }
   }
 
   function renderWorkMetadata(meta) {
@@ -1572,24 +1618,19 @@
       dom.workStatusBadge.hidden = true;
     }
 
-    if (meta.score) {
-      dom.workScoreBadge.hidden = false;
-      dom.workScoreValue.textContent = `${meta.score} / 10`;
-      dom.workScoreSource.textContent = meta.sourceName;
-    } else {
-      dom.workScoreBadge.hidden = true;
-    }
+    renderWorkScorePills(meta);
 
     if (meta.cover) {
       dom.workPosterWrap.hidden = false;
-      dom.workPoster.src = meta.cover;
-      dom.workPoster.alt = meta.titleMain;
       dom.workPoster.onerror = () => {
         dom.workPosterWrap.hidden = true;
+        dom.workPoster.removeAttribute('src');
       };
+      dom.workPoster.src = meta.cover;
+      dom.workPoster.alt = meta.titleMain;
     } else {
       dom.workPosterWrap.hidden = true;
-      dom.workPoster.src = '';
+      dom.workPoster.removeAttribute('src');
     }
 
     dom.workTitleMain.textContent = meta.titleMain;
@@ -1621,15 +1662,18 @@
       factsFrag.appendChild(item);
     }
     dom.workFacts.replaceChildren(factsFrag);
+    dom.workFacts.hidden = facts.length === 0;
 
     const genresFrag = document.createDocumentFragment();
-    for (const genre of meta.genres || []) {
+    const genresList = meta.genres || [];
+    for (const genre of genresList) {
       const tag = document.createElement('span');
       tag.className = 'work-genre-tag';
       tag.textContent = getGenreLabel(genre);
       genresFrag.appendChild(tag);
     }
     dom.workGenres.replaceChildren(genresFrag);
+    dom.workGenres.hidden = genresList.length === 0;
 
     if (meta.anilistUrl) {
       dom.workAnilistLink.hidden = false;
@@ -1653,6 +1697,36 @@
       dom.workTrailerLink.textContent = t('work_watch_trailer');
     } else {
       dom.workTrailerLink.hidden = true;
+    }
+
+    const actionsWrap = dom.workAnilistLink?.parentElement;
+    if (actionsWrap) {
+      actionsWrap.hidden = !meta.anilistUrl && !meta.malUrl && !meta.trailerUrl;
+    }
+
+    let synopsisWrap = document.getElementById('work-synopsis-wrap');
+    if (!synopsisWrap) {
+      synopsisWrap = document.createElement('div');
+      synopsisWrap.id = 'work-synopsis-wrap';
+      synopsisWrap.className = 'work-synopsis';
+
+      const synopsisHeading = document.createElement('h4');
+      synopsisHeading.className = 'work-synopsis-title';
+
+      const synopsisText = document.createElement('p');
+      synopsisText.className = 'work-synopsis-text';
+
+      synopsisWrap.append(synopsisHeading, synopsisText);
+      dom.workInfoContent.appendChild(synopsisWrap);
+    }
+
+    if (meta.description) {
+      synopsisWrap.hidden = false;
+      synopsisWrap.querySelector('.work-synopsis-title').textContent = t('work_synopsis_title');
+      synopsisWrap.querySelector('.work-synopsis-text').textContent = meta.description;
+    } else {
+      synopsisWrap.hidden = true;
+      synopsisWrap.querySelector('.work-synopsis-text').textContent = '';
     }
   }
 
@@ -1785,12 +1859,8 @@
     }
 
     const prelinkedMeta = normalizePrelinkedWorkInfo(article);
-    if (prelinkedMeta) {
-      state.workMetaRequestId += 1;
-      renderWorkMetadata(prelinkedMeta);
-    } else {
-      loadWorkMetadata(article);
-    }
+    state.workMetaRequestId += 1;
+    renderWorkMetadata(prelinkedMeta);
 
     if (typeof dom.articleModal.showModal === 'function') {
       if (!dom.articleModal.open) {

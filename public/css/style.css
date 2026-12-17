@@ -649,6 +649,7 @@ html[lang="en"] [data-lang-only="ar"] {
   border-radius: var(--radius-md);
   overflow: hidden;
   text-align: start;
+  cursor: pointer;
   transition: border-color 0.2s var(--ease-ui), background-color 0.2s var(--ease-ui);
 }
 
@@ -1538,6 +1539,10 @@ html[dir="rtl"] .toast-notification.is-visible {
   font-variant-numeric: tabular-nums;
 }
 
+.work-score-badge.work-score-secondary {
+  opacity: 0.88;
+}
+
 .work-score-value {
   font-size: 0.78rem;
   font-weight: 800;
@@ -1548,6 +1553,26 @@ html[dir="rtl"] .toast-notification.is-visible {
   font-size: 0.68rem;
   font-weight: 600;
   color: var(--text-muted);
+}
+
+.work-synopsis {
+  padding-block-start: 0.75rem;
+  border-block-start: 1px solid var(--border-hairline);
+}
+
+.work-synopsis-title {
+  margin: 0 0 0.4rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.work-synopsis-text {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  white-space: pre-line;
 }
 
 .work-info-body {
