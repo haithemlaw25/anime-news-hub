@@ -1,10 +1,14 @@
-"""Groq dynamic model discovery, Google Translate fallback, and persistent translation cache."""
+"""Multi-provider dynamic model discovery, parallel translation, DeepL & Google Translate fallback, and persistent translation cache."""
 
 import hashlib
 import json
 import logging
+import os
+import random
 import re
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from typing import Any
 
 import requests
@@ -65,6 +69,34 @@ _NON_CHAT_MODEL_TOKENS = (
     "moderation",
 )
 
+GEMINI_MODELS_URL = "https://generativelanguage.googleapis.com/v1beta/models"
+OPENROUTER_MODELS_URL = "https://openrouter.ai/api/v1/models"
+OPENROUTER_API_URL = "https://openrouter.ai/api/v1/chat/completions"
+DEEPL_FREE_API_URL = "https://api-free.deepl.com/v2/translate"
+DEEPL_PRO_API_URL = "https://api.deepl.com/v2/translate"
+
+GEMINI_FALLBACK_MODELS: list[str] = [
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-lite",
+    "gemini-2.0-flash",
+]
+GROQ_FALLBACK_MODELS: list[str] = [
+    "llama-3.3-70b-versatile",
+    "qwen/qwen3-32b",
+    "llama-3.1-8b-instant",
+]
+OPENROUTER_FALLBACK_MODELS: list[str] = [
+    "qwen/qwen3-235b-a22b:free",
+    "meta-llama/llama-3.3-70b-instruct:free",
+    "google/gemini-2.0-flash-exp:free",
+    "deepseek/deepseek-chat-v3-0324:free",
+    "mistralai/mistral-small-3.1-24b-instruct:free",
+]
+
+COOLDOWN_SECONDS = 60.0
+model_cooldowns: dict[str, float] = {}
+_cooldown_lock = threading.Lock()
+
 
 def compute_translation_cache_key(url_or_id: str) -> str:
     """Return a deterministic MD5 key for a URL (or pass through an existing MD5 hash)."""
@@ -114,10 +146,60 @@ def _is_chat_model(model_obj: dict[str, Any]) -> bool:
     return not any(token in model_id for token in _NON_CHAT_MODEL_TOKENS)
 
 
-def discover_groq_model(api_key: str) -> str | None:
-    """Query Groq's /models endpoint and pick the first active gpt-oss or llama chat model."""
+def _version_tuple(model_id: str) -> tuple[int, ...]:
+    return tuple(int(part) for part in re.findall(r"\d+", model_id)[:4])
+
+
+def discover_gemini_models(api_key: str) -> list[str]:
+    """Query Gemini's /models endpoint, filter generateContent flash models, and rank newest first."""
     if not api_key:
-        return None
+        return []
+    excluded = ("embedding", "aqa", "imagen", "veo", "pro", "ultra")
+    try:
+        resp = requests.get(
+            GEMINI_MODELS_URL,
+            params={"key": api_key},
+            headers={"Accept": "application/json"},
+            timeout=REQUEST_TIMEOUT,
+        )
+        resp.raise_for_status()
+        models = resp.json().get("models") or []
+        candidates: list[str] = []
+        for m in models:
+            if not isinstance(m, dict):
+                continue
+            methods = m.get("supportedGenerationMethods") or []
+            if "generateContent" not in methods:
+                continue
+            raw_name = str(m.get("name") or "")
+            model_id = raw_name.removeprefix("models/").strip()
+            mid_l = model_id.lower()
+            if not model_id or any(tok in mid_l for tok in excluded):
+                continue
+            candidates.append(model_id)
+
+        candidates.sort(
+            key=lambda mid: (
+                1 if "flash" in mid.lower() else 0,
+                _version_tuple(mid),
+                1 if "flash-lite" not in mid.lower() else 0,
+                1 if "exp" not in mid.lower() and "preview" not in mid.lower() else 0,
+            ),
+            reverse=True,
+        )
+        if candidates:
+            logger.info("Discovered Gemini models: %s", candidates[:5])
+            return candidates
+    except Exception as exc:
+        logger.warning("Gemini model discovery failed (%s); using fallback list.", exc)
+    return list(GEMINI_FALLBACK_MODELS)
+
+
+def discover_groq_models(api_key: str) -> list[str]:
+    """Query Groq's /models endpoint, exclude non-chat/120b models, and rank preferred models first."""
+    if not api_key:
+        return []
+    excluded = _NON_CHAT_MODEL_TOKENS + ("120b",)
     try:
         resp = requests.get(
             GROQ_MODELS_URL,
@@ -130,19 +212,87 @@ def discover_groq_model(api_key: str) -> str | None:
         resp.raise_for_status()
         models = resp.json().get("data") or []
         active_chat_models = [
-            str(m.get("id")) for m in models if isinstance(m, dict) and _is_chat_model(m)
+            str(m.get("id"))
+            for m in models
+            if isinstance(m, dict)
+            and m.get("active") is not False
+            and m.get("id")
+            and not any(tok in str(m.get("id")).lower() for tok in excluded)
         ]
 
-        for prefix in GROQ_MODEL_PRIORITY:
-            for model_id in active_chat_models:
-                if prefix in model_id.lower():
-                    logger.info("Discovered active Groq model: %s", model_id)
-                    return model_id
+        def _groq_rank(mid: str) -> tuple[int, tuple[int, ...]]:
+            mid_l = mid.lower()
+            if "llama-3.3-70b" in mid_l:
+                tier = 4
+            elif "qwen" in mid_l:
+                tier = 3
+            elif "llama-3.1-8b" in mid_l:
+                tier = 2
+            elif any(p in mid_l for p in GROQ_MODEL_PRIORITY):
+                tier = 1
+            else:
+                tier = 0
+            return (tier, _version_tuple(mid))
 
-        logger.warning("No active gpt-oss or llama chat models found in Groq response.")
+        active_chat_models.sort(key=_groq_rank, reverse=True)
+        if active_chat_models:
+            logger.info("Discovered active Groq models: %s", active_chat_models[:5])
+            return active_chat_models
     except Exception as exc:
-        logger.warning("Groq model discovery failed: %s", exc)
-    return None
+        logger.warning("Groq model discovery failed (%s); using fallback list.", exc)
+    return list(GROQ_FALLBACK_MODELS)
+
+
+def discover_groq_model(api_key: str) -> str | None:
+    """Query Groq's /models endpoint and pick the top-ranked active chat model."""
+    models = discover_groq_models(api_key)
+    return models[0] if models else None
+
+
+def discover_openrouter_models(api_key: str) -> list[str]:
+    """Query OpenRouter's /models endpoint, filter active :free chat models, and rank multilingual models."""
+    if not api_key:
+        return []
+    priority_tokens = ("qwen", "llama-3.3-70b", "gemini", "deepseek", "mistral")
+    try:
+        resp = requests.get(
+            OPENROUTER_MODELS_URL,
+            headers={
+                "Authorization": f"Bearer {api_key}",
+                "Accept": "application/json",
+            },
+            timeout=REQUEST_TIMEOUT,
+        )
+        resp.raise_for_status()
+        models = resp.json().get("data") or []
+        free_models: list[str] = []
+        for m in models:
+            if not isinstance(m, dict):
+                continue
+            mid = str(m.get("id") or "").strip()
+            mid_l = mid.lower()
+            if not mid or ":free" not in mid_l:
+                continue
+            if any(tok in mid_l for tok in _NON_CHAT_MODEL_TOKENS):
+                continue
+            free_models.append(mid)
+
+        def _or_rank(mid: str) -> tuple[int, tuple[int, ...]]:
+            mid_l = mid.lower()
+            tier = 0
+            for idx, tok in enumerate(priority_tokens):
+                if tok in mid_l:
+                    tier = len(priority_tokens) - idx
+                    break
+            return (tier, _version_tuple(mid))
+
+        free_models.sort(key=_or_rank, reverse=True)
+        if free_models:
+            logger.info("Discovered OpenRouter :free models: %s", free_models[:5])
+            return free_models
+    except Exception as exc:
+        logger.warning("OpenRouter model discovery failed (%s); using fallback list.", exc)
+    return list(OPENROUTER_FALLBACK_MODELS)
 
 
 def needs_translation(article: dict[str, Any]) -> bool:
@@ -280,6 +430,168 @@ def translate_batch_with_groq(
     return results
 
 
+def is_model_in_cooldown(provider: str, model_id: str) -> bool:
+    """Return True if provider:model_id is currently in cooldown."""
+    key = f"{provider}:{model_id}"
+    with _cooldown_lock:
+        expiry = model_cooldowns.get(key, 0.0)
+        if expiry > time.time():
+            return True
+        if key in model_cooldowns:
+            model_cooldowns.pop(key, None)
+        return False
+
+
+def mark_model_cooldown(provider: str, model_id: str, duration: float = COOLDOWN_SECONDS) -> None:
+    """Place provider:model_id in cooldown for `duration` seconds."""
+    key = f"{provider}:{model_id}"
+    with _cooldown_lock:
+        model_cooldowns[key] = time.time() + duration
+    logger.warning("Placed %s in cooldown for %.0fs", key, duration)
+
+
+def _call_gemini_batch(api_key: str, model_id: str, prompt: str) -> str:
+    url = f"{GEMINI_MODELS_URL}/{model_id}:generateContent"
+    resp = requests.post(
+        url,
+        params={"key": api_key},
+        headers={"Content-Type": "application/json"},
+        json={
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {
+                "temperature": GROQ_TEMPERATURE,
+                "maxOutputTokens": 4096,
+                "responseMimeType": "application/json",
+            },
+        },
+        timeout=GROQ_BATCH_TIMEOUT,
+    )
+    if resp.status_code in (429, 503):
+        raise requests.HTTPError(f"HTTP {resp.status_code}", response=resp)
+    resp.raise_for_status()
+    data = resp.json()
+    return str(data["candidates"][0]["content"]["parts"][0]["text"])
+
+
+def _call_openai_compat_batch(
+    url: str,
+    api_key: str,
+    model_id: str,
+    prompt: str,
+    extra_headers: dict[str, str] | None = None,
+) -> str:
+    headers = {
+        "Authorization": f"Bearer {api_key}",
+        "Content-Type": "application/json",
+    }
+    if extra_headers:
+        headers.update(extra_headers)
+    resp = requests.post(
+        url,
+        headers=headers,
+        json={
+            "model": model_id,
+            "messages": [{"role": "user", "content": prompt}],
+            "temperature": GROQ_TEMPERATURE,
+            "max_tokens": 4096,
+        },
+        timeout=GROQ_BATCH_TIMEOUT,
+    )
+    if resp.status_code in (429, 503):
+        raise requests.HTTPError(f"HTTP {resp.status_code}", response=resp)
+    resp.raise_for_status()
+    data = resp.json()
+    return str(data["choices"][0]["message"]["content"])
+
+
+def _translate_batch_with_failover(
+    chunk_idx: int,
+    batch_payload: list[dict[str, Any]],
+    active_providers: list[tuple[str, str, list[str]]],
+) -> dict[int, dict[str, Any]]:
+    """Translate one batch with jitter, round-robin provider selection, and 60s per-model cooldown failover."""
+    time.sleep(random.uniform(0.2, 0.8))
+    prompt = build_translation_prompt(batch_payload)
+    num_providers = len(active_providers)
+    rotated = [active_providers[(chunk_idx + offset) % num_providers] for offset in range(num_providers)]
+
+    # Interleave or iterate through providers and their ranked models
+    max_models = max(len(models) for _, _, models in rotated)
+    for model_idx in range(max_models):
+        for provider, api_key, models in rotated:
+            if model_idx >= len(models):
+                continue
+            model_id = models[model_idx]
+            if is_model_in_cooldown(provider, model_id):
+                continue
+            try:
+                if provider == "gemini":
+                    content = _call_gemini_batch(api_key, model_id, prompt)
+                elif provider == "groq":
+                    content = _call_openai_compat_batch(GROQ_API_URL, api_key, model_id, prompt)
+                elif provider == "openrouter":
+                    content = _call_openai_compat_batch(
+                        OPENROUTER_API_URL,
+                        api_key,
+                        model_id,
+                        prompt,
+                        extra_headers={
+                            "HTTP-Referer": "https://github.com/anime-news-hub",
+                            "X-Title": "anime-news-hub",
+                        },
+                    )
+                else:
+                    continue
+
+                parsed = parse_translation_response(content, batch_payload)
+                if parsed:
+                    return parsed
+                logger.warning("Empty/unparseable response from %s:%s", provider, model_id)
+            except requests.Timeout as exc:
+                mark_model_cooldown(provider, model_id)
+                logger.warning("Timeout on %s:%s (%s); failing over", provider, model_id, exc)
+            except requests.HTTPError as exc:
+                status = exc.response.status_code if exc.response is not None else None
+                if status in (429, 503):
+                    mark_model_cooldown(provider, model_id)
+                logger.warning("HTTP error on %s:%s (%s); failing over", provider, model_id, exc)
+            except Exception as exc:
+                logger.warning("Provider %s:%s failed (%s); failing over", provider, model_id, exc)
+    return {}
+
+
+def translate_batch_deepl(texts: list[str], api_key: str, target_lang: str = "AR") -> list[str]:
+    """Translate a list of texts using DeepL v2 API (:fx free endpoint or pro endpoint)."""
+    if not api_key or not texts:
+        return list(texts)
+    non_empty_indices = [i for i, t in enumerate(texts) if t and t.strip()]
+    if not non_empty_indices:
+        return list(texts)
+
+    url = DEEPL_FREE_API_URL if api_key.strip().endswith(":fx") else DEEPL_PRO_API_URL
+    results = list(texts)
+    try:
+        payload_texts = [texts[i] for i in non_empty_indices]
+        resp = requests.post(
+            url,
+            headers={
+                "Authorization": f"DeepL-Auth-Key {api_key.strip()}",
+                "Content-Type": "application/json",
+            },
+            json={"text": payload_texts, "target_lang": target_lang},
+            timeout=REQUEST_TIMEOUT,
+        )
+        resp.raise_for_status()
+        translations = resp.json().get("translations") or []
+        for idx, tr in zip(non_empty_indices, translations):
+            translated_text = str(tr.get("text") or "").strip()
+            if translated_text:
+                results[idx] = translated_text
+    except Exception as exc:
+        logger.warning("DeepL batch translation failed: %s", exc)
+    return results
+
+
 def _translate_single_google_http(text: str, target_lang: str) -> str:
     url = "https://translate.googleapis.com/translate_a/single"
     params = {
@@ -369,12 +681,71 @@ def _apply_cached_translation(
     return applied
 
 
+def _apply_batch_results(
+    chunk: list[dict[str, Any]],
+    batch_results: dict[int, dict[str, Any]],
+    cache: dict[str, dict[str, str]],
+) -> int:
+    translated_count = 0
+    for idx, art in enumerate(chunk):
+        if idx not in batch_results:
+            continue
+        res = batch_results[idx]
+        t_ar = res.get("title_ar", "")
+        s_ar = res.get("summary_ar", "")
+        c_title = res.get("canonical_title", "")
+        g_raw = res.get("genres") or []
+        g_adult = bool(res.get("is_adult", False))
+        if t_ar and t_ar != art.get("title_original"):
+            art["title_ar"] = t_ar
+            translated_count += 1
+        if art.get("summary_original") and s_ar and s_ar != art.get("summary_original"):
+            art["summary_ar"] = s_ar
+        if "canonical_title" in res:
+            art["canonical_title"] = c_title
+        if g_raw:
+            art["genres"] = extract_genres(
+                art.get("title_original", ""),
+                art.get("summary_original", ""),
+                anilist_genres=art.get("anilist_genres"),
+                category=art.get("category", "general"),
+                groq_genres=g_raw,
+            )
+        if g_adult or detect_nsfw(art.get("title_original", ""), art.get("summary_original", ""), raw_genres=g_raw):
+            art["isNSFW"] = True
+            art["is_adult"] = True
+        _cache_article_translation(cache, art)
+    return translated_count
+
+
+def _discover_active_providers(groq_api_key: str | None = None) -> list[tuple[str, str, list[str]]]:
+    """Discover live models once per run for each configured AI provider."""
+    providers: list[tuple[str, str, list[str]]] = []
+    gemini_key = (os.environ.get("GEMINI_API_KEY") or "").strip()
+    groq_key = (groq_api_key or os.environ.get("GROQ_API_KEY") or "").strip()
+    openrouter_key = (os.environ.get("OPENROUTER_API_KEY") or "").strip()
+
+    if gemini_key:
+        models = discover_gemini_models(gemini_key)
+        if models:
+            providers.append(("gemini", gemini_key, models))
+    if groq_key:
+        models = discover_groq_models(groq_key)
+        if models:
+            providers.append(("groq", groq_key, models))
+    if openrouter_key:
+        models = discover_openrouter_models(openrouter_key)
+        if models:
+            providers.append(("openrouter", openrouter_key, models))
+    return providers
+
+
 def translate_articles(
     articles: list[dict[str, Any]],
     groq_api_key: str | None = None,
     max_translations: int = MAX_DELTA_TRANSLATIONS,
 ) -> int:
-    """Translate untranslated articles using cache -> Groq -> deep-translator fallback."""
+    """Translate untranslated articles using cache -> parallel multi-provider AI -> DeepL -> Google Translate."""
     cache = load_translation_cache()
     cache_hits = 0
 
@@ -394,15 +765,12 @@ def translate_articles(
     translated_count = 0
 
     if translation_queue:
-        api_key = (groq_api_key or "").strip()
-        groq_model = discover_groq_model(api_key) if api_key else None
+        active_providers = _discover_active_providers(groq_api_key=groq_api_key)
 
-        if groq_model:
-            circuit_breaker = GroqCircuitBreaker()
+        if active_providers:
             total_chunks = (len(translation_queue) + BATCH_SIZE - 1) // BATCH_SIZE
+            chunks: list[tuple[int, list[dict[str, Any]], list[dict[str, Any]]]] = []
             for chunk_idx in range(total_chunks):
-                if circuit_breaker.is_open:
-                    break
                 start = chunk_idx * BATCH_SIZE
                 chunk = translation_queue[start : start + BATCH_SIZE]
                 batch_payload = [
@@ -413,49 +781,53 @@ def translate_articles(
                     }
                     for idx, art in enumerate(chunk)
                 ]
-                logger.info(
-                    "Translating batch %d/%d (%d articles) via Groq (%s)",
-                    chunk_idx + 1,
-                    total_chunks,
-                    len(chunk),
-                    groq_model,
-                )
-                batch_results = translate_batch_with_groq(
-                    api_key,
-                    groq_model,
-                    circuit_breaker,
-                    batch_payload,
-                )
-                for idx, art in enumerate(chunk):
-                    if idx in batch_results:
-                        res = batch_results[idx]
-                        t_ar = res.get("title_ar", "")
-                        s_ar = res.get("summary_ar", "")
-                        c_title = res.get("canonical_title", "")
-                        g_raw = res.get("genres") or []
-                        g_adult = bool(res.get("is_adult", False))
-                        if t_ar and t_ar != art.get("title_original"):
-                            art["title_ar"] = t_ar
-                            translated_count += 1
-                        if art.get("summary_original") and s_ar and s_ar != art.get("summary_original"):
-                            art["summary_ar"] = s_ar
-                        if "canonical_title" in res:
-                            art["canonical_title"] = c_title
-                        if g_raw:
-                            art["genres"] = extract_genres(
-                                art.get("title_original", ""),
-                                art.get("summary_original", ""),
-                                anilist_genres=art.get("anilist_genres"),
-                                category=art.get("category", "general"),
-                                groq_genres=g_raw,
-                            )
-                        if g_adult or detect_nsfw(art.get("title_original", ""), art.get("summary_original", ""), raw_genres=g_raw):
-                            art["isNSFW"] = True
-                            art["is_adult"] = True
-                        _cache_article_translation(cache, art)
+                chunks.append((chunk_idx, chunk, batch_payload))
 
-                if chunk_idx < total_chunks - 1 and not circuit_breaker.is_open:
-                    time.sleep(GROQ_BATCH_DELAY)
+            max_workers = min(4, max(1, len(active_providers)))
+            logger.info(
+                "Dispatching %d batches across %d providers (max_workers=%d)",
+                total_chunks,
+                len(active_providers),
+                max_workers,
+            )
+            with ThreadPoolExecutor(max_workers=max_workers) as executor:
+                future_to_chunk = {
+                    executor.submit(
+                        _translate_batch_with_failover,
+                        chunk_idx,
+                        batch_payload,
+                        active_providers,
+                    ): chunk
+                    for chunk_idx, chunk, batch_payload in chunks
+                }
+                for future in as_completed(future_to_chunk):
+                    chunk = future_to_chunk[future]
+                    try:
+                        batch_results = future.result()
+                    except Exception as exc:
+                        logger.warning("Parallel translation batch failed: %s", exc)
+                        batch_results = {}
+                    if batch_results:
+                        translated_count += _apply_batch_results(chunk, batch_results, cache)
+
+        remaining_untranslated = [art for art in translation_queue if needs_translation(art)]
+        deepl_key = (os.environ.get("DEEPL_API_KEY") or "").strip()
+        if remaining_untranslated and deepl_key:
+            logger.info(
+                "Fallback translating %d articles via DeepL API",
+                len(remaining_untranslated),
+            )
+            titles = [art.get("title_original", "") for art in remaining_untranslated]
+            summaries = [art.get("summary_original", "") for art in remaining_untranslated]
+            titles_ar = translate_batch_deepl(titles, deepl_key)
+            summaries_ar = translate_batch_deepl(summaries, deepl_key)
+            for art, t_ar, s_ar in zip(remaining_untranslated, titles_ar, summaries_ar):
+                if t_ar and t_ar != art.get("title_original"):
+                    art["title_ar"] = t_ar
+                    translated_count += 1
+                if s_ar and s_ar != art.get("summary_original"):
+                    art["summary_ar"] = s_ar
+                _cache_article_translation(cache, art)
 
         remaining_untranslated = [art for art in translation_queue if needs_translation(art)]
         if remaining_untranslated:
