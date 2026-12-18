@@ -448,8 +448,8 @@
       "missing": [
         "description"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220981": {
       "title": "Joshikousei ni Gamble wa Mada Hayai!",
@@ -459,8 +459,8 @@
       "missing": [
         "description"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220938": {
       "title": "Kifujintachi no Uwasa-banashi wa Kyou mo Tanoshii",
@@ -470,8 +470,8 @@
       "missing": [
         "description"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:221027": {
       "title": "Haru no Arashi to Monster",
@@ -481,8 +481,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220983": {
       "title": "Exorcist no Kiyoshi-kun",
@@ -492,8 +492,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220974": {
       "title": "Suieibu Kanojo wa Kashidashi-chuu.",
@@ -503,8 +503,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220957": {
       "title": "Futsuu no Keionbu",
@@ -514,8 +514,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220953": {
       "title": "Crayon Shin-chan: Chichin o Puipui! Mahou no Aho New World",
@@ -525,8 +525,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220876": {
       "title": "Tensei Majo wa Horobi wo Tsugeru",
@@ -536,8 +536,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220874": {
       "title": "Black Night Parade",
@@ -547,8 +547,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220827": {
       "title": "Ogami Tsumiki to Kinichijou.",
@@ -558,8 +558,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220733": {
       "title": "Hinekure Kishi to Fuwafuwa Hime-sama: Kojou Gurashi to Chiisana Ouchi",
@@ -569,8 +569,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220722": {
       "title": "Kuru Hi mo Neko Me~waku",
@@ -580,8 +580,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220698": {
       "title": "Douluo Dalu 3: Longwang Chuanshuo",
@@ -591,8 +591,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220665": {
       "title": "Onegai AiPri 2",
@@ -602,8 +602,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220625": {
       "title": "Sotsugyou Album no Kanojotachi",
@@ -613,8 +613,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:221177": {
       "title": "Neukdaega Natanatda!",
@@ -624,8 +624,8 @@
       "missing": [
         "description"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:221176": {
       "title": "Bulsunchwihyang",
@@ -635,8 +635,8 @@
       "missing": [
         "description"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:221174": {
       "title": "Angnyeoneun Aganimeul Jikyeoyo!",
@@ -646,8 +646,8 @@
       "missing": [
         "description"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:221168": {
       "title": "THE A-MEN",
@@ -658,8 +658,8 @@
         "description",
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:221152": {
       "title": "Bloody Blush Baby",
@@ -669,8 +669,8 @@
       "missing": [
         "description"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:221151": {
       "title": "Decompression",
@@ -680,8 +680,8 @@
       "missing": [
         "description"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:221149": {
       "title": "Cichlid",
@@ -691,7 +691,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221148": {
@@ -702,7 +702,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221147": {
@@ -713,7 +713,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221146": {
@@ -724,7 +724,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:203651": {
@@ -735,7 +735,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:188940": {
@@ -746,71 +746,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
-    },
-    "al:205909": {
-      "title": "Firefly Wedding",
-      "category": "anime",
-      "anilist_id": 205909,
-      "mal_id": 63293,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:180894": {
-      "title": "Romelia War Chronicle",
-      "category": "anime",
-      "anilist_id": 180894,
-      "mal_id": 59787,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:213484": {
-      "title": "Crowned in a Hundred Days",
-      "category": "anime",
-      "anilist_id": 213484,
-      "mal_id": 62957,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:199007": {
-      "title": "#I'm Looking For a Zombie",
-      "category": "anime",
-      "anilist_id": 199007,
-      "mal_id": 62524,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:170942": {
-      "title": "Blue Box",
-      "category": "anime",
-      "anilist_id": 170942,
-      "mal_id": 57181,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:97940": {
-      "title": "Black Clover",
-      "category": "anime",
-      "anilist_id": 97940,
-      "mal_id": 34572,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:186497": {
-      "title": "The Ramparts of Ice",
-      "category": "anime",
-      "anilist_id": 186497,
-      "mal_id": 60852,
-      "missing": [
-        "mal_score"
-      ]
     },
     "al:213020": {
       "title": "Juuheisou-gata Joshikousei",
@@ -819,7 +756,20 @@
       "mal_id": 64354,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "al:184756": {
+      "title": "KING OF PRISM -Your Endless Call- Minna Kirameke! Prism☆Tours",
+      "category": "anime",
+      "anilist_id": 184756,
+      "mal_id": 61120,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
     }
   }
 }
