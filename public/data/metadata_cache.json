@@ -846,8 +846,8 @@
         "description",
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:178230": {
       "title": "Kimi ga Hoeru Tame no Uta wo,",
@@ -857,7 +857,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     }
   }

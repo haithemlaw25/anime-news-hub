@@ -1,6 +1,78 @@
 {
-  "last_updated": "2026-12-18T15:39:18Z",
+  "last_updated": "2026-12-18T16:28:47Z",
   "articles": [
+    {
+      "id": "b24ab44eb917e5e1704f75ad3d62404c",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOVNoN09NZXpiM3liNGZsYi1wRXRuU0RaWjVZelV1R0NlOXVHQllvLWdUZjZTalFTbWYxUVQ2eDlRdlc4cWl0MFFtVV9kZDM4QmtZamwxSWdXMkY0UnRYcWpFUWZkbnFjTkJZYjlRVFVvZ205Q3lRSmQ4SzNyd3lIRWFVVXFlcmVUOGNJTl9fZkhfT1FVWlZSNFE2TW9YekdlTlRJWQ?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-18T16:00:00Z",
+      "published_epoch": 1797609600,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx196187-0dgFi2CPp3xn.jpg",
+      "title_original": "10 Anime Like Smoking Behind the Supermarket with You - Crunchyroll",
+      "summary_original": "10 Anime Like Smoking Behind the Supermarket with You Crunchyroll",
+      "title_ar": "10 أنمي مشابه لـ Smoking Behind the Supermarket with You",
+      "summary_ar": "ساكاسكي موظف مكتبي مُرهق، ينجرف في دوامة العمل الشاق، ويعتمد على السجائر والخدمة الودودة والابتسامة المشرقة ليامادا، الموظفة في متجره المفضل. لكن في إحدى الليالي بعد وردية عمل قاسية، وصل متأخرًا ليكتشف أن يامادا غير موجودة. ومع عدم وجود مكان يدخن فيه، انخفض معنوياته—حتى صاحت به شابة ذات ثقب في أذنها: \"يمكنك التدخين هنا.\" (المصدر: كرنش رول) ملاحظة: تم إصدار الحلقات 1-6 مبكرًا بواسطة ABEMA وكرنش رول في 3 يونيو 2026، في صيغة حلقات مصغرة تقسم 6 حلقات إلى 12، قبل البث التلفزيوني الذي بدأ في 10 يوليو 2026.",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 196187,
+        "mal_id": 62076,
+        "title_en": "Smoking Behind the Supermarket with You",
+        "title_romaji": "Super no Ura de Yani Suu Futari",
+        "title_native": "スーパーの裏でヤニ吸うふたり",
+        "format": "TV",
+        "episodes": 12,
+        "chapters": null,
+        "status": "FINISHED",
+        "score": 81,
+        "anilist_score": 8.1,
+        "studio_or_author": "Asahi Production",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx196187-0dgFi2CPp3xn.jpg",
+        "genres": [
+          "Comedy",
+          "Romance",
+          "Slice of Life"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/196187",
+        "mal_url": "https://myanimelist.net/anime/62076",
+        "trailer_url": "https://www.youtube.com/watch?v=aOOwNK6Ul6E",
+        "description": "Sasaki is an overworked salaryman drifting through the corporate grind, sustained by cigarettes and the cheerful service and smile of Yamada, the clerk at his favorite supermarket. But one night after a grueling shift, he arrives late to find Yamada nowhere to be seen. With nowhere left to smoke, his spirits sink—until a pierced young woman calls out to him: “You can smoke here.” (Source: Crunchyroll) Note: Episodes 1-6 had an early release by ABEMA and Crunchyroll on June 3rd, 2026 in a mini-episode batch format that splits 6 episodes into 12, ahead of the TV broadcast which started on July 10th, 2026.",
+        "mal_score": 8.2,
+        "description_ar": "ساكاسكي موظف مكتبي مُرهق، ينجرف في دوامة العمل الشاق، ويعتمد على السجائر والخدمة الودودة والابتسامة المشرقة ليامادا، الموظفة في متجره المفضل. لكن في إحدى الليالي بعد وردية عمل قاسية، وصل متأخرًا ليكتشف أن يامادا غير موجودة. ومع عدم وجود مكان يدخن فيه، انخفض معنوياته—حتى صاحت به شابة ذات ثقب في أذنها: \"يمكنك التدخين هنا.\" (المصدر: كرنش رول) ملاحظة: تم إصدار الحلقات 1-6 مبكرًا بواسطة ABEMA وكرنش رول في 3 يونيو 2026، في صيغة حلقات مصغرة تقسم 6 حلقات إلى 12، قبل البث التلفزيوني الذي بدأ في 10 يوليو 2026."
+      }
+    },
+    {
+      "id": "61988303b8165b3b8f9abc497be9e60f",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaldfSHp1ZTEteENPOHpzWnVMRHRJU1ltS3BWN2tEbHNVMTBaemYyY2FHTmlhMS12TVV6X2ZLRlotcG55dTZUZkV0SHk1VHpHUDdQdGh1SDNpSC14a0VmT0doREVQSUxGRTExRGpWQ0lyUlgybWNyRFRFQ1lPa0tjRzU2TkdaaW1IYTV1S2VtMDZyUWtocngybHZ4QWw4VTVHZGhVNHUxT2lsLV9PVC1iX3JoUDY5NENQ?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-18T15:53:00Z",
+      "published_epoch": 1797609180,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Magical Sisters Lulutto Lilly Anime Releases Music Video for Opening Theme Song \"Swingin' Magic\" - Crunchyroll",
+      "summary_original": "Magical Sisters Lulutto Lilly Anime Releases Music Video for Opening Theme Song \"Swingin' Magic\" Crunchyroll",
+      "title_ar": "أنمي Magical Sisters Lulutto Lilly ينشر الفيديو الموسيقي لأغنية الافتتاحية \"Swingin' Magic\"",
+      "summary_ar": "أصدر فريق العمل الخاص بأنمي Magical Sisters Lulutto Lilly الفيديو الموسيقي الرسمي لأغنية الافتتاحية بعنوان \"Swingin' Magic\"، مما يثير حماس المتابعين قبل العرض الأولي.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy",
+        "Comedy",
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
     {
       "id": "fab04b552f92e60b8dd5f7b3f529b21c",
       "url": "https://anilist.co/manga/221289",
@@ -60,8 +132,7 @@
       "summary_ar": "عاشت ماوماو حياة سلمية مع والدها الصيدلي. حتى يوم واحد، تم بيعها كخادمة متواضعة في قصر الإمبراطور. لكنها لم تكن مخصصة لحياة متوافقة بين الملوك. لذلك عندما يمرض ورثة الإمبراطورية، تقرر التدخل وإيجاد علاج! هذا يلفت انتباه جينشي، مسؤول القصر الوسيم الذي يروج لها. وهي الآن تصنع اسمًا لنفسها في حل الألغاز الطبية! (المصدر: كرانشي رول)",
       "youtube_id": null,
       "genres": [
-        "Drama",
-        "Mystery"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -109,8 +180,7 @@
       "summary_ar": "أفضل طريقة للتأقلم مع المدرسة الجديدة؟ بدء الفرقة! انتقلت Anon للتو إلى أكاديمية Haneoka Girls حيث أصبحت فرق الفتيات رائجة. لكنها بدأت المدرسة في وقت متأخر، لذلك لم يتبق الكثير من الفتيات للتجنيد. ثم تلتقي بصديقها الأول وغير المناسب لهانيوكا، توموري، الذي يتردد في الانضمام. ومع ذلك، فإن أنون مصمم على إقناع توموري وتجربة القوة الحقيقية للصداقة والموسيقى. (المصدر: كرانشي رول)",
       "youtube_id": null,
       "genres": [
-        "Drama",
-        "Slice of Life"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -252,8 +322,7 @@
       "summary_ar": "فتاة تُعاني من عدم تطابق صوتها مع مظهرها الخارجي، وأخرى تشعر بأنها وصلت إلى حدودها القصوى في كتابة الأغاني. قصة موسيقيتين شابتين. (المصدر: إيتشي جينشا، مترجم)",
       "youtube_id": null,
       "genres": [
-        "Slice of Life",
-        "Romance"
+        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
@@ -1939,7 +2008,6 @@
       "summary_ar": "لماذا تشاهد ذلك الساحر الصبي ذو الندبة بينما يمكنك مشاهدة الأنمي؟",
       "youtube_id": null,
       "genres": [
-        "Comedy",
         "Fantasy"
       ],
       "score": null,
@@ -7633,6 +7701,7 @@
       ],
       "score": null,
       "isNSFW": false,
+      "is_adult": false,
       "work_info": null
     },
     {
@@ -7653,6 +7722,7 @@
       ],
       "score": null,
       "isNSFW": false,
+      "is_adult": false,
       "work_info": null
     },
     {
@@ -7666,40 +7736,15 @@
       "title_original": "#I'm Looking For a Zombie ‒ Episode 10",
       "summary_original": "What exactly does this episode want me to walk away with?",
       "title_ar": "#أنا أبحث عن زومبي – الحلقة 10",
-      "summary_ar": "قد تكون مدينة مدمرة دمرها الزومبي، ولكن بالنسبة لآكي وأصدقائها، إنه أمر مدهش! بعد أن كبرت وهي تسمع فقط قصص العالم القديم والتفشي الغامض الذي قضى على البشرية، انطلقت مع أصدقاء طفولتها بحثًا عن والدها المفقود. سرعان ما تتحول الأمور إلى معركة من أجل البقاء خارج قريتهم الصغيرة الآمنة، ومع ذلك لم يشعروا بالحياة أكثر من أي وقت مضى. (المصدر: كرانشي رول)",
+      "summary_ar": "ما الذي تريدني هذه الحلقة بالضبط أن أبتعد عنه؟",
       "youtube_id": null,
       "genres": [
         "Horror"
       ],
       "score": null,
       "isNSFW": false,
-      "work_info": {
-        "anilist_id": 199007,
-        "mal_id": 62524,
-        "title_en": "#I'm Looking For a Zombie",
-        "title_romaji": "#Zombie Sagashitemasu",
-        "title_native": "#ゾンビさがしてます",
-        "format": "TV",
-        "episodes": 12,
-        "chapters": null,
-        "status": "RELEASING",
-        "score": 58,
-        "studio_or_author": "Studio Comet",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199007-8R1HsnflnHJE.jpg",
-        "genres": [
-          "Action",
-          "Comedy",
-          "Horror",
-          "Mystery",
-          "Supernatural"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/anime/199007",
-        "mal_url": "https://myanimelist.net/anime/62524",
-        "trailer_url": "https://www.youtube.com/watch?v=Q72YGjPWpRc",
-        "description": "It may be a ruined city ravaged by zombies, but to Aki and her friends, it’s amazing! Having grown up only hearing stories of the old world and the mysterious outbreak that wiped out humanity, she sets off with her childhood friends in search of her missing father. Things quickly become a fight for survival outside the safety of their small village, yet they’ve never felt more alive. (Source: Crunchyroll)",
-        "description_ar": "قد تكون مدينة مدمرة دمرها الزومبي، ولكن بالنسبة لآكي وأصدقائها، إنه أمر مدهش! بعد أن كبرت وهي تسمع فقط قصص العالم القديم والتفشي الغامض الذي قضى على البشرية، انطلقت مع أصدقاء طفولتها بحثًا عن والدها المفقود. سرعان ما تتحول الأمور إلى معركة من أجل البقاء خارج قريتهم الصغيرة الآمنة، ومع ذلك لم يشعروا بالحياة أكثر من أي وقت مضى. (المصدر: كرانشي رول)"
-      }
+      "is_adult": false,
+      "work_info": null
     },
     {
       "id": "aae8abf716652bb345506a47e377cd21",
@@ -7719,6 +7764,7 @@
       ],
       "score": null,
       "isNSFW": false,
+      "is_adult": false,
       "work_info": null
     },
     {
@@ -9527,51 +9573,6 @@
       "youtube_id": null,
       "genres": [
         "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "02ff6fa65737a77cad8af32985b334c2",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc09VV1VUeEpEdGJaRWhQbjVMOUxPVXZFS09FS3c5NzNjOUFwME1Ja05HTlVkUTBIZzFhR0FqV3VNUjliTS1zMFlkMHE0RF9pcHdYcGN2aGRzR2JsNmZRaGoteXIxRUJDMVJWdlBpbEJrbkQ4VkwyZnlvVXZoZ0IwS29GUzF3YXhBUlhILW1Vb3Z2V05XZUlmOFRzVjNUR0xYandnNWFEdzdFR184MEFHeFcwOVJSM2c?oc=5",
-      "source": "Crunchyroll News",
-      "category": "manga",
-      "published_at": "2026-12-12T01:26:00Z",
-      "published_epoch": 1797038760,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNjRlM2IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMxMGI5ODEiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMTBiOTgxIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzEwYjk4MSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5HQTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Encouragement of Climb Manga Releases 15th Anniversary Commemorative Video - Crunchyroll",
-      "summary_original": "Encouragement of Climb Manga Releases 15th Anniversary Commemorative Video Crunchyroll",
-      "title_ar": "تشجيع Climb Manga يصدر فيديو تذكاريًا للذكرى الخامسة عشرة - Crunchyroll",
-      "summary_ar": "تشجيع Climb Manga يصدر فيديو تذكاريًا للذكرى الخامسة عشرة لـ Crunchyroll",
-      "youtube_id": null,
-      "genres": [
-        "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "9d6dd9a2e75b76126ac524b2f7b8c65a",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/north-american-anime-manga-releases-december-6-12/.244568",
-      "source": "Anime News Network",
-      "category": "manga",
-      "published_at": "2026-12-11T22:30:00Z",
-      "published_epoch": 1797028200,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gTR/herald/203792/hero-without-a-class.jpg",
-      "title_original": "North American Anime, Manga Releases, December 6-12",
-      "summary_original": "Hero Without a Class: Who Even Needs Skills?!, Campfire Cooking in Another World with My Absurd Skill Season 2 anime; Break Blade, Yakuza vs. Cat manga ship",
-      "title_ar": "إصدارات المانغا والأنيمي في أمريكا الشمالية، في الفترة من 6 إلى 12 ديسمبر",
-      "summary_ar": "بطل بلا فئة: من يحتاج حتى إلى المهارات؟!، نار المعسكر الطبخ في عالم آخر مع مهارتي السخيفة الموسم الثاني أنيمي؛ بريك بليد، ياكوزا ضد كات مانغا",
-      "youtube_id": null,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Slice of Life",
-        "Isekai"
       ],
       "score": null,
       "isNSFW": false,
