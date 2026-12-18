@@ -60,13 +60,23 @@ except ImportError:
 logger = logging.getLogger("anime_news_fetcher")
 
 _NON_CHAT_MODEL_TOKENS = (
+    "tts",
+    "orpheus",
     "whisper",
+    "audio",
+    "speech",
+    "transcribe",
+    "embed",
+    "embedding",
+    "imagen",
+    "veo",
+    "moderation",
     "guard",
     "prompt-guard",
     "safeguard",
-    "tts",
-    "embed",
-    "moderation",
+    "live",
+    "realtime",
+    "aqa",
 )
 
 GEMINI_MODELS_URL = "https://generativelanguage.googleapis.com/v1beta/models"
@@ -95,7 +105,12 @@ OPENROUTER_FALLBACK_MODELS: list[str] = [
 
 COOLDOWN_SECONDS = 60.0
 TRANSLATION_REQUEST_TIMEOUT = min(15, GROQ_BATCH_TIMEOUT)
+TRANSLATION_CONNECT_TIMEOUT = 5
+TRANSLATION_HTTP_TIMEOUT: tuple[float, float] = (TRANSLATION_CONNECT_TIMEOUT, TRANSLATION_REQUEST_TIMEOUT)
 FALLBACK_REQUEST_TIMEOUT = min(10, REQUEST_TIMEOUT)
+FALLBACK_HTTP_TIMEOUT: tuple[float, float] = (4.0, FALLBACK_REQUEST_TIMEOUT)
+DISCOVERY_HTTP_TIMEOUT: tuple[float, float] = (4.0, min(10, REQUEST_TIMEOUT))
+PER_BATCH_DEADLINE_SECONDS = 45.0
 PROVIDER_PRIORITY = ("gemini", "groq", "openrouter")
 model_cooldowns: dict[str, float] = {}
 _provider_failures: dict[str, int] = {}
@@ -235,13 +250,13 @@ def discover_gemini_models(api_key: str) -> list[str]:
     """Query Gemini's /models endpoint, filter generateContent flash models, and rank newest first."""
     if not api_key:
         return []
-    excluded = ("embedding", "aqa", "imagen", "veo", "pro", "ultra")
+    excluded = _NON_CHAT_MODEL_TOKENS + ("pro", "ultra")
     try:
         resp = requests.get(
             GEMINI_MODELS_URL,
             params={"key": api_key},
             headers={"Accept": "application/json"},
-            timeout=REQUEST_TIMEOUT,
+            timeout=DISCOVERY_HTTP_TIMEOUT,
         )
         resp.raise_for_status()
         models = resp.json().get("models") or []
@@ -288,7 +303,7 @@ def discover_groq_models(api_key: str) -> list[str]:
                 "Authorization": f"Bearer {api_key}",
                 "Accept": "application/json",
             },
-            timeout=REQUEST_TIMEOUT,
+            timeout=DISCOVERY_HTTP_TIMEOUT,
         )
         resp.raise_for_status()
         models = resp.json().get("data") or []
@@ -342,7 +357,7 @@ def discover_openrouter_models(api_key: str) -> list[str]:
                 "Authorization": f"Bearer {api_key}",
                 "Accept": "application/json",
             },
-            timeout=REQUEST_TIMEOUT,
+            timeout=DISCOVERY_HTTP_TIMEOUT,
         )
         resp.raise_for_status()
         models = resp.json().get("data") or []
@@ -487,7 +502,7 @@ def translate_batch_with_groq(
                     "temperature": GROQ_TEMPERATURE,
                     "max_tokens": 4096,
                 },
-                timeout=GROQ_BATCH_TIMEOUT,
+                timeout=TRANSLATION_HTTP_TIMEOUT,
             )
             if resp.status_code == 429:
                 raise requests.RequestException("Rate limited (429)")
@@ -545,7 +560,7 @@ def _call_gemini_batch(api_key: str, model_id: str, prompt: str) -> str:
                 "responseMimeType": "application/json",
             },
         },
-        timeout=TRANSLATION_REQUEST_TIMEOUT,
+        timeout=TRANSLATION_HTTP_TIMEOUT,
     )
     if resp.status_code == 429 or 500 <= resp.status_code < 600:
         raise requests.HTTPError(f"HTTP {resp.status_code}", response=resp)
@@ -576,7 +591,7 @@ def _call_openai_compat_batch(
             "temperature": GROQ_TEMPERATURE,
             "max_tokens": 4096,
         },
-        timeout=TRANSLATION_REQUEST_TIMEOUT,
+        timeout=TRANSLATION_HTTP_TIMEOUT,
     )
     if resp.status_code == 429 or 500 <= resp.status_code < 600:
         raise requests.HTTPError(f"HTTP {resp.status_code}", response=resp)
@@ -608,16 +623,24 @@ def _translate_batch_with_failover(
     """Translate one batch in quality/speed priority order with per-run circuit breaker & cooldown failover."""
     time.sleep(random.uniform(0.05, 0.25))
     prompt = build_translation_prompt(batch_payload)
+    deadline = time.monotonic() + PER_BATCH_DEADLINE_SECONDS
 
     for provider, api_key, models in active_providers:
+        if time.monotonic() >= deadline:
+            logger.warning("Batch %d hit per-batch deadline (%.1fs); stopping failover", chunk_idx, PER_BATCH_DEADLINE_SECONDS)
+            return {}
         if is_provider_tripped(provider):
             continue
         for model_id in models:
+            if time.monotonic() >= deadline:
+                logger.warning("Batch %d hit per-batch deadline (%.1fs); stopping failover", chunk_idx, PER_BATCH_DEADLINE_SECONDS)
+                return {}
             if is_provider_tripped(provider):
                 break
             if is_model_in_cooldown(provider, model_id):
                 continue
             try:
+                logger.info("Batch %d failover attempt -> %s:%s", chunk_idx, provider, model_id)
                 if provider == "gemini":
                     content = _call_gemini_batch(api_key, model_id, prompt)
                 elif provider == "groq":
@@ -639,6 +662,7 @@ def _translate_batch_with_failover(
                 parsed = parse_translation_response(content, batch_payload)
                 if _has_valid_arabic_batch(parsed, batch_payload):
                     record_provider_success(provider)
+                    logger.info("Batch %d succeeded via %s:%s (%d items)", chunk_idx, provider, model_id, len(parsed))
                     return parsed
                 mark_model_cooldown(provider, model_id)
                 record_provider_failure(provider)
@@ -649,16 +673,22 @@ def _translate_batch_with_failover(
                 logger.warning("Timeout on %s:%s (%s); failing over", provider, model_id, exc)
             except requests.HTTPError as exc:
                 status = exc.response.status_code if exc.response is not None else None
-                if status == 429 or (status is not None and 500 <= status < 600):
+                if status in (400, 404):
+                    mark_model_cooldown(provider, model_id, duration=COOLDOWN_SECONDS * 5)
+                    logger.warning("Model-specific HTTP %s on %s:%s; skipping model only", status, provider, model_id)
+                elif status == 429 or (status is not None and 500 <= status < 600):
                     mark_model_cooldown(provider, model_id)
                     record_provider_failure(provider)
+                    logger.warning("HTTP error on %s:%s (%s); failing over", provider, model_id, exc)
                 else:
+                    mark_model_cooldown(provider, model_id)
                     record_provider_failure(provider)
-                logger.warning("HTTP error on %s:%s (%s); failing over", provider, model_id, exc)
+                    logger.warning("HTTP error on %s:%s (%s); failing over", provider, model_id, exc)
             except Exception as exc:
                 mark_model_cooldown(provider, model_id)
                 record_provider_failure(provider)
                 logger.warning("Provider %s:%s failed (%s); failing over", provider, model_id, exc)
+    logger.warning("Batch %d exhausted all providers without valid translation", chunk_idx)
     return {}
 
 
@@ -681,7 +711,7 @@ def translate_batch_deepl(texts: list[str], api_key: str, target_lang: str = "AR
                 "Content-Type": "application/json",
             },
             json={"text": payload_texts, "target_lang": target_lang},
-            timeout=FALLBACK_REQUEST_TIMEOUT,
+            timeout=FALLBACK_HTTP_TIMEOUT,
         )
         if resp.status_code == 429 or 500 <= resp.status_code < 600:
             record_provider_failure("deepl")
@@ -708,7 +738,7 @@ def _translate_single_google_http(text: str, target_lang: str) -> str:
         "dt": "t",
         "q": text,
     }
-    resp = requests.get(url, params=params, headers=HEADERS, timeout=FALLBACK_REQUEST_TIMEOUT)
+    resp = requests.get(url, params=params, headers=HEADERS, timeout=FALLBACK_HTTP_TIMEOUT)
     resp.raise_for_status()
     data = resp.json()
     if data and data[0]:
@@ -719,33 +749,20 @@ def _translate_single_google_http(text: str, target_lang: str) -> str:
 
 
 def translate_batch_google(texts: list[str], target_lang: str = "ar") -> list[str]:
-    """Translate a list of texts using deep-translator GoogleTranslator with HTTP fallback."""
+    """Translate a list of texts using strict-timeout Google Translate HTTP endpoint."""
     translated: list[str] = []
-    translator = (
-        GoogleTranslator(source="auto", target=target_lang)
-        if GoogleTranslator is not None
-        else None
-    )
 
     for text in texts:
         if not text or not text.strip():
             translated.append("")
             continue
         result = None
-        if translator is not None:
-            try:
-                result = translator.translate(text)
-            except Exception as exc:
-                logger.debug("deep-translator failed for '%s': %s", text[:50], exc)
-                if "TooManyRequests" in type(exc).__name__ or "too many requests" in str(exc).lower():
-                    translator = None
-        if not result:
-            try:
-                result = _translate_single_google_http(text, target_lang)
-            except Exception as exc:
-                logger.debug("Google HTTP translate failed for '%s': %s", text[:50], exc)
+        try:
+            result = _translate_single_google_http(text, target_lang)
+        except Exception as exc:
+            logger.debug("Google HTTP translate failed for '%s': %s", text[:50], exc)
         translated.append(apply_arabic_glossary(result) if result else text)
-        time.sleep(0.25)
+        time.sleep(0.15)
     return translated
 
 
@@ -908,25 +925,54 @@ def translate_articles(
                 len(active_providers),
                 max_workers,
             )
-            with ThreadPoolExecutor(max_workers=max_workers) as executor:
+            executor = ThreadPoolExecutor(max_workers=max_workers)
+            pool_timeout = min(
+                180.0,
+                PER_BATCH_DEADLINE_SECONDS * max(1, (total_chunks + max_workers - 1) // max_workers) + 0.5,
+            )
+            completed_batches = 0
+            try:
                 future_to_chunk = {
                     executor.submit(
                         _translate_batch_with_failover,
                         chunk_idx,
                         batch_payload,
                         active_providers,
-                    ): chunk
+                    ): (chunk_idx, chunk)
                     for chunk_idx, chunk, batch_payload in chunks
                 }
-                for future in as_completed(future_to_chunk):
-                    chunk = future_to_chunk[future]
+                for future in as_completed(future_to_chunk, timeout=pool_timeout):
+                    chunk_idx, chunk = future_to_chunk[future]
                     try:
-                        batch_results = future.result()
+                        batch_results = future.result(timeout=1.0)
                     except Exception as exc:
-                        logger.warning("Parallel translation batch failed: %s", exc)
+                        logger.warning("Parallel translation batch %d failed: %s", chunk_idx, exc)
                         batch_results = {}
-                    if batch_results:
-                        translated_count += _apply_batch_results(chunk, batch_results, cache)
+                    completed_batches += 1
+                    applied_now = _apply_batch_results(chunk, batch_results, cache) if batch_results else 0
+                    translated_count += applied_now
+                    logger.info(
+                        "Translation batch %d returned (%d results, %d applied, total=%d)",
+                        chunk_idx,
+                        len(batch_results),
+                        applied_now,
+                        translated_count,
+                    )
+            except TimeoutError:
+                logger.warning(
+                    "Translation batch pool hit hard deadline (%.1fs); %d/%d batches completed",
+                    pool_timeout,
+                    completed_batches,
+                    total_chunks,
+                )
+            finally:
+                executor.shutdown(wait=False, cancel_futures=True)
+            logger.info(
+                "AI translation phase complete (%d/%d batches completed, %d items translated)",
+                completed_batches,
+                total_chunks,
+                translated_count,
+            )
 
         remaining_untranslated = [art for art in translation_queue if needs_translation(art)]
         deepl_key = (os.environ.get("DEEPL_API_KEY") or "").strip()
@@ -1031,11 +1077,18 @@ def _translate_desc_batch_with_failover(
 ) -> dict[int, str]:
     time.sleep(random.uniform(0.05, 0.25))
     prompt = _build_description_prompt(batch_payload)
+    deadline = time.monotonic() + PER_BATCH_DEADLINE_SECONDS
 
     for provider, api_key, models in active_providers:
+        if time.monotonic() >= deadline:
+            logger.warning("Description batch %d hit per-batch deadline (%.1fs); stopping failover", chunk_idx, PER_BATCH_DEADLINE_SECONDS)
+            return {}
         if is_provider_tripped(provider):
             continue
         for model_id in models:
+            if time.monotonic() >= deadline:
+                logger.warning("Description batch %d hit per-batch deadline (%.1fs); stopping failover", chunk_idx, PER_BATCH_DEADLINE_SECONDS)
+                return {}
             if is_provider_tripped(provider):
                 break
             if is_model_in_cooldown(provider, model_id):
@@ -1077,10 +1130,14 @@ def _translate_desc_batch_with_failover(
                 record_provider_failure(provider)
             except requests.HTTPError as exc:
                 status = exc.response.status_code if exc.response is not None else None
-                if status == 429 or (status is not None and 500 <= status < 600):
+                if status in (400, 404):
+                    mark_model_cooldown(provider, model_id, duration=COOLDOWN_SECONDS * 5)
+                    logger.warning("Model-specific HTTP %s on %s:%s (desc); skipping model only", status, provider, model_id)
+                elif status == 429 or (status is not None and 500 <= status < 600):
                     mark_model_cooldown(provider, model_id)
                     record_provider_failure(provider)
                 else:
+                    mark_model_cooldown(provider, model_id)
                     record_provider_failure(provider)
             except Exception as exc:
                 mark_model_cooldown(provider, model_id)
@@ -1137,7 +1194,12 @@ def translate_work_descriptions(
                 chunks.append((chunk_idx, chunk, payload))
 
             max_workers = min(4, max(1, len(active_providers)))
-            with ThreadPoolExecutor(max_workers=max_workers) as executor:
+            executor = ThreadPoolExecutor(max_workers=max_workers)
+            pool_timeout = min(
+                180.0,
+                PER_BATCH_DEADLINE_SECONDS * max(1, (total_chunks + max_workers - 1) // max_workers) + 0.5,
+            )
+            try:
                 future_to_chunk = {
                     executor.submit(
                         _translate_desc_batch_with_failover,
@@ -1147,16 +1209,20 @@ def translate_work_descriptions(
                     ): chunk
                     for chunk_idx, chunk, payload in chunks
                 }
-                for future in as_completed(future_to_chunk):
+                for future in as_completed(future_to_chunk, timeout=pool_timeout):
                     chunk = future_to_chunk[future]
                     try:
-                        res = future.result()
+                        res = future.result(timeout=1.0)
                     except Exception:
                         res = {}
                     for idx, desc_ar in res.items():
                         key, orig = chunk[idx]
                         if desc_ar and desc_ar != orig:
                             translated_map[key] = desc_ar
+            except TimeoutError:
+                logger.warning("Description translation pool hit hard deadline (%.1fs)", pool_timeout)
+            finally:
+                executor.shutdown(wait=False, cancel_futures=True)
 
         remaining = [(k, d) for k, d in pending_items if k not in translated_map]
         deepl_key = (os.environ.get("DEEPL_API_KEY") or "").strip()

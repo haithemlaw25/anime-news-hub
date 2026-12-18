@@ -303,6 +303,16 @@ def _is_generic_or_missing_summary(summary: str | None, title: str = "") -> bool
     return False
 
 
+def _build_og_session() -> requests.Session:
+    """Create a requests Session with NO retries for fast-failing OG metadata fetches."""
+    session = requests.Session()
+    session.headers.update(HEADERS)
+    adapter = HTTPAdapter(max_retries=Retry(total=0))
+    session.mount("https://", adapter)
+    session.mount("http://", adapter)
+    return session
+
+
 def fetch_og_metadata(
     session: requests.Session,
     article_url: str,
@@ -310,7 +320,7 @@ def fetch_og_metadata(
     need_image: bool = True,
     need_description: bool = False,
 ) -> tuple[str | None, str | None]:
-    """Fetch og:image and/or og:description with timeout<=4s, max 64KB read, and 403/429 host blocking."""
+    """Fetch og:image and/or og:description with timeout<=4s, no retry, max 64KB read, and 403/429 host blocking."""
     if not need_image and not need_description:
         return None, None
     host = urlparse(article_url).netloc.lower()
@@ -322,7 +332,7 @@ def fetch_og_metadata(
         response = session.get(
             article_url,
             headers=HEADERS,
-            timeout=4,
+            timeout=(3.0, 4.0),
             stream=True,
         )
         if response.status_code in (403, 429):
@@ -2217,8 +2227,10 @@ def main() -> None:
     merged_by_id = {a["id"]: a for a in existing_list}
     poster_cache = load_poster_cache()
 
-    with _build_session() as session:
+    with _build_og_session() as og_session:
         raw_candidates = fetch_all_feeds_concurrently()
+        # Drop expired (>72h) items early before near-duplicate matching and OG fetching
+        raw_candidates = purge_old_articles(raw_candidates, MAX_ARTICLE_AGE_SECONDS)
 
         existing_norm_titles = [
             normalize_title_for_dedup(art.get("title_original") or art.get("title") or "")
@@ -2251,7 +2263,7 @@ def main() -> None:
                 og_futures = {
                     og_executor.submit(
                         fetch_og_metadata,
-                        session,
+                        og_session,
                         item["url"],
                         need_image=not item.get("image_candidate"),
                         need_description=_is_generic_or_missing_summary(
