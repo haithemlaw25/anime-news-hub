@@ -1,6 +1,117 @@
 {
-  "last_updated": "2026-12-18T01:25:18Z",
+  "last_updated": "2026-12-18T02:20:18Z",
   "articles": [
+    {
+      "id": "ac2bc8648864339ecec002bb9d278dc7",
+      "url": "https://anilist.co/manga/221273",
+      "source": "AniList Manhwa Releases",
+      "category": "manhwa",
+      "published_at": "2026-12-18T01:59:41Z",
+      "published_epoch": 1797559181,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221273-HRZCEvQQI2uk.png",
+      "title_original": "New Manhwa Announcement: Nae Namjaui Cheongcheopjang",
+      "summary_original": "New Manhwa Announcement on AniList.",
+      "title_ar": "إعلان مانهوا جديد: Nae Namjaui Cheongcheopjang",
+      "summary_ar": "إعلان عن مانهوا جديدة بعنوان Nae Namjaui Cheongcheopjang على منصة AniList.",
+      "youtube_id": null,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221273,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Nae Namjaui Cheongcheopjang",
+        "title_native": "내 남자의 청첩장",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": 120,
+        "status": "FINISHED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Sin-Bi",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221273-HRZCEvQQI2uk.png",
+        "genres": [
+          "Drama",
+          "Romance"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/221273",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null
+      }
+    },
+    {
+      "id": "4fbb24e2d24a0efd303a705ba952aa96",
+      "url": "https://anilist.co/manga/221272",
+      "source": "AniList Manhwa Releases",
+      "category": "manhwa",
+      "published_at": "2026-12-18T01:59:41Z",
+      "published_epoch": 1797559181,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221272-UKY7NMn4AYLS.jpg",
+      "title_original": "New Manhwa Announcement: Geu Hae, Geu Ae",
+      "summary_original": "New Manhwa Announcement on AniList.",
+      "title_ar": "إعلان مانهوا جديد: Geu Hae, Geu Ae",
+      "summary_ar": "إعلان عن مانهوا جديدة بعنوان Geu Hae, Geu Ae على منصة AniList.",
+      "youtube_id": null,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "score": null,
+      "isNSFW": true,
+      "is_adult": true,
+      "work_info": {
+        "anilist_id": 221272,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Geu Hae, Geu Ae",
+        "title_native": "그 해, 그 애",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": null,
+        "status": "RELEASING",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Yu-Da",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221272-UKY7NMn4AYLS.jpg",
+        "genres": [
+          "Drama",
+          "Romance"
+        ],
+        "is_adult": true,
+        "anilist_url": "https://anilist.co/manga/221272",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null
+      }
+    },
+    {
+      "id": "dc721671c107a3ea5d9cefd6f9ed02a5",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5TLU9ndFdLWWlXdXQyZXJOYWZPQXN5R2lJazNFdlJFRThWaWhnT0tBaGtvQ2ZsckFLQVpfSl9QdHhFS1ZmQ2R1Xw?oc=5",
+      "source": "Donghua Community Feed",
+      "category": "donghua",
+      "published_at": "2026-12-18T01:33:16Z",
+      "published_epoch": 1797557596,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiM4YjVjZjYiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjOGI1Y2Y2IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzhiNWNmNiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5ET05HSFVBPC90ZXh0Pjx0ZXh0IHg9IjQwMCIgeT0iMjc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgbGV0dGVyLXNwYWNpbmc9IjIiPk9UQUtVIE5FV1MgSFVCPC90ZXh0Pjwvc3ZnPg==",
+      "title_original": "r/Donghua - Reddit",
+      "summary_original": "r/Donghua Reddit",
+      "title_ar": "مجتمع r/Donghua على Reddit",
+      "summary_ar": "صفحة مجتمع r/Donghua على موقع Reddit.",
+      "youtube_id": null,
+      "genres": [
+        "Slice of Life"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
     {
       "id": "d7c35bda55964159dc56a29e1c590f71",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS3pkYWRURF9DRTFxM1I3eFM4ZmRFeUdhNHBoaGhod3dKeWJUcElkNEdaWjRBS1ZxZlZoSURleWhGZmlDbFBEV1ZsZ29FdGlPZlk3R0IxOGxjR21Bd1dWMUhGRnMxTmlHOGl2Tjd5aEFRVzVwbEpzY3M3UzVYZVhpMHk3cHF0OGN1Umw1YmFUSVZJajFESy1oWW91eEFZQXF4cXh3ekJ1VzBuU3lh?oc=5",
@@ -15,8 +126,7 @@
       "summary_ar": "في هذه المرة، سيكون ملك البريزم \"بريزم☆تورز\"! سينتقل شين إيتشيجو والستة أعضاء الآخرين من فرقة \"سيبتنتريون\" عبر الزمن والعوالم باستخدام آلة الزمن إلى أصول عروض البريزم. سيعبر هذا العرض حدود السلسلة ليتشابك مع عوالم سلسلة \"بريتي ريزم\"، وسلسلة \"بري بارا\"، و\"كيراتو بري☆شان\"، و\"واشا بري ماجي!\" ليقدّم بريزم☆تورز متلألئًا. لقاء مصيري بين فتى وفتى، عوالمنا أصبحت الآن مترابطة ببريق البريزم! (المصدر: الموقع الرسمي، مترجم)",
       "youtube_id": null,
       "genres": [
-        "Slice of Life",
-        "Sports"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -109,6 +219,28 @@
         "Action",
         "Sci-Fi",
         "Isekai"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "9dd96a01d601ba3592fe4b4f5d07a6e0",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNajJvbEN4bXVyaWFLQjRuSlM4WUR2Y0pPemJubm5MelR6VHlMLXpTY1FGRldkQVBxOXpLTHVWb1hmS01CTmsyb1cwNVFJNG5zWTBXc01obGpiRmtvTW1MM1pHNTRCN1JaUTkxdnd3N1NxaWltS1kzZW1KcmRYaDFCLVp1VzB3aXh4Q2lLd2JTYUgtTndtVi15TTRYcUx4U0p2bE5iWDZ3Mk9SNXU5MHZTSVMyOG9reTg2b0RwSkVEX290SEVfUkxmQUN5UQ?oc=5",
+      "source": "ANN Manga",
+      "category": "anime",
+      "published_at": "2026-12-17T22:00:00Z",
+      "published_epoch": 1797544800,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Mega Man: Dual Override Game's Trailer Reveals Robot Masters, April 23 Release - Anime News Network",
+      "summary_original": "Mega Man: Dual Override Game's Trailer Reveals Robot Masters, April 23 Release Anime News Network",
+      "title_ar": "مقطع دعائي للعبة Mega Man: Dual Override يكشف عن Robot Masters وتاريخ إصدار 23 أبريل",
+      "summary_ar": "كشف مقطع دعائي جديد للعبة Mega Man: Dual Override عن شخصيات Robot Masters، مع تأكيد موعد الإصدار في 23 أبريل.",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Sci-Fi"
       ],
       "score": null,
       "isNSFW": false,
@@ -354,6 +486,27 @@
       }
     },
     {
+      "id": "e3949d3132479cb887a6faa0963b7953",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVHNvcEd0Qm1qZmZYcEJzMmIyYWw4bEI1N21USDlsX2Nva0xmRXUzbUd0a3N5SnFnaEp1NlZYQ3ZiQnRpMmt0NXhrRjZ1eWowMUxWcHdfbzV6SUlEN0xQenNHMXc1ajNJTHB3WFViOW9tRXRVS1dsRWV0cEJfZ19UYUNiSXd3QVVuZnhrTlBTTjlYVGROUnhVb0lGdTFCVmhpXzYzdnhxX2R3ODM3a1J0Q2k0NXNsSGFybkE?oc=5",
+      "source": "ANN Manga",
+      "category": "manga",
+      "published_at": "2026-12-17T19:03:10Z",
+      "published_epoch": 1797534190,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNjRlM2IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMxMGI5ODEiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMTBiOTgxIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzEwYjk4MSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5HQTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Mangamo Manga Subscription App Ends Service After December 31 - Anime News Network",
+      "summary_original": "Mangamo Manga Subscription App Ends Service After December 31 Anime News Network",
+      "title_ar": "تطبيق Mangamo للاشتراك في المانغا ينهي خدماته بعد 31 ديسمبر",
+      "summary_ar": "أعلنت شركة Mangamo عن إنهاء خدمات تطبيق الاشتراك في المانغا بعد 31 ديسمبر.",
+      "youtube_id": null,
+      "genres": [
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "d818512f5b5bc66c43eadc26f1bbe8d3",
       "url": "https://anilist.co/manga/221243",
       "source": "AniList Manhwa Releases",
@@ -413,6 +566,27 @@
       "summary_original": "Fatal Fury City of the Wolves Game's New Animated Trailer by Masami Ōbari Features Reina Anime News Network",
       "title_ar": "عرض ترويجي أنمي جديد للعبة Fatal Fury: City of the Wolves من إخراج Masami Ōbari يركز على شخصية Reina",
       "summary_ar": "كشفت شبكة Anime News Network عن عرض ترويجي أنمي جديد للعبة Fatal Fury: City of the Wolves من إخراج Masami Ōbari، حيث يسلط الضوء على شخصية Reina.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "62d3fb44f6aad68134f04b16509ae12b",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaE5pQUlGcWstcm9EaG9peUhnNkRwa3dHVXNZV0lWem1XLXhDbFlCRkNtcnFaQWQ2Ul9IMk40ckFuaGNWWV94bkVjWUk0cVZDUHY5ZWw4Mlh0U1huX1RaUVBoTVQ0aEo1UGxPb1VweWd2MmJyZ2ZBRGI0TmZEbjVGRXpaUENRX25FSmdPb1hOc2dfXzZqZjNNZjBXaTFPVWhWdFFFM2VkTm42NHZpSkZ2ajVpSjhqQnJjSkxKOEhKX3hCeGppd1VjT2x0bFE3WVJ3dllUSnhxcWFkZy1CQnVhX2hn?oc=5",
+      "source": "ANN Manga",
+      "category": "anime",
+      "published_at": "2026-12-17T17:30:00Z",
+      "published_epoch": 1797528600,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Stranger Than Heaven Reveals Cast for Late Tupac's Character, Theme Song Release, Playable Demo - Anime News Network",
+      "summary_original": "Stranger Than Heaven Reveals Cast for Late Tupac's Character, Theme Song Release, Playable Demo Anime News Network",
+      "title_ar": "لعبة Stranger Than Heaven تكشف عن الممثل الصوتي لشخصية توباك، وإصدار الأغنية الرئيسية، وعينة قابلة للعب",
+      "summary_ar": "كشفت لعبة Stranger Than Heaven عن الممثل الصوتي لشخصية الراحل توباك، مع إصدار الأغنية الرئيسية وعينة قابلة للعب.",
       "youtube_id": null,
       "genres": [
         "Action"
@@ -523,8 +697,7 @@
       "summary_ar": "تم الإعلان رسمياً عن موعد إطلاق العمل المرتقب Mega Man: Dual Override، ليتعرف المتابعون على موعد وصول أحدث مشاريع السلسلة الشهيرة.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Sci-Fi"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -979,9 +1152,7 @@
       "summary_ar": "أطلق العرض الترويجي الجديد لأنمي Wazamonogatari: Karen Ogre لقطات مميزة تظهر فيها Karen Araragi وهي تواجه وتهاجم دباً بجرأة، مقدماً نظرة مشوقة على الآرك القادم من السلسلة.",
       "youtube_id": null,
       "genres": [
-        "Supernatural",
-        "Mystery",
-        "Comedy"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -7281,6 +7452,7 @@
       ],
       "score": null,
       "isNSFW": false,
+      "is_adult": false,
       "work_info": null
     },
     {
@@ -7301,6 +7473,28 @@
       ],
       "score": null,
       "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "f94f22b1ba8296cdf823b3e7d71aae24",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUWhoWnl6VGZKdk1kc3NxRkxTZnNYSF9SLTR1V05aX1Bxb2o5UUtTMzN2QmwtaG5CRXpNZmdFNEZJRUpBczZwTnU1QVBZV1FSa0lGU1dRYjREc21mak5JUWZpTm1wN3duZjNQTm12UlJPeFRsdFE2SFhTV29OLTZwOXBmejdhNWxVbXhqUnhtSGJzbzBkZUh4ckx6cklqSV91anFuTnZnV1d1LWpGQnMwUVBneGdaMmNWeFEyYk9jM191YnA5WS05cA?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-15T01:02:00Z",
+      "published_epoch": 1797296520,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Japan Box Office: The Apothecary Diaries: The Late Lady's Treasure Debuts at No. 2 - Crunchyroll",
+      "summary_original": "Japan Box Office: The Apothecary Diaries: The Late Lady's Treasure Debuts at No. 2 Crunchyroll",
+      "title_ar": "شباك التذاكر في اليابان: The Apothecary Diaries: The Late Lady's Treasure يظهر لأول مرة في المركز الثاني - Crunchyroll",
+      "summary_ar": "شباك التذاكر في اليابان: The Apothecary Diaries: The Late Lady's Treasure يظهر لأول مرة في المركز الثاني في Crunchyroll",
+      "youtube_id": null,
+      "genres": [
+        "Adventure"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
       "work_info": null
     },
     {
@@ -7968,6 +8162,27 @@
       "youtube_id": null,
       "genres": [
         "Fantasy",
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "b3acc4a01e0fb3011cbf99efcf10bcc6",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVZZdGxhaHdqUUhwVnNpWGY5UEdNLTRaZ0t3cUE5c2pNVFVyQ2xTa05hZ3I4RWJGVDZ2dDBjMThxZGZqNGJzcFNSSTQ4OXpiVXpEWnRMb3VjelpZc0JtQ0tXS0oxWVhGTUNQR2I3NThtOV83dGVDblhVY1Z6dU94NmNUOVUzNE50YV8xb2Fzb0ZNWW1NVnFfSWdLYXc2TzJ1WE5idw?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-14T07:24:00Z",
+      "published_epoch": 1797233040,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Anjo the Mischievous Gal Anime Adaptation Announced - Crunchyroll",
+      "summary_original": "Anjo the Mischievous Gal Anime Adaptation Announced Crunchyroll",
+      "title_ar": "Anjo the Mischievous Gal Anime Adaptation يعلن Crunchyroll",
+      "summary_ar": "أعلنت Crunchyroll عن تحويل أنجو الغال المشاغبة إلى أنمي.",
+      "youtube_id": null,
+      "genres": [
         "Action"
       ],
       "score": null,
@@ -8941,177 +9156,6 @@
       "summary_original": "Yoko Hikasa, Ryōtarō Okiayu, Tomokazu Sugita join cast",
       "title_ar": "أنمي Arcanadea TV يكشف عن المزيد من الممثلين وفناني الأغاني، وسيُعرض في 9 يناير",
       "summary_ar": "ينضم يوكو هيكاسا، وريوتارو أوكيايو، وتوموكازو سوجيتا إلى فريق التمثيل",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "36e6bba430b0448ee6f4293585326b46",
-      "url": "https://www.animenewsnetwork.com/review/suikoden-the-anime/episode-10/.244687",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-11T13:30:00Z",
-      "published_epoch": 1796995800,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGH/cms/episode-review.5/244687/suikoden10.png.jpg",
-      "title_original": "Suikoden: The Anime ‒ Episode 10",
-      "summary_original": "Sometimes Suikoden asks questions like, “Can you hit the griddy before you’re late for fourth period?”",
-      "title_ar": "سويكودين: الأنمي – الحلقة 10",
-      "summary_ar": "في بعض الأحيان يطرح Suikoden أسئلة مثل، \"هل يمكنك أن تصل إلى الشبكة قبل أن تتأخر عن الفترة الرابعة؟\"",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "83730dfb288a950918becfbf272deb15",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaU85WVl0T29zMmsxRlVURzB0SUlaYzdhaVE5MXpBeldRMTdRUDI3R2ExcFJlWlZRcDFNUGM5SUlpNG1BeGtpOU1FVmtHRTA0cnNSOHFHMklONFVTdExydmUyamRZZjdlUXhuWk1xWm9hX1JlT2hSSDBFQ3VSSHYtLUVRY2dQZTBLd3gyUU5TOWxtclRWX1lEbVliWUE2LTVxcGxRX2dkSi1YZHRwazVnNHZlLXVxbnYzNHlENS0zLTBzV1AydEI3YXFiMmNNczNXS3c?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-11T13:05:00Z",
-      "published_epoch": 1796994300,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season Anime Reveals Premiere Date, Theme Songs in New Trailer - Crunchyroll",
-      "summary_original": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season Anime Reveals Premiere Date, Theme Songs in New Trailer Crunchyroll",
-      "title_ar": "لقد اكتسبت مهارة الغش في عالم آخر وأصبحت منقطع النظير في العالم الحقيقي، الموسم الثاني من الأنمي يكشف عن موعد العرض الأول والأغاني المميزة في عرض دعائي جديد - Crunchyroll",
-      "summary_ar": "لقد اكتسبت مهارة الغش في عالم آخر وأصبحت منقطع النظير في العالم الحقيقي، الموسم الثاني أيضًا من الأنمي يكشف عن تاريخ العرض الأول والأغاني المميزة في العرض الترويجي الجديد لـ Crunchyroll",
-      "youtube_id": null,
-      "genres": [
-        "Isekai",
-        "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "e20edca807302734ada23c69bdf8ebca",
-      "url": "https://www.animenewsnetwork.com/review/fx-fighter-kurumi-chan/episode-11/.244674",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-11T12:30:00Z",
-      "published_epoch": 1796992200,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI4/cms/episode-review.5/244674/fxfk111.jpg",
-      "title_original": "FX Fighter Kurumi-chan ‒ Episode 11",
-      "summary_original": "If Mochiko is my most hated character (complimentary) then Yasuko is my most liked character (also complimentary) as she's the anti-Mochiko.",
-      "title_ar": "FX Fighter كورومي تشان – الحلقة 11",
-      "summary_ar": "إذا كانت Mochiko هي الشخصية الأكثر كرهًا (مجانية) فإن Yasuko هي الشخصية الأكثر إعجابًا (مجانية أيضًا) لأنها عكس Mochiko.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "f9afa854568c516a2222bd8f2c4919bb",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/i-got-a-cheat-skill-in-another-world-season-2-2nd-video-reveals-songs-january-12-debut/.244695",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-11T11:00:00Z",
-      "published_epoch": 1796986800,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG3/encyc/A38844-2960053606.1792061772.jpg",
-      "title_original": "I Got a Cheat Skill in Another World Season 2's 2nd Video Reveals Songs, January 12 Debut",
-      "summary_original": "Leo Ieiri, RIM perform opening, ending songs",
-      "title_ar": "لقد حصلت على مهارة الغش في الفيديو الثاني للموسم الثاني من عالم آخر يكشف عن الأغاني، وسيُعرض لأول مرة في 12 يناير",
-      "summary_ar": "يقوم Leo Ieiri و RIM بأداء الأغاني الافتتاحية والنهائية",
-      "youtube_id": null,
-      "genres": [
-        "Isekai",
-        "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "9df16c02e9bb7f7c4f7d43f41e81c3fc",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/gacha-girls-corps-tv-anime-unveils-2nd-promo-video-ending-song/.244694",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-11T10:07:34Z",
-      "published_epoch": 1796983654,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gDF/youtube/Pm2ch7HuRtQ.jpg",
-      "title_original": "Gacha Girls Corps TV Anime Unveils 2nd Promo Video, Ending Song",
-      "summary_original": "Norl Fanya, Estel, Shisuha Alvy perform ending theme",
-      "title_ar": "يكشف Gacha Girls Corps TV Anime عن الفيديو الترويجي الثاني وأغنية النهاية",
-      "summary_ar": "نورل فانيا، إستل، شيسوها ألفي يؤديون موضوع النهاية",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "c2aa3686ddf091bc8f6b688950f83416",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/hikaru-nakamura-black-night-parade-manga-gets-tv-anime-in-2027/.244692",
-      "source": "Anime News Network",
-      "category": "manga",
-      "published_at": "2026-12-11T09:27:49Z",
-      "published_epoch": 1796981269,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGF/youtube/Zp-ccE0UBpc.jpg",
-      "title_original": "Hikaru Nakamura's Black Night Parade Manga Gets TV Anime in 2027",
-      "summary_original": "Kazuki Ura, Yuichi Nakamura star in comedy about Santa for naughty kids from Liden Films",
-      "title_ar": "مانغا Black Night Parade للمخرج هيكارو ناكامورا تحصل على أنمي تلفزيوني في عام 2027",
-      "summary_ar": "كازوكي أورا، يويتشي ناكامورا يلعب دور البطولة في الفيلم الكوميدي عن سانتا للأطفال المشاغبين من شركة Liden Films",
-      "youtube_id": null,
-      "genres": [
-        "Comedy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "f06591c8023948688bdeee706ea75e8f",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/a-reincarnated-witch-spells-doom-manga-gets-tv-anime-in-2027/.244689",
-      "source": "Anime News Network",
-      "category": "manga",
-      "published_at": "2026-12-11T09:00:47Z",
-      "published_epoch": 1796979647,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/cms/news.10/244689/reincarnated-witch-teaser-visual.jpg",
-      "title_original": "A Reincarnated Witch Spells Doom Manga Gets TV Anime in 2027",
-      "summary_original": "Atelier Peuplier animates Tail Yuzuhara's story of girl reincarnated with only destructive spells",
-      "title_ar": "A Reincarnated Witch Spells Doom Manga تحصل على أنمي تلفزيوني في عام 2027",
-      "summary_ar": "يقوم Atelier Peuplier بتحريك قصة Tail Yuzuhara عن الفتاة التي تتجسد من جديد بنوبات مدمرة فقط",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy",
-        "Isekai"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "d6d3a4e0df2b8e0e699ad3d1b67e6f6b",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/shinji-mikami-unbound-studio-reveals-project-sanguis-2-more-games/.244673",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-11T07:21:09Z",
-      "published_epoch": 1796973669,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g8D/youtube/BFFgYhD5ZXA.jpg",
-      "title_original": "Shinji Mikami's Unbound Studio Reveals Project Sanguis, 2 More Games",
-      "summary_original": "LUFONA: Lior's Nocturn 3D action-puzzle game from director Sosuke Honda debuts next year",
-      "title_ar": "يكشف استوديو Shinji Mikami's Unbound عن مشروع Sanguis ولعبتين إضافيتين",
-      "summary_ar": "LUFONA: لعبة Lior's Nocturn 3D من إخراج المخرج سوسوكي هوندا ستظهر لأول مرة في العام المقبل",
       "youtube_id": null,
       "genres": [
         "Action"

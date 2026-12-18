@@ -691,8 +691,8 @@
       "missing": [
         "description"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:221148": {
       "title": "Daechung Yeonaehadaga",
@@ -702,8 +702,8 @@
       "missing": [
         "description"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:221147": {
       "title": "Sokkupchinguwa Ieojineun Bangbeop",
@@ -713,8 +713,8 @@
       "missing": [
         "description"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:221146": {
       "title": "Jillyosirui Yeongeopsawon",
@@ -724,8 +724,8 @@
       "missing": [
         "description"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:203651": {
       "title": "Code Geass: Hoshi Oi no Aspal",
@@ -735,8 +735,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:188940": {
       "title": "Gifted",
@@ -746,8 +746,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:213020": {
       "title": "Juuheisou-gata Joshikousei",
@@ -757,7 +757,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:184756": {
@@ -768,7 +768,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     }
   }
