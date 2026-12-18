@@ -6,12 +6,13 @@ import json
 import logging
 import os
 import re
+import threading
 import time
 import warnings
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from typing import Any
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 
 import feedparser
 import requests
@@ -280,7 +281,43 @@ def extract_entry_image(entry: Any, entry_url: str) -> str | None:
     return None
 
 
-def fetch_og_image(session: requests.Session, article_url: str) -> str | None:
+_BLOCKED_OG_HOSTS: set[str] = set()
+_BLOCKED_OG_LOCK = threading.Lock()
+_GENERIC_SUMMARY_RE = re.compile(
+    r"(?:^(?:read\s+more|view\s+the\s+full\s+article|continue\s+reading)\b|"
+    r"\bNew\s+.{1,40}\s+(?:release|announcement)\s+on\s+AniList\b|"
+    r"إصدار\s+جديد(?:\s+س[ُ]?\s*جل)?\s+على\s+AniList)",
+    re.IGNORECASE,
+)
+
+
+def _is_generic_or_missing_summary(summary: str | None, title: str = "") -> bool:
+    cleaned = str(summary or "").strip()
+    if not cleaned or len(cleaned) < 45:
+        return True
+    if _GENERIC_SUMMARY_RE.search(cleaned):
+        return True
+    t_clean = str(title or "").strip().lower()
+    if t_clean and (cleaned.lower() == t_clean or cleaned.lower() in t_clean):
+        return True
+    return False
+
+
+def fetch_og_metadata(
+    session: requests.Session,
+    article_url: str,
+    *,
+    need_image: bool = True,
+    need_description: bool = False,
+) -> tuple[str | None, str | None]:
+    """Fetch og:image and/or og:description with timeout<=4s, max 64KB read, and 403/429 host blocking."""
+    if not need_image and not need_description:
+        return None, None
+    host = urlparse(article_url).netloc.lower()
+    if host:
+        with _BLOCKED_OG_LOCK:
+            if host in _BLOCKED_OG_HOSTS:
+                return None, None
     try:
         response = session.get(
             article_url,
@@ -288,27 +325,61 @@ def fetch_og_image(session: requests.Session, article_url: str) -> str | None:
             timeout=4,
             stream=True,
         )
+        if response.status_code in (403, 429):
+            if host:
+                with _BLOCKED_OG_LOCK:
+                    _BLOCKED_OG_HOSTS.add(host)
+            return None, None
         response.raise_for_status()
         content = b""
-        for i, chunk in enumerate(response.iter_content(chunk_size=8192)):
-            if i >= 3:
+        for chunk in response.iter_content(chunk_size=8192):
+            if not chunk:
+                continue
+            remaining = 65536 - len(content)
+            if remaining <= 0:
                 break
-            content += chunk
+            content += chunk[:remaining]
+            if len(content) >= 65536:
+                break
         soup = BeautifulSoup(content, "html.parser")
-        for attr_key, attr_val in (
-            ("property", "og:image"),
-            ("name", "og:image"),
-            ("name", "twitter:image"),
-            ("property", "twitter:image"),
-        ):
-            meta = soup.find("meta", attrs={attr_key: re.compile(rf"^{re.escape(attr_val)}$", re.I)})
-            if meta and meta.get("content"):
-                resolved = urljoin(article_url, str(meta["content"]).strip())
-                if is_valid_image_url(resolved):
-                    return resolved
+        img_out: str | None = None
+        desc_out: str | None = None
+        if need_image:
+            for attr_key, attr_val in (
+                ("property", "og:image"),
+                ("name", "og:image"),
+                ("name", "twitter:image"),
+                ("property", "twitter:image"),
+            ):
+                meta = soup.find("meta", attrs={attr_key: re.compile(rf"^{re.escape(attr_val)}$", re.I)})
+                if meta and meta.get("content"):
+                    resolved = urljoin(article_url, str(meta["content"]).strip())
+                    if is_valid_image_url(resolved):
+                        img_out = resolved
+                        break
+        if need_description:
+            for attr_key, attr_val in (
+                ("property", "og:description"),
+                ("name", "og:description"),
+                ("name", "twitter:description"),
+                ("property", "twitter:description"),
+                ("name", "description"),
+            ):
+                meta = soup.find("meta", attrs={attr_key: re.compile(rf"^{re.escape(attr_val)}$", re.I)})
+                if meta and meta.get("content"):
+                    candidate = clean_summary(str(meta["content"]))
+                    if not _is_generic_or_missing_summary(candidate):
+                        desc_out = candidate
+                        break
+        return img_out, desc_out
     except Exception as exc:
-        logger.debug("Could not extract og:image from %s: %s", article_url, exc)
-    return None
+        logger.debug("Could not extract OG metadata from %s: %s", article_url, exc)
+    return None, None
+
+
+def fetch_og_image(session: requests.Session, article_url: str) -> str | None:
+    img_out, _ = fetch_og_metadata(session, article_url, need_image=True, need_description=False)
+    return img_out
 
 
 def extract_youtube_id(*texts: str) -> str | None:
@@ -367,6 +438,9 @@ _ANILIST_MEDIA_FIELDS = """
   episodes
   chapters
   status
+  startDate { year month day }
+  endDate { year month day }
+  nextAiringEpisode { episode airingAt }
   averageScore
   coverImage { extraLarge large }
   genres
@@ -374,6 +448,23 @@ _ANILIST_MEDIA_FIELDS = """
   trailer { id site }
   studios(isMain: true) { nodes { name } }
   staff(perPage: 3) { edges { role node { name { full } } } }
+  relations {
+    edges {
+      relationType(version: 2)
+      node {
+        id
+        idMal
+        siteUrl
+        type
+        format
+        status
+        startDate { year month day }
+        endDate { year month day }
+        nextAiringEpisode { episode airingAt }
+        title { english romaji native }
+      }
+    }
+  }
 """
 
 
@@ -411,6 +502,204 @@ def _is_plausible_title_match(search_title: str, title_en: str | None, title_rom
             if overlap >= 0.5:
                 return True
     return False
+
+
+_SEASON_WORD_MAP = {
+    "2nd": 2, "second": 2, "ii": 2, "الثاني": 2, "الثانية": 2,
+    "3rd": 3, "third": 3, "iii": 3, "الثالث": 3, "الثالثة": 3,
+    "4th": 4, "fourth": 4, "iv": 4, "الرابع": 4, "الرابعة": 4,
+    "5th": 5, "fifth": 5, "v": 5, "الخامس": 5, "الخامسة": 5,
+}
+_SEASON_NUM_RE = re.compile(
+    r"(?:\b(?:season|s|part|cour)\s*(\d{1,2})\b|"
+    r"\b(\d{1,2})(?:st|nd|rd|th)\s+(?:season|cour)\b|"
+    r"\b(II|III|IV)\b|"
+    r"(?:الموسم|الجزء)\s+(الثاني|الثالث|الرابع|الخامس|الثانية|الثالثة))",
+    re.IGNORECASE,
+)
+_SEQUEL_TOKEN_RE = re.compile(
+    r"\b(?:sequel|new\s+season|next\s+season|continuation|2nd\s+season|3rd\s+season)\b|"
+    r"(?:موسم\s+جديد|تتمة)",
+    re.IGNORECASE,
+)
+_ANNOUNCEMENT_TOKEN_RE = re.compile(
+    r"\b(?:pv|trailer|teaser|premiere[sd]?|debut[sd]?|announces?|announced|reveals?|revealed|"
+    r"key\s+visual|green-?lit|adaptation\s+announced|streams?\s+trailer)\b|"
+    r"(?:الفيديو\s+الترويجي|عرض\s+ترويجي|العرض\s+التشويقي|إعلان|موعد\s+العرض)",
+    re.IGNORECASE,
+)
+_YEAR_RE = re.compile(r"\b(202[0-9]|203[0-5])\b")
+
+
+def parse_headline_fingerprint(headline: str) -> dict[str, Any]:
+    """Parse season/part/sequel, media format, year, and announcement cues from a headline."""
+    text = str(headline or "").strip()
+    season_num: int | None = None
+    for m in _SEASON_NUM_RE.finditer(text):
+        for g in m.groups():
+            if not g:
+                continue
+            g_low = g.lower()
+            if g_low.isdigit():
+                val = int(g_low)
+                if 1 <= val <= 20:
+                    season_num = max(season_num or 0, val)
+            elif g_low in _SEASON_WORD_MAP:
+                season_num = max(season_num or 0, _SEASON_WORD_MAP[g_low])
+
+    is_sequel = bool((season_num and season_num >= 2) or _SEQUEL_TOKEN_RE.search(text))
+
+    media_format: str | None = None
+    low = text.lower()
+    if re.search(r"\b(?:movie|film|theatrical)\b|فيلم", low):
+        media_format = "MOVIE"
+    elif re.search(r"\b(?:light\s+novel|web\s+novel|ranobe)\b|رواية\s+خفيفة", low):
+        media_format = "NOVEL"
+    elif re.search(r"\b(?:manhwa|webtoon)\b|مانهوا", low):
+        media_format = "MANHWA"
+    elif re.search(r"\bmanga\b|مانغا|مانجا", low):
+        media_format = "MANGA"
+    elif re.search(r"\b(?:anime|donghua|ova|ona|tv\s+series)\b|أنمي|انمي|دونغهوا", low):
+        media_format = "ANIME"
+
+    year_match = _YEAR_RE.search(text)
+    year = int(year_match.group(1)) if year_match else None
+    is_announcement = bool(_ANNOUNCEMENT_TOKEN_RE.search(text))
+
+    return {
+        "season_num": season_num,
+        "is_sequel": is_sequel,
+        "media_format": media_format,
+        "year": year,
+        "is_announcement": is_announcement,
+    }
+
+
+def _parse_anilist_date(date_obj: dict[str, Any] | None) -> tuple[int, int, int] | None:
+    if not isinstance(date_obj, dict):
+        return None
+    y = date_obj.get("year")
+    if not isinstance(y, int) or y <= 0:
+        return None
+    m = date_obj.get("month")
+    d = date_obj.get("day")
+    return (y, int(m) if isinstance(m, int) and m > 0 else 1, int(d) if isinstance(d, int) and d > 0 else 1)
+
+
+def _jikan_status_agrees(anilist_status: str | None, jikan_status: str | None) -> bool:
+    if not anilist_status or not jikan_status:
+        return True
+    al = str(anilist_status).upper()
+    jk = str(jikan_status).lower()
+    if al == "FINISHED":
+        return "finished" in jk or "complete" in jk
+    if al == "RELEASING":
+        return "airing" in jk or "publishing" in jk or "current" in jk
+    if al == "NOT_YET_RELEASED":
+        return "not yet" in jk or "upcoming" in jk
+    return True
+
+
+def verify_work_metadata(
+    work_info: dict[str, Any],
+    headline: str,
+    *,
+    media_raw: dict[str, Any] | None = None,
+    jikan_status: str | None = None,
+    today: tuple[int, int, int] | None = None,
+    direct_id_match: bool = False,
+) -> dict[str, Any]:
+    """Fail-closed verification gate: emit match_confidence, status_verified, and trailer_verified."""
+    if today is None:
+        now = datetime.now(timezone.utc)
+        today = (now.year, now.month, now.day)
+
+    fp = parse_headline_fingerprint(headline)
+    search_title = extract_series_title(headline)
+    q_norm = normalize_title_for_cache(search_title)
+
+    confidence = 1.0 if direct_id_match else 0.0
+    if not direct_id_match and q_norm:
+        best_sim = 0.0
+        for cand in (work_info.get("title_en"), work_info.get("title_romaji")):
+            c_norm = normalize_title_for_cache(cand or "")
+            if not c_norm:
+                continue
+            if q_norm == c_norm:
+                best_sim = 0.95
+                break
+            if q_norm in c_norm or c_norm in q_norm:
+                best_sim = max(best_sim, 0.85)
+            else:
+                best_sim = max(best_sim, difflib.SequenceMatcher(None, q_norm, c_norm).ratio())
+        confidence = best_sim
+
+    wi_fmt = str(work_info.get("format") or "").upper()
+    fp_fmt = fp.get("media_format")
+    if fp_fmt == "MOVIE" and wi_fmt and wi_fmt != "MOVIE":
+        confidence -= 0.25
+    elif fp_fmt == "NOVEL" and wi_fmt and wi_fmt not in ("NOVEL",):
+        confidence -= 0.25
+    elif fp_fmt in ("MANGA", "MANHWA") and wi_fmt in ("TV", "MOVIE", "OVA", "ONA"):
+        confidence -= 0.25
+
+    start_date = _parse_anilist_date((media_raw or {}).get("startDate"))
+    end_date = _parse_anilist_date((media_raw or {}).get("endDate"))
+    next_airing = (media_raw or {}).get("nextAiringEpisode")
+
+    if fp.get("year") and start_date and abs(int(fp["year"]) - start_date[0]) > 1:
+        confidence -= 0.25
+
+    raw_status = str(work_info.get("status") or "").upper()
+    has_contradiction = False
+    status_verified = False
+
+    # Cross-check status using actual dates + sources compared to today
+    if start_date and start_date > today:
+        work_info["status"] = "NOT_YET_RELEASED"
+        status_verified = True
+    elif isinstance(next_airing, dict) and next_airing.get("episode"):
+        work_info["status"] = "RELEASING"
+        status_verified = True
+    elif raw_status == "FINISHED" or (end_date and end_date < today):
+        # Contradiction check: PV/trailer/premiere/Season 2+ cannot be stamped FINISHED on Season 1
+        if fp.get("is_sequel") or fp.get("is_announcement"):
+            # If headline explicitly targets Season 2+ or PV/trailer/premiere, fail closed unless title itself shows Season 2+
+            title_combined = f"{work_info.get('title_en') or ''} {work_info.get('title_romaji') or ''}"
+            target_fp = parse_headline_fingerprint(title_combined)
+            if fp.get("season_num") and target_fp.get("season_num") == fp.get("season_num") and not fp.get("is_announcement"):
+                status_verified = _jikan_status_agrees("FINISHED", jikan_status)
+            else:
+                has_contradiction = True
+                status_verified = False
+                confidence -= 0.35
+        else:
+            if _jikan_status_agrees("FINISHED", jikan_status):
+                work_info["status"] = "FINISHED"
+                status_verified = True
+            else:
+                has_contradiction = True
+                status_verified = False
+                confidence -= 0.25
+    elif raw_status in ("NOT_YET_RELEASED", "RELEASING"):
+        if _jikan_status_agrees(raw_status, jikan_status):
+            status_verified = True
+        else:
+            has_contradiction = True
+            status_verified = False
+            confidence -= 0.2
+
+    confidence = max(0.0, min(1.0, round(confidence, 2)))
+    if confidence < 0.6:
+        status_verified = False
+
+    trailer_url = work_info.get("trailer_url")
+    trailer_verified = bool(trailer_url and confidence >= 0.7 and status_verified and not has_contradiction)
+
+    work_info["match_confidence"] = confidence
+    work_info["status_verified"] = bool(status_verified)
+    work_info["trailer_verified"] = bool(trailer_verified)
+    return work_info
 
 
 def _extract_studio_or_author(media: dict[str, Any]) -> str | None:
@@ -461,7 +750,8 @@ def _build_work_info_from_anilist(media: dict[str, Any]) -> dict[str, Any]:
     )
 
     avg_score = media.get("averageScore")
-    anilist_score = round(float(avg_score) / 10.0, 1) if isinstance(avg_score, (int, float)) else None
+    valid_avg = isinstance(avg_score, (int, float)) and avg_score > 0
+    anilist_score = round(float(avg_score) / 10.0, 1) if valid_avg else None
 
     return {
         "anilist_id": anilist_id,
@@ -473,7 +763,7 @@ def _build_work_info_from_anilist(media: dict[str, Any]) -> dict[str, Any]:
         "episodes": media.get("episodes"),
         "chapters": media.get("chapters"),
         "status": media.get("status") or None,
-        "score": avg_score,
+        "score": avg_score if valid_avg else None,
         "anilist_score": anilist_score,
         "studio_or_author": _extract_studio_or_author(media),
         "cover_image": cover_img,
@@ -510,8 +800,9 @@ def _build_work_info_from_jikan(item: dict[str, Any], endpoint: str) -> dict[str
     elif authors and isinstance(authors[0], dict):
         studio_or_author = authors[0].get("name")
     raw_score = item.get("score")
-    score = round(raw_score * 10) if isinstance(raw_score, (int, float)) else None
-    mal_score = round(float(raw_score), 1) if isinstance(raw_score, (int, float)) else None
+    valid_raw = isinstance(raw_score, (int, float)) and raw_score > 0
+    score = round(raw_score * 10) if valid_raw else None
+    mal_score = round(float(raw_score), 1) if valid_raw else None
     mal_id = item.get("mal_id")
     mal_url = item.get("url") or (f"https://myanimelist.net/{endpoint}/{mal_id}" if mal_id else None)
     trailer_obj = item.get("trailer") or {}
@@ -554,6 +845,116 @@ def extract_series_title(headline: str) -> str:
     if split_match and split_match.start() >= 4:
         text = text[: split_match.start()].strip(" :,-–—")
     return text[:90].strip()
+
+
+def _pick_best_anilist_candidate(
+    media_list: list[dict[str, Any]],
+    search_title: str,
+    headline: str,
+) -> dict[str, Any] | None:
+    """Pick the best plausible AniList candidate matching headline fingerprint."""
+    fp = parse_headline_fingerprint(headline)
+    best: dict[str, Any] | None = None
+    best_score = -1.0
+    for candidate in media_list:
+        if not isinstance(candidate, dict):
+            continue
+        t_obj = candidate.get("title") or {}
+        if not _is_plausible_title_match(search_title, t_obj.get("english"), t_obj.get("romaji")):
+            continue
+        score = 0.0
+        fmt = str(candidate.get("format") or "").upper()
+        status = str(candidate.get("status") or "").upper()
+        if fp.get("media_format") == "MOVIE" and fmt == "MOVIE":
+            score += 2.0
+        elif fp.get("media_format") == "NOVEL" and fmt == "NOVEL":
+            score += 2.0
+        if fp.get("is_sequel") or fp.get("is_announcement"):
+            if status in ("NOT_YET_RELEASED", "RELEASING"):
+                score += 2.5
+            cand_titles = f"{t_obj.get('english') or ''} {t_obj.get('romaji') or ''}"
+            cand_fp = parse_headline_fingerprint(cand_titles)
+            if fp.get("season_num") and cand_fp.get("season_num") == fp["season_num"]:
+                score += 3.0
+        if fp.get("year"):
+            sd = _parse_anilist_date(candidate.get("startDate"))
+            if sd and sd[0] == fp["year"]:
+                score += 2.0
+        if score > best_score:
+            best_score = score
+            best = candidate
+    return best
+
+
+def _resolve_sequel_from_anilist_media(
+    entry: dict[str, Any],
+    headline: str,
+    inferred_type: str | None,
+) -> dict[str, Any]:
+    """If headline targets a newer season/sequel or announcement on a FINISHED entry, traverse SEQUEL relations."""
+    fp = parse_headline_fingerprint(headline)
+    if not (fp.get("is_sequel") or fp.get("is_announcement")):
+        return entry
+    if str(entry.get("status") or "").upper() != "FINISHED":
+        return entry
+
+    target_season = fp.get("season_num") or 2
+    current = entry
+    visited: set[int] = {int(entry["id"])} if entry.get("id") else set()
+    hops = 0
+    max_hops = max(1, min(3, target_season - 1))
+
+    while hops < max_hops:
+        edges = ((current.get("relations") or {}).get("edges") or [])
+        sequel_node: dict[str, Any] | None = None
+        for edge in edges:
+            if not isinstance(edge, dict):
+                continue
+            if str(edge.get("relationType") or "").upper() != "SEQUEL":
+                continue
+            node = edge.get("node")
+            if not isinstance(node, dict) or not node.get("id"):
+                continue
+            if int(node["id"]) in visited:
+                continue
+            if inferred_type and node.get("type") and str(node["type"]).upper() != inferred_type:
+                continue
+            sequel_node = node
+            break
+
+        if not sequel_node:
+            break
+
+        visited.add(int(sequel_node["id"]))
+        hops += 1
+        # Fetch full metadata for the sequel node
+        try:
+            q = f"""
+            query ($id: Int) {{
+              Media(id: $id) {{
+                {_ANILIST_MEDIA_FIELDS}
+              }}
+            }}
+            """
+            resp = requests.post(
+                "https://graphql.anilist.co",
+                headers={**HEADERS, "Content-Type": "application/json", "Accept": "application/json"},
+                json={"query": q, "variables": {"id": int(sequel_node["id"])}},
+                timeout=REQUEST_TIMEOUT,
+            )
+            if resp.status_code == 200:
+                full_seq = (resp.json().get("data") or {}).get("Media")
+                if isinstance(full_seq, dict):
+                    current = full_seq
+                    if str(current.get("status") or "").upper() in ("NOT_YET_RELEASED", "RELEASING"):
+                        break
+                    continue
+        except Exception:
+            pass
+        current = sequel_node
+        break
+
+    return current
 
 
 def fetch_anilist_metadata(
@@ -621,7 +1022,7 @@ def fetch_anilist_metadata(
 
             query = f"""
             query ($search: String, $type: MediaType) {{
-              Page(perPage: 1) {{
+              Page(perPage: 5) {{
                 media(search: $search, type: $type, sort: SEARCH_MATCH) {{
                   {_ANILIST_MEDIA_FIELDS}
                 }}
@@ -650,18 +1051,24 @@ def fetch_anilist_metadata(
                 resp.raise_for_status()
                 media_list = (resp.json().get("data") or {}).get("Page", {}).get("media", [])
             if media_list:
-                candidate = media_list[0]
-                t_obj = candidate.get("title") or {}
-                if _is_plausible_title_match(search_title, t_obj.get("english"), t_obj.get("romaji")):
-                    entry = candidate
+                candidate = _pick_best_anilist_candidate(media_list, search_title, title)
+                if candidate:
+                    entry = _resolve_sequel_from_anilist_media(candidate, title, inferred_type)
 
         if entry:
             work_info = _build_work_info_from_anilist(entry)
+            verify_work_metadata(
+                work_info,
+                title,
+                media_raw=entry,
+                direct_id_match=bool(anilist_id or mal_id),
+            )
             return {
                 "work_info": work_info,
                 "image": work_info["cover_image"],
                 "genres": work_info["genres"],
                 "is_adult": work_info["is_adult"],
+                "_media_raw": entry,
             }
     except Exception as exc:
         logger.debug("AniList metadata lookup failed for '%s': %s", title, exc)
@@ -778,6 +1185,7 @@ def fetch_anilist_metadata_batch(
                     if not _is_plausible_title_match(search_title, t_obj.get("english"), t_obj.get("romaji")):
                         continue
                 work_info = _build_work_info_from_anilist(media)
+                verify_work_metadata(work_info, full_title, media_raw=media, direct_id_match=True)
                 key = str(spec.get("key") or alias)
                 results[key] = {
                     "work_info": work_info,
@@ -961,14 +1369,70 @@ def _metadata_work_key(wi: dict[str, Any] | None, fallback_title: str = "") -> s
 
 
 def _merge_work_info_non_destructive(target: dict[str, Any], incoming: dict[str, Any]) -> None:
-    """Merge incoming work_info fields without overwriting existing non-null mal_score/description/description_ar."""
-    preserve_existing = {"mal_score", "anilist_score", "description", "description_ar", "imdb_score", "imdb_url"}
+    """Merge incoming work_info fields without overwriting existing non-null scores/descriptions."""
+    preserve_existing = {"mal_score", "anilist_score", "imdb_score", "score", "description", "description_ar", "imdb_url"}
+    score_fields = {"mal_score", "anilist_score", "imdb_score", "score"}
     for k, v in incoming.items():
         if v in (None, "", []):
             continue
-        if k in preserve_existing and target.get(k) not in (None, "", []):
+        if k in score_fields and (not isinstance(v, (int, float)) or v <= 0):
+            continue
+        if k in preserve_existing and target.get(k) not in (None, "", [], 0, 0.0):
             continue
         target[k] = v
+
+
+def _enrich_all_ratings(
+    wi: dict[str, Any],
+    category: str,
+    omdb_cache: dict[str, dict[str, Any]],
+    *,
+    media_type: str | None = None,
+) -> tuple[bool, str | None]:
+    """Populate anilist_score, mal_score, and imdb_score together without overwriting >0 scores."""
+    omdb_dirty = False
+    jikan_status: str | None = None
+    wi_type = _infer_media_kind(category, wi.get("format"), wi.get("anilist_url") or wi.get("mal_url"), media_type)
+
+    if wi.get("anilist_score") in (None, 0, 0.0) and (wi.get("anilist_id") or wi.get("mal_id")):
+        al_meta = fetch_anilist_metadata(
+            "",
+            category=category,
+            anilist_id=wi.get("anilist_id"),
+            mal_id=None if wi.get("anilist_id") else wi.get("mal_id"),
+            media_type=wi_type.upper(),
+        )
+        if al_meta and isinstance(al_meta.get("work_info"), dict):
+            _merge_work_info_non_destructive(wi, al_meta["work_info"])
+
+    if wi.get("mal_score") in (None, 0, 0.0):
+        jikan_title = wi.get("title_en") or wi.get("title_romaji") or ""
+        if wi.get("mal_id") or jikan_title:
+            jk_meta = fetch_jikan_metadata(
+                jikan_title,
+                category=category,
+                mal_id=wi.get("mal_id"),
+                media_type=wi_type,
+                canonical_title=jikan_title or None,
+            )
+            if jk_meta and isinstance(jk_meta.get("work_info"), dict):
+                jikan_status = jk_meta["work_info"].get("status")
+                _merge_work_info_non_destructive(wi, jk_meta["work_info"])
+        if wi.get("mal_id") and wi.get("mal_score") in (None, 0, 0.0):
+            shiki = fetch_shikimori_score(int(wi["mal_id"]), media_kind=wi_type)
+            if shiki:
+                _merge_work_info_non_destructive(wi, shiki)
+
+    omdb_title = wi.get("title_en") or wi.get("title_romaji")
+    if omdb_title and wi.get("imdb_score") in (None, 0, 0.0):
+        before_len = len(omdb_cache)
+        omdb_res = fetch_omdb_rating(omdb_title, cache=omdb_cache)
+        if len(omdb_cache) != before_len:
+            omdb_dirty = True
+        if omdb_res:
+            _merge_work_info_non_destructive(wi, omdb_res)
+
+    return omdb_dirty, jikan_status
 
 
 def _update_pending_retry(
@@ -1153,27 +1617,15 @@ def resolve_official_metadata(cached_posters: dict[str, str], items: list[dict[s
             target_item = items_by_wkey.get(wkey)
             wi = dict(target_item["work_info"]) if target_item else {"anilist_id": al_id, "mal_id": mal_id, "title_en": title_q}
             m_kind = _infer_media_kind(cat, wi.get("format"), wi.get("anilist_url") or wi.get("mal_url"))
-            if (not wi.get("description") or wi.get("anilist_score") is None) and al_id:
-                al_meta = fetch_anilist_metadata("", category=cat, anilist_id=al_id, media_type=m_kind.upper())
-                if al_meta and al_meta.get("work_info"):
-                    _merge_work_info_non_destructive(wi, al_meta["work_info"])
-            if mal_id and (wi.get("mal_score") is None or not wi.get("description")):
-                jk_meta = fetch_jikan_metadata("", category=cat, mal_id=mal_id, media_type=m_kind)
-                if jk_meta and jk_meta.get("work_info"):
-                    _merge_work_info_non_destructive(wi, jk_meta["work_info"])
-                if wi.get("mal_score") is None:
-                    shiki = fetch_shikimori_score(int(mal_id), media_kind=m_kind)
-                    if shiki:
-                        _merge_work_info_non_destructive(wi, shiki)
-            omdb_t = wi.get("title_en") or wi.get("title_romaji") or title_q
-            if omdb_t and wi.get("imdb_score") is None:
-                before_len = len(omdb_cache)
-                omdb_res = fetch_omdb_rating(omdb_t, cache=omdb_cache)
-                if len(omdb_cache) != before_len:
-                    omdb_dirty = True
-                if omdb_res:
-                    wi["imdb_score"] = omdb_res["imdb_score"]
-                    wi["imdb_url"] = omdb_res["imdb_url"]
+            retry_omdb_dirty, retry_jk_status = _enrich_all_ratings(wi, cat, omdb_cache, media_type=m_kind)
+            if retry_omdb_dirty:
+                omdb_dirty = True
+            verify_work_metadata(
+                wi,
+                (target_item.get("title_original") or target_item.get("title") or title_q) if target_item else title_q,
+                jikan_status=retry_jk_status,
+                direct_id_match=bool(al_id or mal_id),
+            )
             if target_item:
                 target_item["work_info"] = wi
             if _update_pending_retry(metadata_cache, wi, cat, omdb_cache, title_q):
@@ -1250,36 +1702,18 @@ def resolve_official_metadata(cached_posters: dict[str, str], items: list[dict[s
                         meta["is_adult"] = meta.get("is_adult", False) or jikan_meta.get("is_adult", False)
                         if meta.get("work_info") and jikan_meta.get("work_info"):
                             _merge_work_info_non_destructive(meta["work_info"], jikan_meta["work_info"])
-            elif meta.get("work_info") and meta["work_info"].get("mal_score") is None:
-                wi = meta["work_info"]
-                wi_type = _infer_media_kind(category, wi.get("format"), wi.get("anilist_url") or wi.get("mal_url"), media_type)
-                jikan_title = wi.get("title_en") or wi.get("title_romaji") or ""
-                jikan_meta = fetch_jikan_metadata(
-                    jikan_title,
-                    category=category,
-                    mal_id=wi.get("mal_id"),
-                    media_type=wi_type,
-                    canonical_title=jikan_title or None,
-                )
-                if jikan_meta and jikan_meta.get("work_info"):
-                    _merge_work_info_non_destructive(wi, jikan_meta["work_info"])
-
             if meta and meta.get("work_info"):
                 wi = meta["work_info"]
-                if wi.get("mal_id") and wi.get("mal_score") is None:
-                    wi_type = _infer_media_kind(category, wi.get("format"), wi.get("anilist_url") or wi.get("mal_url"), media_type)
-                    shiki = fetch_shikimori_score(int(wi["mal_id"]), media_kind=wi_type)
-                    if shiki:
-                        _merge_work_info_non_destructive(wi, shiki)
-                omdb_title = wi.get("title_en") or wi.get("title_romaji")
-                if omdb_title and wi.get("imdb_score") is None:
-                    before_len = len(omdb_cache)
-                    omdb_res = fetch_omdb_rating(omdb_title, cache=omdb_cache)
-                    if len(omdb_cache) != before_len:
-                        omdb_dirty = True
-                    if omdb_res:
-                        wi["imdb_score"] = omdb_res["imdb_score"]
-                        wi["imdb_url"] = omdb_res["imdb_url"]
+                enrich_omdb_dirty, jk_status = _enrich_all_ratings(wi, category, omdb_cache, media_type=media_type)
+                if enrich_omdb_dirty:
+                    omdb_dirty = True
+                verify_work_metadata(
+                    wi,
+                    title,
+                    media_raw=meta.get("_media_raw"),
+                    jikan_status=jk_status,
+                    direct_id_match=bool(anilist_id or mal_id),
+                )
                 if _update_pending_retry(metadata_cache, wi, category, omdb_cache, title):
                     meta_dirty = True
 
@@ -1340,12 +1774,20 @@ def parse_rss_content(
             continue
 
         raw_summary = entry.get("summary") or ""
-        if not raw_summary and entry.get("content"):
-            first_content = entry["content"][0]
-            if isinstance(first_content, dict):
-                raw_summary = first_content.get("value") or ""
-
         summary_original = clean_summary(raw_summary)
+        if _is_generic_or_missing_summary(summary_original, title_original):
+            encoded_val = ""
+            if entry.get("content"):
+                first_content = entry["content"][0]
+                if isinstance(first_content, dict):
+                    encoded_val = first_content.get("value") or ""
+            elif entry.get("content_encoded"):
+                encoded_val = entry.get("content_encoded") or ""
+            if encoded_val:
+                encoded_clean = clean_summary(encoded_val)
+                if encoded_clean and not _is_generic_or_missing_summary(encoded_clean, title_original):
+                    raw_summary = encoded_val
+                    summary_original = encoded_clean
 
         entry_tags = entry.get("tags", [])
         tag_names = [
@@ -1532,6 +1974,7 @@ def fetch_anilist_announcements() -> list[dict[str, Any]]:
                     category=category,
                 )
                 work_info = _build_work_info_from_anilist(media)
+                verify_work_metadata(work_info, full_title, media_raw=media, direct_id_match=True)
                 articles.append({
                     "id": compute_article_id(site_url),
                     "url": site_url,
@@ -1608,7 +2051,9 @@ def purge_old_articles(articles: list[dict[str, Any]], max_age_seconds: int) -> 
     kept = []
     purged = 0
     for article in articles:
-        epoch = article.get("published_epoch", 0)
+        epoch = article.get("published_epoch") or 0
+        if not epoch and article.get("published_at"):
+            epoch, _ = parse_to_utc_epoch(str(article.get("published_at")))
         if epoch and epoch < cutoff:
             purged += 1
             continue
@@ -1616,6 +2061,89 @@ def purge_old_articles(articles: list[dict[str, Any]], max_age_seconds: int) -> 
     if purged:
         logger.info("Purged %d articles older than %d hours", purged, max_age_seconds // 3600)
     return kept
+
+
+def repair_suspicious_work_info(
+    articles: list[dict[str, Any]],
+    max_repairs: int = 12,
+) -> int:
+    """Capped self-healing pass for existing mismatched or unverified work_info records."""
+    repaired = 0
+    omdb_cache = load_omdb_cache()
+    omdb_dirty = False
+
+    for art in articles:
+        if repaired >= max_repairs:
+            break
+        wi = art.get("work_info")
+        if not isinstance(wi, dict):
+            continue
+        title = art.get("title_original") or art.get("title") or ""
+        fp = parse_headline_fingerprint(title)
+        is_contradictory = (
+            str(wi.get("status") or "").upper() == "FINISHED"
+            and (fp.get("is_sequel") or fp.get("is_announcement"))
+        )
+        needs_verification = "status_verified" not in wi or "trailer_verified" not in wi or "match_confidence" not in wi
+        missing_scores = (
+            (wi.get("anilist_score") in (None, 0, 0.0) and (wi.get("anilist_id") or wi.get("mal_id")))
+            or (wi.get("mal_score") in (None, 0, 0.0) and (wi.get("mal_id") or wi.get("title_en") or wi.get("title_romaji")))
+        )
+        if not (is_contradictory or needs_verification or missing_scores):
+            continue
+
+        cat = art.get("category", "anime")
+        media_raw: dict[str, Any] | None = None
+        jk_status: str | None = None
+        media_type, al_id, mal_id = extract_official_ids_from_url(art.get("url"))
+
+        if is_contradictory:
+            al_meta = fetch_anilist_metadata(
+                title,
+                category=cat,
+                anilist_id=al_id,
+                mal_id=mal_id,
+                media_type=media_type,
+            )
+            if al_meta and isinstance(al_meta.get("work_info"), dict):
+                media_raw = al_meta.get("_media_raw")
+                # Replace mismatched Season 1 record with resolved sequel if different ID
+                if al_meta["work_info"].get("anilist_id") and al_meta["work_info"]["anilist_id"] != wi.get("anilist_id"):
+                    _merge_work_info_non_destructive(al_meta["work_info"], {
+                        k: wi[k] for k in ("description_ar", "imdb_score", "imdb_url") if wi.get(k)
+                    })
+                    wi = al_meta["work_info"]
+                    art["work_info"] = wi
+        elif wi.get("anilist_id") and needs_verification:
+            al_meta = fetch_anilist_metadata(
+                title,
+                category=cat,
+                anilist_id=wi.get("anilist_id"),
+                media_type=media_type,
+            )
+            if al_meta:
+                media_raw = al_meta.get("_media_raw")
+
+        if missing_scores:
+            o_dirty, jk_status = _enrich_all_ratings(wi, cat, omdb_cache, media_type=media_type)
+            if o_dirty:
+                omdb_dirty = True
+
+        verify_work_metadata(
+            wi,
+            title,
+            media_raw=media_raw,
+            jikan_status=jk_status,
+            direct_id_match=bool(al_id or mal_id),
+        )
+        repaired += 1
+        time.sleep(0.35)
+
+    if omdb_dirty:
+        save_omdb_cache(omdb_cache)
+    if repaired:
+        logger.info("Repaired/re-verified %d suspicious work_info entries (cap=%d)", repaired, max_repairs)
+    return repaired
 
 
 def purge_non_otaku_articles(articles: list[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -1713,19 +2241,37 @@ def main() -> None:
         if dedup_skipped:
             logger.info("Skipped %d cross-source near-duplicate stories", dedup_skipped)
 
-        items_needing_og = [item for item in new_items if not item.get("image_candidate")]
+        items_needing_og = [
+            item for item in new_items
+            if not item.get("image_candidate")
+            or _is_generic_or_missing_summary(item.get("summary_original"), item.get("title_original", ""))
+        ]
         if items_needing_og:
             with ThreadPoolExecutor(max_workers=MAX_WORKERS) as og_executor:
                 og_futures = {
-                    og_executor.submit(fetch_og_image, session, item["url"]): item
+                    og_executor.submit(
+                        fetch_og_metadata,
+                        session,
+                        item["url"],
+                        need_image=not item.get("image_candidate"),
+                        need_description=_is_generic_or_missing_summary(
+                            item.get("summary_original"), item.get("title_original", "")
+                        ),
+                    ): item
                     for item in items_needing_og
                 }
                 for future in as_completed(og_futures):
                     item = og_futures[future]
                     try:
-                        item["image_candidate"] = future.result()
+                        img_res, desc_res = future.result()
+                        if img_res and not item.get("image_candidate"):
+                            item["image_candidate"] = img_res
+                        if desc_res and _is_generic_or_missing_summary(
+                            item.get("summary_original"), item.get("title_original", "")
+                        ):
+                            item["summary_original"] = desc_res
                     except Exception:
-                        item["image_candidate"] = None
+                        pass
 
         new_count = 0
         for item in new_items:
@@ -1804,15 +2350,21 @@ def main() -> None:
 
     save_poster_cache(poster_cache)
 
+    repair_suspicious_work_info(sorted_articles, max_repairs=12)
+
     translate_work_descriptions(sorted_articles, groq_api_key=groq_api_key)
 
     for art in sorted_articles:
         art.pop("anilist_genres", None)
         art.pop("canonical_title", None)
 
+    # Capture all existing & newly fetched articles into archive seed BEFORE final 72h purge
+    archive_seed = list(raw_legacy_articles) + list(sorted_articles)
+    sorted_articles = purge_old_articles(sorted_articles, MAX_ARTICLE_AGE_SECONDS)
+
     stats = publish_outputs(
         sorted_articles,
-        legacy_seed_articles=raw_legacy_articles,
+        legacy_seed_articles=archive_seed,
     )
 
     top_24 = sorted_articles[:24]

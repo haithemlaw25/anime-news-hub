@@ -94,8 +94,89 @@ OPENROUTER_FALLBACK_MODELS: list[str] = [
 ]
 
 COOLDOWN_SECONDS = 60.0
+TRANSLATION_REQUEST_TIMEOUT = min(15, GROQ_BATCH_TIMEOUT)
+FALLBACK_REQUEST_TIMEOUT = min(10, REQUEST_TIMEOUT)
+PROVIDER_PRIORITY = ("gemini", "groq", "openrouter")
 model_cooldowns: dict[str, float] = {}
+_provider_failures: dict[str, int] = {}
+_provider_tripped: set[str] = set()
 _cooldown_lock = threading.Lock()
+
+_ARABIC_CHAR_RE = re.compile(r"[\u0600-\u06ff]")
+_LATIN_WORD_RE = re.compile(r"[A-Za-z]{3,}")
+_GLOSSARY_RULES: tuple[tuple[re.Pattern[str], str], ...] = (
+    (re.compile(r"المان[غج]ا\s+الخفيفة"), "الرواية الخفيفة"),
+    (re.compile(r"مان[غج]ا\s+خفيفة"), "رواية خفيفة"),
+    (re.compile(r"لايت\s+نوفل"), "الرواية الخفيفة"),
+    (re.compile(r"ويب\s+نوفل"), "رواية الويب"),
+)
+_GENERIC_ANILIST_FILLER_RE = re.compile(
+    r"(?:إصدار\s+جديد(?:\s+س[ُ]?\s*جل)?\s+على\s+AniList|"
+    r"إعلان\s+(?:أنمي|مانغا|مانهوا|دونغهوا|رواية)\s+جديد\s+على\s+AniList|"
+    r"New\s+.{1,40}\s+(?:release|announcement)\s+on\s+AniList)",
+    re.IGNORECASE,
+)
+
+
+def apply_arabic_glossary(text: str) -> str:
+    """Fast 0ms Arabic terminology post-processor for anime/manga/novel terms."""
+    cleaned = str(text or "").strip()
+    if not cleaned:
+        return ""
+    for pattern, replacement in _GLOSSARY_RULES:
+        cleaned = pattern.sub(replacement, cleaned)
+    return cleaned
+
+
+def is_generic_anilist_filler(text: str) -> bool:
+    """Return True if text is only a generic AniList-only filler string."""
+    cleaned = str(text or "").strip()
+    if not cleaned:
+        return False
+    return bool(_GENERIC_ANILIST_FILLER_RE.search(cleaned)) and len(cleaned) < 90
+
+
+def is_untranslated_or_english(text_ar: str, text_orig: str = "") -> bool:
+    """Return True if translated output is empty, identical to source, or lacks Arabic."""
+    ar = str(text_ar or "").strip()
+    orig = str(text_orig or "").strip()
+    if not ar:
+        return True
+    if orig and ar.lower() == orig.lower():
+        return True
+    if not _ARABIC_CHAR_RE.search(ar) and _LATIN_WORD_RE.search(ar):
+        return True
+    return False
+
+
+def is_provider_tripped(provider: str) -> bool:
+    """Return True if provider's per-run circuit breaker has tripped."""
+    with _cooldown_lock:
+        return provider in _provider_tripped
+
+
+def record_provider_failure(provider: str) -> None:
+    """Increment provider failure counter and trip circuit breaker at threshold."""
+    with _cooldown_lock:
+        count = _provider_failures.get(provider, 0) + 1
+        _provider_failures[provider] = count
+        if count >= CIRCUIT_BREAKER_THRESHOLD and provider not in _provider_tripped:
+            _provider_tripped.add(provider)
+            logger.warning("Provider circuit breaker OPEN for %s for the rest of this run", provider)
+
+
+def record_provider_success(provider: str) -> None:
+    """Reset consecutive failure count for provider."""
+    with _cooldown_lock:
+        _provider_failures[provider] = 0
+
+
+def reset_provider_circuit_breakers() -> None:
+    """Reset per-run provider circuit breakers and model cooldowns (useful for tests)."""
+    with _cooldown_lock:
+        _provider_failures.clear()
+        _provider_tripped.clear()
+        model_cooldowns.clear()
 
 
 def compute_translation_cache_key(url_or_id: str) -> str:
@@ -464,9 +545,9 @@ def _call_gemini_batch(api_key: str, model_id: str, prompt: str) -> str:
                 "responseMimeType": "application/json",
             },
         },
-        timeout=GROQ_BATCH_TIMEOUT,
+        timeout=TRANSLATION_REQUEST_TIMEOUT,
     )
-    if resp.status_code in (429, 503):
+    if resp.status_code == 429 or 500 <= resp.status_code < 600:
         raise requests.HTTPError(f"HTTP {resp.status_code}", response=resp)
     resp.raise_for_status()
     data = resp.json()
@@ -495,13 +576,28 @@ def _call_openai_compat_batch(
             "temperature": GROQ_TEMPERATURE,
             "max_tokens": 4096,
         },
-        timeout=GROQ_BATCH_TIMEOUT,
+        timeout=TRANSLATION_REQUEST_TIMEOUT,
     )
-    if resp.status_code in (429, 503):
+    if resp.status_code == 429 or 500 <= resp.status_code < 600:
         raise requests.HTTPError(f"HTTP {resp.status_code}", response=resp)
     resp.raise_for_status()
     data = resp.json()
     return str(data["choices"][0]["message"]["content"])
+
+
+def _has_valid_arabic_batch(
+    parsed: dict[int, dict[str, Any]],
+    batch_payload: list[dict[str, Any]],
+) -> bool:
+    """Quality gate: ensure at least one item has non-empty, non-English Arabic output."""
+    if not parsed:
+        return False
+    for idx, res in parsed.items():
+        orig = batch_payload[idx].get("title", "") if 0 <= idx < len(batch_payload) else ""
+        t_ar = res.get("title_ar", "")
+        if not is_untranslated_or_english(t_ar, orig):
+            return True
+    return False
 
 
 def _translate_batch_with_failover(
@@ -509,19 +605,16 @@ def _translate_batch_with_failover(
     batch_payload: list[dict[str, Any]],
     active_providers: list[tuple[str, str, list[str]]],
 ) -> dict[int, dict[str, Any]]:
-    """Translate one batch with jitter, round-robin provider selection, and 60s per-model cooldown failover."""
-    time.sleep(random.uniform(0.2, 0.8))
+    """Translate one batch in quality/speed priority order with per-run circuit breaker & cooldown failover."""
+    time.sleep(random.uniform(0.05, 0.25))
     prompt = build_translation_prompt(batch_payload)
-    num_providers = len(active_providers)
-    rotated = [active_providers[(chunk_idx + offset) % num_providers] for offset in range(num_providers)]
 
-    # Interleave or iterate through providers and their ranked models
-    max_models = max(len(models) for _, _, models in rotated)
-    for model_idx in range(max_models):
-        for provider, api_key, models in rotated:
-            if model_idx >= len(models):
-                continue
-            model_id = models[model_idx]
+    for provider, api_key, models in active_providers:
+        if is_provider_tripped(provider):
+            continue
+        for model_id in models:
+            if is_provider_tripped(provider):
+                break
             if is_model_in_cooldown(provider, model_id):
                 continue
             try:
@@ -544,18 +637,27 @@ def _translate_batch_with_failover(
                     continue
 
                 parsed = parse_translation_response(content, batch_payload)
-                if parsed:
+                if _has_valid_arabic_batch(parsed, batch_payload):
+                    record_provider_success(provider)
                     return parsed
-                logger.warning("Empty/unparseable response from %s:%s", provider, model_id)
+                mark_model_cooldown(provider, model_id)
+                record_provider_failure(provider)
+                logger.warning("Empty/untranslated response from %s:%s; failing over", provider, model_id)
             except requests.Timeout as exc:
                 mark_model_cooldown(provider, model_id)
+                record_provider_failure(provider)
                 logger.warning("Timeout on %s:%s (%s); failing over", provider, model_id, exc)
             except requests.HTTPError as exc:
                 status = exc.response.status_code if exc.response is not None else None
-                if status in (429, 503):
+                if status == 429 or (status is not None and 500 <= status < 600):
                     mark_model_cooldown(provider, model_id)
+                    record_provider_failure(provider)
+                else:
+                    record_provider_failure(provider)
                 logger.warning("HTTP error on %s:%s (%s); failing over", provider, model_id, exc)
             except Exception as exc:
+                mark_model_cooldown(provider, model_id)
+                record_provider_failure(provider)
                 logger.warning("Provider %s:%s failed (%s); failing over", provider, model_id, exc)
     return {}
 
@@ -579,15 +681,20 @@ def translate_batch_deepl(texts: list[str], api_key: str, target_lang: str = "AR
                 "Content-Type": "application/json",
             },
             json={"text": payload_texts, "target_lang": target_lang},
-            timeout=REQUEST_TIMEOUT,
+            timeout=FALLBACK_REQUEST_TIMEOUT,
         )
+        if resp.status_code == 429 or 500 <= resp.status_code < 600:
+            record_provider_failure("deepl")
+            resp.raise_for_status()
         resp.raise_for_status()
         translations = resp.json().get("translations") or []
         for idx, tr in zip(non_empty_indices, translations):
-            translated_text = str(tr.get("text") or "").strip()
+            translated_text = apply_arabic_glossary(str(tr.get("text") or "").strip())
             if translated_text:
                 results[idx] = translated_text
+        record_provider_success("deepl")
     except Exception as exc:
+        record_provider_failure("deepl")
         logger.warning("DeepL batch translation failed: %s", exc)
     return results
 
@@ -601,7 +708,7 @@ def _translate_single_google_http(text: str, target_lang: str) -> str:
         "dt": "t",
         "q": text,
     }
-    resp = requests.get(url, params=params, headers=HEADERS, timeout=REQUEST_TIMEOUT)
+    resp = requests.get(url, params=params, headers=HEADERS, timeout=FALLBACK_REQUEST_TIMEOUT)
     resp.raise_for_status()
     data = resp.json()
     if data and data[0]:
@@ -637,7 +744,7 @@ def translate_batch_google(texts: list[str], target_lang: str = "ar") -> list[st
                 result = _translate_single_google_http(text, target_lang)
             except Exception as exc:
                 logger.debug("Google HTTP translate failed for '%s': %s", text[:50], exc)
-        translated.append(result if result else text)
+        translated.append(apply_arabic_glossary(result) if result else text)
         time.sleep(0.25)
     return translated
 
@@ -667,12 +774,16 @@ def _apply_cached_translation(
         return False
 
     applied = False
-    cached_title = (entry.get("title_ar") or "").strip()
-    cached_summary = (entry.get("summary_ar") or "").strip()
-    if cached_title and cached_title != article.get("title_original"):
+    cached_title = apply_arabic_glossary((entry.get("title_ar") or "").strip())
+    cached_summary = apply_arabic_glossary((entry.get("summary_ar") or "").strip())
+    if cached_title and not is_untranslated_or_english(cached_title, article.get("title_original") or ""):
         article["title_ar"] = cached_title
         applied = True
-    if cached_summary and cached_summary != article.get("summary_original"):
+    if (
+        cached_summary
+        and not is_untranslated_or_english(cached_summary, article.get("summary_original") or "")
+        and not is_generic_anilist_filler(cached_summary)
+    ):
         article["summary_ar"] = cached_summary
 
     # Touch entry to keep it hot in LRU order.
@@ -691,16 +802,23 @@ def _apply_batch_results(
         if idx not in batch_results:
             continue
         res = batch_results[idx]
-        t_ar = res.get("title_ar", "")
-        s_ar = res.get("summary_ar", "")
+        t_ar = apply_arabic_glossary(res.get("title_ar", ""))
+        s_ar = apply_arabic_glossary(res.get("summary_ar", ""))
         c_title = res.get("canonical_title", "")
         g_raw = res.get("genres") or []
         g_adult = bool(res.get("is_adult", False))
-        if t_ar and t_ar != art.get("title_original"):
+        if t_ar and not is_untranslated_or_english(t_ar, art.get("title_original") or ""):
             art["title_ar"] = t_ar
             translated_count += 1
-        if art.get("summary_original") and s_ar and s_ar != art.get("summary_original"):
+        if (
+            art.get("summary_original")
+            and s_ar
+            and not is_untranslated_or_english(s_ar, art.get("summary_original") or "")
+            and not is_generic_anilist_filler(s_ar)
+        ):
             art["summary_ar"] = s_ar
+        elif is_generic_anilist_filler(s_ar):
+            art["summary_ar"] = ""
         if "canonical_title" in res:
             art["canonical_title"] = c_title
         if g_raw:
@@ -812,7 +930,7 @@ def translate_articles(
 
         remaining_untranslated = [art for art in translation_queue if needs_translation(art)]
         deepl_key = (os.environ.get("DEEPL_API_KEY") or "").strip()
-        if remaining_untranslated and deepl_key:
+        if remaining_untranslated and deepl_key and not is_provider_tripped("deepl"):
             logger.info(
                 "Fallback translating %d articles via DeepL API",
                 len(remaining_untranslated),
@@ -822,11 +940,19 @@ def translate_articles(
             titles_ar = translate_batch_deepl(titles, deepl_key)
             summaries_ar = translate_batch_deepl(summaries, deepl_key)
             for art, t_ar, s_ar in zip(remaining_untranslated, titles_ar, summaries_ar):
-                if t_ar and t_ar != art.get("title_original"):
-                    art["title_ar"] = t_ar
+                t_clean = apply_arabic_glossary(t_ar)
+                s_clean = apply_arabic_glossary(s_ar)
+                if t_clean and not is_untranslated_or_english(t_clean, art.get("title_original") or ""):
+                    art["title_ar"] = t_clean
                     translated_count += 1
-                if s_ar and s_ar != art.get("summary_original"):
-                    art["summary_ar"] = s_ar
+                if (
+                    s_clean
+                    and not is_untranslated_or_english(s_clean, art.get("summary_original") or "")
+                    and not is_generic_anilist_filler(s_clean)
+                ):
+                    art["summary_ar"] = s_clean
+                elif is_generic_anilist_filler(s_clean):
+                    art["summary_ar"] = ""
                 _cache_article_translation(cache, art)
 
         remaining_untranslated = [art for art in translation_queue if needs_translation(art)]
@@ -840,11 +966,19 @@ def translate_articles(
             titles_ar = translate_batch_google(titles)
             summaries_ar = translate_batch_google(summaries)
             for art, t_ar, s_ar in zip(remaining_untranslated, titles_ar, summaries_ar):
-                if t_ar and t_ar != art.get("title_original"):
-                    art["title_ar"] = t_ar
+                t_clean = apply_arabic_glossary(t_ar)
+                s_clean = apply_arabic_glossary(s_ar)
+                if t_clean and not is_untranslated_or_english(t_clean, art.get("title_original") or ""):
+                    art["title_ar"] = t_clean
                     translated_count += 1
-                if s_ar and s_ar != art.get("summary_original"):
-                    art["summary_ar"] = s_ar
+                if (
+                    s_clean
+                    and not is_untranslated_or_english(s_clean, art.get("summary_original") or "")
+                    and not is_generic_anilist_filler(s_clean)
+                ):
+                    art["summary_ar"] = s_clean
+                elif is_generic_anilist_filler(s_clean):
+                    art["summary_ar"] = ""
                 _cache_article_translation(cache, art)
 
     save_translation_cache(cache)
@@ -855,19 +989,7 @@ _SPARSE_ANILIST_RE = re.compile(r"\bNew\s+.+\s+(?:release|announcement)\s+on\s+A
 
 
 def enrich_sparse_summary_ar(article: dict[str, Any]) -> bool:
-    """Enrich sparse feed items' summary_ar with work_info['description_ar'] when available."""
-    work_info = article.get("work_info")
-    if not isinstance(work_info, dict):
-        return False
-    desc_ar = str(work_info.get("description_ar") or "").strip()
-    desc_orig = str(work_info.get("description") or "").strip()
-    if not desc_ar or desc_ar == desc_orig:
-        return False
-    summary_orig = str(article.get("summary_original") or article.get("summary") or "").strip()
-    if len(summary_orig) < 90 or _SPARSE_ANILIST_RE.search(summary_orig):
-        if article.get("summary_ar") != desc_ar:
-            article["summary_ar"] = desc_ar
-            return True
+    """Strict separation: never copy work_info['description_ar'] into summary_ar."""
     return False
 
 
@@ -907,17 +1029,15 @@ def _translate_desc_batch_with_failover(
     batch_payload: list[dict[str, Any]],
     active_providers: list[tuple[str, str, list[str]]],
 ) -> dict[int, str]:
-    time.sleep(random.uniform(0.2, 0.8))
+    time.sleep(random.uniform(0.05, 0.25))
     prompt = _build_description_prompt(batch_payload)
-    num_providers = len(active_providers)
-    rotated = [active_providers[(chunk_idx + offset) % num_providers] for offset in range(num_providers)]
-    max_models = max(len(models) for _, _, models in rotated)
 
-    for model_idx in range(max_models):
-        for provider, api_key, models in rotated:
-            if model_idx >= len(models):
-                continue
-            model_id = models[model_idx]
+    for provider, api_key, models in active_providers:
+        if is_provider_tripped(provider):
+            continue
+        for model_id in models:
+            if is_provider_tripped(provider):
+                break
             if is_model_in_cooldown(provider, model_id):
                 continue
             try:
@@ -939,15 +1059,32 @@ def _translate_desc_batch_with_failover(
                 else:
                     continue
                 parsed = _parse_description_response(content, batch_payload)
-                if parsed:
-                    return parsed
+                valid_parsed = {
+                    idx: apply_arabic_glossary(desc_ar)
+                    for idx, desc_ar in parsed.items()
+                    if not is_untranslated_or_english(
+                        desc_ar,
+                        batch_payload[idx].get("description", "") if 0 <= idx < len(batch_payload) else "",
+                    )
+                }
+                if valid_parsed:
+                    record_provider_success(provider)
+                    return valid_parsed
+                mark_model_cooldown(provider, model_id)
+                record_provider_failure(provider)
             except requests.Timeout:
                 mark_model_cooldown(provider, model_id)
+                record_provider_failure(provider)
             except requests.HTTPError as exc:
                 status = exc.response.status_code if exc.response is not None else None
-                if status in (429, 503):
+                if status == 429 or (status is not None and 500 <= status < 600):
                     mark_model_cooldown(provider, model_id)
+                    record_provider_failure(provider)
+                else:
+                    record_provider_failure(provider)
             except Exception as exc:
+                mark_model_cooldown(provider, model_id)
+                record_provider_failure(provider)
                 logger.debug("Description batch failed on %s:%s (%s)", provider, model_id, exc)
     return {}
 
@@ -970,14 +1107,15 @@ def translate_work_descriptions(
             continue
         desc_ar = str(wi.get("description_ar") or "").strip()
         key = compute_translation_cache_key("work_desc:" + desc)
-        if desc_ar and desc_ar != desc:
+        if desc_ar and not is_untranslated_or_english(desc_ar, desc):
+            wi["description_ar"] = apply_arabic_glossary(desc_ar)
             if key not in cache:
-                cache[key] = {"description_ar": desc_ar}
+                cache[key] = {"description_ar": wi["description_ar"]}
                 cache_dirty = True
             continue
         cached_entry = cache.get(key)
-        cached_ar = str((cached_entry or {}).get("description_ar") or "").strip()
-        if cached_ar and cached_ar != desc:
+        cached_ar = apply_arabic_glossary(str((cached_entry or {}).get("description_ar") or "").strip())
+        if cached_ar and not is_untranslated_or_english(cached_ar, desc):
             wi["description_ar"] = cached_ar
             cache.pop(key, None)
             cache[key] = cached_entry  # type: ignore[assignment]
@@ -1022,18 +1160,20 @@ def translate_work_descriptions(
 
         remaining = [(k, d) for k, d in pending_items if k not in translated_map]
         deepl_key = (os.environ.get("DEEPL_API_KEY") or "").strip()
-        if remaining and deepl_key:
+        if remaining and deepl_key and not is_provider_tripped("deepl"):
             results = translate_batch_deepl([d for _, d in remaining], deepl_key)
             for (key, orig), desc_ar in zip(remaining, results):
-                if desc_ar and desc_ar != orig:
-                    translated_map[key] = desc_ar
+                cleaned = apply_arabic_glossary(desc_ar)
+                if cleaned and not is_untranslated_or_english(cleaned, orig):
+                    translated_map[key] = cleaned
 
         remaining = [(k, d) for k, d in pending_items if k not in translated_map]
         if remaining:
             results = translate_batch_google([d for _, d in remaining])
             for (key, orig), desc_ar in zip(remaining, results):
-                if desc_ar and desc_ar != orig:
-                    translated_map[key] = desc_ar
+                cleaned = apply_arabic_glossary(desc_ar)
+                if cleaned and not is_untranslated_or_english(cleaned, orig):
+                    translated_map[key] = cleaned
 
         for key, desc_ar in translated_map.items():
             cache.pop(key, None)
@@ -1048,7 +1188,6 @@ def translate_work_descriptions(
                 key = compute_translation_cache_key("work_desc:" + desc)
                 if key in translated_map:
                     wi["description_ar"] = translated_map[key]
-        enrich_sparse_summary_ar(art)
 
     if cache_dirty:
         save_translation_cache(cache)

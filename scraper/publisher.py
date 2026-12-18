@@ -278,11 +278,14 @@ def _merge_article(existing: dict[str, Any], incoming: dict[str, Any]) -> dict[s
                 existing_wi = merged.get("work_info")
                 if isinstance(existing_wi, dict):
                     combined_wi = dict(existing_wi)
-                    protected = {"mal_score", "anilist_score", "description", "description_ar", "imdb_score", "imdb_url"}
+                    protected = {"mal_score", "anilist_score", "imdb_score", "score", "description", "description_ar", "imdb_url"}
+                    score_fields = {"mal_score", "anilist_score", "imdb_score", "score"}
                     for wi_k, wi_v in val.items():
                         if wi_v in (None, "", []):
                             continue
-                        if wi_k in protected and combined_wi.get(wi_k) not in (None, "", []):
+                        if wi_k in score_fields and (not isinstance(wi_v, (int, float)) or wi_v <= 0):
+                            continue
+                        if wi_k in protected and combined_wi.get(wi_k) not in (None, "", [], 0, 0.0):
                             continue
                         combined_wi[wi_k] = wi_v
                     merged["work_info"] = combined_wi
