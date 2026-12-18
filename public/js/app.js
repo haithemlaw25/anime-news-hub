@@ -136,6 +136,8 @@
       work_view_anilist: 'عرض في AniList',
       work_view_mal: 'عرض في MyAnimeList',
       work_watch_trailer: 'مشاهدة العرض الدعائي',
+      work_play_trailer: 'تشغيل العرض الدعائي',
+      work_watch_on_youtube: 'مشاهدة مباشرة على YouTube',
       setting_account: 'الحساب والمزامنة',
       auth_sync_hint: 'سجّل الدخول لمزامنة محفوظاتك سحابياً عبر أجهزتك.',
       google_sign_in: 'تسجيل الدخول بحساب Google',
@@ -223,6 +225,8 @@
       work_view_anilist: 'View on AniList',
       work_view_mal: 'View on MyAnimeList',
       work_watch_trailer: 'Watch Trailer',
+      work_play_trailer: 'Play Trailer',
+      work_watch_on_youtube: 'Watch directly on YouTube',
       setting_account: 'Account & Sync',
       auth_sync_hint: 'Sign in to sync your saved articles across devices.',
       google_sign_in: 'Sign in with Google',
@@ -259,7 +263,9 @@
     articleMap: new Map(),
     bookmarks: readBookmarks(),
     activeModalArticle: null,
+    activeModalArticleId: null,
     workMetaRequestId: 0,
+    workMetaAbortController: null,
     deepLinkId: null,
     deepLinkHandled: false,
     toastTimer: null,
@@ -392,7 +398,9 @@
     dom.workGenres = document.getElementById('work-genres');
     dom.workAnilistLink = document.getElementById('work-anilist-link');
     dom.workMalLink = document.getElementById('work-mal-link');
-    dom.workTrailerLink = document.getElementById('work-trailer-link');
+    dom.workTrailerWrap = document.getElementById('work-trailer-wrap');
+    dom.workTrailerPlayer = document.getElementById('work-trailer-player');
+    dom.workTrailerFallback = document.getElementById('work-trailer-fallback');
     dom.toastNotification = document.getElementById('toast-notification');
 
     dom.statLoadedCount = document.getElementById('stat-loaded-count');
@@ -1017,6 +1025,7 @@
 
     const titleEl = document.createElement('h3');
     titleEl.className = 'card-title';
+    titleEl.dir = 'auto';
     titleEl.textContent = getArticleTitle(article);
 
     // Footer: Source + Actions (Bookmark, Share, Full Article)
@@ -1408,7 +1417,7 @@
     };
   }
 
-  async function fetchAniListMetadata(target) {
+  async function fetchAniListMetadata(target, signal) {
     let variables;
     if (target.anilistId) {
       variables = { id: target.anilistId };
@@ -1420,6 +1429,7 @@
 
     const res = await fetch(ANILIST_GRAPHQL_URL, {
       method: 'POST',
+      signal,
       headers: {
         'Content-Type': 'application/json',
         Accept: 'application/json',
@@ -1437,11 +1447,11 @@
     return normalizeAniListMedia(media, skipRelevance ? '' : target.query);
   }
 
-  async function fetchJikanMetadata(target) {
+  async function fetchJikanMetadata(target, signal) {
     const jikanType = target.mediaType === 'MANGA' ? 'manga' : 'anime';
     if (target.malId) {
       const url = `${JIKAN_API_URL}/${jikanType}/${target.malId}`;
-      const res = await fetch(url, { headers: { Accept: 'application/json' } });
+      const res = await fetch(url, { signal, headers: { Accept: 'application/json' } });
       if (!res.ok) throw new Error(`Jikan HTTP ${res.status}`);
       const payload = await res.json();
       return normalizeJikanMedia(payload?.data || null, jikanType, '');
@@ -1450,7 +1460,7 @@
     if (!target.query) return null;
     const sfwParam = target.isAdult ? '' : '&sfw=true';
     const url = `${JIKAN_API_URL}/${jikanType}?q=${encodeURIComponent(target.query)}&limit=1${sfwParam}`;
-    const res = await fetch(url, { headers: { Accept: 'application/json' } });
+    const res = await fetch(url, { signal, headers: { Accept: 'application/json' } });
     if (!res.ok) throw new Error(`Jikan HTTP ${res.status}`);
     const payload = await res.json();
     const item = Array.isArray(payload?.data) ? payload.data[0] : null;
@@ -1469,6 +1479,146 @@
     const entry = WORK_STATUS_LABELS[status];
     if (!entry) return '';
     return state.lang === 'ar' ? entry.ar : entry.en;
+  }
+
+  function normalizeCompareText(str) {
+    return String(str || '')
+      .replace(/<[^>]*>/g, ' ')
+      .replace(/[\u200B-\u200F\u202A-\u202E\u2066-\u2069]/g, '')
+      .replace(/\s+/g, ' ')
+      .replace(/[\s.…،,;:!?]+$/g, '')
+      .trim()
+      .toLowerCase();
+  }
+
+  function isDuplicateSummary(summaryText, workInfo) {
+    if (!summaryText || !workInfo || typeof workInfo !== 'object') return false;
+    const normSum = normalizeCompareText(summaryText);
+    if (!normSum) return false;
+
+    const candidates = [workInfo.description_ar, workInfo.description]
+      .map(normalizeCompareText)
+      .filter(Boolean);
+
+    return candidates.some((normDesc) => {
+      if (normSum === normDesc) return true;
+      const shorter = normSum.length <= normDesc.length ? normSum : normDesc;
+      const longer = normSum.length <= normDesc.length ? normDesc : normSum;
+      if (shorter.length >= 40 && longer.includes(shorter)) {
+        return shorter.length / longer.length >= 0.85;
+      }
+      return false;
+    });
+  }
+
+  function extractYouTubeId(rawUrl) {
+    if (!rawUrl || typeof rawUrl !== 'string') return null;
+    const trimmed = rawUrl.trim();
+    if (!trimmed) return null;
+    const idPattern = /^[A-Za-z0-9_-]{11}$/;
+    if (idPattern.test(trimmed)) return trimmed;
+
+    try {
+      const parsed = new URL(trimmed);
+      const host = parsed.hostname.replace(/^www\./i, '').toLowerCase();
+      let candidate = '';
+      if (host === 'youtu.be') {
+        candidate = parsed.pathname.split('/').filter(Boolean)[0] || '';
+      } else if (host === 'youtube.com' || host === 'm.youtube.com' || host === 'youtube-nocookie.com') {
+        if (parsed.pathname === '/watch') {
+          candidate = parsed.searchParams.get('v') || '';
+        } else {
+          const match = parsed.pathname.match(/^\/(?:embed|shorts|v|live)\/([A-Za-z0-9_-]{11})(?:[/?#]|$)/);
+          candidate = match ? match[1] : '';
+        }
+      }
+      return idPattern.test(candidate) ? candidate : null;
+    } catch {
+      return null;
+    }
+  }
+
+  function resetTrailerPlayer() {
+    if (dom.workTrailerPlayer) {
+      dom.workTrailerPlayer.replaceChildren();
+      delete dom.workTrailerPlayer.dataset.videoId;
+      dom.workTrailerPlayer.classList.remove('is-playing');
+    }
+    if (dom.workTrailerWrap) {
+      dom.workTrailerWrap.hidden = true;
+    }
+    if (dom.workTrailerFallback) {
+      dom.workTrailerFallback.href = '#';
+      dom.workTrailerFallback.textContent = '';
+    }
+  }
+
+  function createPlaySvgIcon() {
+    const svgNS = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('class', 'lite-youtube-play-icon');
+    svg.setAttribute('width', '26');
+    svg.setAttribute('height', '26');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('fill', 'currentColor');
+    svg.setAttribute('aria-hidden', 'true');
+    const poly = document.createElementNS(svgNS, 'polygon');
+    poly.setAttribute('points', '7 4 20 12 7 20 7 4');
+    svg.appendChild(poly);
+    return svg;
+  }
+
+  function renderLiteYouTubeThumbnail(videoId, titleText) {
+    if (!dom.workTrailerPlayer || !videoId) return;
+    dom.workTrailerPlayer.classList.remove('is-playing');
+    dom.workTrailerPlayer.dataset.videoId = videoId;
+
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'lite-youtube-trigger';
+    btn.setAttribute('aria-label', `${t('work_play_trailer')}${titleText ? `: ${titleText}` : ''}`);
+
+    const img = document.createElement('img');
+    img.src = `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
+    img.alt = titleText || t('work_watch_trailer');
+    img.loading = 'lazy';
+    img.decoding = 'async';
+
+    const playBadge = document.createElement('span');
+    playBadge.className = 'lite-youtube-play';
+    playBadge.setAttribute('aria-hidden', 'true');
+    playBadge.appendChild(createPlaySvgIcon());
+
+    btn.append(img, playBadge);
+    btn.addEventListener('click', () => {
+      if (!dom.workTrailerPlayer) return;
+      const iframe = document.createElement('iframe');
+      iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`;
+      iframe.title = titleText || t('work_watch_trailer');
+      iframe.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+      iframe.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture; fullscreen');
+      iframe.setAttribute('allowfullscreen', '');
+      dom.workTrailerPlayer.classList.add('is-playing');
+      dom.workTrailerPlayer.replaceChildren(iframe);
+    });
+
+    dom.workTrailerPlayer.replaceChildren(btn);
+  }
+
+  function renderWorkTrailer(meta) {
+    if (!dom.workTrailerWrap || !dom.workTrailerPlayer) return;
+    const videoId = meta && meta.trailerVerified !== false ? extractYouTubeId(meta.trailerUrl) : null;
+    if (!videoId) {
+      resetTrailerPlayer();
+      return;
+    }
+
+    dom.workTrailerWrap.hidden = false;
+    renderLiteYouTubeThumbnail(videoId, meta.titleMain || '');
+    if (dom.workTrailerFallback) {
+      dom.workTrailerFallback.href = `https://www.youtube.com/watch?v=${videoId}`;
+      dom.workTrailerFallback.textContent = t('work_watch_on_youtube');
+    }
   }
 
   function formatValidScore(val) {
@@ -1540,10 +1690,14 @@
       imdbScore,
       score: malScore || anilistScore || imdbScore || null,
       description,
+      descriptionAr: rawDescAr,
+      descriptionEn: rawDescEn,
       status: wi.status || '',
+      statusVerified: wi.status_verified,
       anilistUrl: wi.anilist_url || null,
       malUrl: wi.mal_url || null,
       trailerUrl: wi.trailer_url || null,
+      trailerVerified: wi.trailer_verified,
     };
   }
 
@@ -1610,7 +1764,7 @@
     dom.workInfoEyebrow.textContent = t('work_info_title');
 
     const statusText = getLocalizedWorkStatus(meta.status);
-    if (statusText) {
+    if (statusText && meta.statusVerified !== false) {
       dom.workStatusBadge.hidden = false;
       dom.workStatusBadge.dataset.status = meta.status;
       dom.workStatusBadge.textContent = statusText;
@@ -1633,9 +1787,11 @@
       dom.workPoster.removeAttribute('src');
     }
 
+    dom.workTitleMain.dir = 'auto';
     dom.workTitleMain.textContent = meta.titleMain;
     if (meta.titleSub) {
       dom.workTitleSub.hidden = false;
+      dom.workTitleSub.dir = 'auto';
       dom.workTitleSub.textContent = meta.titleSub;
     } else {
       dom.workTitleSub.hidden = true;
@@ -1691,18 +1847,12 @@
       dom.workMalLink.hidden = true;
     }
 
-    if (meta.trailerUrl) {
-      dom.workTrailerLink.hidden = false;
-      dom.workTrailerLink.href = meta.trailerUrl;
-      dom.workTrailerLink.textContent = t('work_watch_trailer');
-    } else {
-      dom.workTrailerLink.hidden = true;
-    }
-
     const actionsWrap = dom.workAnilistLink?.parentElement;
     if (actionsWrap) {
-      actionsWrap.hidden = !meta.anilistUrl && !meta.malUrl && !meta.trailerUrl;
+      actionsWrap.hidden = !meta.anilistUrl && !meta.malUrl;
     }
+
+    renderWorkTrailer(meta);
 
     let synopsisWrap = document.getElementById('work-synopsis-wrap');
     if (!synopsisWrap) {
@@ -1715,6 +1865,7 @@
 
       const synopsisText = document.createElement('p');
       synopsisText.className = 'work-synopsis-text';
+      synopsisText.dir = 'auto';
 
       synopsisWrap.append(synopsisHeading, synopsisText);
       dom.workInfoContent.appendChild(synopsisWrap);
@@ -1723,7 +1874,9 @@
     if (meta.description) {
       synopsisWrap.hidden = false;
       synopsisWrap.querySelector('.work-synopsis-title').textContent = t('work_synopsis_title');
-      synopsisWrap.querySelector('.work-synopsis-text').textContent = meta.description;
+      const synopsisEl = synopsisWrap.querySelector('.work-synopsis-text');
+      synopsisEl.dir = 'auto';
+      synopsisEl.textContent = meta.description;
     } else {
       synopsisWrap.hidden = true;
       synopsisWrap.querySelector('.work-synopsis-text').textContent = '';
@@ -1731,7 +1884,13 @@
   }
 
   async function loadWorkMetadata(article) {
+    if (state.workMetaAbortController) {
+      state.workMetaAbortController.abort();
+      state.workMetaAbortController = null;
+    }
+
     const requestId = ++state.workMetaRequestId;
+    const targetArticleId = article && article.id ? article.id : null;
     const target = extractWorkTarget(article);
 
     if (!target || !dom.workInfoCard) {
@@ -1750,7 +1909,7 @@
 
     const cached = readWorkMetaCache(cacheKey);
     if (cached !== undefined) {
-      if (requestId === state.workMetaRequestId) {
+      if (requestId === state.workMetaRequestId && state.activeModalArticleId === targetArticleId) {
         renderWorkMetadata(cached);
         if (cached && Array.isArray(cached.genres) && cached.genres.length > 0) {
           renderModalTags(article, cached.genres);
@@ -1759,6 +1918,9 @@
       return;
     }
 
+    const controller = new AbortController();
+    state.workMetaAbortController = controller;
+
     dom.workInfoCard.hidden = false;
     dom.workInfoCard.style.display = 'block';
     dom.workInfoSkeleton.hidden = false;
@@ -1766,28 +1928,40 @@
 
     let result = null;
     try {
-      result = await fetchAniListMetadata(target);
+      result = await fetchAniListMetadata(target, controller.signal);
     } catch {
+      if (controller.signal.aborted) return;
       result = null;
+    }
+
+    if (controller.signal.aborted || requestId !== state.workMetaRequestId || state.activeModalArticleId !== targetArticleId) {
+      return;
     }
 
     if (!result && (target.query || target.malId)) {
       try {
-        result = await fetchJikanMetadata(target);
+        result = await fetchJikanMetadata(target, controller.signal);
       } catch {
+        if (controller.signal.aborted) return;
         result = null;
       }
+    }
+
+    if (controller.signal.aborted || requestId !== state.workMetaRequestId || state.activeModalArticleId !== targetArticleId) {
+      return;
     }
 
     if (result) {
       writeWorkMetaCache(cacheKey, result);
     }
 
-    if (requestId === state.workMetaRequestId) {
-      renderWorkMetadata(result);
-      if (result && Array.isArray(result.genres) && result.genres.length > 0) {
-        renderModalTags(article, result.genres);
-      }
+    if (state.workMetaAbortController === controller) {
+      state.workMetaAbortController = null;
+    }
+
+    renderWorkMetadata(result);
+    if (result && Array.isArray(result.genres) && result.genres.length > 0) {
+      renderModalTags(article, result.genres);
     }
   }
 
@@ -1815,11 +1989,18 @@
   }
 
   function openArticleModal(article) {
+    if (state.workMetaAbortController) {
+      state.workMetaAbortController.abort();
+      state.workMetaAbortController = null;
+    }
+    resetTrailerPlayer();
     state.activeModalArticle = article;
+    state.activeModalArticleId = article && article.id ? article.id : null;
     syncUrlArticleId(article.id);
     dom.modalSource.textContent = article.source || getCategoryLabel(article.category);
     dom.modalTime.dateTime = article.published_at || '';
     dom.modalTime.textContent = formatAbsoluteTime(article.published_at);
+    dom.modalTitle.dir = 'auto';
     dom.modalTitle.textContent = getArticleTitle(article);
     applyBookmarkButtonState(dom.modalBookmarkBtn, state.bookmarks.has(article.id));
     if (dom.modalShareBtn) {
@@ -1841,15 +2022,32 @@
     // Tags: Category + localized Genres (synced with work_info.genres when present)
     renderModalTags(article);
 
-    const summaryText = getArticleSummary(article).trim() || t('no_summary');
-    const summaryParagraphs = summaryText.split(/\n+/).filter(Boolean);
-    const pFrag = document.createDocumentFragment();
-    for (const para of summaryParagraphs) {
-      const p = document.createElement('p');
-      p.textContent = para;
-      pFrag.appendChild(p);
+    const prelinkedMeta = normalizePrelinkedWorkInfo(article);
+    const rawSummary = getArticleSummary(article).trim();
+    const hideDuplicateSummary = Boolean(
+      prelinkedMeta
+      && prelinkedMeta.description
+      && rawSummary
+      && isDuplicateSummary(rawSummary, article.work_info)
+    );
+
+    if (hideDuplicateSummary) {
+      dom.modalSummary.hidden = true;
+      dom.modalSummary.replaceChildren();
+    } else {
+      dom.modalSummary.hidden = false;
+      dom.modalSummary.dir = 'auto';
+      const summaryText = rawSummary || t('no_summary');
+      const summaryParagraphs = summaryText.split(/\n+/).filter(Boolean);
+      const pFrag = document.createDocumentFragment();
+      for (const para of summaryParagraphs) {
+        const p = document.createElement('p');
+        p.dir = 'auto';
+        p.textContent = para;
+        pFrag.appendChild(p);
+      }
+      dom.modalSummary.replaceChildren(pFrag);
     }
-    dom.modalSummary.replaceChildren(pFrag);
 
     if (article.url) {
       dom.modalExternalLink.href = article.url;
@@ -1858,7 +2056,6 @@
       dom.modalExternalLink.hidden = true;
     }
 
-    const prelinkedMeta = normalizePrelinkedWorkInfo(article);
     state.workMetaRequestId += 1;
     renderWorkMetadata(prelinkedMeta);
 
@@ -1873,12 +2070,20 @@
 
   function closeModal(dialog) {
     if (!dialog) return;
+    if (dialog === dom.articleModal) {
+      resetTrailerPlayer();
+    }
     if (typeof dialog.close === 'function' && dialog.open) {
       dialog.close();
     } else {
       dialog.removeAttribute('open');
       if (dialog === dom.articleModal) {
+        if (state.workMetaAbortController) {
+          state.workMetaAbortController.abort();
+          state.workMetaAbortController = null;
+        }
         state.activeModalArticle = null;
+        state.activeModalArticleId = null;
         state.workMetaRequestId += 1;
         syncUrlArticleId(null);
       }
@@ -1889,7 +2094,7 @@
     if (state.archiveIndex) return state.archiveIndex;
     if (state.archiveIndexPromise) return state.archiveIndexPromise;
 
-    state.archiveIndexPromise = fetch('data/archive-index.json')
+    state.archiveIndexPromise = fetch('data/archive-index.json', { cache: 'no-store' })
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         return res.json();
@@ -2495,7 +2700,13 @@
     });
 
     dom.articleModal.addEventListener('close', () => {
+      resetTrailerPlayer();
+      if (state.workMetaAbortController) {
+        state.workMetaAbortController.abort();
+        state.workMetaAbortController = null;
+      }
       state.activeModalArticle = null;
+      state.activeModalArticleId = null;
       state.workMetaRequestId += 1;
       syncUrlArticleId(null);
     });
@@ -2682,7 +2893,7 @@
 
     // Stage 1: Immediate latest.json render
     try {
-      const latestRes = await fetch('data/latest.json');
+      const latestRes = await fetch('data/latest.json', { cache: 'no-store' });
       if (latestRes.ok) {
         const latestData = await latestRes.json();
         if (latestData.last_updated) {
@@ -2703,7 +2914,7 @@
     // Stage 2: Silent background fetch of feed.json
     dom.feedSyncState.textContent = t('syncing_bg');
     try {
-      const feedRes = await fetch('data/feed.json');
+      const feedRes = await fetch('data/feed.json', { cache: 'no-store' });
       if (!feedRes.ok) throw new Error(`HTTP ${feedRes.status}`);
       const feedData = await feedRes.json();
 
