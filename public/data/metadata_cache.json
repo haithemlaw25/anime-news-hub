@@ -790,7 +790,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:185582": {
@@ -798,6 +798,17 @@
       "category": "manga",
       "anilist_id": 185582,
       "mal_id": 177140,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 2,
+      "exhausted": false
+    },
+    "al:207251": {
+      "title": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+      "category": "anime",
+      "anilist_id": 207251,
+      "mal_id": 63419,
       "missing": [
         "mal_score"
       ],

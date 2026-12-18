@@ -1,6 +1,53 @@
 {
-  "last_updated": "2026-12-18T10:40:06Z",
+  "last_updated": "2026-12-18T11:32:25Z",
   "articles": [
+    {
+      "id": "5a63ce0e1dcd1aa9c0799b4ad0b4f2d3",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSnJNeVl2YTJsQ3RxNkxveEtJYzRZU1Y1ZTNFa3FfUV9wRlNLSmEyMGpOZERncDV1Q1hZMXhtY2ExZW1hajlyWDVIV20tLWMxR3BSN1RaUWRUcXNPMURRR2xiOVVNUEhHczFnN3hMbmF3UG5La1p2a0wzUEM3TGQzWnNNZDNUVkZtcE1PWlliOExvbmtWY29JaVM2YWFkQTBhcURfbC1JcmJiOExEalZvTXZrVklpRC0yQzBHWkhNN0JGRVJxU3c?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-18T11:00:00Z",
+      "published_epoch": 1797591600,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207251-1opGPW7xVHQ8.jpg",
+      "title_original": "Welcome to Demon School! Iruma-kun: IruMafia Edition Anime Previews Theme Songs in New Trailer - Crunchyroll",
+      "summary_original": "Welcome to Demon School! Iruma-kun: IruMafia Edition Anime Previews Theme Songs in New Trailer Crunchyroll",
+      "title_ar": "أهلاً بكم في مدرسة الشياطين! إروما-كوان: نسخة إرومافيا - العرض الترويجي الجديد يكشف الأغاني الرئيسية",
+      "summary_ar": "أظهر العرض الترويجي الجديد لأنمي \"أهلاً بكم في مدرسة الشياطين! إروما-كوان: نسخة إرومافيا\" الأغاني الرئيسية للعمل، مما أثار حماس المعجبين قبل العرض الرسمي.",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Supernatural"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 207251,
+        "mal_id": 63419,
+        "title_en": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+        "title_romaji": "Mairimashita! Iruma-kun: if Episode of Mafia",
+        "title_native": "魔入りました！入間くん if Episode of 魔フィア",
+        "format": "TV",
+        "episodes": 12,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Tatsunoko Production",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207251-1opGPW7xVHQ8.jpg",
+        "genres": [
+          "Action",
+          "Comedy"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/207251",
+        "mal_url": "https://myanimelist.net/anime/63419",
+        "trailer_url": null,
+        "description": "In this brand-new spinoff of the runaway hit series, Iruma is a dirt-poor but kind young boy who grows up in a ruthless city slum. One day, Iruma gives a severely injured old man his last loaf of bread and nurses the stranger back to health—only to find out that the elder gent is none other than Don Sullivan, leader of the Babel Mafia! Soon after, Don Sullivan comes back, whisks Iruma away, and begs the boy to become his grandson. And just like that, the curtains rise on Iruma’s chaotic new life as the next in line to a gigantic gang of—dare we say demonic mafiosos! (Source: Kodansha USA)",
+        "description_ar": "في هذا السبين-أوف الجديد كليًا للسلسلة الناجحة للغاية، يُعد إيروما فتى فقيرًا جدًا لكنه طيب القلب، ينشأ في حي شعبي قاسٍ في المدينة. ذات يوم، يمنح إيروما عجينة خبزه الأخيرة لرجل مسن مصاب بجروح بالغة، ويرعاه حتى يتعافى تمامًا، ليكتشف لاحقًا أن هذا الشيخ ليس سوى دون سوليفان، زعيم عصابة بابل للماfia! وبعد فترة قصيرة، يعود دون سوليفان، ويأخذ إيروما معه، ويطلب من الفتى أن يصبح حفيده. وهكذا، تنعكس الستائر على حياة إيروما الجديدة الفوضوية بوصفه التالي في خط الخلافة لعصابة ضخمة من—هل تجرؤ على القول؟—المافيا الشيطانية! (المصدر: كودانشا أمريكا)"
+      }
+    },
     {
       "id": "93d412111477ceda883fbcf53986c07c",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPU1RFZWdwbnQ1Wkg0QXJVV09DcXVGclBvbDBNZWgxSDg3bXViSExyWFMtLTRsTTYydFRYVHgwWUMzbU1ESXY5QWdRdGhkdGxPek9RWm5yQVVfbVV0R0M0Tk9NVkxmX3ltY0NsUmxTYk96bS1RdEZRT1RtaGtiY0V1U2Q5dE9ubjhqb21xUFFVN3Nha2FoZFBQaU95UHFZbmxBSFI0OGllb0tXaW0wdlY1R3c3dlo5V0hhcGxvT1dPcDAxRHpRNDVSSXhoRGRKblR6VVpmUEFJZzhEMU1ZcnJxb2htM3B0bW9vSjZYYnBPaTk?oc=5",
@@ -15,7 +62,6 @@
       "summary_ar": "كشفت أنمي Everyday HOST CLUB للموسم الثاني عن موعد العرض الأول ومقطع دعائي جديد. أعلنت المنصة عن تفاصيل الموسم الثاني من الأنمي القصير، بما في ذلك موعد البث الرسمي ومقطع فيديو ترويجي جديد. يأتي هذا الإعلان ضمن التحديثات المستمرة حول السلسلة التي تحظى بشعبية كبيرة بين عشاق الأنمي القصير.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
         "Slice of Life"
       ],
       "score": null,
@@ -60,7 +106,6 @@
       "summary_ar": "كشفت الموقع الرسمي لأنمي Everyday Host Season 2، وهو تكييف تلفزيوني قصير من مانغا 4-koma من تأليف Gotounimo، عن طاقم تمثيل إضافي وأغنية الموضوع والفيديو الترويجي الرئيسي. من المقرر أن يُعرض الموسم الثاني في 14 يناير على قناة TV Tokyo. يشارك في الأداء الصوتي شون هوريه وسونغدوك، حيث يجسدان شخصيتي Shoga Kurenai وNishioka Sosu على التوالي.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
         "Slice of Life"
       ],
       "score": null,
@@ -105,8 +150,6 @@
       "summary_ar": "كشفت الموقع الرسمي لأنمي Kekkaishi no Ichirinka (عروس سيد الحاجز) عن طاقم الدعم وأغنية النهاية والمقطع الدعائي الثاني. الأنمي مقتبس من رواية الخيال الرومانسي من تأليف Kureha. من المقرر أن يُعرض في 6 يناير على قناة Tokyo MX. ستُعرض الحلقة الأولى كحلقة خاصة مدتها ساعة واحدة، مما يعكس أهمية القصة التي تمزج بين الرومانسية والعناصر الخارقة للطبيعة.",
       "youtube_id": null,
       "genres": [
-        "Drama",
-        "Fantasy",
         "Romance",
         "Supernatural"
       ],
@@ -138,6 +181,55 @@
         "trailer_url": "https://www.youtube.com/watch?v=X6R__ZiTM2Y",
         "description": "Hana Ichise is from a branch family to one of five barrier-weaving magical clans who protect and support Japan. But in the eyes of her mother and father, she’s an afterthought compared to her talented older twin sister. When Hana’s true potential awakens at age fifteen, she decides to keep her newfound abilities a secret—including from her parents—so she can have a quiet life. But the powerful new head of the elite Ichinomiya clan, Saku Ichinomiya, is looking for a bride…and he has his eyes on Hana! (Source: Yen Press)",
         "description_ar": "تنتمي هانا إيتشيسي إلى عائلة فرعية لإحدى العشائر السحرية الخمس الحائكة للحواجز والتي تحمي اليابان وتدعمها. لكن في نظر والديها، هي مجرد شخص منسيّ مقارنةً بأختها التوأم الكبرى الموهوبة. وعندما تستيقظ إمكانات هانا الحقيقية في سن الخامسة عشرة، تقرر إبقاء قدراتها المكتشفة حديثًا سرًا—بما في ذلك عن والديها—كي تتمكن من عيش حياة هادئة. غير أن الرئيس الجديد والقوي لعشيرة إيتشينوميا النخبوية، ساكو إيتشينوميا، يبحث عن عروس... وقد وقعت عيناه على هانا!"
+      }
+    },
+    {
+      "id": "1ef98360a16e8858668ed0a0f95789b3",
+      "url": "https://animecorner.me/witch-on-the-holy-night-movie-unveils-new-key-visual/",
+      "source": "Anime Corner",
+      "category": "anime",
+      "published_at": "2026-12-18T09:43:44Z",
+      "published_epoch": 1797587024,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx143103-hTYstc586JAL.jpg",
+      "title_original": "Witch on the Holy Night Movie Unveils New Key Visual",
+      "summary_original": "Witch on the Holy Night anime movie unveiled a new key visual and a…",
+      "title_ar": "فيلم \"ساحرة الليلة المقدسة\" يكشف عن صورة رئيسية جديدة",
+      "summary_ar": "أوكو أوزاكي، طالبة ثانوية عادية، هي في الواقع ساحرة تعيش في العالم الحديث... على الرغم من أنها لا تزال متدربة فقط. وبينما تقضي أيامها تعيش مع زميلتها في السكن، أليس كيونجي، وتسعى جاهدة لتصبح ساحرة كاملة... تلتقي الفتاة بفتى. هذا هو بداية قصة فتاة شابة — حكاية ساحرة. (المصدر: كرانشي رول)",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 143103,
+        "mal_id": 50668,
+        "title_en": "Witch on the Holy Night",
+        "title_romaji": "Mahoutsukai no Yoru",
+        "title_native": "魔法使いの夜",
+        "format": "MOVIE",
+        "episodes": 1,
+        "chapters": null,
+        "status": "FINISHED",
+        "score": 78,
+        "anilist_score": 7.8,
+        "studio_or_author": "ufotable",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx143103-hTYstc586JAL.jpg",
+        "genres": [
+          "Action",
+          "Drama",
+          "Fantasy"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/143103",
+        "mal_url": "https://myanimelist.net/anime/50668",
+        "trailer_url": "https://www.youtube.com/watch?v=k1jyM2kSBzA",
+        "description": "Aoko Aozaki, an ordinary high school girl, is actually a Magician who lives in the modern world...though she is still only an apprentice. As she spends her days living alongside her housemate, Alice Kuonji, striving to become a full-fledged Magician... The girl meets a boy. This is the beginning of one young girl’s story — the tale of a Witch. (Source: Crunchyroll)",
+        "mal_score": 7.2,
+        "description_ar": "أوكو أوزاكي، طالبة ثانوية عادية، هي في الواقع ساحرة تعيش في العالم الحديث... على الرغم من أنها لا تزال متدربة فقط. وبينما تقضي أيامها تعيش مع زميلتها في السكن، أليس كيونجي، وتسعى جاهدة لتصبح ساحرة كاملة... تلتقي الفتاة بفتى. هذا هو بداية قصة فتاة شابة — حكاية ساحرة. (المصدر: كرانشي رول)"
       }
     },
     {
@@ -7690,27 +7782,6 @@
       "work_info": null
     },
     {
-      "id": "5ad2439d90b4057e780f076bcf4d2a9c",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Mek5ubWFNeTItZTI2NTFpZ2l5MHU2STc3TG9XajdKZWZBRHRvWV9OVkZtSk1pTzdNd2VYS29wZkZDblY5cThQWVNUUEQ1VHllLThVTURrRlg4RDM4ZnVidGlR?oc=5",
-      "source": "Seven Seas Entertainment",
-      "category": "novel",
-      "published_at": "2026-12-15T08:00:00Z",
-      "published_epoch": 1797321600,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Contact Us - Seven Seas Entertainment",
-      "summary_original": "Contact Us Seven Seas Entertainment",
-      "title_ar": "اتصل بنا - Seven Seas Entertainment",
-      "summary_ar": "صفحة معلومات التواصل وخدمة العملاء الخاصة بدار النشر Seven Seas Entertainment.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "5862ce17585f8b636b8b1ffee69b09f9",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY2l0b1ViSktmYjZxbV9wajMxNmFPNDV6Z0RqZ0RITmM0N2g0aDFfdWxTUk9VSXh4OHdCZENTalgxRzJWaDNHZEE0TEhCcTVWUHdscG1ZQS15SzVvRnRnakl1UmVGY3IxYmFwd05uRWkwaXJMRS10NlhQSWlxWDgyN3BUWm95MWwwNzVYekFsbzF1U1hwemNYbHBNeG44TUdkMmY2WlVFRWxPcDYzbUpmU3BuSHMtV0w3LXQtd3NfS1RDYnMxaGhZ?oc=5",
       "source": "Crunchyroll News",
@@ -8185,6 +8256,27 @@
       "work_info": null
     },
     {
+      "id": "cc7460cd68f1cafd3c43aee9adba488f",
+      "url": "https://animecorner.me/spring-storm-and-monster-gets-tv-anime-adaptation-for-2027-reveals-trailer-visual-and-cast/",
+      "source": "Anime Corner",
+      "category": "manga",
+      "published_at": "2026-12-14T15:51:28Z",
+      "published_epoch": 1797263488,
+      "image": "https://static.animecorner.me/2026/12/1797263472-c7152b03125e31eb297751dbb9c52de2-1024x576.png",
+      "title_original": "Spring Storm and Monster Gets TV Anime Adaptation for 2027, Reveals Trailer, Visual and Cast",
+      "summary_original": "Mitsubachi Miyuki's Spring Storm and Monster manga is officially getting a TV anime adaptation by studio Seven Arcs in 2027.",
+      "title_ar": "Spring Storm and Monster يحصلان على أنمي تلفزيوني مقتبس لعام 2027، ويكشفان عن العرض الترويجي والمرئي والممثلين",
+      "summary_ar": "حصلت مانجا Spring Storm and Monster للمانغا Mitsubachi Miyuki على أنمي تلفزيوني مقتبس من استوديو Seven Arcs في عام 2027.",
+      "youtube_id": null,
+      "genres": [
+        "Horror"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "4404a46517b4e471be7f1b4f9943f10a",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWjNZRUFCaWNOdVdxNmFtYWw4d3FKQWFadHlPZUlncTMzZnFrN21TaHUzUEJNZU9EUk5mY1VCUHc2eWVtZHBoM01zVDVBaFdPOURFNm1nMmJtcUhiUTlwdlQzejRYbzJnMjN5alp4UGtpNGVFOWl4SjBmOTZmdmRpcW5lRklpVENYdVpIQThQekFzZGI4RUlINWh6SGFHLXlxRzRDa055UGZla3RLbkVhTlJKQUk1WmdjWkZWLXUyakg?oc=5",
       "source": "Crunchyroll News",
@@ -8200,27 +8292,6 @@
       "genres": [
         "Drama",
         "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "42a720a423095b953953ede4ea492e23",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-14/spring-storm-and-monster-manga-gets-tv-anime/.244777",
-      "source": "Anime News Network",
-      "category": "manga",
-      "published_at": "2026-12-14T15:35:23Z",
-      "published_epoch": 1797262523,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJH/youtube/-j59bOzNeuU.jpg",
-      "title_original": "Spring Storm and Monster Manga Gets TV Anime",
-      "summary_original": "Anime of Mitsubachi Miyuki's manga reveals teaser video, visual, cast, staff, 2027 debut",
-      "title_ar": "مانجا Spring Storm and Monster تحصل على أنمي تلفزيوني",
-      "summary_ar": "أُعلن رسمياً عن إنتاج أنمي تلفزيوني مبني على مانجا Spring Storm and Monster من تأليف Mitsubachi Miyuki. تضمن الإعلان عرض فيديو تعريفي (Teaser) وبوستر رسمي، بالإضافة إلى الكشف عن طاقم الأداء والفريق الفني المسؤول عن الإنتاج. من المقرر أن يبدأ عرض الأنمي في عام 2027، مما يمنح المعجبين وقتاً كافياً لانتظار هذا العمل الجديد الذي يجمع بين عناصر الخيال والمغامرة.",
-      "youtube_id": null,
-      "genres": [
-        "Horror"
       ],
       "score": null,
       "isNSFW": false,
@@ -9327,27 +9398,6 @@
       "youtube_id": null,
       "genres": [
         "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "ec01f5d52aaab764d07aa7900135ff82",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/witch-on-the-holy-night-anime-film-reveals-english-dub-trailer-cast/.244704",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-11T19:15:53Z",
-      "published_epoch": 1797016553,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY0/youtube/r0YiGg2e15Q.jpg",
-      "title_original": "Witch on the Holy Night Anime Film Reveals English Dub Trailer, Cast",
-      "summary_original": "Abby Trott, Emi Lo, Caleb Yen, more star in film opening in U.S., Canada on January 29",
-      "title_ar": "فيلم الأنمي Witch on the Holy Night يكشف عن مقطع الدوبلاج الإنجليزي، الطاقم",
-      "summary_ar": "تم إصدار مقطع دعائي للدوبلاج الإنجليزي لفيلم الأنمي Witch on the Holy Night، مع الإعلان عن طاقم الأصوات بما في ذلك Abby Trott، Emi Lo، Caleb Yen وغيرهم، وسيُعرض في الولايات المتحدة وكندا في 29 يناير.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
