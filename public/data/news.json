@@ -1,6 +1,78 @@
 {
-  "last_updated": "2026-12-18T16:28:47Z",
+  "last_updated": "2026-12-18T17:11:27Z",
   "articles": [
+    {
+      "id": "48b6db27bd141143a937eca94780927c",
+      "url": "https://myanimelist.net/news/75067521?_location=rss",
+      "source": "MyAnimeList",
+      "category": "anime",
+      "published_at": "2026-12-18T16:24:09Z",
+      "published_epoch": 1797611049,
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797610985-5d07074c7eb47d1486aac8c91812d95e.jpeg",
+      "title_original": "Winter 2027 Preview",
+      "summary_original": "In this thread, you'll find a comprehensive list of Winter 2027 titles with an accompanying promotional video, commercial, teaser, or trailer. This post will be updated to include a video for titles that are missing one, leading up to the start of the season. Titles that already have a video embedded will instead have their newly released videos added to the video tab in their respective entries. For convenience, the video tab can be accessed via the additional videos link next to the embed...",
+      "title_ar": "معاينة شتاء 2027",
+      "summary_ar": "في هذا الموضوع، ستجد قائمة شاملة بالعناوين الخاصة بموسم شتاء 2027، مرفقة بمقاطع فيديو ترويجية أو إعلانات أو مقاطع تمهيدية أو ملخصات. سيتم تحديث هذا المنشور ليشمل مقاطع فيديو للعناوين التي تفتقر إليها، وذلك قبيل انطلاق الموسم. أما العناوين التي تحتوي بالفعل على مقاطع فيديو مدمجة، فسيتم إضافة مقاطع الفيديو الجديدة التي تم إصدارها إلى تبويب الفيديو في إدخالاتها الخاصة. ولتسهيل الوصول، يمكن فتح تبويب الفيديو عبر رابط \"المقاطع الإضافية\" المجاور للمقطع المدمج.",
+      "youtube_id": null,
+      "genres": [
+        "Slice of Life"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "c102aabd185c1d8e86badfb9e1e8f997",
+      "url": "https://animecorner.me/tougen-anki-nikko-kegon-falls-arc-reveals-climax-visual-cour-2-premieres-april-2027/",
+      "source": "Anime Corner",
+      "category": "anime",
+      "published_at": "2026-12-18T16:13:35Z",
+      "published_epoch": 1797610415,
+      "image": "https://static.animecorner.me/2026/12/1797610385-49776d184428a1f8098964c53fcffc9a.jpg",
+      "title_original": "TOUGEN ANKI: Nikko Kegon Falls Arc Reveals Climax Visual, Cour 2 Premieres April 2027",
+      "summary_original": "TOUGEN ANKI: Nikko Kegon Falls Arc revealed a climax visual on Saturday. Second cour…",
+      "title_ar": "TOUGEN ANKI: قوس نيكو كيجون فالف يكشف عن صورة الذروة، والقسم الثاني يبدأ عرضه في أبريل 2027",
+      "summary_ar": "توارثت سلالات \"أوني\" و\"موموتارو\" بين بعض البشر عبر الأجيال. في العصور القديمة، عاش الأوني في عزلة تامة إدراكًا منهم لشراسة طبعهم. لكن سكينتهم تحطمت على يد غزو قادته موموتارو. وبعد آلاف السنين، شكّلت هذه الفصائل المتناحرة \"وكالة موموتارو\" و\"وكالة أوني\" على التوالي، وتجددت بينهما الصراعات منذ ذلك الحين. البطل، شики إيتشينوسه، يتعرّف فجأةً إلى نسبه الأوني بعد هجوم غير متوقع شنّه موموتارو. تدفعه هذه الحقيقة إلى خوض رحلة لاكتشاف القدر الكامن في دمه — وهو لقاء الأوني الساكن في أعماقه. — هنا تبدأ حقبة جديدة من بطولات الظلام في هذا العمل...",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Mystery",
+        "Supernatural"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 177474,
+        "mal_id": 58811,
+        "title_en": "TOUGEN ANKI",
+        "title_romaji": "Tougen Anki",
+        "title_native": "桃源暗鬼",
+        "format": "TV",
+        "episodes": 24,
+        "chapters": null,
+        "status": "FINISHED",
+        "score": 69,
+        "anilist_score": 6.9,
+        "studio_or_author": "Studio Hibari",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx177474-oHil1yLWldfl.jpg",
+        "genres": [
+          "Action",
+          "Mystery",
+          "Supernatural"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/177474",
+        "mal_url": "https://myanimelist.net/anime/58811",
+        "trailer_url": "https://www.youtube.com/watch?v=2AddvIbCrr8",
+        "description": "The bloodlines of “Oni” and “Momotarou” have been passed down among certain humans for generations. Long ago, the Oni, aware of their own ferocity, lived in seclusion. However, their peace was shattered by an invasion led by Momotarou. Over thousands of years, these two factions formed the “Momotarou Agency” and the “Oni Agency,” respectively, and have been locked in conflict ever since. The protagonist, Shiki Ichinose, suddenly learns of his Oni lineage following an unexpected attack by Momotarou. This revelation sets Shiki on a path to discover the destiny that lies within his blood — a meeting with the Oni dwelling within him. —A new generation of dark heroics begins here in this...",
+        "mal_score": 6.9,
+        "imdb_score": 6.5,
+        "imdb_url": "https://www.imdb.com/title/tt32344704/",
+        "description_ar": "توارثت سلالات \"أوني\" و\"موموتارو\" بين بعض البشر عبر الأجيال. في العصور القديمة، عاش الأوني في عزلة تامة إدراكًا منهم لشراسة طبعهم. لكن سكينتهم تحطمت على يد غزو قادته موموتارو. وبعد آلاف السنين، شكّلت هذه الفصائل المتناحرة \"وكالة موموتارو\" و\"وكالة أوني\" على التوالي، وتجددت بينهما الصراعات منذ ذلك الحين. البطل، شики إيتشينوسه، يتعرّف فجأةً إلى نسبه الأوني بعد هجوم غير متوقع شنّه موموتارو. تدفعه هذه الحقيقة إلى خوض رحلة لاكتشاف القدر الكامن في دمه — وهو لقاء الأوني الساكن في أعماقه. — هنا تبدأ حقبة جديدة من بطولات الظلام في هذا العمل..."
+      }
+    },
     {
       "id": "b24ab44eb917e5e1704f75ad3d62404c",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOVNoN09NZXpiM3liNGZsYi1wRXRuU0RaWjVZelV1R0NlOXVHQllvLWdUZjZTalFTbWYxUVQ2eDlRdlc4cWl0MFFtVV9kZDM4QmtZamwxSWdXMkY0UnRYcWpFUWZkbnFjTkJZYjlRVFVvZ205Q3lRSmQ4SzNyd3lIRWFVVXFlcmVUOGNJTl9fZkhfT1FVWlZSNFE2TW9YekdlTlRJWQ?oc=5",
@@ -15,9 +87,7 @@
       "summary_ar": "ساكاسكي موظف مكتبي مُرهق، ينجرف في دوامة العمل الشاق، ويعتمد على السجائر والخدمة الودودة والابتسامة المشرقة ليامادا، الموظفة في متجره المفضل. لكن في إحدى الليالي بعد وردية عمل قاسية، وصل متأخرًا ليكتشف أن يامادا غير موجودة. ومع عدم وجود مكان يدخن فيه، انخفض معنوياته—حتى صاحت به شابة ذات ثقب في أذنها: \"يمكنك التدخين هنا.\" (المصدر: كرنش رول) ملاحظة: تم إصدار الحلقات 1-6 مبكرًا بواسطة ABEMA وكرنش رول في 3 يونيو 2026، في صيغة حلقات مصغرة تقسم 6 حلقات إلى 12، قبل البث التلفزيوني الذي بدأ في 10 يوليو 2026.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Romance",
-        "Slice of Life"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -57,21 +127,48 @@
       "category": "anime",
       "published_at": "2026-12-18T15:53:00Z",
       "published_epoch": 1797609180,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx117545-QVR0LIGGLwaG.png",
       "title_original": "Magical Sisters Lulutto Lilly Anime Releases Music Video for Opening Theme Song \"Swingin' Magic\" - Crunchyroll",
       "summary_original": "Magical Sisters Lulutto Lilly Anime Releases Music Video for Opening Theme Song \"Swingin' Magic\" Crunchyroll",
       "title_ar": "أنمي Magical Sisters Lulutto Lilly ينشر الفيديو الموسيقي لأغنية الافتتاحية \"Swingin' Magic\"",
       "summary_ar": "أصدر فريق العمل الخاص بأنمي Magical Sisters Lulutto Lilly الفيديو الموسيقي الرسمي لأغنية الافتتاحية بعنوان \"Swingin' Magic\"، مما يثير حماس المتابعين قبل العرض الأولي.",
       "youtube_id": null,
       "genres": [
-        "Fantasy",
-        "Comedy",
-        "Drama"
+        "Drama",
+        "Slice of Life",
+        "Romance",
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 117545,
+        "mal_id": 140739,
+        "title_en": null,
+        "title_romaji": "Swingin' Dragon & Tiger Boogie",
+        "title_native": "スインギンドラゴンタイガーブギ",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": 47,
+        "status": "FINISHED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Koukou Haida",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx117545-QVR0LIGGLwaG.png",
+        "genres": [
+          "Drama",
+          "Music",
+          "Romance",
+          "Slice of Life"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/117545",
+        "mal_url": "https://myanimelist.net/manga/140739",
+        "trailer_url": null,
+        "description": "One night in Fukui during an air raid in WW2, young Suwa Oto sees her jazz-loving older sister, Ineko, dance to bassist Odajima Tatsuji's music. Ineko later attempts suicide by drowning, and though rescued, is by war's end a shell of the sister who taught Oto to sing, and Odajima disappears. To reunite the two, Oto, now a student, carries her sister's bass across her back to Tokyo. When Oto's singing catches the attention of a troupe, she plays on a US military base and learns the troupe's bassist is Odajima himself, but without his memories. (Source: Japan Media Arts Festival) Note: Won the New Face Award at the 24th Japan Media Arts Festival Awards in 2021.",
+        "description_ar": "في إحدى ليالي فوكوي أثناء الغارات الجوية في الحرب العالمية الثانية، تشاهد الفتاة الصغيرة سووا أوتو أختها الكبرى إينيكو، المعروفة بحبها لموسيقى الجاز، وهي ترقص على أنغام موسيقى عازف الباص أوداجيما تاتسوجي. لاحقًا، تحاول إينيكو إنهاء حياتها بالغرق، ورغم إنقاذها، فإنها تصبح عند نهاية الحرب مجرد ظلّ للأخت التي علّمت أوتو الغناء، بينما يختفي أوداجيما. ولإعادة توحيد الاثنين، تحمل أوتو، التي أصبحت طالبةً الآن، باص أختها على ظهرها إلى طوكيو. عندما تلفت أغاني أوتو انتباه فرقة فنية، تؤدي عروضها في قاعدة عسكرية أمريكية، لتكتشف أن عازف الباص في الفرقة هو أوداجيما نفسه، لكنه فقد ذاكرته. (المصدر: مهرجان الفنون الإعلامية الياباني) ملاحظة: فاز بجائزة الوجه الجديد في الدورة الرابعة والعشرين من جوائز مهرجان الفنون الإعلامية الياباني عام 2021."
+      }
     },
     {
       "id": "fab04b552f92e60b8dd5f7b3f529b21c",
@@ -7611,31 +7708,8 @@
       ],
       "score": null,
       "isNSFW": false,
-      "work_info": {
-        "anilist_id": 180894,
-        "mal_id": 59787,
-        "title_en": "Romelia War Chronicle",
-        "title_romaji": "Romelia Senki: Maou wo Taoshita nochi mo Jinrui Yabasou dakara Guntai Soshiki Shita",
-        "title_native": "ロメリア戦記 〜魔王を倒した後も人類やばそうだから軍隊組織した〜",
-        "format": "ONA",
-        "episodes": 12,
-        "chapters": null,
-        "status": "RELEASING",
-        "score": 74,
-        "studio_or_author": "Atra",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180894-o3pz4DWFm3je.png",
-        "genres": [
-          "Adventure",
-          "Drama",
-          "Fantasy"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/anime/180894",
-        "mal_url": "https://myanimelist.net/anime/59787",
-        "trailer_url": "https://www.youtube.com/watch?v=PxXPcoo8uGM",
-        "description": "Romelia and her party succeed in defeating the Demon King Zelgis, though Prince Henri’s reckless charge forces them into a grueling battle. In the aftermath, Romelia is branded \"dead weight\" for not fighting directly, and the Prince unilaterally breaks off their engagement. Denied a place in the victory celebrations, Romelia returns home, only to be met with cold indifference from her family and society. Yet, she refuses to break. She has already set her sights on the path that lies ahead. (Source: Crunchyroll) Note: Romelia War Chronicle streamed 2 days in advance of the TV broadcast on AnimeTimes, U-NEXT, and Netflix beginning October 3, 2026. Regular broadcasting began on October 5, 2026.",
-        "description_ar": "تنجح روميليا وحزبها في هزيمة الملك الشيطاني زيلجيس، على الرغم من أن هجوم الأمير هنري المتهورة يجبرهم على خوض معركة شاقة. في أعقاب ذلك، وُصفت روميليا بأنها \"ثقل ثقيل\" لعدم القتال بشكل مباشر، وقام الأمير بفسخ خطوبتهما من جانب واحد. بعد حرمانها من مكان في احتفالات النصر، تعود روميليا إلى المنزل، لتقابل باللامبالاة الباردة من عائلتها ومجتمعها. ومع ذلك فهي ترفض أن تنكسر. لقد وضعت بالفعل أنظارها على الطريق الذي ينتظرها. (المصدر: Crunchyroll) ملاحظة: تم بث Romelia War Chronicle قبل يومين من البث التلفزيوني على AnimeTimes وU-NEXT وNetflix بدءًا من 3 أكتوبر 2026. وبدأ البث المنتظم في 5 أكتوبر 2026."
-      }
+      "is_adult": false,
+      "work_info": null
     },
     {
       "id": "dd2d84484b460ced4ebcb5fdcb56752e",
@@ -7646,7 +7720,7 @@
       "published_epoch": 1797351863,
       "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797351660-e9d3218890bf86dfbfd5fcb4859cb631.jpeg",
       "title_original": "'Bai Ri Cheng Wang' Unveils Additional Japanese Dub Cast, Theme Songs, Main Promo",
-      "summary_original": "The official Japanese website for Chinese original web anime Bai Ri Cheng Wang (Crowned in a Hundred Days) unveiled additional Japanese dub cast, theme songs and main promotional video on Tuesday. The anime series will premiere under...",
+      "summary_original": "The official Japanese website for Chinese original web anime Bai Ri Cheng Wang (Crowned in a Hundred Days) unveiled additional Japanese dub cast, theme songs and main promotional video on Tuesday. The anime series will premiere under the Japanese title Ore ga 100-nichi de Ou ni Naru on January 7 at 1:15 a.m. on Fuji TV's B8station, followed by BS Fuji on January 13. Cast Wan Lei: Kenji Nojima (Dr. Stone: Science Future) Lan: Kana Ichinose (Medalist) Huang: Mao Ichimichi (Sakamoto Days) Sout...",
       "title_ar": "\"Bai Ri Cheng Wang\" يكشف عن طاقم عمل ياباني إضافي وأغاني مميزة والعرض الترويجي الرئيسي",
       "summary_ar": "كشف الموقع الياباني الرسمي لأنمي الويب الصيني الأصلي Bai Ri Cheng Wang (المتوج في مائة يوم) عن طاقم عمل ياباني إضافي وأغاني مميزة وفيديو ترويجي رئيسي يوم الثلاثاء. سيتم عرض مسلسل الأنمي لأول مرة تحت...",
       "youtube_id": null,
@@ -7655,31 +7729,8 @@
       ],
       "score": null,
       "isNSFW": false,
-      "work_info": {
-        "anilist_id": 213484,
-        "mal_id": 62957,
-        "title_en": "Crowned in a Hundred Days",
-        "title_romaji": "Bai Ri Cheng Wang",
-        "title_native": "百日成王",
-        "format": "ONA",
-        "episodes": 25,
-        "chapters": null,
-        "status": "FINISHED",
-        "score": 68,
-        "studio_or_author": "Studio LAN",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213484-FIyYH43ASHgB.png",
-        "genres": [
-          "Action",
-          "Adventure",
-          "Fantasy"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/anime/213484",
-        "mal_url": "https://myanimelist.net/anime/62957",
-        "trailer_url": "https://www.youtube.com/watch?v=IYcGvpXYfGE",
-        "description": "Driven to the brink of despair, restaurant owner Ming forms an unlikely bond with the soul of the true King Lie after swallowing it to save his loved one. Bound together by fate, the two embark on a perilous journey to challenge the tyrant who has usurped the throne. With only one hundred days to change their destiny, Ming uses his extraordinary memory to master long-lost magic, gathering allies and winning the support of the people along the way. As their strength grows, so does their resolve to overthrow a corrupt regime, reclaim the rightful king's throne, and restore peace to the realm. (Source: Bilibili TV)",
-        "description_ar": "بعد دفعه إلى حافة اليأس، يشكل صاحب المطعم \"مينغ\" رابطة غير متوقعة مع روح الملك الحقيقي \"كذبة\" بعد ابتلاعها لإنقاذ أحبائه. يتحد القدر معًا، ويشرع الاثنان في رحلة محفوفة بالمخاطر لتحدي الطاغية الذي اغتصب العرش. مع مائة يوم فقط لتغيير مصيرهم، يستخدم مينغ ذاكرته الاستثنائية لإتقان السحر المفقود منذ فترة طويلة، وجمع الحلفاء وكسب دعم الناس على طول الطريق. مع نمو قوتهم، يزداد تصميمهم على الإطاحة بنظام فاسد، واستعادة عرش الملك الشرعي، واستعادة السلام إلى المملكة. (المصدر: تلفزيون بيليبيلي)"
-      }
+      "is_adult": false,
+      "work_info": null
     },
     {
       "id": "16d8950aa444eea458ef3abebceaad21",
@@ -7952,28 +8003,6 @@
       "youtube_id": null,
       "genres": [
         "Sci-Fi"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "7e30d8d97cb5a0ee95ad761123b52690",
-      "url": "https://animecorner.me/demon-slayer-announces-first-mobile-game-for-spring-2027-reveals-trailer-and-gameplay/",
-      "source": "Anime Corner",
-      "category": "anime",
-      "published_at": "2026-12-15T11:35:28Z",
-      "published_epoch": 1797334528,
-      "image": "https://static.animecorner.me/2026/12/1797333685-a284c401241a5efa117a95d1c701fe63-1024x576.png",
-      "title_original": "Demon Slayer Announces First Mobile Game for Spring 2027, Reveals Trailer and Gameplay",
-      "summary_original": "Aniplex officially revealed Demon Slayer -Kimetsu no Yaiba- Mobile: Kengeki, the anime franchise's first original smartphone game releasing in Spring 2027.",
-      "title_ar": "تعلن Demon Slayer عن أول لعبة للهواتف المحمولة لربيع 2027، وتكشف عن العرض الترويجي وأسلوب اللعب",
-      "summary_ar": "كشفت Aniplex رسميًا عن لعبة Demon Slayer -Kimetsu no Yaiba- Mobile: Kengeki، وهي أول لعبة أصلية للهواتف الذكية من سلسلة الرسوم المتحركة يتم إصدارها في ربيع عام 2027.",
-      "youtube_id": null,
-      "genres": [
-        "Action",
-        "Supernatural"
       ],
       "score": null,
       "isNSFW": false,
@@ -8939,27 +8968,6 @@
       "youtube_id": null,
       "genres": [
         "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "f7345425b17c889e4e90130864e1dbd1",
-      "url": "https://myanimelist.net/news/75054200?_location=rss",
-      "source": "MyAnimeList",
-      "category": "anime",
-      "published_at": "2026-12-14T03:25:59Z",
-      "published_epoch": 1797218759,
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797218749-d7d17b6e9b09897034c219bd4ca79c6b.jpeg",
-      "title_original": "Funk-Rock Band BRADIO Announces Hiatus Following 2027 Activities",
-      "summary_original": "Funk rock trio BRADIO announced on Sunday that the band will enter a hiatus at the end of 2027. In a joint statement, the group—consiting of vocalist Takaaki Shingyouji, guitarist Souichi Ooyama, and bassist Ryousuke Sakai—noted that the pause follows extensive talks between the members and management. While the hiatus is slated for 2027, Sakai mentioned that the final wrap-up appearances could stretch into early 2028. \"Standing at a major crossroads, I thought deeply about the...",
-      "title_ar": "تعلن فرقة Funk-Rock BRADIO عن توقف بعد أنشطة عام 2027",
-      "summary_ar": "أعلن ثلاثي الفانك روك BRADIO يوم الأحد أن الفرقة ستدخل فترة توقف في نهاية عام 2027. وفي بيان مشترك، أشارت المجموعة - المكونة من المطرب تاكاكي شينغيوجي، وعازف الجيتار سويتشي أوياما، وعازف القيثارة ريوسوكي ساكاي - إلى أن...",
-      "youtube_id": null,
-      "genres": [
-        "Drama"
       ],
       "score": null,
       "isNSFW": false,
