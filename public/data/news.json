@@ -1,6 +1,150 @@
 {
-  "last_updated": "2026-12-18T14:52:50Z",
+  "last_updated": "2026-12-18T15:39:18Z",
   "articles": [
+    {
+      "id": "fab04b552f92e60b8dd5f7b3f529b21c",
+      "url": "https://anilist.co/manga/221289",
+      "source": "AniList Manhwa Releases",
+      "category": "manhwa",
+      "published_at": "2026-12-18T15:16:12Z",
+      "published_epoch": 1797606972,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221289-9bRrxHLq77pj.jpg",
+      "title_original": "New Manhwa Announcement: Taeyeonhan Geojinmal",
+      "summary_original": "New Manhwa Announcement on AniList.",
+      "title_ar": "إعلان مانهوا جديد: Taeyeonhan Geojinmal",
+      "summary_ar": "إعلان مانهوا جديد على AniList.",
+      "youtube_id": null,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221289,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Taeyeonhan Geojinmal",
+        "title_native": "태연한 거짓말",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": null,
+        "status": "RELEASING",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Eon-Hee Kim",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221289-9bRrxHLq77pj.jpg",
+        "genres": [
+          "Drama",
+          "Romance"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/221289",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null
+      }
+    },
+    {
+      "id": "c714feb0b2911bbacc3319cee7e4d192",
+      "url": "https://animecorner.me/the-apothecary-diaries-season-3-cour-2-reveals-teaser-trailer/",
+      "source": "Anime Corner",
+      "category": "anime",
+      "published_at": "2026-12-18T15:09:45Z",
+      "published_epoch": 1797606585,
+      "image": "https://static.animecorner.me/2026/12/1797606340-b1d98003436ced3c6c93e834a832df32.png",
+      "title_original": "The Apothecary Diaries Season 3 Cour 2 Reveals Teaser Trailer",
+      "summary_original": "The Apothecary Diaries Season 3 has revealed a teaser trailer for Cour 2, slated…",
+      "title_ar": "The Apothecary Diaries الموسم 3 يكشف عن مقطع دعائي لـ Cour 2",
+      "summary_ar": "عاشت ماوماو حياة سلمية مع والدها الصيدلي. حتى يوم واحد، تم بيعها كخادمة متواضعة في قصر الإمبراطور. لكنها لم تكن مخصصة لحياة متوافقة بين الملوك. لذلك عندما يمرض ورثة الإمبراطورية، تقرر التدخل وإيجاد علاج! هذا يلفت انتباه جينشي، مسؤول القصر الوسيم الذي يروج لها. وهي الآن تصنع اسمًا لنفسها في حل الألغاز الطبية! (المصدر: كرانشي رول)",
+      "youtube_id": null,
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 161645,
+        "mal_id": 54492,
+        "title_en": "The Apothecary Diaries",
+        "title_romaji": "Kusuriya no Hitorigoto",
+        "title_native": "薬屋のひとりごと",
+        "format": "TV",
+        "episodes": 24,
+        "chapters": null,
+        "status": "FINISHED",
+        "score": 87,
+        "anilist_score": 8.7,
+        "studio_or_author": "OLM",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx161645-QLbzHXiYRgV2.jpg",
+        "genres": [
+          "Drama",
+          "Mystery"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/161645",
+        "mal_url": "https://myanimelist.net/anime/54492",
+        "trailer_url": "https://www.youtube.com/watch?v=oyHqh8ue4zw",
+        "description": "Maomao lived a peaceful life with her apothecary father. Until one day, she’s sold as a lowly servant to the emperor’s palace. But she wasn’t meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she’s making a name for herself solving medical mysteries! (Source: Crunchyroll)",
+        "mal_score": 8.8,
+        "imdb_score": 8.6,
+        "imdb_url": "https://www.imdb.com/title/tt26743760/",
+        "description_ar": "عاشت ماوماو حياة سلمية مع والدها الصيدلي. حتى يوم واحد، تم بيعها كخادمة متواضعة في قصر الإمبراطور. لكنها لم تكن مخصصة لحياة متوافقة بين الملوك. لذلك عندما يمرض ورثة الإمبراطورية، تقرر التدخل وإيجاد علاج! هذا يلفت انتباه جينشي، مسؤول القصر الوسيم الذي يروج لها. وهي الآن تصنع اسمًا لنفسها في حل الألغاز الطبية! (المصدر: كرانشي رول)"
+      }
+    },
+    {
+      "id": "eaa0a96582e70c90f1554a4e7c3402ec",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLWxRWnJDR1J4Qm04clBTekgyMHgtMmxzdWRFdVBkVmgxRnF4aS1ma2pDUzV6T2pySkprQ0JUYTdsMFUzelVGdXYzdVo2VUFpZnRZWVVkX1pLRnZaOVlURG96ZmdyaDNLRmRZQzdkdjJRcDFrd3hPZFlYSXpRUlBpWWNZeTdZSVVXMHNKdU1hNXpTZTRaUU1XSUVwVnZVeHh2OTJ3c3FKUnlzZXFzcTMyMHl3?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-18T14:13:00Z",
+      "published_epoch": 1797603180,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx163571-Atkvuzh1A1Ip.png",
+      "title_original": "BanG Dream! MyGO!!!!! // Ave Mujica Anime Shares Creditless Opening Sequences - Crunchyroll",
+      "summary_original": "BanG Dream! MyGO!!!!! // Ave Mujica Anime Shares Creditless Opening Sequences Crunchyroll",
+      "title_ar": "أنمي BanG Dream! MyGO!!!!! // Ave Mujica يشارك تسلسلات الافتتاحية بدون اعتمادات - Crunchyroll",
+      "summary_ar": "أفضل طريقة للتأقلم مع المدرسة الجديدة؟ بدء الفرقة! انتقلت Anon للتو إلى أكاديمية Haneoka Girls حيث أصبحت فرق الفتيات رائجة. لكنها بدأت المدرسة في وقت متأخر، لذلك لم يتبق الكثير من الفتيات للتجنيد. ثم تلتقي بصديقها الأول وغير المناسب لهانيوكا، توموري، الذي يتردد في الانضمام. ومع ذلك، فإن أنون مصمم على إقناع توموري وتجربة القوة الحقيقية للصداقة والموسيقى. (المصدر: كرانشي رول)",
+      "youtube_id": null,
+      "genres": [
+        "Drama",
+        "Slice of Life"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 163571,
+        "mal_id": 54959,
+        "title_en": "BanG Dream! It's MyGO!!!!!",
+        "title_romaji": "BanG Dream! It's MyGO!!!!!",
+        "title_native": "BanG Dream! It's MyGO!!!!!",
+        "format": "TV",
+        "episodes": 13,
+        "chapters": null,
+        "status": "FINISHED",
+        "score": 82,
+        "anilist_score": 8.2,
+        "studio_or_author": "SANZIGEN",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx163571-Atkvuzh1A1Ip.png",
+        "genres": [
+          "Drama",
+          "Music",
+          "Slice of Life"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/163571",
+        "mal_url": "https://myanimelist.net/anime/54959",
+        "trailer_url": "https://www.youtube.com/watch?v=Wo1urbVf2Ro",
+        "description": "The best way to fit in at a new school? Start a band! Anon has just transferred to Haneoka Girls’ Academy where girl bands are all the rage. But she started school late, so there aren’t many girls left to recruit. Then she meets her first friend and Haneoka’s misfit, Tomori, who’s hesitant to join. Still, Anon is determined to persuade Tomori and experience the true power of friendship and music. (Source: Crunchyroll)",
+        "mal_score": 8.2,
+        "imdb_score": 7.6,
+        "imdb_url": "https://www.imdb.com/title/tt27479417/",
+        "description_ar": "أفضل طريقة للتأقلم مع المدرسة الجديدة؟ بدء الفرقة! انتقلت Anon للتو إلى أكاديمية Haneoka Girls حيث أصبحت فرق الفتيات رائجة. لكنها بدأت المدرسة في وقت متأخر، لذلك لم يتبق الكثير من الفتيات للتجنيد. ثم تلتقي بصديقها الأول وغير المناسب لهانيوكا، توموري، الذي يتردد في الانضمام. ومع ذلك، فإن أنون مصمم على إقناع توموري وتجربة القوة الحقيقية للصداقة والموسيقى. (المصدر: كرانشي رول)"
+      }
+    },
     {
       "id": "4c9fce21a2054417efc566241d23b61e",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUkNFQ0ZHZmd3UWYxTTZDWnlWSXZ1eVhzak1sdjZjUFFPODBucFNlTGNJTmdrdGFBMFdKVS02NGJmRWxOdktVX3k4Z0wxOGFaVjMyZzBBMTNOSFUyZ2NPRzNTUWtudWdLZ3FaaGVXVEZsdVYtVUpBZ2Z5Uk04bHdOOHlnaVlrb3Q3VTl6SlBYSkpnOEJweW9NUjladmFZcDRK?oc=5",
@@ -15,10 +159,7 @@
       "summary_ar": "قد لا يمتلك القاتلون المتسلسلون مهارات مهنية كبيرة، لكن كوروكو كومايري يبدو أنها حصلت على وظيفتها المثالية كقاتلة مأجورة لصالح شرطة طوكيو! ترخيصٌ بقتل القتلة الآخرين؟ هذا مستوى راقٍ من الرضا الوظيفي! (المصدر: Yen Press) يتضمن قصة قصيرة: المجلد الأول: فيلم تجريبي لـ Murciélago",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Comedy",
-        "Horror",
-        "Mystery"
+        "Action"
       ],
       "score": null,
       "isNSFW": true,
@@ -69,8 +210,6 @@
       "youtube_id": null,
       "genres": [
         "Romance",
-        "Fantasy",
-        "Comedy",
         "Isekai"
       ],
       "score": null,
@@ -98,6 +237,52 @@
       "isNSFW": false,
       "is_adult": false,
       "work_info": null
+    },
+    {
+      "id": "a4c35415f79a6fe95df76e5144a9cf56",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMzNfRDRaempkZk9idjBTVkFseFVjY0lFWElMZHdFU0E5enk2MXdRbmN4eUpFWUxiWlRNcHhha0RyRkpCOElvMU5jdVNzcjl6TXBQUG5TQmt5QUVHcllKUHVGQXJCanNWZ1NtOTZPSDg2NW5vNDUwLWFMODBkZkNScFdBTWNNQjhiWW1zZjllZWRRNnpUckJKM00wTVRVaXR1UE9RTHJzUUlYSXZZZG5zVmdYYzRqRzU5?oc=5",
+      "source": "ANN Manga",
+      "category": "manga",
+      "published_at": "2026-12-18T12:15:00Z",
+      "published_epoch": 1797596100,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b178230-gTULb9wRDQq9.jpg",
+      "title_original": "Kashikaze's 'Kimi ga Hoeru Tame no Uta wo,' Manga Ends in January - Anime News Network",
+      "summary_original": "Kashikaze's 'Kimi ga Hoeru Tame no Uta wo,' Manga Ends in January Anime News Network",
+      "title_ar": "مانغا 'Kimi ga Hoeru Tame no Uta wo' لكاشيكازي تنتهي في يناير - Anime News Network",
+      "summary_ar": "فتاة تُعاني من عدم تطابق صوتها مع مظهرها الخارجي، وأخرى تشعر بأنها وصلت إلى حدودها القصوى في كتابة الأغاني. قصة موسيقيتين شابتين. (المصدر: إيتشي جينشا، مترجم)",
+      "youtube_id": null,
+      "genres": [
+        "Slice of Life",
+        "Romance"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 178230,
+        "mal_id": 172287,
+        "title_en": null,
+        "title_romaji": "Kimi ga Hoeru Tame no Uta wo,",
+        "title_native": "キミが吠えるための歌を、",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": null,
+        "status": "RELEASING",
+        "score": 75,
+        "anilist_score": 7.5,
+        "studio_or_author": "Kashikaze",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b178230-gTULb9wRDQq9.jpg",
+        "genres": [
+          "Music",
+          "Romance"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/178230",
+        "mal_url": "https://myanimelist.net/manga/172287",
+        "trailer_url": null,
+        "description": "A girl who is troubled by her voice that doesn't match her appearance, and a girl who feels she has reached her limits in songwriting. The story of two young musicians. (Source: Ichijinsha, translated)",
+        "description_ar": "فتاة تُعاني من عدم تطابق صوتها مع مظهرها الخارجي، وأخرى تشعر بأنها وصلت إلى حدودها القصوى في كتابة الأغاني. قصة موسيقيتين شابتين. (المصدر: إيتشي جينشا، مترجم)"
+      }
     },
     {
       "id": "c869c1bd162743156557e3042d345852",
@@ -1739,6 +1924,28 @@
         "description": "When you're the infamous prodigy hitman known only as “Fable,” many things come easy. Being a normal person, however, isn't one of them. In fact, being told that he can't kill anyone for a while may just be the hardest job Fable’s ever taken... (Source: Kodansha USA)",
         "description_ar": "عندما تكون القاتل المأجور سيئ السمعة والمعروف باسم \"Fable\"، فإن العديد من الأشياء تأتي بسهولة. لكن كونك شخصًا عاديًا ليس واحدًا منهم. في الواقع، قد يكون إخباره بأنه لا يستطيع قتل أي شخص لفترة من الوقت هو أصعب مهمة قام بها Fable على الإطلاق... (المصدر: Kodansha USA)"
       }
+    },
+    {
+      "id": "a29ca3c83c4023e7989789997271c8d4",
+      "url": "https://www.animenewsnetwork.com/this-week-in-anime/2026-12-17/.244858",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-17T15:00:00Z",
+      "published_epoch": 1797519600,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG0/cms/this-week-in-anime/244858/sylvia27.jpg",
+      "title_original": "This Week in Anime - Wizards 'n' Shit",
+      "summary_original": "Why watch that one boy wizard with the scar when you could watch anime?",
+      "title_ar": "هذا الأسبوع في الأنمي - Wizards 'n' Shit",
+      "summary_ar": "لماذا تشاهد ذلك الساحر الصبي ذو الندبة بينما يمكنك مشاهدة الأنمي؟",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
     },
     {
       "id": "578914b1387f015c59e37ec3d240d15f",
@@ -7515,26 +7722,6 @@
       "work_info": null
     },
     {
-      "id": "ef5a7c20a789025cbc3aa0ee9603750d",
-      "url": "https://www.animenewsnetwork.com/this-week-in-anime/2026-12-15/.244770",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-15T15:00:00Z",
-      "published_epoch": 1797346800,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gDD/cms/this-week-in-anime/244770/j08-opm-1.png.jpg",
-      "title_original": "This Week in Anime - Striking While the Iron is Cold",
-      "summary_original": "How long is too long between seasons of a series? Jairus and Lucus discuss.",
-      "title_ar": "هذا الأسبوع في الأنمي - الضرب على الحديد وهو بارد",
-      "summary_ar": "ما هي المدة الطويلة جدًا بين مواسم المسلسل؟ يناقش يايرس ولوكس.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "work_info": null
-    },
-    {
       "id": "e4a82bbb5cc452db1046b6b4cd8423b6",
       "url": "https://www.animenewsnetwork.com/review/blue-box-season-2/episode-10/.244751",
       "source": "Anime News Network",
@@ -7552,31 +7739,8 @@
       ],
       "score": null,
       "isNSFW": false,
-      "work_info": {
-        "anilist_id": 170942,
-        "mal_id": 57181,
-        "title_en": "Blue Box",
-        "title_romaji": "Ao no Hako",
-        "title_native": "アオのハコ",
-        "format": "ONA",
-        "episodes": 25,
-        "chapters": null,
-        "status": "FINISHED",
-        "score": 81,
-        "studio_or_author": "Telecom Animation Film",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx170942-KKcLfQzV57nG.jpg",
-        "genres": [
-          "Romance",
-          "Slice of Life",
-          "Sports"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/anime/170942",
-        "mal_url": "https://myanimelist.net/anime/57181",
-        "trailer_url": "https://www.youtube.com/watch?v=uvvYMBLY-w4",
-        "description": "Do these sports-crossed lovers have a chance? Taiki Inomata loves badminton, but he has a long way to go before he can reach nationals. When Taiki sees upperclassman Chinatsu Kano practicing her heart out on the girls’ basketball team, he falls for her hard. After an unexpected turn of events brings the two closer together, sports might not be the first thing on their minds anymore! (Source: TMS Anime) Note: The series streamed a week in advance on Netflix Japan starting with episode 2 released alongside episode 1.",
-        "description_ar": "هل لدى هؤلاء عشاق الرياضة المتقاطعة فرصة؟ تايكي إينوماتا يحب كرة الريشة، لكن أمامه طريق طويل ليقطعه قبل أن يتمكن من الوصول إلى المواطنين. عندما يرى تايكي الطالب المتفوق تشيناتسو كانو يتدرب من كل قلبه على فريق كرة السلة للفتيات، فإنه يقع في حبها بشدة. بعد حدوث تحول غير متوقع في الأحداث، أصبح الاثنان أقرب إلى بعضهما البعض، وقد لا تكون الرياضة أول ما يدور في أذهانهما بعد الآن! (المصدر: TMS Anime) ملاحظة: تم بث المسلسل قبل أسبوع على Netflix اليابان بدءًا من إصدار الحلقة 2 إلى جانب الحلقة 1."
-      }
+      "is_adult": false,
+      "work_info": null
     },
     {
       "id": "b56b63022226f3eeb75dc4362db91062",
@@ -7918,27 +8082,6 @@
       "work_info": null
     },
     {
-      "id": "2a75f7a10655f8915fd96f44dbe6525a",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQelNXRW1vSU5WVC1kS2VUSExFR19CamRNejZTbi1DUnhXenVIdEp6Y29INDBkenZuWEFpYW5PNEdDOUNCc2t4Y3Zqd0txeVh2V1NwZTdxSHV1U04xVGtLakV4RTNiSnJTeWt4eF9KNGRXQlN2SnZsVm9JVlNZc3FKRHBuV3Nadktnd3c?oc=5",
-      "source": "Seven Seas Entertainment",
-      "category": "novel",
-      "published_at": "2026-12-15T08:00:00Z",
-      "published_epoch": 1797321600,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Series The Lucky Egg Game: Cai Dan You Xi (Novel) - Seven Seas Entertainment",
-      "summary_original": "Series The Lucky Egg Game: Cai Dan You Xi (Novel) Seven Seas Entertainment",
-      "title_ar": "السلسلة The Lucky Egg Game: Cai Dan You Xi (رواية) - Seven Seas Entertainment",
-      "summary_ar": "سلسلة رواية The Lucky Egg Game: Cai Dan You Xi التي تنشرها Seven Seas Entertainment.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "c46bdc418352287782ef6442176bfadd",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPY2dtWHJJZlF1Yl80b01Gc1U4dWRZaEVoN1Zoa3Q2MTAyVVF6Zy1mMVBXM1Nna0pDV21ORHhabzh6a1JLcDNWdml2eHBjaEtMR3N0c1I4a2x2dDdNN0EwWjF5VHF0TldyRElvbFAyeUlKbDR0VU9jZjJoYU9hV0Nod0xod01RQnhqNmR6OTJkTzVFdUhDcFhDa2xtSnd3c0pielJwT2RpVFNWUWxNMGRmS202SWpuYU5ObTQwRGNyMktOUUozYWl0RmdocDVWektaLUhiVmNoVllsRjh0d3g0eDNrT2E?oc=5",
       "source": "Crunchyroll News",
@@ -8017,27 +8160,6 @@
       "genres": [
         "Action",
         "Supernatural"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "87e63abeff1a008c0b5866b2f02dc54e",
-      "url": "https://animecorner.me/the-walking-dead-gets-anime-series-set-in-tokyo-two-seasons-ordered-by-amc/",
-      "source": "Anime Corner",
-      "category": "anime",
-      "published_at": "2026-12-15T01:41:28Z",
-      "published_epoch": 1797298888,
-      "image": "https://static.animecorner.me/2026/12/1797298770-e8855d9fecf47adf9cdf616418489aef-1024x576.png",
-      "title_original": "The Walking Dead Gets Anime Series Set in Tokyo, Two Seasons Ordered by AMC",
-      "summary_original": "AMC has ordered two seasons of an anime series based on The Walking Dead franchise, with production already underway in Japan.",
-      "title_ar": "The Walking Dead تحصل على مسلسل أنمي تجري أحداثه في طوكيو، بموسمين بطلب من AMC",
-      "summary_ar": "طلبت AMC موسمين من مسلسل أنمي مستوحى من سلسلة The Walking Dead، مع بدء الإنتاج بالفعل في اليابان.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -8578,29 +8700,6 @@
       "genres": [
         "Action",
         "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "474ecc256be29f4c95f00a2809131bba",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUmFGb2dLVFhoUG9KamV5bWljWEhhSzdiRWJ6QzVWTlExTkFsV1VlRjFXN2t3UXczbGxYMjJ3N1p6YjQxRkVZUUEtTUMzZ24xN0F5Q0U2dDU1cTJkYWNYbkJWb1BHaGkzdnNGR0trLXJUdUFYNmg0MXlLb2V4ZGJNdWpZZnlMUUlkRTBJUlRlSUJBNzk2UDV6bVRtSm5scVhSa1NrZGFvbk15MjZGS1RqT01NQ1BuSFZHaE1YSzNXa01aRjVPeW9iMmhtTEZWdGtmdGotMGRn?oc=5",
-      "source": "Donghua Community Feed",
-      "category": "donghua",
-      "published_at": "2026-12-14T13:40:12Z",
-      "published_epoch": 1797255612,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiM4YjVjZjYiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjOGI1Y2Y2IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzhiNWNmNiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5ET05HSFVBPC90ZXh0Pjx0ZXh0IHg9IjQwMCIgeT0iMjc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgbGV0dGVyLXNwYWNpbmc9IjIiPk9UQUtVIE5FV1MgSFVCPC90ZXh0Pjwvc3ZnPg==",
-      "title_original": "Let the game begin! 🎭🏮 I’m Not The God Of Drama (《我不是戏神》) - Trailer Edit. Audio Mix by rima.k17 🎧 - Reddit",
-      "summary_original": "Let the game begin! 🎭🏮 I’m Not The God Of Drama (《我不是戏神》) - Trailer Edit. Audio Mix by rima.k17 🎧 Reddit",
-      "title_ar": "لنبدأ اللعبة! 🎭🏮 أنا لست إله الدراما (《我不是戏神》) - تحرير الترويج. مزيج صوتي من rima.k17 🎧 - Reddit",
-      "summary_ar": "يُقدّم هذا الترويج المحرّر لمسلسل 'أنا لست إله الدراما' (《我不是戏神》) مع مزيج صوتي من rima.k17، مع لمحة عن قصة الشخصية الرئيسية وأسلوب العرض الكوميدي.",
-      "youtube_id": null,
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -9301,27 +9400,6 @@
       "youtube_id": null,
       "genres": [
         "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "849e7915f8d094a2782ae653159959c7",
-      "url": "https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-59/.244724",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-12T14:30:00Z",
-      "published_epoch": 1797085800,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gBB/cms/episode-review.5/244724/apothecary-59.png.jpg",
-      "title_original": "The Apothecary Diaries Season 3 ‒ Episode 59",
-      "summary_original": "Who is more dangerous, Jinshi or a lion?",
-      "title_ar": "يوميات الصيدلي الموسم 3 – الحلقة 59",
-      "summary_ar": "من هو الأخطر جينشي أم الأسد؟",
-      "youtube_id": null,
-      "genres": [
-        "Action"
       ],
       "score": null,
       "isNSFW": false,

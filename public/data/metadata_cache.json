@@ -843,6 +843,18 @@
       "anilist_id": 85281,
       "mal_id": 65705,
       "missing": [
+        "description",
+        "mal_score"
+      ],
+      "attempts": 2,
+      "exhausted": false
+    },
+    "al:178230": {
+      "title": "Kimi ga Hoeru Tame no Uta wo,",
+      "category": "manga",
+      "anilist_id": 178230,
+      "mal_id": 172287,
+      "missing": [
         "mal_score"
       ],
       "attempts": 1,
