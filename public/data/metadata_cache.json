@@ -823,8 +823,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:173334": {
       "title": "Wanpaku! Touken Ranbu",
@@ -834,7 +834,18 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
+      "attempts": 3,
+      "exhausted": true
+    },
+    "al:85281": {
+      "title": "MURCIÉLAGO",
+      "category": "anime",
+      "anilist_id": 85281,
+      "mal_id": 65705,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
       "exhausted": false
     }
   }
