@@ -448,7 +448,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:220981": {
@@ -459,7 +459,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:220938": {
@@ -470,7 +470,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221027": {
@@ -481,7 +481,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:220983": {
@@ -492,7 +492,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:220974": {
@@ -503,7 +503,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:220957": {
@@ -514,7 +514,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:220953": {
@@ -525,7 +525,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:220876": {
@@ -536,7 +536,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:220874": {
@@ -547,7 +547,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:220827": {
@@ -558,7 +558,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:220733": {
@@ -569,7 +569,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:220722": {
@@ -580,7 +580,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:220698": {
@@ -591,7 +591,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:220665": {
@@ -602,7 +602,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:220625": {
@@ -613,7 +613,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221177": {
@@ -624,7 +624,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221176": {
@@ -635,7 +635,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221174": {
@@ -646,7 +646,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221168": {
@@ -658,7 +658,7 @@
         "description",
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221152": {
@@ -669,7 +669,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221151": {
@@ -680,7 +680,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221149": {
@@ -690,7 +690,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221148": {
       "title": "Daechung Yeonaehadaga",
@@ -699,7 +701,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221147": {
       "title": "Sokkupchinguwa Ieojineun Bangbeop",
@@ -708,7 +712,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:221146": {
       "title": "Jillyosirui Yeongeopsawon",
@@ -717,16 +723,9 @@
       "mal_id": null,
       "missing": [
         "description"
-      ]
-    },
-    "al:206949": {
-      "title": "Nia Liston: The Merciless Maiden",
-      "category": "anime",
-      "anilist_id": 206949,
-      "mal_id": 63382,
-      "missing": [
-        "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:203651": {
       "title": "Code Geass: Hoshi Oi no Aspal",
@@ -735,7 +734,9 @@
       "mal_id": 63066,
       "missing": [
         "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:188940": {
       "title": "Gifted",
@@ -744,106 +745,9 @@
       "mal_id": 186472,
       "missing": [
         "mal_score"
-      ]
-    },
-    "al:101686": {
-      "title": "I Shall Survive Using Potions!",
-      "category": "novel",
-      "anilist_id": 101686,
-      "mal_id": 110623,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:185736": {
-      "title": "My Hero Academia: Vigilantes",
-      "category": "anime",
-      "anilist_id": 185736,
-      "mal_id": 60593,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:1": {
-      "title": "Cowboy Bebop",
-      "category": "anime",
-      "anilist_id": 1,
-      "mal_id": 1,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:207191": {
-      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
-      "category": "anime",
-      "anilist_id": 207191,
-      "mal_id": 63409,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:209463": {
-      "title": "From Far Away",
-      "category": "anime",
-      "anilist_id": 209463,
-      "mal_id": 63753,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:203275": {
-      "title": "Devils' Crest",
-      "category": "anime",
-      "anilist_id": 203275,
-      "mal_id": 63045,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:204011": {
-      "title": "PSYREN",
-      "category": "anime",
-      "anilist_id": 204011,
-      "mal_id": 63098,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:160803": {
-      "title": "MAGICAL GIRL RAISING PROJECT restart",
-      "category": "anime",
-      "anilist_id": 160803,
-      "mal_id": 54344,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:212888": {
-      "title": "Overgeared",
-      "category": "anime",
-      "anilist_id": 212888,
-      "mal_id": 64340,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:210": {
-      "title": "Ranma ½",
-      "category": "anime",
-      "anilist_id": 210,
-      "mal_id": 210,
-      "missing": [
-        "mal_score"
-      ]
-    },
-    "al:202717": {
-      "title": "CHIIKAWA THE MOVIE: THE SECRET OF THE MERMAID ISLAND",
-      "category": "anime",
-      "anilist_id": 202717,
-      "mal_id": 63011,
-      "missing": [
-        "mal_score"
-      ]
+      ],
+      "attempts": 1,
+      "exhausted": false
     },
     "al:205909": {
       "title": "Firefly Wedding",
