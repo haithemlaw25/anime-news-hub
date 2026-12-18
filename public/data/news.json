@@ -1,6 +1,145 @@
 {
-  "last_updated": "2026-12-18T09:51:34Z",
+  "last_updated": "2026-12-18T10:40:06Z",
   "articles": [
+    {
+      "id": "93d412111477ceda883fbcf53986c07c",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPU1RFZWdwbnQ1Wkg0QXJVV09DcXVGclBvbDBNZWgxSDg3bXViSExyWFMtLTRsTTYydFRYVHgwWUMzbU1ESXY5QWdRdGhkdGxPek9RWm5yQVVfbVV0R0M0Tk9NVkxmX3ltY0NsUmxTYk96bS1RdEZRT1RtaGtiY0V1U2Q5dE9ubjhqb21xUFFVN3Nha2FoZFBQaU95UHFZbmxBSFI0OGllb0tXaW0wdlY1R3c3dlo5V0hhcGxvT1dPcDAxRHpRNDVSSXhoRGRKblR6VVpmUEFJZzhEMU1ZcnJxb2htM3B0bW9vSjZYYnBPaTk?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-18T10:09:00Z",
+      "published_epoch": 1797588540,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx203141-O5BLSDhZTAHR.png",
+      "title_original": "Everyday HOST CLUB Season 2 Anime Reveals Premiere Date, New Trailer and Visual - Crunchyroll",
+      "summary_original": "Everyday HOST CLUB Season 2 Anime Reveals Premiere Date, New Trailer and Visual Crunchyroll",
+      "title_ar": "أنيمة Everyday HOST CLUB الموسم الثاني يكشف عن موعد العرض الأول ومقطع دعائي جديد",
+      "summary_ar": "كشفت أنمي Everyday HOST CLUB للموسم الثاني عن موعد العرض الأول ومقطع دعائي جديد. أعلنت المنصة عن تفاصيل الموسم الثاني من الأنمي القصير، بما في ذلك موعد البث الرسمي ومقطع فيديو ترويجي جديد. يأتي هذا الإعلان ضمن التحديثات المستمرة حول السلسلة التي تحظى بشعبية كبيرة بين عشاق الأنمي القصير.",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 203141,
+        "mal_id": 63035,
+        "title_en": null,
+        "title_romaji": "Everyday Host (Zoku-hen)",
+        "title_native": "えぶりでいホスト (続編)",
+        "format": null,
+        "episodes": null,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Nimo Gotou",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx203141-O5BLSDhZTAHR.png",
+        "genres": [
+          "Comedy"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/203141",
+        "mal_url": "https://myanimelist.net/anime/63035",
+        "trailer_url": null,
+        "description": "Sequel to Everyday Host .",
+        "description_ar": "الجزء الثاني من سلسلة \"كل يوم في الحانات\"."
+      }
+    },
+    {
+      "id": "5ba6b9747b98790947c73a9e98bfc3a4",
+      "url": "https://myanimelist.net/news/75066938?_location=rss",
+      "source": "MyAnimeList",
+      "category": "manga",
+      "published_at": "2026-12-18T10:06:13Z",
+      "published_epoch": 1797588373,
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797588269-b5b86f84e013fe9d060a5d4522e9a10c.jpeg",
+      "title_original": "'Everyday Host Season 2' Reveals Additional Cast, Theme Song, Main Promo, Winter 2027 Debut",
+      "summary_original": "The official website for the short television anime adaptation of Gotounimo's 4-koma manga revealed additional cast, theme song, a key visual (pictured) and the main promotional video for the second season on Friday. The second season is scheduled to premiere on January 14 at 12.26 a.m. on TV Tokyo, followed by BS Nippon Television. Voice actors Shun Horie (Yuusha-kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku) and Soungdok (Dorohedoro) are starring as Shoga Kurenai and Nishioka Sosu,...",
+      "title_ar": "Everyday Host Season 2 يكشف عن طاقم إضافي وأغنية الموضوع وموعد العرض في شتاء 2027",
+      "summary_ar": "كشفت الموقع الرسمي لأنمي Everyday Host Season 2، وهو تكييف تلفزيوني قصير من مانغا 4-koma من تأليف Gotounimo، عن طاقم تمثيل إضافي وأغنية الموضوع والفيديو الترويجي الرئيسي. من المقرر أن يُعرض الموسم الثاني في 14 يناير على قناة TV Tokyo. يشارك في الأداء الصوتي شون هوريه وسونغدوك، حيث يجسدان شخصيتي Shoga Kurenai وNishioka Sosu على التوالي.",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 185582,
+        "mal_id": 177140,
+        "title_en": null,
+        "title_romaji": "Everyday Host",
+        "title_native": "えぶりでいホスト",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": 98,
+        "status": "FINISHED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Nimo Gotou",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx185582-YADdI6maaxYN.jpg",
+        "genres": [
+          "Comedy"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/185582",
+        "mal_url": "https://myanimelist.net/manga/177140",
+        "trailer_url": null,
+        "description": "The series is set in a cozy host club called \"Club One\" a short distance from Shinjuku and follows the outlandish lives of people in the industry. (Source: Crunchyroll News, edited) Notes: Originally published on Pixiv and the mangaka's website and later released by Kadokawa for ebook starting on September 24, 2024.",
+        "description_ar": "تدور أحداث السلسلة في نادي استضافة مريح يُدعى \"نادي ون\"، ويقع على بعد مسافة قصيرة من شينجوكو، وتتبع حياة الأشخاص العاملين في هذه الصناعة بشكل غير عادي. (المصدر: أخبار كرانشي رول، مع تعديل) ملاحظات: نُشرت الأصلية على موقع بيكسيف وموقع المانغاكا، ثم أصدرتها شركة كادوكاوا ككتاب إلكتروني بدءًا من 24 سبتمبر 2024."
+      }
+    },
+    {
+      "id": "e503b5dab55d9cf39f9f535ae9146dbc",
+      "url": "https://myanimelist.net/news/75066917?_location=rss",
+      "source": "MyAnimeList",
+      "category": "anime",
+      "published_at": "2026-12-18T09:46:52Z",
+      "published_epoch": 1797587212,
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797587139-0b93399556fe069ad10990379e361f54.jpeg",
+      "title_original": "'Kekkaishi no Ichirinka' Reveals Supporting Cast, Ending Theme, Second Promo",
+      "summary_original": "The official website of the Kekkaishi no Ichirinka (Bride of the Barrier Master) television anime revealed the supporting cast, second visual (pictured), ending theme song, and second promotional video on Friday. The anime series adapting Kureha's romantic supernatural novel is scheduled to premiere on January 6 at 11:00 p.m. on Tokyo MX, followed by BS Nippon Television, Sun TV, KBS Kyoto, and other stations. The first episode will air as a one-hour special. A preview screening event feat...",
+      "title_ar": "Kekkaishi no Ichirinka يكشف عن طاقم الدعم وأغنية النهاية والمقطع الدعائي الثاني",
+      "summary_ar": "كشفت الموقع الرسمي لأنمي Kekkaishi no Ichirinka (عروس سيد الحاجز) عن طاقم الدعم وأغنية النهاية والمقطع الدعائي الثاني. الأنمي مقتبس من رواية الخيال الرومانسي من تأليف Kureha. من المقرر أن يُعرض في 6 يناير على قناة Tokyo MX. ستُعرض الحلقة الأولى كحلقة خاصة مدتها ساعة واحدة، مما يعكس أهمية القصة التي تمزج بين الرومانسية والعناصر الخارقة للطبيعة.",
+      "youtube_id": null,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Supernatural"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 197619,
+        "mal_id": 62311,
+        "title_en": "Bride of the Barrier Master",
+        "title_romaji": "Kekkaishi no Ichirinka",
+        "title_native": "結界師の一輪華",
+        "format": "TV",
+        "episodes": null,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "TROYCA",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197619-EZYu0cg8NADa.jpg",
+        "genres": [
+          "Drama",
+          "Fantasy",
+          "Romance"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/197619",
+        "mal_url": "https://myanimelist.net/anime/62311",
+        "trailer_url": "https://www.youtube.com/watch?v=X6R__ZiTM2Y",
+        "description": "Hana Ichise is from a branch family to one of five barrier-weaving magical clans who protect and support Japan. But in the eyes of her mother and father, she’s an afterthought compared to her talented older twin sister. When Hana’s true potential awakens at age fifteen, she decides to keep her newfound abilities a secret—including from her parents—so she can have a quiet life. But the powerful new head of the elite Ichinomiya clan, Saku Ichinomiya, is looking for a bride…and he has his eyes on Hana! (Source: Yen Press)",
+        "description_ar": "تنتمي هانا إيتشيسي إلى عائلة فرعية لإحدى العشائر السحرية الخمس الحائكة للحواجز والتي تحمي اليابان وتدعمها. لكن في نظر والديها، هي مجرد شخص منسيّ مقارنةً بأختها التوأم الكبرى الموهوبة. وعندما تستيقظ إمكانات هانا الحقيقية في سن الخامسة عشرة، تقرر إبقاء قدراتها المكتشفة حديثًا سرًا—بما في ذلك عن والديها—كي تتمكن من عيش حياة هادئة. غير أن الرئيس الجديد والقوي لعشيرة إيتشينوميا النخبوية، ساكو إيتشينوميا، يبحث عن عروس... وقد وقعت عيناه على هانا!"
+      }
+    },
     {
       "id": "b3cf5f8e3c4b7388628ff1bcd5986464",
       "url": "https://animecorner.me/bride-of-the-barrier-master-anime-unveils-key-visual-trailer-additional-cast-ending-theme-song/",
@@ -15,8 +154,6 @@
       "summary_ar": "تنتمي هانا إيتشيسي إلى عائلة فرعية لإحدى العشائر السحرية الخمس الحائكة للحواجز والتي تحمي اليابان وتدعمها. لكن في نظر والديها، هي مجرد شخص منسيّ مقارنةً بأختها التوأم الكبرى الموهوبة. وعندما تستيقظ إمكانات هانا الحقيقية في سن الخامسة عشرة، تقرر إبقاء قدراتها المكتشفة حديثًا سرًا—بما في ذلك عن والديها—كي تتمكن من عيش حياة هادئة. غير أن الرئيس الجديد والقوي لعشيرة إيتشينوميا النخبوية، ساكو إيتشينوميا، يبحث عن عروس... وقد وقعت عيناه على هانا!",
       "youtube_id": null,
       "genres": [
-        "Drama",
-        "Fantasy",
         "Romance"
       ],
       "score": null,
@@ -7553,6 +7690,27 @@
       "work_info": null
     },
     {
+      "id": "5ad2439d90b4057e780f076bcf4d2a9c",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Mek5ubWFNeTItZTI2NTFpZ2l5MHU2STc3TG9XajdKZWZBRHRvWV9OVkZtSk1pTzdNd2VYS29wZkZDblY5cThQWVNUUEQ1VHllLThVTURrRlg4RDM4ZnVidGlR?oc=5",
+      "source": "Seven Seas Entertainment",
+      "category": "novel",
+      "published_at": "2026-12-15T08:00:00Z",
+      "published_epoch": 1797321600,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Contact Us - Seven Seas Entertainment",
+      "summary_original": "Contact Us Seven Seas Entertainment",
+      "title_ar": "اتصل بنا - Seven Seas Entertainment",
+      "summary_ar": "صفحة معلومات التواصل وخدمة العملاء الخاصة بدار النشر Seven Seas Entertainment.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "5862ce17585f8b636b8b1ffee69b09f9",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY2l0b1ViSktmYjZxbV9wajMxNmFPNDV6Z0RqZ0RITmM0N2g0aDFfdWxTUk9VSXh4OHdCZENTalgxRzJWaDNHZEE0TEhCcTVWUHdscG1ZQS15SzVvRnRnakl1UmVGY3IxYmFwd05uRWkwaXJMRS10NlhQSWlxWDgyN3BUWm95MWwwNzVYekFsbzF1U1hwemNYbHBNeG44TUdkMmY2WlVFRWxPcDYzbUpmU3BuSHMtV0w3LXQtd3NfS1RDYnMxaGhZ?oc=5",
       "source": "Crunchyroll News",
@@ -8062,8 +8220,6 @@
       "summary_ar": "أُعلن رسمياً عن إنتاج أنمي تلفزيوني مبني على مانجا Spring Storm and Monster من تأليف Mitsubachi Miyuki. تضمن الإعلان عرض فيديو تعريفي (Teaser) وبوستر رسمي، بالإضافة إلى الكشف عن طاقم الأداء والفريق الفني المسؤول عن الإنتاج. من المقرر أن يبدأ عرض الأنمي في عام 2027، مما يمنح المعجبين وقتاً كافياً لانتظار هذا العمل الجديد الذي يجمع بين عناصر الخيال والمغامرة.",
       "youtube_id": null,
       "genres": [
-        "Fantasy",
-        "Adventure",
         "Horror"
       ],
       "score": null,
@@ -8108,28 +8264,6 @@
       "genres": [
         "Action",
         "Supernatural"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "9d62657f8654f33eaff2c37c273bc0a6",
-      "url": "https://animecorner.me/the-apothecary-diaries-movie-gets-anime-music-video-for-kenshi-yonezus-theme-song/",
-      "source": "Anime Corner",
-      "category": "anime",
-      "published_at": "2026-12-14T15:14:02Z",
-      "published_epoch": 1797261242,
-      "image": "https://static.animecorner.me/2026/12/1797260268-164845b16406117535e8b47da43fb694-1024x576.png",
-      "title_original": "The Apothecary Diaries Movie Gets Anime Music Video for Kenshi Yonezu's Theme Song",
-      "summary_original": "The Apothecary Diaries: The Late Lady's Treasure anime movie revealed an anime music video for its theme song by Kenshi Yonezu.",
-      "title_ar": "فيلم The Apothecary Diaries يحصل على فيديو موسيقي أنمي لأغنية كينشي يونيزو",
-      "summary_ar": "كشف فيلم الأنمي The Apothecary Diaries: The Late Lady's Treasure عن فيديو موسيقي لأنمي لأغنيته الرئيسية للمغني كينشي يونيزو.",
-      "youtube_id": null,
-      "genres": [
-        "Drama",
-        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
@@ -8522,6 +8656,27 @@
       "work_info": null
     },
     {
+      "id": "746b8bb621704720d18f2bb72a0d205a",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOWhyRVp3WDZMWjBjdVNzWVI2SnQzY3N6ZDlKZG8xcFhMWXpfQjVCaXdpOGduT1FUMTRZdmJsOEYtN1VZY01oYzhodG1wMlkwQWwtdEc1eE5OZHZ1YnNOWGFnd2tsNC03MEg3Tmk4WjdCVHRBcHVOLUU2cEc1OTM5cXRPZUJ3MTZ0OTV1MlVPTm9vNmI5WGlGT1F5dw?oc=5",
+      "source": "Donghua Community Feed",
+      "category": "donghua",
+      "published_at": "2026-12-13T17:48:17Z",
+      "published_epoch": 1797184097,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiM4YjVjZjYiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjOGI1Y2Y2IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzhiNWNmNiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5ET05HSFVBPC90ZXh0Pjx0ZXh0IHg9IjQwMCIgeT0iMjc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgbGV0dGVyLXNwYWNpbmc9IjIiPk9UQUtVIE5FV1MgSFVCPC90ZXh0Pjwvc3ZnPg==",
+      "title_original": "Until the very end... 💔 His final words - Ling Cage Season 3 teaser (Russian Fan Dub & Custom Sound Design) - Reddit",
+      "summary_original": "Until the very end... 💔 His final words - Ling Cage Season 3 teaser (Russian Fan Dub & Custom Sound Design) Reddit",
+      "title_ar": "حتى النهاية... 💔 كلماته الأخيرة - مقطع تشويقي للموسم الثالث من Ling Cage (دوب روسي وتصميم صوت مخصص) - Reddit",
+      "summary_ar": "مقطع تشويقي للموسم الثالث من الأنمي Ling Cage مع دوب روسي وتصميم صوت مخصص، نُشر على Reddit.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "e85386e5aef6f10e25969e495320c876",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSExxNXpGQ0xZaTRXcnBsLWdfV3ZrRldBZGpJX0llOEVxM01kZ2djeUdXS2gtTGNnNnBzNnUzVjBlT2J1b2NraWNMV1AzSS03SXdYZzRINEEzUWk1bVA3aWdkbGtOZzZDbFZQN0NzMGxEWTBrUnB6cW5BSkRaejk1V19VbnlVeFRiNEs5aGVhbU9HM1JLQ0lnUXpydFlFRWdTSHR0ZGQ2ZU51c1U5TE1nRlVoVWNNSGxuQmc?oc=5",
       "source": "Crunchyroll News",
@@ -8628,29 +8783,6 @@
       "work_info": null
     },
     {
-      "id": "ddb12e2ca5106c5353e57252a0b1fd6b",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNS3ZPNUQ4ZFlFM0tlemt5RERFNVJXVERNZ0F1SFRaTHJBRWp4VTJtWnBXQnJQNFFUdnFGdkQ4U0l5clFTSWpJZnlvRy05LTFPMnVUYzBYSFU2MEppYVhPS3UxdkM4RzJoQ3BIZHBXWF9iT1VaY0ItT2U0QkMxLUZ3aGkxR1hnRno5aTR5b0ZkT2pmMURKSHVHZktpQkM0dlA4clEwSTNqZEJHTlgtdjJTWnQwcFNOSkNxM3dJa3Z5YkZtdXNzdVJPSmdGNW5QdDMwSW1xVUMyX2N2Z2JnNFZHRUxrVnVvNjJjUm1manJjcGdsaXhyVnpnRGNUOVoxQnp3dnVv?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-13T13:07:00Z",
-      "published_epoch": 1797167220,
-      "image": "https://static.animecorner.me/2026/12/1797245410-f3d71b1c2dec4439456666abd772bf65.png",
-      "title_original": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2 Anime Reveals Tarte Battle Edition Trailer - Crunchyroll",
-      "summary_original": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2 Anime Reveals Tarte Battle Edition Trailer Crunchyroll",
-      "title_ar": "أفضل قاتل في العالم يتجسد من جديد في عالم آخر باعتباره أرستقراطيًا في الموسم الثاني من الأنمي يكشف عن العرض الترويجي لإصدار Tarte Battle - Crunchyroll",
-      "summary_ar": "أفضل قاتل في العالم يتجسد من جديد في عالم آخر باعتباره أرستقراطيًا في الموسم الثاني من الأنمي يكشف عن إعلان Tarte Battle Edition Crunchyroll",
-      "youtube_id": null,
-      "genres": [
-        "Action",
-        "Isekai",
-        "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "013062bb676e524f63e96d1460d38c25",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4QUdTc25Pem5ud1J5eUFUNy1Xb1pLY0RjN2ZJdjRLY0pMNHg1TC15eXBkdHpsSmY1Sm43dnk0UHBENnlDY3RJTE96N21WZWhleTYxVHBNQ09TQlRWVEx4YXdB?oc=5",
       "source": "Korean Webtoon News",
@@ -8693,20 +8825,20 @@
       "work_info": null
     },
     {
-      "id": "f078aa991cb3c1b1d7ae74d102dbcff0",
-      "url": "https://myanimelist.net/news/75051511?_location=rss",
-      "source": "MyAnimeList",
-      "category": "manga",
-      "published_at": "2026-12-13T09:58:26Z",
-      "published_epoch": 1797155906,
+      "id": "0a8ccb7cac1556f449d190ce4abee27d",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5PZDRJSGRLLXh5bW5DdzhQOVlKUUhIb2ZfaUZaVU5kb3ZEME91LVcxMG9YSGRSNl9HWUgxNUhjX0VFWW1wOGw3SWlVUkRxdw?oc=5",
+      "source": "MAL Manga",
+      "category": "anime",
+      "published_at": "2026-12-13T10:04:40Z",
+      "published_epoch": 1797156280,
       "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797155819-00cc159d88230d39a6319e03ec0a1fce.jpeg",
-      "title_original": "'Ramen Akaneko 2nd Season' Reveals Additional Cast Pair",
-      "summary_original": "The official website for the Ramen Akaneko (Red Cat Ramen) anime revealed additional cast pair for the 2nd Season on Sunday. The second season adapting Angyaman's comdey manga will premiere on January 10 at 5.30 p.m. on TV Tokyo Network, followed by BS11, AT-X, IBC Iwate Broadcasting, and TV Kochi. Voice actors Show Hayami (Otome Game Sekai wa Mob ni Kibishii Sekai) and Shiori Izawa (Yani Neko) are joining the cast as Ushimitsumaru and Tetra, respectively. Hisatoshi Shimizu (Taisou Zamurai...",
-      "title_ar": "يكشف \"Ramen Akaneko الموسم الثاني\" عن زوج إضافي من الممثلين",
-      "summary_ar": "كشف الموقع الرسمي لأنمي Ramen Akaneko (Red Cat Ramen) عن طاقم إضافي للموسم الثاني يوم الأحد. سيتم عرض الموسم الثاني المقتبس من مانجا Angyaman الكوميدية في 10 يناير الساعة 5.30 مساءً بتوقيت كوريا. على شاشة تلفزيون طوكيو...",
+      "title_original": "'Ramen Akaneko 2nd Season' Reveals Additional Cast Pair - MyAnimeList.net",
+      "summary_original": "'Ramen Akaneko 2nd Season' Reveals Additional Cast Pair MyAnimeList.net",
+      "title_ar": "يُعلن عن زوج إضافي في الموسم الثاني من رامين أكانeko",
+      "summary_ar": "يُعلن عن زوج إضافي في الموسم الثاني من رامين أكانeko",
       "youtube_id": null,
       "genres": [
-        "Adventure"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -9073,6 +9205,27 @@
       "work_info": null
     },
     {
+      "id": "1feaf2c1d3214962dd2ec61860fb7e56",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTVdMT1p0S0NvcGkyUHJVZEFSekpqb3lhMGowTXF3SDZPd3p0c2Rkbk51V2tqcWxhTUc4Q1pWVklGemhhanVwNnhOOC12Ri1BOU9KLXJQM0k1YkVmdmhnWTNLQW9iWjdSNGsyNE1yaVNjYXdSMXllRlpfbUd2MnNvVUdHMlRWUlg2TEtlWjhtYXl2bW5GRkRaeGNfWUtEaURQ?oc=5",
+      "source": "Donghua Community Feed",
+      "category": "donghua",
+      "published_at": "2026-12-12T07:51:06Z",
+      "published_epoch": 1797061866,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiM4YjVjZjYiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjOGI1Y2Y2IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzhiNWNmNiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5ET05HSFVBPC90ZXh0Pjx0ZXh0IHg9IjQwMCIgeT0iMjc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgbGV0dGVyLXNwYWNpbmc9IjIiPk9UQUtVIE5FV1MgSFVCPC90ZXh0Pjwvc3ZnPg==",
+      "title_original": "Tang San model has been optimized in Soul Land 3 trailer - Reddit",
+      "summary_original": "Tang San model has been optimized in Soul Land 3 trailer Reddit",
+      "title_ar": "تم تحسين نموذج Tang San في المقطع الدعائي لـ Soul Land 3 - Reddit",
+      "summary_ar": "تم تحسين نموذج Tang San في مقطع Reddit للعبة Soul Land 3",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "f4df2d1bfd7bb56cd4d35ac048b3a28b",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTHk4dzExb1ZxTmxwMVU3UktNUVROU1FiUTRGRXN4YmJtRnlSVy1fUzNMTHk3bGZubDJIX0d6UElrcTlGYVhoRmdmNDE3QklGcThieVFrNTNQRVFqOGxXV01Gc2xERWpTTWV6REJrZkN6b21JYmNkNWxMRElmdVdIczROUXZVeUVSUmJiU1o4dWxub1ExWHc3UEVn?oc=5",
       "source": "Crunchyroll News",
@@ -9237,91 +9390,6 @@
       "youtube_id": null,
       "genres": [
         "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "1070eb4d1c37dfb5a065b839f4ca37e8",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQekxHZkVnZW51aFpmZk8wWXZ6aWMxMml1Mmp5emduZkpfYU5QVTlVSWpFSi1VMFlLNE00aUFzQzRZSjdrbFNWQ2RpdG1xN0Z0ZjV0TGZ0dy1mbm1tYS1EWUxGNXdPQ3NJdU9tNGU4R0Z0V1p5OEMzRmNuaHE2eFhyVlN1OWdKVTE0c2lGdlFaWGZIa0dZYmR5QWhlWjBnMWZUb2ZiTw?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-11T16:00:00Z",
-      "published_epoch": 1797004800,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Cosmyx, The Time Witch Creator Alysia Anderson on Developing Her Cute, Scrappy Magical Girl - Crunchyroll",
-      "summary_original": "Cosmyx, The Time Witch Creator Alysia Anderson on Developing Her Cute, Scrappy Magical Girl Crunchyroll",
-      "title_ar": "أليسيا أندرسون، المبدعة في Cosmyx وThe Time Witch تتحدث عن تطوير فتاتها السحرية اللطيفة والمتشككة - Crunchyroll",
-      "summary_ar": "Cosmyx وThe Time Witch المبدعة أليسيا أندرسون تتحدث عن تطوير فتاتها السحرية اللطيفة والمتقلبة Crunchyroll",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "406e01dc10c96125b7167b23b558b8c1",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/arcanadea-tv-anime-reveals-more-cast-theme-song-artists-january-9-premiere/.244701",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-11T15:42:09Z",
-      "published_epoch": 1797003729,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ8/cms/news.10/244701/arcanadea-cast.jpg",
-      "title_original": "Arcanadea TV Anime Reveals More Cast, Theme Song Artists, January 9 Premiere",
-      "summary_original": "Yoko Hikasa, Ryōtarō Okiayu, Tomokazu Sugita join cast",
-      "title_ar": "أنمي Arcanadea TV يكشف عن المزيد من الممثلين وفناني الأغاني، وسيُعرض في 9 يناير",
-      "summary_ar": "ينضم يوكو هيكاسا، وريوتارو أوكيايو، وتوموكازو سوجيتا إلى فريق التمثيل",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "36e6bba430b0448ee6f4293585326b46",
-      "url": "https://www.animenewsnetwork.com/review/suikoden-the-anime/episode-10/.244687",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-11T13:30:00Z",
-      "published_epoch": 1796995800,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGH/cms/episode-review.5/244687/suikoden10.png.jpg",
-      "title_original": "Suikoden: The Anime ‒ Episode 10",
-      "summary_original": "Sometimes Suikoden asks questions like, “Can you hit the griddy before you’re late for fourth period?”",
-      "title_ar": "سويكودين: الأنمي – الحلقة 10",
-      "summary_ar": "في بعض الأحيان يطرح Suikoden أسئلة مثل، \"هل يمكنك أن تصل إلى الشبكة قبل أن تتأخر عن الفترة الرابعة؟\"",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "83730dfb288a950918becfbf272deb15",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaU85WVl0T29zMmsxRlVURzB0SUlaYzdhaVE5MXpBeldRMTdRUDI3R2ExcFJlWlZRcDFNUGM5SUlpNG1BeGtpOU1FVmtHRTA0cnNSOHFHMklONFVTdExydmUyamRZZjdlUXhuWk1xWm9hX1JlT2hSSDBFQ3VSSHYtLUVRY2dQZTBLd3gyUU5TOWxtclRWX1lEbVliWUE2LTVxcGxRX2dkSi1YZHRwazVnNHZlLXVxbnYzNHlENS0zLTBzV1AydEI3YXFiMmNNczNXS3c?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-11T13:05:00Z",
-      "published_epoch": 1796994300,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season Anime Reveals Premiere Date, Theme Songs in New Trailer - Crunchyroll",
-      "summary_original": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season Anime Reveals Premiere Date, Theme Songs in New Trailer Crunchyroll",
-      "title_ar": "لقد اكتسبت مهارة الغش في عالم آخر وأصبحت منقطع النظير في العالم الحقيقي، الموسم الثاني من الأنمي يكشف عن موعد العرض الأول والأغاني المميزة في عرض دعائي جديد - Crunchyroll",
-      "summary_ar": "لقد اكتسبت مهارة الغش في عالم آخر وأصبحت منقطع النظير في العالم الحقيقي، الموسم الثاني أيضًا من الأنمي يكشف عن تاريخ العرض الأول والأغاني المميزة في العرض الترويجي الجديد لـ Crunchyroll",
-      "youtube_id": null,
-      "genres": [
-        "Isekai",
-        "Adventure"
       ],
       "score": null,
       "isNSFW": false,

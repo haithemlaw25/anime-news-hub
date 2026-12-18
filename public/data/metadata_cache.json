@@ -779,6 +779,28 @@
       "missing": [
         "mal_score"
       ],
+      "attempts": 3,
+      "exhausted": true
+    },
+    "al:203141": {
+      "title": "Everyday Host (Zoku-hen)",
+      "category": "anime",
+      "anilist_id": 203141,
+      "mal_id": 63035,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "al:185582": {
+      "title": "Everyday Host",
+      "category": "manga",
+      "anilist_id": 185582,
+      "mal_id": 177140,
+      "missing": [
+        "mal_score"
+      ],
       "attempts": 1,
       "exhausted": false
     }
