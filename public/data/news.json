@@ -1,6 +1,49 @@
 {
-  "last_updated": "2026-12-18T07:06:38Z",
+  "last_updated": "2026-12-18T08:11:39Z",
   "articles": [
+    {
+      "id": "04112ffd8881c21ce5d39c2de4a9121a",
+      "url": "https://anilist.co/manga/221275",
+      "source": "AniList Manhwa Releases",
+      "category": "manhwa",
+      "published_at": "2026-12-18T07:48:01Z",
+      "published_epoch": 1797580081,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221275-NiC7MdswchfQ.jpg",
+      "title_original": "New Manhwa Announcement: Gonggam.jpg",
+      "summary_original": "New Manhwa Announcement on AniList.",
+      "title_ar": "إعلان جديد عن مانها: Gonggam.jpg",
+      "summary_ar": "إعلان جديد عن مانها على AniList",
+      "youtube_id": null,
+      "genres": [
+        "Comedy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221275,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Gonggam.jpg",
+        "title_native": "공감.jpg",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": 108,
+        "status": "FINISHED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Chong Im",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221275-NiC7MdswchfQ.jpg",
+        "genres": [
+          "Comedy"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/221275",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null
+      }
+    },
     {
       "id": "ac2bc8648864339ecec002bb9d278dc7",
       "url": "https://anilist.co/manga/221273",
@@ -904,8 +947,6 @@
       "summary_ar": "يعلن أنمي Giant Ojo-sama عن تعيين هيرويكي توشي في دور أوريهيتو فوجيدو، مع تفاصيل حول شخصية البطل والطاقات الخاصة به.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Fantasy",
         "Action"
       ],
       "score": null,
@@ -2353,6 +2394,56 @@
         "trailer_url": null,
         "description": "Note: Part of Metatoon's Bimil Danpyeonseon (비밀 단편선) Collection.",
         "description_ar": "ملاحظة: جزء من مجموعة Bimil Danpyeonseon من Metatoon."
+      }
+    },
+    {
+      "id": "db85341630142fed124e1dc50fba20fd",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUUloWWFoYWpVY3JZWl9QM2lsdEtsbzllSnRYalFTeXVlTzdlb1VRNWQ2YlFpbnM3LTNON0RpSnVFbXpKQXNEdHVLRjY4eVpqNEg4YXlEaFZNS2NUY1JoczE2VVFfOGdSRFI2bTZWWmoyaHliNE1iMi15YXRKNEIwUmdpc0lUUkZfem50Mks5Zm1sXzYwS29DRw?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-17T02:25:00Z",
+      "published_epoch": 1797474300,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213457-gN5p1GZjK3zi.jpg",
+      "title_original": "Nowlu Shares Fool Night Anime Ending Song Music Video - Crunchyroll",
+      "summary_original": "Nowlu Shares Fool Night Anime Ending Song Music Video Crunchyroll",
+      "title_ar": "نولو يشارك فيديو موسيقي لاغنية النهاية في أنمي Fool Night - Crunchyroll",
+      "summary_ar": "في المستقبل البعيد، تُغطي الغيوم الكثيفة الأرض، ولم يعد للشمس ضوء. تذبل النباتات، ويصبح الأكسجين شحيحاً. لمحاربة الانقراض، طوّر البشر تقنية تحوّل الإنسان إلى نبات، مما يوفر كمية صغيرة من الأكسجين. هل هذه العملية مستدامة؟ وهل هي أخلاقية؟ يجب على توشيرو كاميا أن يفكر في هذه الأسئلة وهو يواجه خياراً صعباً: إنقاذ عائلته أم إنقاذ نفسه. كاميا في آخر حباله. أمّه مريضة، وراتبه بالكاد يكفي لدفع ثمن أدويتها، ناهيك عن الطعام. ومع قلة الخيارات المتبقية، يفكر في عملية التحوّل النباتي التي تغيّر الحياة. مستعداً للتضحية بجسده مقابل المال، على وشك كاميا أن يستكشف حدود المجتمع...",
+      "youtube_id": null,
+      "genres": [
+        "Drama",
+        "Psychological",
+        "Sci-Fi"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 213457,
+        "mal_id": 64459,
+        "title_en": "Fool Night",
+        "title_romaji": "Fool Night",
+        "title_native": "フールナイト",
+        "format": "ONA",
+        "episodes": 12,
+        "chapters": null,
+        "status": "FINISHED",
+        "score": 82,
+        "anilist_score": 8.2,
+        "studio_or_author": "Shaft",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213457-gN5p1GZjK3zi.jpg",
+        "genres": [
+          "Drama",
+          "Psychological",
+          "Sci-Fi",
+          "Thriller"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/213457",
+        "mal_url": "https://myanimelist.net/anime/64459",
+        "trailer_url": "https://www.youtube.com/watch?v=p15JWZsi3Ao",
+        "description": "The earth of the distant future is covered in thick clouds, and the sun no longer shines. Plants wither, and oxygen is thin. To fight extinction, humankind has developed a technology that turns humans into plants, providing a small amount of oxygen. Is this process sustainable? Is it ethical? Toshiro Kamiya must consider these questions as he’s faced with a difficult choice—save his family or save himself. Kamiya is at the end of his rope. His mother is ill, and his job barely pays for her medication, much less food. With few options left, he considers the life-changing process of transfloration. Ready to give his body up for a payday, Kamiya is about to explore the limits of society’s...",
+        "mal_score": 8.3,
+        "description_ar": "في المستقبل البعيد، تُغطي الغيوم الكثيفة الأرض، ولم يعد للشمس ضوء. تذبل النباتات، ويصبح الأكسجين شحيحاً. لمحاربة الانقراض، طوّر البشر تقنية تحوّل الإنسان إلى نبات، مما يوفر كمية صغيرة من الأكسجين. هل هذه العملية مستدامة؟ وهل هي أخلاقية؟ يجب على توشيرو كاميا أن يفكر في هذه الأسئلة وهو يواجه خياراً صعباً: إنقاذ عائلته أم إنقاذ نفسه. كاميا في آخر حباله. أمّه مريضة، وراتبه بالكاد يكفي لدفع ثمن أدويتها، ناهيك عن الطعام. ومع قلة الخيارات المتبقية، يفكر في عملية التحوّل النباتي التي تغيّر الحياة. مستعداً للتضحية بجسده مقابل المال، على وشك كاميا أن يستكشف حدود المجتمع..."
       }
     },
     {
@@ -7599,6 +7690,27 @@
       "work_info": null
     },
     {
+      "id": "f94f22b1ba8296cdf823b3e7d71aae24",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUWhoWnl6VGZKdk1kc3NxRkxTZnNYSF9SLTR1V05aX1Bxb2o5UUtTMzN2QmwtaG5CRXpNZmdFNEZJRUpBczZwTnU1QVBZV1FSa0lGU1dRYjREc21mak5JUWZpTm1wN3duZjNQTm12UlJPeFRsdFE2SFhTV29OLTZwOXBmejdhNWxVbXhqUnhtSGJzbzBkZUh4ckx6cklqSV91anFuTnZnV1d1LWpGQnMwUVBneGdaMmNWeFEyYk9jM191YnA5WS05cA?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-15T01:02:00Z",
+      "published_epoch": 1797296520,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Japan Box Office: The Apothecary Diaries: The Late Lady's Treasure Debuts at No. 2 - Crunchyroll",
+      "summary_original": "Japan Box Office: The Apothecary Diaries: The Late Lady's Treasure Debuts at No. 2 Crunchyroll",
+      "title_ar": "شباك التذاكر في اليابان: The Apothecary Diaries: The Late Lady's Treasure يظهر لأول مرة في المركز الثاني - Crunchyroll",
+      "summary_ar": "شباك التذاكر في اليابان: The Apothecary Diaries: The Late Lady's Treasure يظهر لأول مرة في المركز الثاني في Crunchyroll",
+      "youtube_id": null,
+      "genres": [
+        "Adventure"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "b6618be7b4704f4404e96282bae55c65",
       "url": "https://www.animenewsnetwork.com/daily-briefs/2026-12-14/jujutsu-kaisen-one-piece-manga-rank-on-nyt-december-bestseller-list/.244779",
       "source": "Anime News Network",
@@ -9150,69 +9262,6 @@
       "summary_original": "Abby Trott, Emi Lo, Caleb Yen, more star in film opening in U.S., Canada on January 29",
       "title_ar": "فيلم الأنمي Witch on the Holy Night يكشف عن مقطع الدوبلاج الإنجليزي، الطاقم",
       "summary_ar": "تم إصدار مقطع دعائي للدوبلاج الإنجليزي لفيلم الأنمي Witch on the Holy Night، مع الإعلان عن طاقم الأصوات بما في ذلك Abby Trott، Emi Lo، Caleb Yen وغيرهم، وسيُعرض في الولايات المتحدة وكندا في 29 يناير.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "a4a95fbcc3b93d19fa7d836144bbc63d",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/sumida-penguin-renai-hakusho-tv-anime-announced-based-on-observed-love-lives-of-real-penguins/.244703",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-11T17:58:27Z",
-      "published_epoch": 1797011907,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH2/cms/news.10/244703/sumida-penguin-renai-hakusho.webp",
-      "title_original": "Sumida Penguin Renai Hakusho TV Anime Announced Based on Observed Love Lives of Real Penguins",
-      "summary_original": "Trailer, visual, cast, staff unveiled for anime debuting in April 2027",
-      "title_ar": "الإعلان عن الأنمي التلفزيوني Sumida Penguin Renai Hakusho بناءً على حياة الحب الملحوظة لطيور البطريق الحقيقية",
-      "summary_ar": "تم الكشف عن العرض الترويجي والمرئي وطاقم العمل وطاقم العمل للأنمي لأول مرة في أبريل 2027",
-      "youtube_id": null,
-      "genres": [
-        "Romance"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "c516e9909646e51f3a92b9842bf61010",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/ore-to-yu-nii-tv-anime-main-promo-video-reveals-more-cast-opening-theme-song-january-10-debut/.244702",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-11T16:43:11Z",
-      "published_epoch": 1797007391,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEC/youtube/gVausulga54.jpg",
-      "title_original": "Ore to Yu Nii!! TV Anime's Main Promo Video Reveals More Cast, Opening Theme Song, January 10 Debut",
-      "summary_original": "Masayoshi Ōishi performs opening theme song feat. Riinu",
-      "title_ar": "خام إلى يو نيي !! الفيديو الترويجي الرئيسي للأنمي التلفزيوني يكشف عن المزيد من الممثلين، وأغنية البداية، وسيُعرض لأول مرة في 10 يناير",
-      "summary_ar": "ماسايوشي شيشي يؤدي الأغنية الافتتاحية. رينو",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "1070eb4d1c37dfb5a065b839f4ca37e8",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQekxHZkVnZW51aFpmZk8wWXZ6aWMxMml1Mmp5emduZkpfYU5QVTlVSWpFSi1VMFlLNE00aUFzQzRZSjdrbFNWQ2RpdG1xN0Z0ZjV0TGZ0dy1mbm1tYS1EWUxGNXdPQ3NJdU9tNGU4R0Z0V1p5OEMzRmNuaHE2eFhyVlN1OWdKVTE0c2lGdlFaWGZIa0dZYmR5QWhlWjBnMWZUb2ZiTw?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-11T16:00:00Z",
-      "published_epoch": 1797004800,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Cosmyx, The Time Witch Creator Alysia Anderson on Developing Her Cute, Scrappy Magical Girl - Crunchyroll",
-      "summary_original": "Cosmyx, The Time Witch Creator Alysia Anderson on Developing Her Cute, Scrappy Magical Girl Crunchyroll",
-      "title_ar": "أليسيا أندرسون، المبدعة في Cosmyx وThe Time Witch تتحدث عن تطوير فتاتها السحرية اللطيفة والمتشككة - Crunchyroll",
-      "summary_ar": "Cosmyx وThe Time Witch المبدعة أليسيا أندرسون تتحدث عن تطوير فتاتها السحرية اللطيفة والمتقلبة Crunchyroll",
       "youtube_id": null,
       "genres": [
         "Fantasy"
