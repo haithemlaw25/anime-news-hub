@@ -812,7 +812,29 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
+      "attempts": 3,
+      "exhausted": true
+    },
+    "al:199597": {
+      "title": "Youchien WARS",
+      "category": "anime",
+      "anilist_id": 199597,
+      "mal_id": 62613,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "al:173334": {
+      "title": "Wanpaku! Touken Ranbu",
+      "category": "anime",
+      "anilist_id": 173334,
+      "mal_id": 57821,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
       "exhausted": false
     }
   }

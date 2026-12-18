@@ -1,6 +1,28 @@
 {
-  "last_updated": "2026-12-18T12:14:04Z",
+  "last_updated": "2026-12-18T13:02:43Z",
   "articles": [
+    {
+      "id": "a83c78dbd27acf81909c3c7228edcd1c",
+      "url": "https://animecorner.me/fall-2026-anime-rankings-week-11/",
+      "source": "Anime Corner",
+      "category": "anime",
+      "published_at": "2026-12-18T12:17:36Z",
+      "published_epoch": 1797596256,
+      "image": "https://static.animecorner.me/2026/12/1797595402-aee12d4f79943389c6c50a0735ddbf0c.jpg",
+      "title_original": "Fall 2026 Anime Rankings – Week 11",
+      "summary_original": "Firefly Wedding earns its third win of Fall 2026 in Week 11, followed by Blue Box Season 2 and Even the Student Council Has Its Holes!",
+      "title_ar": "ترتيب أنمي خريف 2026 – الأسبوع 11",
+      "summary_ar": "تحقق سلسلة Firefly Wedding فوزها الثالث في موسم خريف 2026 خلال الأسبوع الحادي عشر، تليها Blue Box Season 2، ثم Even the Student Council Has Its Holes!.",
+      "youtube_id": null,
+      "genres": [
+        "Romance",
+        "Slice of Life"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
     {
       "id": "c869c1bd162743156557e3042d345852",
       "url": "https://myanimelist.net/news/75067044?_location=rss",
@@ -15,14 +37,58 @@
       "summary_ar": "كشفت الموقع الرسمي للتكيف التلفزيوني لأنمي 7-nin no Nemurihime (السبع النائمات) من مانها Lee Fiok عن طاقم إضافي ومقطع ترويجي. من المقرر أن يُعرض الأنمي في أبريل 2027 على TV Tokyo. انضم صوت الممثلة Mamiko Noto (من Sakamoto Days) إلى الطاقم بدور Lucia. من بين الطاقم: مساعد المخرج Hotaka Kuramoto ومدير الرسوم المتحركة Miyabi Ozeki.",
       "youtube_id": null,
       "genres": [
-        "Drama",
-        "Psychological",
         "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
       "work_info": null
+    },
+    {
+      "id": "32af00b80a22df4028906f7bc377d384",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOG56MFZ1Y2RyV1FfQ0dqcFdGczdVLXVRTmlPbzl0NmY1RzlTRXVweklNR2N1TXdqU3dSNzJPTzJJTVV1VXZyY3RyZnJBbE1yLTFxWVJudGY0OHlQVkJEZThpQ1doUDI4ajI1S3FmTjhmR0d3TEJzSUZ4MWlPakNSUkdybTRPVFhVZU00SnF5TndsOVU5V2tsVU16bnBCcUNMRmR3V2o4SU9vT3k4NGdoN3YzZGhRX1pyYnJGX1YtQldKMlNaMDdxZkR2OC1fajlSRldhcjJrSElrQQ?oc=5",
+      "source": "ANN Manga",
+      "category": "anime",
+      "published_at": "2026-12-18T11:29:38Z",
+      "published_epoch": 1797593378,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx185582-YADdI6maaxYN.jpg",
+      "title_original": "Everyday Host Season 2 Anime Reveals January 13 Debut, More Cast, Theme Song in Trailer - Anime News Network",
+      "summary_original": "Everyday Host Season 2 Anime Reveals January 13 Debut, More Cast, Theme Song in Trailer Anime News Network",
+      "title_ar": "أنمي Everyday Host Season 2 يكشف عن موعد العرض في 13 يناير والمزيد من الممثلين والأغنية الرئيسية في الإعلان",
+      "summary_ar": "كشف أنمي Everyday Host Season 2 عن موعد عرضه الأول في 13 يناير، بالإضافة إلى أسماء جديدة من طاقم الأداء والأغنية الرئيسية في الإعلان الترويجي.",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 185584,
+        "mal_id": 60535,
+        "title_en": null,
+        "title_romaji": "Everyday Host",
+        "title_native": "えぶりでいホスト",
+        "format": "TV_SHORT",
+        "episodes": 24,
+        "chapters": null,
+        "status": "FINISHED",
+        "score": 67,
+        "anilist_score": 6.7,
+        "studio_or_author": "Fanworks",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185584-a5oABU1uknYX.jpg",
+        "genres": [
+          "Comedy"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/185584",
+        "mal_url": "https://myanimelist.net/anime/60535",
+        "trailer_url": "https://www.youtube.com/watch?v=tdYgnXhHxH8",
+        "description": "This series of shorts is set in a cozy host club called \"Club One\" a short distance from Shinjuku and follows the outlandish lives of people in the industry. (Source: Crunchyroll News, edited)",
+        "mal_score": 7.0,
+        "description_ar": "تدور أحداث هذه السلسلة القصيرة في نادي استضافة مريح يُدعى \"نادي ون\"، يقع على بُعد مسافة قصيرة من شينجوكو، وتتابع حياة الأشخاص الغريبة في هذه الصناعة."
+      }
     },
     {
       "id": "b7075afb12e3828e6983a826ac5ca2b8",
@@ -38,10 +104,7 @@
       "summary_ar": "دينجي هو شاب مراهق يعيش مع شيطان المنشار الآلي الملقب بـ\"بوتشيا\". بسبب الديون التي تركها والده، عاش حياةً على حافة الفقر، حيث كان يسدد ديونه من خلال جمع جثث الشياطين مع بوتشيا. في يومٍ ما، خُذل دينجي وقُتل. ومع تلاشي وعيه، أبرم عقدًا مع بوتشيا، فقام بإحيائه ليصبح \"تشينسو مان\" — رجلٌ يحمل قلب شيطان.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Drama",
-        "Horror",
-        "Supernatural"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -123,6 +186,56 @@
       }
     },
     {
+      "id": "42c0e287a3fb8accc8cd741176d5482e",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTHZtZXBvNUtBbFh0MmNvdUYxYVdmNW15VlRyRXJjdVlFNDh2SkVTU2xYWGxKaGN4bWV5Vy1FMzlzeDMyanRlZ2tuU21EempYRnZDa1RSNElxRmRfNXlsN3cwOXpHOWxCUVdnamFTcjkxRE1paV9oeUNhNFlJYktMOEdscm9xc3FyVFZxN3ltMHhaVjg4ZUhMcV9OT3hGOEVK?oc=5",
+      "source": "ANN Manga",
+      "category": "anime",
+      "published_at": "2026-12-18T10:57:32Z",
+      "published_epoch": 1797591452,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199597-meLNcHRyqMR6.jpg",
+      "title_original": "Kindergarten Wars Anime Debuts on April 10 - Anime News Network",
+      "summary_original": "Kindergarten Wars Anime Debuts on April 10 Anime News Network",
+      "title_ar": "أنمي Kindergarten Wars يبدأ عرضه في 10 أبريل",
+      "summary_ar": "أهلاً بكم في رياض الأطفال نوار، مدرسة حصرية تُعنى بأبناء النخبة العالمية. ريتا، إحدى المعلمات، كانت تبحث عن صديق لها لكنها لم تحظَ بأي حظ حتى الآن. في يومٍ ما، يأتي قاتل محترف لاستهداف أحد الأطفال... وهو حالم تماماً؟! انغمسوا في هذا العمل المليء بالإثارة والكوميديا الرومانسية الذي يتكشف داخل \"أكثر\" رياض الأطفال أماناً في العالم!",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 199597,
+        "mal_id": 62613,
+        "title_en": null,
+        "title_romaji": "Youchien WARS",
+        "title_native": "幼稚園WARS",
+        "format": "TV",
+        "episodes": null,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Sunrise",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199597-meLNcHRyqMR6.jpg",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Drama",
+          "Romance"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/199597",
+        "mal_url": "https://myanimelist.net/anime/62613",
+        "trailer_url": "https://www.youtube.com/watch?v=o5Ua73kZCUU",
+        "description": "Welcome to Kindergarten Noir, an exclusive school catering to children of the global elite. Rita, one of the teachers, has been on the hunt for a boyfriend but has had absolutely zero luck so far. One day, an assassin comes after one of the children...and he’s totally dreamy?! Dive into this action-packed rom-com as it unfolds inside the world’s “safest” kindergarten! (Source: MANGA PLUS)",
+        "description_ar": "أهلاً بكم في رياض الأطفال نوار، مدرسة حصرية تُعنى بأبناء النخبة العالمية. ريتا، إحدى المعلمات، كانت تبحث عن صديق لها لكنها لم تحظَ بأي حظ حتى الآن. في يومٍ ما، يأتي قاتل محترف لاستهداف أحد الأطفال... وهو حالم تماماً؟! انغمسوا في هذا العمل المليء بالإثارة والكوميديا الرومانسية الذي يتكشف داخل \"أكثر\" رياض الأطفال أماناً في العالم!"
+      }
+    },
+    {
       "id": "1c011b3836d09c9adb6155acde340f7f",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRjA1cHBDVEE4eWVIWndpbDJoY21VQnhQOHRhV1ZaMWUtY3hwMlR6SmpCQ0VMelQ1SGc2OG9vMk5zLXZmUExoQnBwOGJKYUkwb1NrWlBUSW9RR3lUQ3BYYmlIdTlmLWxXZjNKT1NJZDFpRG1YcUhpWV9XcVdKa0k4ZnNNcXc2eG1SR2RyTGhja09iNWR2bjFVYWxhNGx3MV9zRHJlV3hMSF9BdHhHd2VGQ195TkRCYkhJZDVmTEh5ZmxYWjl6?oc=5",
       "source": "Crunchyroll News",
@@ -136,8 +249,7 @@
       "summary_ar": "كشف أنمي Seven Sleeping Beauties عن موعد بثه في أبريل 2027 من خلال مقطع ترويجي وصورة بصرية. الخبر من موقع Crunchyroll.",
       "youtube_id": null,
       "genres": [
-        "Drama",
-        "Psychological"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -370,6 +482,50 @@
         "trailer_url": "https://www.youtube.com/watch?v=X6R__ZiTM2Y",
         "description": "Hana Ichise is from a branch family to one of five barrier-weaving magical clans who protect and support Japan. But in the eyes of her mother and father, she’s an afterthought compared to her talented older twin sister. When Hana’s true potential awakens at age fifteen, she decides to keep her newfound abilities a secret—including from her parents—so she can have a quiet life. But the powerful new head of the elite Ichinomiya clan, Saku Ichinomiya, is looking for a bride…and he has his eyes on Hana! (Source: Yen Press)",
         "description_ar": "تنتمي هانا إيتشيسي إلى عائلة فرعية لإحدى العشائر السحرية الخمس الحائكة للحواجز والتي تحمي اليابان وتدعمها. لكن في نظر والديها، هي مجرد شخص منسيّ مقارنةً بأختها التوأم الكبرى الموهوبة. وعندما تستيقظ إمكانات هانا الحقيقية في سن الخامسة عشرة، تقرر إبقاء قدراتها المكتشفة حديثًا سرًا—بما في ذلك عن والديها—كي تتمكن من عيش حياة هادئة. غير أن الرئيس الجديد والقوي لعشيرة إيتشينوميا النخبوية، ساكو إيتشينوميا، يبحث عن عروس... وقد وقعت عيناه على هانا!"
+      }
+    },
+    {
+      "id": "516df92c396f76aaf25a0fba645324a2",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTUFtVEd3cTBndGs3OXpxd0h6Rm9LM21YbzFEdmpSMTQzTV8teGtCODZUc0dudUNlaFBOUENrNFhtTkpfTjAwNG9ER3EwWDQwaVZ2ZDhUUkFaNTJqX3NfenNJTEd6VFUtRUlOYThfb1FnTTVmWFhjMmJ1OWtGQmNHQlEyaUdsNUxSS0k5aWtwVHpGTUp1UTROY2JpNkxCcmotM1NNNXU4UV9RalpvQzQwQU9ka0ZKeUo4M1VQUFBtM1Nyc1hGS2xtTEZCWDZnakVIWTNodnhSSQ?oc=5",
+      "source": "ANN Manga",
+      "category": "anime",
+      "published_at": "2026-12-18T08:38:04Z",
+      "published_epoch": 1797583084,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx173334-rtALPI5XZ0nG.png",
+      "title_original": "Wanpaku! Touken Ranbu TV Anime Streams on Amazon Prime Video, It's Anime, More Services - Anime News Network",
+      "summary_original": "Wanpaku! Touken Ranbu TV Anime Streams on Amazon Prime Video, It's Anime, More Services Anime News Network",
+      "title_ar": "أنمي Wanpaku! Touken Ranbu متاح للبث على Amazon Prime Video وIt's Anime ومنصات أخرى",
+      "summary_ar": "أصبح أنمي Wanpaku! Touken Ranbu متاحاً للبث على منصات Amazon Prime Video وIt's Anime ومنصات أخرى.",
+      "youtube_id": null,
+      "genres": [
+        "Comedy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 173334,
+        "mal_id": 57821,
+        "title_en": null,
+        "title_romaji": "Wanpaku! Touken Ranbu",
+        "title_native": "わんぱく！刀剣乱舞",
+        "format": "TV_SHORT",
+        "episodes": null,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Fanworks",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx173334-rtALPI5XZ0nG.png",
+        "genres": [
+          "Comedy"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/173334",
+        "mal_url": "https://myanimelist.net/anime/57821",
+        "trailer_url": "https://www.youtube.com/watch?v=c_fxfl9-3Ow",
+        "description": "Announced at Touken Ranbu Online Ninth Anniversary's Eve! Nine Big Announcements Starting at Nine .",
+        "description_ar": "أُعلن خلال ليلة الذكرى التاسعة لتوكين رانبو أونلاين! تسعة إعلانات كبرى تبدأ في الساعة التاسعة."
       }
     },
     {
@@ -7520,6 +7676,7 @@
       ],
       "score": null,
       "isNSFW": false,
+      "is_adult": false,
       "work_info": null
     },
     {
@@ -7540,6 +7697,7 @@
       ],
       "score": null,
       "isNSFW": false,
+      "is_adult": false,
       "work_info": null
     },
     {
@@ -7560,6 +7718,7 @@
       ],
       "score": null,
       "isNSFW": false,
+      "is_adult": false,
       "work_info": null
     },
     {
@@ -7569,7 +7728,7 @@
       "category": "anime",
       "published_at": "2026-12-15T11:35:28Z",
       "published_epoch": 1797334528,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "image": "https://static.animecorner.me/2026/12/1797333685-a284c401241a5efa117a95d1c701fe63-1024x576.png",
       "title_original": "Demon Slayer Announces First Mobile Game for Spring 2027, Reveals Trailer and Gameplay",
       "summary_original": "Aniplex officially revealed Demon Slayer -Kimetsu no Yaiba- Mobile: Kengeki, the anime franchise's first original smartphone game releasing in Spring 2027.",
       "title_ar": "تعلن Demon Slayer عن أول لعبة للهواتف المحمولة لربيع 2027، وتكشف عن العرض الترويجي وأسلوب اللعب",
@@ -7711,48 +7870,6 @@
       "work_info": null
     },
     {
-      "id": "faeb2546b524d4d63932db920285cf37",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcWFZMnBQc3g4YXhVOWV2b2lUbjNCamFCcVZ5OGUxWVVWWktJQ3FBLWstS2FLX1B4bllWSGtyT0F4c0lsV3FfUDRkMkQ1N3d4WmtnR1RwTUw3RmVsUkhkaWY4SXNlaTdGblE4bHA1MGp2V3oxTEpYODk0Sng1ZUJhYnlKbWZ2Rkt3RHpRZFBIZw?oc=5",
-      "source": "Seven Seas Entertainment",
-      "category": "novel",
-      "published_at": "2026-12-15T08:00:00Z",
-      "published_epoch": 1797321600,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Book Little Mushroom (Deluxe Hardcover Novel) Vol. 2 - Seven Seas Entertainment",
-      "summary_original": "Book Little Mushroom (Deluxe Hardcover Novel) Vol. 2 Seven Seas Entertainment",
-      "title_ar": "المجلد الثاني من الرواية الفاخرة Little Mushroom من Seven Seas Entertainment",
-      "summary_ar": "تفاصيل إصدار المجلد الثاني ذو الغلاف المقوى الفاخر للرواية الشهيرة Little Mushroom الصادر عن دار Seven Seas Entertainment.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "964742f85e735e57d47e709c7e5c9c96",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50SXp0U09WLXg0X20yb3d6SjBYb0NyNGR6amg1aXZUNUlrTkZ3VGY1M2lGd2s0azl4M2NRanVRRGo1Ni1qWDRmY1RaSDlxZmJGUzAxckFoVGVHSG5PTGc?oc=5",
-      "source": "Seven Seas Entertainment",
-      "category": "novel",
-      "published_at": "2026-12-15T08:00:00Z",
-      "published_epoch": 1797321600,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Series: Imprint (Danmei) - Seven Seas Entertainment",
-      "summary_original": "Series: Imprint (Danmei) Seven Seas Entertainment",
-      "title_ar": "سلسلة: Imprint (دانمي) - Seven Seas Entertainment",
-      "summary_ar": "سلسلة: Imprint (دانمي) - Seven Seas Entertainment",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "408963474c4d5b01d67512904e9ae441",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5takFrU2hHNUxtaGtRVUFOcE83dEJPQkZ2Z2ZJWDNYQWpZbVlaQkUzMVV4MnUtVmw3cWtvaGZ6WGdrV3NUYUZWZXNod3JpaXkyS2duLVJadExsVkZyTVViY09SR1BYU0RvN3RkajkwVWl5SHVVTUUySV9jUDl1RUE?oc=5",
       "source": "Seven Seas Entertainment",
@@ -7764,27 +7881,6 @@
       "summary_original": "Book Silent Reading: Mo Du (Novel) Vol. 5 Seven Seas Entertainment",
       "title_ar": "كتاب Silent Reading: Mo Du (رواية) المجلد 5 – Seven Seas Entertainment",
       "summary_ar": "يُصدر Seven Seas Entertainment المجلد الخامس من سلسلة رواية Mo Du، التي تُعرف بأسلوبها الخيالي المغامر. تتضمن القصة مغامرات فانتازيا مع عناصر إيسكايا، وتستهدف جمهورًا واسعًا من القراء.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "ee3e7a118c660143b96b63296530f0f8",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41TnFhN0NzaE44dXpEdVMyTzlfMzlPVGZ1MGVlUWM2UnFIMWlmbklObUEzOUNhUFZHZlRLMEM3OEV6ZDh5MGxrcEJuN3o2SjRCcHpveg?oc=5",
-      "source": "Seven Seas Entertainment",
-      "category": "novel",
-      "published_at": "2026-12-15T08:00:00Z",
-      "published_epoch": 1797321600,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Series - Seven Seas Entertainment",
-      "summary_original": "Series Seven Seas Entertainment",
-      "title_ar": "السلسلة - Seven Seas Entertainment",
-      "summary_ar": "قائمة السلاسل المتوفرة لدى Seven Seas Entertainment.",
       "youtube_id": null,
       "genres": [
         "Fantasy"
@@ -7858,17 +7954,17 @@
       "work_info": null
     },
     {
-      "id": "514a023ede8fafae75aa7c066db12dfa",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYTVLTWNldU1QR3NqRlI2aTlXX1lzN0NQUkpGdmFZRmFLYksxUzQwWERaZDh6TUZIOVZPOUtZQUkxcTVYRUNVcG5sVlpKQWV5UVBPU2NZOWRORjRtTUV2dU42SmY5aWFNRjByLXU1WnVoRFUydFRhdURrT0xRektZbFJLTE9jc290MTJtYkZaejB3YkN5S05tLXZJT1d0OE5K?oc=5",
-      "source": "ANN Manga",
+      "id": "ff59734ab57e07d81e1f8261a663c40d",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-14/uru-okabe-teases-yajin-game-based-on-manga/.244748",
+      "source": "Anime News Network",
       "category": "manga",
       "published_at": "2026-12-15T03:00:00Z",
       "published_epoch": 1797303600,
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gN4/cms/news.7/214016/yajin.jpg.png.jpg",
-      "title_original": "Uru Okabe Teases Yajin Game Based on Manga - Anime News Network",
-      "summary_original": "Uru Okabe Teases Yajin Game Based on Manga Anime News Network",
-      "title_ar": "أورو أوكابي يلمّح إلى لعبة فيديو مستوحاة من مانجا \"ياجين\"",
-      "summary_ar": "أثار أورو أوكابي، المخرج الشهير، فضول المعجبين من خلال تلميح إلى مشروع لعبة فيديو جديدة مستوحاة من مانجا \"ياجين\" (Yajin). لم تُكشف التفاصيل الكاملة حول اللعبة بعد، لكن هذا الإعلان أثار ترقباً واسعاً في أوساط عشاق الأنمي والمانجا. يُنتظر أن توفر اللعبة تجربة تفاعلية غامرة تعكس أجواء القصة الأصلية، مما يجعلها إضافة مثيرة لمجال الألعاب المستوحاة من الأعمال اليابانية.",
+      "title_original": "Uru Okabe Teases Yajin Game Based on Manga",
+      "summary_original": "Game to continue manga's story in 2028",
+      "title_ar": "Uru Okabe يُشوق للعبة Strike المبنية على المانغا",
+      "summary_ar": "لعبة لمواصلة قصة المانجا في عام 2028",
       "youtube_id": null,
       "genres": [
         "Adventure"
@@ -7922,20 +8018,20 @@
       "work_info": null
     },
     {
-      "id": "8f315b5d661ab5a877cc0554996a06f8",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZVE0YWZBdGRsWkk4bUlZREhVd3BIeFo0cDhYaFRydEstcU0wYmlINXNkRlAyaHNWRWlxM0tmbDd4ZDZ5TnhxV1l0RXZxRVhCWFhkZk9jWWFDaF9kdW10V1FiUXFtSERERE1sYzBFaDJLZDJmTEstUDdObGRHaDVlcnk0NGV4Y1ZOR01zRHp0Z19mdF9GcTczRmtTUnFaVkd1Yl9oU0h1N25paUpaTlZ5dG9R?oc=5",
-      "source": "ANN Manga",
+      "id": "009ef1ad55fd1ca99fd3beb54e93ca47",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-14/the-walking-dead-franchise-orders-2-season-anime-series/.244790",
+      "source": "Anime News Network",
       "category": "anime",
       "published_at": "2026-12-15T01:15:18Z",
       "published_epoch": 1797297318,
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIY/cms/news.10/244790/walkingdead.jpg",
-      "title_original": "The Walking Dead Franchise Orders 2-Season Anime Series - Anime News Network",
-      "summary_original": "The Walking Dead Franchise Orders 2-Season Anime Series Anime News Network",
-      "title_ar": "سلسلة The Walking Dead تطلب إنتاج أنمي من موسمين",
-      "summary_ar": "أعلنت شركة الإنتاج عن طلب إنتاج سلسلة أنمي جديدة من موسمين ضمن عالم The Walking Dead. تهدف هذه الخطوة إلى توسيع نطاق السلسلة الأصلية من خلال تقديم قصص جانبية أو توسعات درامية جديدة باستخدام أسلوب الرسوم المتحركة الياباني. يُتوقع أن يستقطب هذا المشروع جمهورًا عالميًا واسعًا، حيث يجمع بين شعبية الزومبي والدراما الإنسانية المميزة للسلسلة الأصلية، مع الحفاظ على الجو المشحون بالتوتر والرعب الذي يميز عالم The Walking Dead.",
+      "title_original": "The Walking Dead Franchise Orders 2-Season Anime Series",
+      "summary_original": "Anime to be set in Japan during zombie pandemic, produced in Japan",
+      "title_ar": "سلسلة The Walking Dead تطلب مسلسل أنمي بموسمين",
+      "summary_ar": "تدور أحداث الأنمي في اليابان أثناء جائحة الزومبي، ويتم إنتاجه في اليابان",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Horror"
       ],
       "score": null,
       "isNSFW": false,
@@ -8007,17 +8103,17 @@
       "work_info": null
     },
     {
-      "id": "44b57b30ace53fbe5c46a77c936a7128",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM1pMMkdyWXFPVGcwbmJxS3lhbnA4c0FNTDVtTVpZTl84N0pUNzJnNnBIUGFyb1RsWVNCSGhoMWNJaHkzZTBCWk9IcVdzLXFtUm9paGpVQllrbGhqR0owMlV1QW5kR0hwM2tHUUFNQWNWSzQ3bGUzS3hjYzB0VS1xSDdveFppa3FlS3dlNXV1VmJtaG9JcDE0dFkxcm4taEczczJ1UThOVQ?oc=5",
-      "source": "ANN Manga",
+      "id": "55c0d977aec09e72d651480803fe9d27",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-14/k-manga-adds-downtime-in-the-dragon-belly-manga/.244783",
+      "source": "Anime News Network",
       "category": "manga",
       "published_at": "2026-12-14T23:00:00Z",
       "published_epoch": 1797289200,
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g8B/cms/news.10/244783/hzkhi5qbcaasurk.jpg",
-      "title_original": "K Manga Adds Downtime in the Dragon's Belly Manga - Anime News Network",
-      "summary_original": "K Manga Adds Downtime in the Dragon's Belly Manga Anime News Network",
-      "title_ar": "K Manga تضيف مانجا Downtime in the Dragon's Belly",
-      "summary_ar": "أعلنت دار النشر K Manga عن إضافة مانجا جديدة بعنوان Downtime in the Dragon's Belly إلى قائمتها. تعد هذه المانجا إضافة جديدة لمكتبة الدار، مما يعكس استمرارها في استكشاف عناوين متنوعة وجديدة. على الرغم من عدم توفر تفاصيل دقيقة حول القصة أو الشخصيات في هذا الإعلان الأولي، إلا أن العنوان يوحي بعناصر خيالية قد تتضمن تنانين أو عوالم سحرية. يُنتظر أن تجذب هذه المانجا عشاق القصص الخيالية والمغامرات في العالم العربي.",
+      "title_original": "K Manga Adds Downtime in the Dragon's Belly Manga",
+      "summary_original": "Series debuted in February 9",
+      "title_ar": "تضيف K Manga فترة توقف في Dragon's Belly Manga",
+      "summary_ar": "تم عرض المسلسل لأول مرة في 9 فبراير",
       "youtube_id": null,
       "genres": [
         "Fantasy"
@@ -8093,17 +8189,17 @@
       "work_info": null
     },
     {
-      "id": "0cf65a2c6a2d08c1404a5d2411538c9b",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOejl6dWpwcmJGTm9CeDRDY212UC1hd2Q1TXFGMUJFTFFVSU1NQ1d3MnA3NkZnNjhhbktRMkpGVnE0QWVkell5Tl8wQzRHdkthUHBXbS1HSW9WbXcyN3FaN0tBMlJ1bEJYc3E5ZXlQUF93ajJiTHVUcWVJaEdfZUtEVm5ockJNTkVnc2UtT0F0RkFOQ0RXM3lrUTRWRDN1TU9tbnhIT19PRU50Y05ybEcxdl9iNTVtejVsMEQzNU52bzlEcWJxY0pZNW1lZUsweF81SF9mWEtYU2ZsblJxWjVKY1drajhscm44Wlozdg?oc=5",
-      "source": "ANN Manga",
+      "id": "3fdadc89d63b69f45e3117166b224ec2",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-14/tokyopop-manga-quest-imprint-educational-licenses-dangerous-beasts-the-great-depression-and-wwii-1-/.244784",
+      "source": "Anime News Network",
       "category": "manga",
       "published_at": "2026-12-14T22:00:00Z",
       "published_epoch": 1797285600,
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHJ/cms/news.10/244784/manga-quest.jpg",
-      "title_original": "Tokyopop's Manga Quest Imprint Educational Licenses Dangerous Beasts, The Great Depression and WWII, 1 More Title - Anime News Network",
-      "summary_original": "Tokyopop's Manga Quest Imprint Educational Licenses Dangerous Beasts, The Great Depression and WWII, 1 More Title Anime News Network",
-      "title_ar": "طبعة Tokyopop التعليمية ترخص Dangerous Beasts وعناوين أخرى",
-      "summary_ar": "أعلنت طابع Tokyopop التعليمية (Manga Quest) عن ترخيص عدة عناوين تعليمية، من بينها Dangerous Beasts و The Great Depression and WWII وعنوان إضافي. تهدف هذه الخطوة إلى تقديم محتوى تعليمي ممتع من خلال أسلوب المانجا، مما يساعد الطلاب على فهم المواضيع العلمية والتاريخية بشكل تفاعلي. تركز هذه العناوين على تقديم المعلومات الأكاديمية بأسلوب بصري جذاب، مما يجعلها مناسبة للمدارس والمكتبات العامة.",
+      "title_original": "Tokyopop's Manga Quest Imprint Educational Licenses Dangerous Beasts, The Great Depression and WWII, 1 More Title",
+      "summary_original": "Also: Math Adventures for Grades 5–6: The Fun Way to Learn About Fractions, Decimals, and More!",
+      "title_ar": "توكيوبوب مانغا كويست بصمة التراخيص التعليمية الوحوش الخطرة والكساد الكبير والحرب العالمية الثانية، عنوان آخر واحد",
+      "summary_ar": "أيضًا: مغامرات الرياضيات للصفوف 5-6: الطريقة الممتعة للتعرف على الكسور والكسور العشرية والمزيد!",
       "youtube_id": null,
       "genres": [
         "Adventure"
@@ -8114,42 +8210,23 @@
       "work_info": null
     },
     {
-      "id": "d7907e7e5a9e39db81c44f9f90706a60",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNci1WM0lZNERqR0NlWnZPRGdlalc1QmRreGpDVEN1QjJxVXVOcS1NdGNUMEVSMEY4MHV6c3hMbDNBQmVFd2xVTnFWRXcyTUhkWXR4bjhzZ1hDUUtBNF9oaW43ZFVwTVM1Y0ZHTDdaQ05Fb2ZJUktaUHJ3R250X19HRi1xanljeVBfRmItTHQ3a2E5T1VqNjhrVDd2ekdHaVdQSkd4UlBicW9Meng1WEVMUjBJdkl2bVlIRjRz?oc=5",
-      "source": "ANN Manga",
+      "id": "337a8d0d55927e9fcc7f1a6e25420baf",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-14/kono-manga-ga-sugoi-editors-unveil-full-list-of-top-2027-manga/.244728",
+      "source": "Anime News Network",
       "category": "manga",
       "published_at": "2026-12-14T21:00:00Z",
       "published_epoch": 1797282000,
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHG/cms/news.10/244614/999.webp",
-      "title_original": "Kono Manga ga Sugoi! Editors Unveil Full List of Top 2027 Manga - Anime News Network",
-      "summary_original": "Kono Manga ga Sugoi! Editors Unveil Full List of Top 2027 Manga Anime News Network",
-      "title_ar": "محررو Kono Manga ga Sugoi! يكشفون قائمة أفضل مانجا لعام 2027",
-      "summary_ar": "كشف محررو مجلة Kono Manga ga Sugoi! عن القائمة الكاملة لأفضل 20 مانجا متوقعة لعام 2027. تُعد هذه القائمة مرجعًا مهمًا لعشاق المانجا، حيث تسلط الضوء على العناوين الجديدة والمستمرة التي يتوقع المحترفون في الصناعة أن تحقق نجاحًا كبيرًا. توفر القائمة نظرة استباقية على اتجاهات السوق والذوق العام، مما يساعد القراء على اكتشاف أعمال جديدة قد تصبح كلاسيكيات مستقبلية.",
+      "title_original": "Kono Manga ga Sugoi! Editors Unveil Full List of Top 2027 Manga",
+      "summary_original": "Top 20 include Hitoner , The Journey of a Dark Elf with Fading Powers , Not Quite Love , Oh My Panda! , more",
+      "title_ar": "كونو مانغا جا سوغوي! المحررون يكشفون عن القائمة الكاملة لأفضل مانغا لعام 2027",
+      "summary_ar": "تشمل أفضل 20 أغنية هيتونر، ورحلة القزم المظلم ذو القوى الباهتة، وليس الحب تمامًا، وأوه ماي باندا! ، أكثر",
       "youtube_id": null,
       "genres": [
-        "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "e92030cd081c45557ade3f7bd05720cb",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYzlZYktvVTA5S0NOZ2xfT2pSYUl3VThyZk9HdEJDdlZVaThXcEpKbnhWdkNPU3ZmM3ZWRkx3YnJlZWtfd3JydzB2X2FaNWc0bjk0amJQQTduYldSdTBpUWF5VnphVW1DNkwyOHhHMnA0djNzVFdaVTgwb3F6T0VhVVhlM2JHOTQ3ZEthNF9ET3BuUzIyWGFITWVIMzRpbWRjaWRrcE5MSTJsajZ3NXpj?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-14T20:00:00Z",
-      "published_epoch": 1797278400,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "JUJUTSU KAISEN, The Vermilion Mask and More Anime Music Videos Now Available on Crunchyroll - Crunchyroll",
-      "summary_original": "JUJUTSU KAISEN, The Vermilion Mask and More Anime Music Videos Now Available on Crunchyroll Crunchyroll",
-      "title_ar": "JUJUTSU KAISEN وThe Vermilion Mask والمزيد من مقاطع فيديو الأنمي الموسيقية متاحة الآن على Crunchyroll - Crunchyroll",
-      "summary_ar": "JUJUTSU KAISEN وThe Vermilion Mask والمزيد من مقاطع فيديو موسيقى الأنمي متاحة الآن على Crunchyroll Crunchyroll",
-      "youtube_id": null,
-      "genres": [
-        "Action",
-        "Drama"
+        "Romance",
+        "Fantasy",
+        "Adventure",
+        "Psychological"
       ],
       "score": null,
       "isNSFW": false,
@@ -8179,6 +8256,28 @@
       "work_info": null
     },
     {
+      "id": "e92030cd081c45557ade3f7bd05720cb",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYzlZYktvVTA5S0NOZ2xfT2pSYUl3VThyZk9HdEJDdlZVaThXcEpKbnhWdkNPU3ZmM3ZWRkx3YnJlZWtfd3JydzB2X2FaNWc0bjk0amJQQTduYldSdTBpUWF5VnphVW1DNkwyOHhHMnA0djNzVFdaVTgwb3F6T0VhVVhlM2JHOTQ3ZEthNF9ET3BuUzIyWGFITWVIMzRpbWRjaWRrcE5MSTJsajZ3NXpj?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-14T20:00:00Z",
+      "published_epoch": 1797278400,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "JUJUTSU KAISEN, The Vermilion Mask and More Anime Music Videos Now Available on Crunchyroll - Crunchyroll",
+      "summary_original": "JUJUTSU KAISEN, The Vermilion Mask and More Anime Music Videos Now Available on Crunchyroll Crunchyroll",
+      "title_ar": "JUJUTSU KAISEN وThe Vermilion Mask والمزيد من مقاطع فيديو الأنمي الموسيقية متاحة الآن على Crunchyroll - Crunchyroll",
+      "summary_ar": "JUJUTSU KAISEN وThe Vermilion Mask والمزيد من مقاطع فيديو موسيقى الأنمي متاحة الآن على Crunchyroll Crunchyroll",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "f425e364578b7aa9854663e611ee07b9",
       "url": "https://www.animenewsnetwork.com/news/2026-12-14/man-arrested-after-self-inflicted-injury-incident-at-tokyo-comitia-convention/.244745",
       "source": "Anime News Network",
@@ -8190,6 +8289,27 @@
       "summary_original": "Comitia reported no other individuals were injured in incident on Sunday",
       "title_ar": "تم القبض على رجل بعد حادث إصابة نفسه في اتفاقية كوميتيا بطوكيو",
       "summary_ar": "وذكرت كوميتيا أنه لم يصب أي أفراد آخرين في الحادث الذي وقع يوم الأحد",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "be1e840eacb66486cb111d8a530cfef1",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-14/walking-home-with-you-anime-reveals-teaser-trailer-main-cast-staff/.244778",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-14T17:36:40Z",
+      "published_epoch": 1797269800,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gB8/youtube/n-Xstr2Puk4.jpg",
+      "title_original": "Walking Home with You Anime Reveals Teaser Trailer, Main Cast, Staff",
+      "summary_original": "Anime stars Konomi Kohara as Naoki, Junya Enoki as Shun",
+      "title_ar": "أنمي Walking Home with You يكشف عن المقطع الدعائي، الطاقم الرئيسي، والموظفين",
+      "summary_ar": "يشارك في الأنمي كونو مي كوهارا بدور ناوكي، وجونيا إنوكي بدور شون",
       "youtube_id": null,
       "genres": [
         "Action"
@@ -8265,29 +8385,6 @@
       "work_info": null
     },
     {
-      "id": "0a344342e3061c01b381679e6e84275f",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSkh1Um51RFhXbjhWNWJYTHBOcjN0U3o4SUNuMXRXOEl0ZDhUc3g0b19JcFdXTC1DOXRoTXpzeWNIM3NZT3M0b0g1eWZnWUpHamlDS1J5SHFUR0k1UExHbXdPQVdZb1FNUXQtRTBuVlEwWjhNVzdaWi1FM1lBQllzUVBpRjJIdjRXSEllUWlsbm1HNHlsV1ZjSU5jUzdlSWR2OHRhYXlR?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-14T16:21:00Z",
-      "published_epoch": 1797265260,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Spring Storm and Monster TV Anime Announced for 2027 - Crunchyroll",
-      "summary_original": "Spring Storm and Monster TV Anime Announced for 2027 Crunchyroll",
-      "title_ar": "إعلان عن أنمي Spring Storm و Monster للتلفزيون في 2027",
-      "summary_ar": "تم الإعلان عن أنمي Spring Storm و Monster للتلفزيون لعام 2027. الخبر من موقع Crunchyroll.",
-      "youtube_id": null,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Horror"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "3993da9e8f4c2af583d79a6e73b0c9fc",
       "url": "https://www.animenewsnetwork.com/news/2026-12-14/the-world-finest-assassin-2nd-season-anime-reveals-new-video-theme-songs-january-13-debut/.244774",
       "source": "Anime News Network",
@@ -8332,6 +8429,27 @@
       "work_info": null
     },
     {
+      "id": "42a720a423095b953953ede4ea492e23",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-14/spring-storm-and-monster-manga-gets-tv-anime/.244777",
+      "source": "Anime News Network",
+      "category": "manga",
+      "published_at": "2026-12-14T15:35:23Z",
+      "published_epoch": 1797262523,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJH/youtube/-j59bOzNeuU.jpg",
+      "title_original": "Spring Storm and Monster Manga Gets TV Anime",
+      "summary_original": "Anime of Mitsubachi Miyuki's manga reveals teaser video, visual, cast, staff, 2027 debut",
+      "title_ar": "مانجا Spring Storm and Monster تحصل على أنمي تلفزيوني",
+      "summary_ar": "أُعلن رسمياً عن إنتاج أنمي تلفزيوني مبني على مانجا Spring Storm and Monster من تأليف Mitsubachi Miyuki. تضمن الإعلان عرض فيديو تعريفي (Teaser) وبوستر رسمي، بالإضافة إلى الكشف عن طاقم الأداء والفريق الفني المسؤول عن الإنتاج. من المقرر أن يبدأ عرض الأنمي في عام 2027، مما يمنح المعجبين وقتاً كافياً لانتظار هذا العمل الجديد الذي يجمع بين عناصر الخيال والمغامرة.",
+      "youtube_id": null,
+      "genres": [
+        "Horror"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "854e07e5f2767bc8ed7f5712d0ea67fb",
       "url": "https://www.animenewsnetwork.com/news/2026-12-14/japanese-animation-tv-ranking-november-30-december-6/.244740",
       "source": "Anime News Network",
@@ -8368,28 +8486,6 @@
       "youtube_id": null,
       "genres": [
         "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "5254534eb26afef0a09f86b590644058",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVGgzay1ZVXFGZ2NSbkNKUTA1Um1jOUlWTHAxTnRBaVVpMTNGUTJEX25iNmNmalNwVjV1T2RSaXA5cnluQXBnd1c3NUkzb1dHYUV3Ynh3NTY0VnhaTW5RdFBoT0gwandTVmQxM2tJWV9tU1N5UVR1MVVHSllUUXZPQ2VSNC1yelA2Ti1FTlg1N3hCWk1Zbzh6bDJsdnB5ZUR5enlLZnU2Z21XbERfb0NnaTdKWm9lY0E?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-14T14:16:00Z",
-      "published_epoch": 1797257760,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gB8/youtube/n-Xstr2Puk4.jpg",
-      "title_original": "Walking Home with You Anime Reveals Main Cast & Staff in Teaser Trailer - Crunchyroll",
-      "summary_original": "Walking Home with You Anime Reveals Main Cast & Staff in Teaser Trailer Crunchyroll",
-      "title_ar": "أنمي Walking Home with You يكشف عن الطاقم الرئيسي",
-      "summary_ar": "كشف أنمي Walking Home with You عن الطاقم الرئيسي والموظفين في مقطع ترويجي. الخبر من موقع Crunchyroll.",
-      "youtube_id": null,
-      "genres": [
-        "Slice of Life",
-        "Romance"
       ],
       "score": null,
       "isNSFW": false,
@@ -8485,20 +8581,21 @@
       "work_info": null
     },
     {
-      "id": "bf670693cc5ba95b27538c394f8d0c24",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObXB5a2lISVFYZDJKMmhWWE9EeVcwd1VQby1lV1VSQS0tbTJwZ180X1Q3aW9MWFVud0R4Skx4S3VBcy1UUU1VSzVsUEkwMk84WEh1c0Q4enZuWHpBZTBQS2lZWTRKdWEyWndQUGd0RUx6ZTZybVlNS3ZDbzBtT3FlR09xaVdKd0tZdDd0d0Q0d3pNc0dSZm9hR0czWmFRLXVvT2ZfWjFObU5hVF9nR3c?oc=5",
-      "source": "ANN Manga",
+      "id": "f03315c98fa464f2820233dc72799ca6",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-14/korean-tv-series-kidnap-game-gets-webtoon-adaptation/.244767",
+      "source": "Anime News Network",
       "category": "manhwa",
       "published_at": "2026-12-14T12:15:00Z",
       "published_epoch": 1797250500,
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gDA/cms/news.10/244767/20261208110527-2430099-1200-1200.jpg",
-      "title_original": "Korean TV Series Kidnap Game Gets Webtoon Adaptation - Anime News Network",
-      "summary_original": "Korean TV Series Kidnap Game Gets Webtoon Adaptation Anime News Network",
-      "title_ar": "مسلسل Kidnap Game الكوري يحصل على تكييف Webtoon",
-      "summary_ar": "أُعلن عن تكييف مسلسل الدراما الكوري Kidnap Game إلى سلسلة Webtoon. يجمع هذا المشروع بين شعبية الدراما الكورية (K-Drama) ووسائط الرسوم المتحركة الرقمية، مما يفتح آفاقًا جديدة لعرض القصة. يُتوقع أن يجذب هذا التكييف جمهورًا واسعًا من محبي القصص التشويقية والدرامية، مع الحفاظ على الجو المشحون بالتوتر الذي يميز المسلسل الأصلي.",
+      "title_original": "Korean TV Series Kidnap Game Gets Webtoon Adaptation",
+      "summary_original": "Thriller series centers on series of kidnappings occurring simultaneously across 7 Asian cities",
+      "title_ar": "لعبة Kidnap للمسلسل التلفزيوني الكوري تحصل على نسخة مقتبسة من Webtoon",
+      "summary_ar": "تركز سلسلة الإثارة على سلسلة من عمليات الاختطاف التي تحدث في وقت واحد عبر 7 مدن آسيوية",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Action",
+        "Psychological"
       ],
       "score": null,
       "isNSFW": false,
@@ -8527,20 +8624,20 @@
       "work_info": null
     },
     {
-      "id": "2681e5f3c32a35706dd42f45d739b217",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNWJzUVVROVdYZDRjYmNmeGtvRjVXZzlXclY0RmdqYmRnUTlVelctUDU4eVZqTUhhZzdZSlFobUl2cEE2ZEgtbXNURFRrTnZsTmF2bm9JSFRPVWU0VXZCbTl0NHlLSDI2aUt0M0JON01RY3ZTQndVaGo5bjFxci1NLUp5NkZPTnh6OFVCZEI2aWxzaFlYMWlLeldNTzdtTnFrY25fdkVnREVZckxXX2pNMWlvUVlpZw?oc=5",
-      "source": "ANN Manga",
+      "id": "feece5de53eb3a9948267b3f86f20635",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-14/oblivion-battery-manga-goes-on-hiatus-to-return-on-march-4/.244761",
+      "source": "Anime News Network",
       "category": "manga",
       "published_at": "2026-12-14T11:15:00Z",
       "published_epoch": 1797246900,
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gP1/cms/news.8/225953/oblivion.jpg",
-      "title_original": "Oblivion Battery Manga Goes on Hiatus, to Return on March 4 - Anime News Network",
-      "summary_original": "Oblivion Battery Manga Goes on Hiatus, to Return on March 4 Anime News Network",
-      "title_ar": "مانغا Oblivion Battery تتوقف مؤقتًا لتعود في 4 مارس",
-      "summary_ar": "سلسلة مانغا Oblivion Battery تدخل فترة توقف مؤقتة، ومن المقرر أن تعود بنشر الفصل الجديد في 4 مارس.",
+      "title_original": "Oblivion Battery Manga Goes on Hiatus, to Return on March 4",
+      "summary_original": "Baseball manga launched in 2018; English simulpub started in June 2025",
+      "title_ar": "مانجا Oblivion Battery ستتوقف مؤقتًا، وستعود في 4 مارس",
+      "summary_ar": "تم إطلاق مانغا البيسبول في عام 2018؛ بدأت لعبة Simulpub باللغة الإنجليزية في يونيو 2025",
       "youtube_id": null,
       "genres": [
-        "Adventure"
+        "Sports"
       ],
       "score": null,
       "isNSFW": false,
@@ -8633,17 +8730,17 @@
       "work_info": null
     },
     {
-      "id": "7e072914a2ad47a10e185fb2170be71a",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPc0NnTTFnWnJkTGxLQ1Bubk01bXVWd3EyZUJyTGJCeFBFRnhfOTRjc05ULVg2NUZVUUhVLV96clhLVVExX1k2RGRkS0VjUkh3dHFyRlpYUVYtVWN1N3ZCU1hLSkRSUVJHbUI0cWpNRThhWHdHeVJSc2tJNnhqWE0zai1TR1VscmVtTUxwVVRmY0ZjSWxiZWF1aFZZRGZNU3ZDRUktTGVqS012ZGJIQ0RQU2NaUFY5QjlkZUEzRmh0SXVReGY2MXZYOGxB?oc=5",
-      "source": "ANN Manga",
+      "id": "8ab4b3b013c7865723684f2f8308b824",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-13/mashle-magic-and-muscles-season-3-casts-daisuke-ono-as-original-character/.244762",
+      "source": "Anime News Network",
       "category": "anime",
       "published_at": "2026-12-14T04:44:56Z",
       "published_epoch": 1797223496,
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g9E/cms/news.10/244762/hzqsknjaiaakjmg.jpeg",
-      "title_original": "Mashle: Magic and Muscles Season 3 Casts Daisuke Ono as Original Character - Anime News Network",
-      "summary_original": "Mashle: Magic and Muscles Season 3 Casts Daisuke Ono as Original Character Anime News Network",
-      "title_ar": "ماشل: السحر والعضلات - الموسم الثالث يضيف دايسوكي أونو كشخصية أصلية",
-      "summary_ar": "أعلن أنيمي نتورك أن الموسم الثالث من مسلسل \"ماشل: السحر والعضلات\" سيضم الممثل الصوتي دايسوكي أونو في دور شخصية أصلية جديدة.",
+      "title_original": "Mashle: Magic and Muscles Season 3 Casts Daisuke Ono as Original Character",
+      "summary_original": "Ono plays elite magic academy instructor Heart Rock in 3rd season",
+      "title_ar": "Mashle: Magic and Muscles الموسم الثالث يلقي دور دايسوكي أونو كشخصية أصلية",
+      "summary_ar": "يلعب أونو دور مدرب أكاديمية النخبة للسحر هارت روك في الموسم الثالث",
       "youtube_id": null,
       "genres": [
         "Fantasy"
@@ -8844,17 +8941,17 @@
       "work_info": null
     },
     {
-      "id": "2895b573c1799fd2307ea516b79eabf5",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObjVydnMtOEhRcnYxLTRvQXcxekZLc2kwLVM3VjVVVEw1ZlRoQXlrNUpzQW85YzNDOGc2cDR4UTBZaVBKRjJ3bDBaaS1IdUsxYkJMRmJhekczMFNKaHZsMjRYOGdOVTVzdklLTU90ckhqY0V0UzBOU2FqUnhpODRvX0hQVEtISzFEVHpxYXhXVTVfa0ZxUXRta2dWUmZNTkdXM1ZLTXZPOHhJTnNTNkV5WUJEbnF3UQ?oc=5",
-      "source": "ANN Manga",
+      "id": "bc61d419b6fe693c98b3077324a3afe2",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-13/shoichi-usui-ultimate-exorcist-kiyoshi-manga-gets-tv-anime/.244733",
+      "source": "Anime News Network",
       "category": "manga",
       "published_at": "2026-12-13T15:03:39Z",
       "published_epoch": 1797174219,
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFI/cms/news.10/244733/kiyoshi.jpg",
-      "title_original": "Shoichi Usui's Ultimate Exorcist Kiyoshi Manga Gets TV Anime - Anime News Network",
-      "summary_original": "Shoichi Usui's Ultimate Exorcist Kiyoshi Manga Gets TV Anime Anime News Network",
-      "title_ar": "مانجا \"المطهر النهائي كيوشي\" للكاتب شوشي أوسوي ستحصل على أنيمي تلفزيوني",
-      "summary_ar": "أعلنت أنيمي نتورك أن مانجا \"المطهر النهائي كيوشي\" من تأليف شوشي أوسوي ستحول إلى أنيمي تلفزيوني يُعرض قريبًا.",
+      "title_original": "Shoichi Usui's Ultimate Exorcist Kiyoshi Manga Gets TV Anime",
+      "summary_original": "Manga about strongest exorcist who is afraid of fighting demons launched in June 2024",
+      "title_ar": "مانجا Kiyoshi Manga طارد الأرواح الشريرة المطلق Shoichi Usui تحصل على أنمي تلفزيوني",
+      "summary_ar": "مانغا عن أقوى طارد الأرواح الشريرة الذي يخاف من قتال الشياطين تم إطلاقها في يونيو 2024",
       "youtube_id": null,
       "genres": [
         "Supernatural"
@@ -8908,17 +9005,17 @@
       "work_info": null
     },
     {
-      "id": "02aafab67285ba0e0157d6098bc98379",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUHNJOXBsYzV0U0hQRnRTcGlqN0ZpalU3ZU9DSUxXb2pGSEdBYW9tc0pxbzZmLVYzT0thR2ZsUU0wbVR1RHNVUW85TTBhd0lZalgzY3NiZVQ2TGJybmQtUGFzZWI0UmhhOXY5b0IyZmtBeUdRalJoaERTeXZ2ZWxfWjUwZ2R2M21DUXlBazlUOHpaM0l0MDVjWXo0RlRNb29CTFBDdGc4MXkzeUloVDBN?oc=5",
-      "source": "ANN Manga",
+      "id": "c6443ef1765d06a41f94655c6410b69d",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-13/asato-asato-yaebuki-kikan-novels-get-manga-adaptation/.244739",
+      "source": "Anime News Network",
       "category": "manga",
       "published_at": "2026-12-13T11:15:00Z",
       "published_epoch": 1797160500,
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI5/cms/news.10/244739/senmanjo.webp",
-      "title_original": "Asato Asato's Yaebuki Kikan Novels Get Manga Adaptation - Anime News Network",
-      "summary_original": "Asato Asato's Yaebuki Kikan Novels Get Manga Adaptation Anime News Network",
-      "title_ar": "روايات \"يايبوكي كيكان\" للكاتب أساتو أساتو تحصل على تكيف مانغا",
-      "summary_ar": "أفادت أنيمي نتورك أن سلسلة روايات \"يايبوكي كيكان\" للكاتب أساتو أساتو ستحصل على نسخة مانغا رسمية.",
+      "title_original": "Asato Asato's Yaebuki Kikan Novels Get Manga Adaptation",
+      "summary_original": "Monaga Iwazu draws manga launching on December 25",
+      "title_ar": "روايات Asato Asato Yaebuki Kikan مقتبسة من المانجا",
+      "summary_ar": "سيتم إطلاق رسم المانغا Monaga Iwazu في 25 ديسمبر",
       "youtube_id": null,
       "genres": [
         "Adventure"
@@ -8950,17 +9047,17 @@
       "work_info": null
     },
     {
-      "id": "131d00814f1c1f86d5fcebc64b938aeb",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPak5tdGdJaUNVbU5lUjF3X19KaUpyaDZoQXFfVWM1RHl1ejdBQWJfWndIa0hZN1VFSVRZLVhVRk9hblB2VTBrNHBkV2d0NU9pU1BreDVvZUp0bGRjdndjV2U1aGFvT05JTjNiTkRxc0VHWS1NRDhzNW1QVkhxUnJGLTU1SS1EbjJuUmY2RTllZGdTalhpRE5rMXl5V1hJc3JZT3dncVR6QzNYYzNZQXc?oc=5",
-      "source": "ANN Manga",
+      "id": "248abab0fe978106091fc210b54a0db2",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-13/a-girl-and-her-guard-dog-manga-resumes-on-january-13/.244736",
+      "source": "Anime News Network",
       "category": "manga",
       "published_at": "2026-12-13T09:15:00Z",
       "published_epoch": 1797153300,
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gL0/cms/news.10/244736/guard.jpg",
-      "title_original": "A Girl & Her Guard Dog Manga Resumes on January 13 - Anime News Network",
-      "summary_original": "A Girl & Her Guard Dog Manga Resumes on January 13 Anime News Network",
-      "title_ar": "مانجا \"فتاة وكلب الحراسة\" تستأنف النشر في 13 يناير",
-      "summary_ar": "أعلنت أنيمي نتورك أن مانجا \"فتاة وكلب الحراسة\" ستعود للنشر ابتداءً من 13 يناير بعد توقف مؤقت.",
+      "title_original": "A Girl & Her Guard Dog Manga Resumes on January 13",
+      "summary_original": "Manga went on hiatus in December 2023",
+      "title_ar": "مانجا A Girl & Her Guard Dog تستأنف في 13 يناير",
+      "summary_ar": "توقفت المانجا في ديسمبر 2023",
       "youtube_id": null,
       "genres": [
         "Adventure"
@@ -9013,17 +9110,17 @@
       "work_info": null
     },
     {
-      "id": "5a53c3a412ff0aa46442e183dff9250b",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZVNVN18tNmJ0dGFrOWsxN1hfMmtGZVZ2bWZjOG04MF9FUUlyVG1FYU9xMzlzMnVPR25qemVEcmgzR2szdFB0YUJGdXBoMG11SV9STUpFQ252V1c5cGtNb09abExTTzZVSDRHSm9xWjcwVTQ1UUJrc1VSYjZTRnlZNk0zcmtXZ051MlZoZ0FkcFZvUTNpY1VZdlJINldwZ21xdTk5M1h4ZGZOMjBVUmg4VWl3b1A5UVV2empDVVZTOGEzNnZ3cVdGanFEZTlqN0RvbWxhUm9VdGxSZw?oc=5",
-      "source": "ANN Manga",
+      "id": "5d3b87a429307ec22a670d8dadc8a8a2",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-13/matsurika-kanriden-tv-anime-reveals-more-cast-january-5-debut-in-2nd-main-promo-video/.244738",
+      "source": "Anime News Network",
       "category": "anime",
       "published_at": "2026-12-13T06:04:59Z",
       "published_epoch": 1797141899,
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLG/youtube/KM5nCIwvmbQ.jpg",
-      "title_original": "Matsurika Kanriden TV Anime Reveals More Cast, January 5 Debut in 2nd Main Promo Video - Anime News Network",
-      "summary_original": "Matsurika Kanriden TV Anime Reveals More Cast, January 5 Debut in 2nd Main Promo Video Anime News Network",
-      "title_ar": "أنمي Matsurika Kanriden يكشف عن المزيد من الممثلين ويبدأ في 5 يناير",
-      "summary_ar": "كشف أنمي التلفزيوني Matsurika Kanriden عن المزيد من أسماء الممثلين الصوتيين المشاركين في العمل، وأعلن عن موعد بدء عرضه في 5 يناير في الفيديو الترويجي الرئيسي الثاني. يُعد هذا الإعلان جزءًا من حملة تسويقية مكثفة تهدف إلى بناء الحماس قبل العرض الأول. يُتوقع أن يجذب الأنمي جمهورًا واسعًا بفضل أسلوبه الفريد وقصته الجذابة.",
+      "title_original": "Matsurika Kanriden TV Anime Reveals More Cast, January 5 Debut in 2nd Main Promo Video",
+      "summary_original": "Ending theme song artist, new visual also revealed",
+      "title_ar": "يكشف الأنمي التلفزيوني Matsurika Kanriden عن المزيد من الممثلين، وسيظهر لأول مرة في 5 يناير في الفيديو الترويجي الرئيسي الثاني",
+      "summary_ar": "تم الكشف أيضًا عن فنان الأغنية النهائية، وهو مرئي جديد",
       "youtube_id": null,
       "genres": [
         "Action"
@@ -9077,17 +9174,17 @@
       "work_info": null
     },
     {
-      "id": "c477fcdf842477a7cc8aeba3b9440960",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTXM1dlhZZ1czQ0Z6eXItSldGYkFtdDV0TERaQnUwTVZyR2k3a1dwZUI1cHhfN3g3eHpqSE1HR0VKc1VOeVJIaW1TV0lvem5TQV96YUxQNzJEc2dDSjVxT1psaE4zMW5pb1A5U3pvOXJSWmkySzNZaEZ2NXhLX2hnSS02S1dYd0xPUVFXUDJac2gtTUk5SkFyUEl1MDZJd0FRRnNkaXNkR01lTHNUOXJiQjRHZWwwZHhOd2ZUR0xTc2RrQkRiV1hsdnBuYVUwNFFyMEs4M01CbjNlRFFXVlFNQw?oc=5",
-      "source": "ANN Manga",
+      "id": "edd3e84911bbc45c38f1a80c8dc7bb53",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-12/titan-manga-replaces-its-initial-five-star-stories-run-with-retranslated-edition-next-fall/.244726",
+      "source": "Anime News Network",
       "category": "manga",
       "published_at": "2026-12-13T01:20:00Z",
       "published_epoch": 1797124800,
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIL/cms/news.9/237605/5ss-vol1-front-cvr.jpg",
-      "title_original": "Titan Manga Replaces Its Initial Five Star Stories Run With Retranslated Edition Next Fall - Anime News Network",
-      "summary_original": "Titan Manga Replaces Its Initial Five Star Stories Run With Retranslated Edition Next Fall Anime News Network",
-      "title_ar": "مانجا \"تايتان\" تستبدل النسخة الأصلية من \"قصة الخمس نجوم\" بإصدار معاد ترجمته في الخريف القادم",
-      "summary_ar": "ذكرت أنيمي نتورك أن مانجا \"تايتان\" ستُعيد نشر قصتها الأصلية \"قصة الخمس نجوم\" بنسخة مترجمة من جديد في خريف العام المقبل.",
+      "title_original": "Titan Manga Replaces Its Initial Five Star Stories Run With Retranslated Edition Next Fall",
+      "summary_original": "Initial print run canceled following concerns around translation",
+      "title_ar": "تستبدل Titan Manga قصصها الأولية من فئة الخمس نجوم بإصدار مُعاد ترجمته في الخريف المقبل",
+      "summary_ar": "تم إلغاء عملية الطباعة الأولية بعد المخاوف المتعلقة بالترجمة",
       "youtube_id": null,
       "genres": [
         "Adventure"
@@ -9140,17 +9237,17 @@
       "work_info": null
     },
     {
-      "id": "1590cde09d2f0fc98aa4247ff590e445",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaWNhN1JKZ2xOMXZFNmV3MHhvZXo4SVpIaVFXdEM3SXk2UTlaSG5qTHJQckUtSXAyUjZBSkFvRnAyMFdMenIzSjg3WXBLbHlvQVgwbm9tN3hTZ2tzc2tjOW1MZWxXZUpiUk9iajdKZ285QWhUM0Vtdll2NlFqbDFJVHEtOEpsVzhxdHdXNi1zV0RTTFh2amRIbUtWVXN1RWh2SXZPTWtTTmQ?oc=5",
-      "source": "ANN Manga",
+      "id": "cc5eda437478ab50bb45903d85e63e38",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-12/girl-meets-rock-manga-gets-tv-anime-in-july-2027/.244707",
+      "source": "Anime News Network",
       "category": "manga",
       "published_at": "2026-12-12T15:01:00Z",
       "published_epoch": 1797087660,
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ8/cms/news.10/244707/girl-meets-rock-visual.jpg",
-      "title_original": "Girl Meets Rock! Manga Gets TV Anime in July 2027 - Anime News Network",
-      "summary_original": "Girl Meets Rock! Manga Gets TV Anime in July 2027 Anime News Network",
-      "title_ar": "مانجا \"Girl Meets Rock!\" ستحصل على أنيمي تلفزيوني في يوليو 2027",
-      "summary_ar": "أفادت أنيمي نتورك أن مانجا \"Girl Meets Rock!\" ستتحول إلى أنيمي تلفزيوني يُعرض في يوليو 2027.",
+      "title_original": "Girl Meets Rock! Manga Gets TV Anime in July 2027",
+      "summary_original": "A-1 Pictures, Psyde Kick Studio produce anime of Kuwahali, Tetsuo Ideuchi's manga",
+      "title_ar": "فتاة تلتقي بالروك! المانغا تحصل على أنمي تلفزيوني في يوليو 2027",
+      "summary_ar": "A-1 Pictures وPsyde Kick Studio ينتجان أنمي Kuwahali ومانجا Tetsuo Ideuchi",
       "youtube_id": null,
       "genres": [
         "Adventure"
@@ -9224,17 +9321,17 @@
       "work_info": null
     },
     {
-      "id": "e2e7c1f9e156c4a70aa9ba7976acea64",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGNFbEMteERzUDlyMi1uczN2eVQ5Q2FvcGR1SGlzcG5QalQyRHFvYXk3S1V3YWJJNFdkcnFTa1FpbG5nMk5IeHRmSFhuTDZyaEN4NGY3dUd6d1h1Yl9nQWZxLTg5Sm9lbHg4VVJIM2QxdUlEZXZzY0JXS2M5dHF1c1plYnQ2T1VDTl9zcXVvT3BQUHpXTFI1eHlFaDRXMVk0ZGlyRk11bmhNNHgxdE1BOGgtZEwtUEN3WWM2cHpweXRBdEk?oc=5",
-      "source": "Crunchyroll News",
+      "id": "7fd636636676a10e91646ea69f79589d",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-12/the-cat-and-the-dragon-season-2-2nd-video-unveils-more-cast-january-9-tv-debut/.244718",
+      "source": "Anime News Network",
       "category": "anime",
-      "published_at": "2026-12-12T10:52:00Z",
-      "published_epoch": 1797072720,
+      "published_at": "2026-12-12T11:34:05Z",
+      "published_epoch": 1797075245,
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKK/youtube/PPBZK_tA8C0.jpg",
-      "title_original": "The Cat and the Dragon Season 2 Anime Reveals Premiere Date, More Cast in New Trailer - Crunchyroll",
-      "summary_original": "The Cat and the Dragon Season 2 Anime Reveals Premiere Date, More Cast in New Trailer Crunchyroll",
-      "title_ar": "يُعلن عن تاريخ العرض للموسم الثاني من أنمي \"The Cat and the Dragon\" مع المزيد من الأدوار في المقطع الدعائي الجديد",
-      "summary_ar": "يُعلن عن تاريخ العرض للموسم الثاني من أنمي \"The Cat and the Dragon\" مع المزيد من الأدوار في المقطع الدعائي الجديد",
+      "title_original": "The Cat and the Dragon Season 2's 2nd Video Unveils More Cast, January 9 TV Debut",
+      "summary_original": "Miharu Hanai, Anji Iwata, Kujira, Rikako Aikawa, Ken Narita join cast",
+      "title_ar": "يكشف الفيديو الثاني للموسم الثاني من The Cat and the Dragon عن المزيد من الممثلين، وسيُعرض لأول مرة على التلفاز في 9 يناير",
+      "summary_ar": "ميهارو هاناي وأنجي إيواتا وكوجيرا وريكاكو أيكاوا وكين ناريتا ينضمون إلى فريق التمثيل",
       "youtube_id": null,
       "genres": [
         "Fantasy"
@@ -9267,17 +9364,17 @@
       "work_info": null
     },
     {
-      "id": "ac362e8cb39f8ee36580c4898550f7fc",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR0pMZk56b081UzNCQTYtMTdvWDFCd0tMY3ZLRktJUVF6aWwzUHhJWHYtVnFiVnRGbTFweU1oSng0eW8wcGZqYThXQzd5VTlSNVJyZTNYeXFyeE5KaWZ1ZFdyTWYwNmJLVHBZeHhkN0w2MU1UWXV1NGdaY3RXQU5naGw4YnBwTEYtUDdtZmV2cG9tTkZUb3dyQ0NOMnhrQUhMSzZPdXRPSWpkVUV3OXAwSFNhX1hIaWtMRFdLQ1o4Z0tYVzJEVnNRczRmOV9pZ3M?oc=5",
-      "source": "Crunchyroll News",
+      "id": "59fbbc46aa01afaa1f8dcb40e65b48ab",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-12/the-unwanted-undead-adventurer-tv-anime-2nd-season-debuts-in-april-2027/.244706",
+      "source": "Anime News Network",
       "category": "anime",
-      "published_at": "2026-12-12T09:31:00Z",
-      "published_epoch": 1797067860,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "The Unwanted Undead Adventurer Season 2 Anime Reveals April 2027 Broadcast, Teaser Visual - Crunchyroll",
-      "summary_original": "The Unwanted Undead Adventurer Season 2 Anime Reveals April 2027 Broadcast, Teaser Visual Crunchyroll",
-      "title_ar": "الموسم الثاني من أنيمي \"المغامر غير المرغوب فيه غير الميت\" يُعلن عن بثه في أبريل 2027 وصورة تمهيدية",
-      "summary_ar": "أعلنت كرانش رول أن الموسم الثاني من أنيمي \"المغامر غير المرغوب فيه غير الميت\" سيُبث في أبريل 2027، مع كشف صورة تمهيدية جديدة.",
+      "published_at": "2026-12-12T09:00:00Z",
+      "published_epoch": 1797066000,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gL0/cms/news.10/244706/unwanted-undead-adventure-teaser-visual-season-2.jpg",
+      "title_original": "The Unwanted Undead Adventurer TV Anime's 2nd Season Debuts in April 2027",
+      "summary_original": "Visual, recap video unveiled",
+      "title_ar": "سيتم عرض الموسم الثاني من أنمي Unwanted Undead Adventurer TV في أبريل 2027",
+      "summary_ar": "تم الكشف عن فيديو مرئي وملخص",
       "youtube_id": null,
       "genres": [
         "Action"
@@ -9351,6 +9448,30 @@
       "work_info": null
     },
     {
+      "id": "9d6dd9a2e75b76126ac524b2f7b8c65a",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/north-american-anime-manga-releases-december-6-12/.244568",
+      "source": "Anime News Network",
+      "category": "manga",
+      "published_at": "2026-12-11T22:30:00Z",
+      "published_epoch": 1797028200,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gTR/herald/203792/hero-without-a-class.jpg",
+      "title_original": "North American Anime, Manga Releases, December 6-12",
+      "summary_original": "Hero Without a Class: Who Even Needs Skills?!, Campfire Cooking in Another World with My Absurd Skill Season 2 anime; Break Blade, Yakuza vs. Cat manga ship",
+      "title_ar": "إصدارات المانغا والأنيمي في أمريكا الشمالية، في الفترة من 6 إلى 12 ديسمبر",
+      "summary_ar": "بطل بلا فئة: من يحتاج حتى إلى المهارات؟!، نار المعسكر الطبخ في عالم آخر مع مهارتي السخيفة الموسم الثاني أنيمي؛ بريك بليد، ياكوزا ضد كات مانغا",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Slice of Life",
+        "Isekai"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "3e353b412d80c68f8e263510c998631f",
       "url": "https://www.animenewsnetwork.com/review/magic-knight-rayearth/episode-10/.244708",
       "source": "Anime News Network",
@@ -9372,17 +9493,17 @@
       "work_info": null
     },
     {
-      "id": "e7ccffe10ecf096a60571884fdcf067d",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS0ZwNkhqaE53RzMzTmpzelRqWEtEVDBkaWlObkpsajRTdUZwdmcwdHJFRURrMWhaUXFMS3NzZmJkbkg4c25STnFOWmM3MGVRLXk0anUzcko5Z0x2eVFpU3FxNXc1c2JSdUlrcnR2OEF3dnRwNVhveXBDZGpaNklSWmZpZnNzZTlVWTZwMm8yclQxRk9paUNjSkoxcFZYUTlySGFmUGRQOWR5ZjNTZ0NaZGE1Qi1SekFoZEtEaFJDNmtScWJCM01uUUlKZ1JGSEJvMWVicFkxbVAtUy1TeVRyRk45SnBSQ00?oc=5",
-      "source": "ANN Manga",
+      "id": "7cdb0f1f21784540acc14551fdc12f27",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/madoka-magica-walpurgisnacht-rising-anime-film-screens-u.s-premiere-at-los-angeles-on-january-9/.244705",
+      "source": "Anime News Network",
       "category": "anime",
       "published_at": "2026-12-11T20:00:00Z",
       "published_epoch": 1797019200,
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJC/cms/news.10/242607/walpurgisnach-eng-kv2.jpg",
-      "title_original": "Madoka Magica -Walpurgisnacht: Rising- Anime Film Screens U.S. Premiere at Los Angeles on January 9 - Anime News Network",
-      "summary_original": "Madoka Magica -Walpurgisnacht: Rising- Anime Film Screens U.S. Premiere at Los Angeles on January 9 Anime News Network",
-      "title_ar": "فيلم Madoka Magica -Walpurgisnacht: Rising- يعرض العرض الأول في الولايات المتحدة بلوس أنجلوس في 9 يناير",
-      "summary_ar": "يعرض فيلم Madoka Magica -Walpurgisnacht: Rising- عرضه الأول في لوس أنجلوس في 9 يناير، وهو جزء جديد من السلسلة يواصل قصة السحرة والقتال ضد والبورغيسناتش.",
+      "title_original": "Madoka Magica -Walpurgisnacht: Rising- Anime Film Screens U.S. Premiere at Los Angeles on January 9",
+      "summary_original": "Film opens in N. America on January 16-19",
+      "title_ar": "Madoka Magica -Walpurgisnacht: Rising- فيلم الأنمي يُعرض لأول مرة في الولايات المتحدة في لوس أنجلوس في 9 يناير",
+      "summary_ar": "يبدأ عرض الفيلم في أمريكا الشمالية في الفترة من 16 إلى 19 يناير",
       "youtube_id": null,
       "genres": [
         "Action"
@@ -9404,48 +9525,6 @@
       "summary_original": "Spiritbox and Crunchyroll Collab on JUJUTSU KAISEN Merch Capsule Crunchyroll",
       "title_ar": "Spiritbox وCrunchyroll Collab على JUJUTSU KAISEN Merch Capsule - Crunchyroll",
       "summary_ar": "Spiritbox وCrunchyroll Collab على JUJUTSU KAISEN Merch Capsule Crunchyroll",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "a4a95fbcc3b93d19fa7d836144bbc63d",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/sumida-penguin-renai-hakusho-tv-anime-announced-based-on-observed-love-lives-of-real-penguins/.244703",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-11T17:58:27Z",
-      "published_epoch": 1797011907,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH2/cms/news.10/244703/sumida-penguin-renai-hakusho.webp",
-      "title_original": "Sumida Penguin Renai Hakusho TV Anime Announced Based on Observed Love Lives of Real Penguins",
-      "summary_original": "Trailer, visual, cast, staff unveiled for anime debuting in April 2027",
-      "title_ar": "الإعلان عن الأنمي التلفزيوني Sumida Penguin Renai Hakusho بناءً على حياة الحب الملحوظة لطيور البطريق الحقيقية",
-      "summary_ar": "تم الكشف عن العرض الترويجي والمرئي وطاقم العمل وطاقم العمل للأنمي لأول مرة في أبريل 2027",
-      "youtube_id": null,
-      "genres": [
-        "Romance"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "c516e9909646e51f3a92b9842bf61010",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/ore-to-yu-nii-tv-anime-main-promo-video-reveals-more-cast-opening-theme-song-january-10-debut/.244702",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-11T16:43:11Z",
-      "published_epoch": 1797007391,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEC/youtube/gVausulga54.jpg",
-      "title_original": "Ore to Yu Nii!! TV Anime's Main Promo Video Reveals More Cast, Opening Theme Song, January 10 Debut",
-      "summary_original": "Masayoshi Ōishi performs opening theme song feat. Riinu",
-      "title_ar": "خام إلى يو نيي !! الفيديو الترويجي الرئيسي للأنمي التلفزيوني يكشف عن المزيد من الممثلين، وأغنية البداية، وسيُعرض لأول مرة في 10 يناير",
-      "summary_ar": "ماسايوشي شيشي يؤدي الأغنية الافتتاحية. رينو",
       "youtube_id": null,
       "genres": [
         "Action"
