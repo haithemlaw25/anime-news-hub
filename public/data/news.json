@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T03:08:41Z",
+  "last_updated": "2026-12-18T03:51:05Z",
   "articles": [
     {
       "id": "ac2bc8648864339ecec002bb9d278dc7",
@@ -126,10 +126,7 @@
       "summary_ar": "أفادت صحيفة Deadline بأن استوديوهات وارنر برذرز ستنتج فيلمًا حركيًا (Live-Action) من إنتاج هوليوود مبنيًا على سلسلة الأنمي الشهيرة Attack on Titan. يمثل هذا المشروع خطوة كبيرة نحو نقل السلسلة اليابانية الأصلية إلى الشاشة الكبيرة بأسلوب غربي، مع توقعات واسعة النطاق حول كيفية تعامل المخرجين والمنتجين مع العناصر الخيالية والدرامية المعقدة التي تميز العمل الأصلي. يُعد هذا الفيلم جزءًا من الموجة المستمرة من التكيفات الغربية للعلامات التجارية اليابانية الناجحة، مما يعكس شعبية السلسلة العالمية وتأثيرها الثقافي المتزايد.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Drama",
-        "Fantasy",
-        "Mystery"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -7446,23 +7443,25 @@
       "work_info": null
     },
     {
-      "id": "ff59734ab57e07d81e1f8261a663c40d",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-14/uru-okabe-teases-yajin-game-based-on-manga/.244748",
-      "source": "Anime News Network",
+      "id": "514a023ede8fafae75aa7c066db12dfa",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYTVLTWNldU1QR3NqRlI2aTlXX1lzN0NQUkpGdmFZRmFLYksxUzQwWERaZDh6TUZIOVZPOUtZQUkxcTVYRUNVcG5sVlpKQWV5UVBPU2NZOWRORjRtTUV2dU42SmY5aWFNRjByLXU1WnVoRFUydFRhdURrT0xRektZbFJLTE9jc290MTJtYkZaejB3YkN5S05tLXZJT1d0OE5K?oc=5",
+      "source": "ANN Manga",
       "category": "manga",
       "published_at": "2026-12-15T03:00:00Z",
       "published_epoch": 1797303600,
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gN4/cms/news.7/214016/yajin.jpg.png.jpg",
-      "title_original": "Uru Okabe Teases Yajin Game Based on Manga",
-      "summary_original": "Game to continue manga's story in 2028",
-      "title_ar": "Uru Okabe يُشوق للعبة Strike المبنية على المانغا",
-      "summary_ar": "لعبة لمواصلة قصة المانجا في عام 2028",
+      "title_original": "Uru Okabe Teases Yajin Game Based on Manga - Anime News Network",
+      "summary_original": "Uru Okabe Teases Yajin Game Based on Manga Anime News Network",
+      "title_ar": "أورو أوكابي يلمّح إلى لعبة فيديو مستوحاة من مانجا \"ياجين\"",
+      "summary_ar": "أثار أورو أوكابي، المخرج الشهير، فضول المعجبين من خلال تلميح إلى مشروع لعبة فيديو جديدة مستوحاة من مانجا \"ياجين\" (Yajin). لم تُكشف التفاصيل الكاملة حول اللعبة بعد، لكن هذا الإعلان أثار ترقباً واسعاً في أوساط عشاق الأنمي والمانجا. يُنتظر أن توفر اللعبة تجربة تفاعلية غامرة تعكس أجواء القصة الأصلية، مما يجعلها إضافة مثيرة لمجال الألعاب المستوحاة من الأعمال اليابانية.",
       "youtube_id": null,
       "genres": [
+        "Action",
         "Adventure"
       ],
       "score": null,
       "isNSFW": false,
+      "is_adult": false,
       "work_info": null
     },
     {
@@ -7522,8 +7521,7 @@
       "summary_ar": "أعلنت شركة الإنتاج عن طلب إنتاج سلسلة أنمي جديدة من موسمين ضمن عالم The Walking Dead. تهدف هذه الخطوة إلى توسيع نطاق السلسلة الأصلية من خلال تقديم قصص جانبية أو توسعات درامية جديدة باستخدام أسلوب الرسوم المتحركة الياباني. يُتوقع أن يستقطب هذا المشروع جمهورًا عالميًا واسعًا، حيث يجمع بين شعبية الزومبي والدراما الإنسانية المميزة للسلسلة الأصلية، مع الحفاظ على الجو المشحون بالتوتر والرعب الذي يميز عالم The Walking Dead.",
       "youtube_id": null,
       "genres": [
-        "Drama",
-        "Horror"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -7574,6 +7572,27 @@
       "work_info": null
     },
     {
+      "id": "3bc6a694dc0ab56ca2c8a8c65d597e0d",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdGpIcU5uREpEZ2g2U2poWEszV3h0Mms1TnJhUE9BQUFYaGw4dXJJMEk1aDdOdjY3QzNzcVdweWlkYzNrWmNRSHR5SkJacEdqVmNwQmRnYk5zbEtnNEhINW9mMDhXekk0QmNIM0hmVFNrTVZOMFN4TVRJSHhUNEM3VUIxOVNKTEw4LVJGX0x1NDFJNE03dHhNVEtnOWo3YVNxcE5r?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-14T23:30:00Z",
+      "published_epoch": 1797291000,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "The Apothecary Diaries Season 3, Episode 11 Recap, “The Banquet” - Crunchyroll",
+      "summary_original": "The Apothecary Diaries Season 3, Episode 11 Recap, “The Banquet” Crunchyroll",
+      "title_ar": "ملخص الحلقة 11 من الموسم الثالث لـ The Apothecary Diaries، “المأدبة” - كرانشي رول",
+      "summary_ar": "ملخص الحلقة الحادية عشرة من الموسم الثالث لسلسلة The Apothecary Diaries، حيث تُعقد مأدبة كبيرة تكشف عن أسرار جديدة وتعمّق العلاقات بين الشخصيات.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "44b57b30ace53fbe5c46a77c936a7128",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM1pMMkdyWXFPVGcwbmJxS3lhbnA4c0FNTDVtTVpZTl84N0pUNzJnNnBIUGFyb1RsWVNCSGhoMWNJaHkzZTBCWk9IcVdzLXFtUm9paGpVQllrbGhqR0owMlV1QW5kR0hwM2tHUUFNQWNWSzQ3bGUzS3hjYzB0VS1xSDdveFppa3FlS3dlNXV1VmJtaG9JcDE0dFkxcm4taEczczJ1UThOVQ?oc=5",
       "source": "ANN Manga",
@@ -7587,8 +7606,7 @@
       "summary_ar": "أعلنت دار النشر K Manga عن إضافة مانجا جديدة بعنوان Downtime in the Dragon's Belly إلى قائمتها. تعد هذه المانجا إضافة جديدة لمكتبة الدار، مما يعكس استمرارها في استكشاف عناوين متنوعة وجديدة. على الرغم من عدم توفر تفاصيل دقيقة حول القصة أو الشخصيات في هذا الإعلان الأولي، إلا أن العنوان يوحي بعناصر خيالية قد تتضمن تنانين أو عوالم سحرية. يُنتظر أن تجذب هذه المانجا عشاق القصص الخيالية والمغامرات في العالم العربي.",
       "youtube_id": null,
       "genres": [
-        "Fantasy",
-        "Adventure"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -7674,7 +7692,6 @@
       "summary_ar": "أعلنت طابع Tokyopop التعليمية (Manga Quest) عن ترخيص عدة عناوين تعليمية، من بينها Dangerous Beasts و The Great Depression and WWII وعنوان إضافي. تهدف هذه الخطوة إلى تقديم محتوى تعليمي ممتع من خلال أسلوب المانجا، مما يساعد الطلاب على فهم المواضيع العلمية والتاريخية بشكل تفاعلي. تركز هذه العناوين على تقديم المعلومات الأكاديمية بأسلوب بصري جذاب، مما يجعلها مناسبة للمدارس والمكتبات العامة.",
       "youtube_id": null,
       "genres": [
-        "Slice of Life",
         "Adventure"
       ],
       "score": null,
@@ -7696,29 +7713,7 @@
       "summary_ar": "كشف محررو مجلة Kono Manga ga Sugoi! عن القائمة الكاملة لأفضل 20 مانجا متوقعة لعام 2027. تُعد هذه القائمة مرجعًا مهمًا لعشاق المانجا، حيث تسلط الضوء على العناوين الجديدة والمستمرة التي يتوقع المحترفون في الصناعة أن تحقق نجاحًا كبيرًا. توفر القائمة نظرة استباقية على اتجاهات السوق والذوق العام، مما يساعد القراء على اكتشاف أعمال جديدة قد تصبح كلاسيكيات مستقبلية.",
       "youtube_id": null,
       "genres": [
-        "Slice of Life"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "566454dd41f71599fa6f9003cae562a6",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-14/jujutsu-kaisen-manga-gets-6th-stage-play-in-april-2027/.244765",
-      "source": "Anime News Network",
-      "category": "manga",
-      "published_at": "2026-12-14T20:00:00Z",
-      "published_epoch": 1797278400,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFW/cms/news.10/244765/jjk6.png.jpg",
-      "title_original": "Jujutsu Kaisen Manga Gets 6th Stage Play in April 2027",
-      "summary_original": "Sequel of \"Shibuya Incident\" arc stage play to run in Osaka, Tokyo",
-      "title_ar": "Jujutsu Kaisen Manga ستبدأ المرحلة السادسة في أبريل 2027",
-      "summary_ar": "تتمة مسرحية \"حادثة شيبويا\" في أوساكا، طوكيو",
-      "youtube_id": null,
-      "genres": [
-        "Action",
-        "Drama"
+        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
@@ -7737,6 +7732,28 @@
       "summary_original": "JUJUTSU KAISEN, The Vermilion Mask and More Anime Music Videos Now Available on Crunchyroll Crunchyroll",
       "title_ar": "JUJUTSU KAISEN وThe Vermilion Mask والمزيد من مقاطع فيديو الأنمي الموسيقية متاحة الآن على Crunchyroll - Crunchyroll",
       "summary_ar": "JUJUTSU KAISEN وThe Vermilion Mask والمزيد من مقاطع فيديو موسيقى الأنمي متاحة الآن على Crunchyroll Crunchyroll",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "566454dd41f71599fa6f9003cae562a6",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-14/jujutsu-kaisen-manga-gets-6th-stage-play-in-april-2027/.244765",
+      "source": "Anime News Network",
+      "category": "manga",
+      "published_at": "2026-12-14T20:00:00Z",
+      "published_epoch": 1797278400,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFW/cms/news.10/244765/jjk6.png.jpg",
+      "title_original": "Jujutsu Kaisen Manga Gets 6th Stage Play in April 2027",
+      "summary_original": "Sequel of \"Shibuya Incident\" arc stage play to run in Osaka, Tokyo",
+      "title_ar": "Jujutsu Kaisen Manga ستبدأ المرحلة السادسة في أبريل 2027",
+      "summary_ar": "تتمة مسرحية \"حادثة شيبويا\" في أوساكا، طوكيو",
       "youtube_id": null,
       "genres": [
         "Action",
@@ -8064,8 +8081,7 @@
       "summary_ar": "أُعلن عن تكييف مسلسل الدراما الكوري Kidnap Game إلى سلسلة Webtoon. يجمع هذا المشروع بين شعبية الدراما الكورية (K-Drama) ووسائط الرسوم المتحركة الرقمية، مما يفتح آفاقًا جديدة لعرض القصة. يُتوقع أن يجذب هذا التكييف جمهورًا واسعًا من محبي القصص التشويقية والدرامية، مع الحفاظ على الجو المشحون بالتوتر الذي يميز المسلسل الأصلي.",
       "youtube_id": null,
       "genres": [
-        "Drama",
-        "Mystery"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -8681,8 +8697,7 @@
       "summary_ar": "كشف أنمي التلفزيوني Matsurika Kanriden عن المزيد من أسماء الممثلين الصوتيين المشاركين في العمل، وأعلن عن موعد بدء عرضه في 5 يناير في الفيديو الترويجي الرئيسي الثاني. يُعد هذا الإعلان جزءًا من حملة تسويقية مكثفة تهدف إلى بناء الحماس قبل العرض الأول. يُتوقع أن يجذب الأنمي جمهورًا واسعًا بفضل أسلوبه الفريد وقصته الجذابة.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Slice of Life"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -8788,8 +8803,7 @@
       "summary_ar": "أُعلن عن تحويل مانجا الويب Futsuu no Keion-bu إلى أنمي تلفزيوني من المقرر عرضه في صيف 2027. تعد هذه الخطوة تأكيدًا على شعبية المانجا الأصلية وقدرتها على جذب اهتمام استوديوهات الإنتاج. يُتوقع أن يحافظ الأنمي على الطابع الكوميدي واليومي الذي يميز المانجا، مما يجعله مناسبًا لعشاق القصص الخفيفة والممتعة.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Slice of Life"
+        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
@@ -8811,27 +8825,6 @@
       "youtube_id": null,
       "genres": [
         "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "849e7915f8d094a2782ae653159959c7",
-      "url": "https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-59/.244724",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-12T14:30:00Z",
-      "published_epoch": 1797085800,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gBB/cms/episode-review.5/244724/apothecary-59.png.jpg",
-      "title_original": "The Apothecary Diaries Season 3 ‒ Episode 59",
-      "summary_original": "Who is more dangerous, Jinshi or a lion?",
-      "title_ar": "يوميات الصيدلي الموسم 3 – الحلقة 59",
-      "summary_ar": "من هو الأخطر جينشي أم الأسد؟",
-      "youtube_id": null,
-      "genres": [
-        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -8924,17 +8917,17 @@
       "work_info": null
     },
     {
-      "id": "59fbbc46aa01afaa1f8dcb40e65b48ab",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-12/the-unwanted-undead-adventurer-tv-anime-2nd-season-debuts-in-april-2027/.244706",
-      "source": "Anime News Network",
+      "id": "ac362e8cb39f8ee36580c4898550f7fc",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR0pMZk56b081UzNCQTYtMTdvWDFCd0tMY3ZLRktJUVF6aWwzUHhJWHYtVnFiVnRGbTFweU1oSng0eW8wcGZqYThXQzd5VTlSNVJyZTNYeXFyeE5KaWZ1ZFdyTWYwNmJLVHBZeHhkN0w2MU1UWXV1NGdaY3RXQU5naGw4YnBwTEYtUDdtZmV2cG9tTkZUb3dyQ0NOMnhrQUhMSzZPdXRPSWpkVUV3OXAwSFNhX1hIaWtMRFdLQ1o4Z0tYVzJEVnNRczRmOV9pZ3M?oc=5",
+      "source": "Crunchyroll News",
       "category": "anime",
-      "published_at": "2026-12-12T09:00:00Z",
-      "published_epoch": 1797066000,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gL0/cms/news.10/244706/unwanted-undead-adventure-teaser-visual-season-2.jpg",
-      "title_original": "The Unwanted Undead Adventurer TV Anime's 2nd Season Debuts in April 2027",
-      "summary_original": "Visual, recap video unveiled",
-      "title_ar": "سيتم عرض الموسم الثاني من أنمي Unwanted Undead Adventurer TV في أبريل 2027",
-      "summary_ar": "تم الكشف عن فيديو مرئي وملخص",
+      "published_at": "2026-12-12T09:31:00Z",
+      "published_epoch": 1797067860,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "The Unwanted Undead Adventurer Season 2 Anime Reveals April 2027 Broadcast, Teaser Visual - Crunchyroll",
+      "summary_original": "The Unwanted Undead Adventurer Season 2 Anime Reveals April 2027 Broadcast, Teaser Visual Crunchyroll",
+      "title_ar": "الموسم الثاني من أنيمي \"المغامر غير المرغوب فيه غير الميت\" يُعلن عن بثه في أبريل 2027 وصورة تمهيدية",
+      "summary_ar": "أعلنت كرانش رول أن الموسم الثاني من أنيمي \"المغامر غير المرغوب فيه غير الميت\" سيُبث في أبريل 2027، مع كشف صورة تمهيدية جديدة.",
       "youtube_id": null,
       "genres": [
         "Action"
@@ -9071,27 +9064,6 @@
       "work_info": null
     },
     {
-      "id": "ec01f5d52aaab764d07aa7900135ff82",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/witch-on-the-holy-night-anime-film-reveals-english-dub-trailer-cast/.244704",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-11T19:15:53Z",
-      "published_epoch": 1797016553,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY0/youtube/r0YiGg2e15Q.jpg",
-      "title_original": "Witch on the Holy Night Anime Film Reveals English Dub Trailer, Cast",
-      "summary_original": "Abby Trott, Emi Lo, Caleb Yen, more star in film opening in U.S., Canada on January 29",
-      "title_ar": "فيلم الأنمي Witch on the Holy Night يكشف عن مقطع الدوبلاج الإنجليزي، الطاقم",
-      "summary_ar": "تم إصدار مقطع دعائي للدوبلاج الإنجليزي لفيلم الأنمي Witch on the Holy Night، مع الإعلان عن طاقم الأصوات بما في ذلك Abby Trott، Emi Lo، Caleb Yen وغيرهم، وسيُعرض في الولايات المتحدة وكندا في 29 يناير.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "a4a95fbcc3b93d19fa7d836144bbc63d",
       "url": "https://www.animenewsnetwork.com/news/2026-12-11/sumida-penguin-renai-hakusho-tv-anime-announced-based-on-observed-love-lives-of-real-penguins/.244703",
       "source": "Anime News Network",
@@ -9169,6 +9141,27 @@
       "youtube_id": null,
       "genres": [
         "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "0c102e2aa4c390485c02e4bcd87e11cf",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ0dTY1hCQmVVMDllX2F1dm85ZHN3SUJOczlqSVJLcmV5ckJkel9LR0FORG9CUXpSVGNQR0EtcFhZRzRGbzZVYkFPRjN4MjVfSjZnWTVtVTBrRUpVSm1PcWNBOWpOMW1zYXg5dkFvT0FpVXRlOXNMRzgycDVSRG5YV2JWaFpjMzdKc0pJSVlNREY0WW5nQlFPdHpHeHd0REpIS1VQVmVON01hNzFRTHEzeA?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-11T14:00:00Z",
+      "published_epoch": 1796997600,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Witch on the Holy Night Anime Movie Reveals English Dub Cast, Trailer - Crunchyroll",
+      "summary_original": "Witch on the Holy Night Anime Movie Reveals English Dub Cast, Trailer Crunchyroll",
+      "title_ar": "فيلم الأنمي Witch on the Holy Night يكشف عن طاقم الدبلجة الإنجليزية والعرض الدعائي",
+      "summary_ar": "كشف فيلم الأنمي Witch on the Holy Night عن طاقم الدبلجة الإنجليزية وعرض دعائي جديد.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
