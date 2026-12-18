@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T04:42:37Z",
+  "last_updated": "2026-12-18T05:35:21Z",
   "articles": [
     {
       "id": "ac2bc8648864339ecec002bb9d278dc7",
@@ -7592,6 +7592,27 @@
       "work_info": null
     },
     {
+      "id": "3bc6a694dc0ab56ca2c8a8c65d597e0d",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdGpIcU5uREpEZ2g2U2poWEszV3h0Mms1TnJhUE9BQUFYaGw4dXJJMEk1aDdOdjY3QzNzcVdweWlkYzNrWmNRSHR5SkJacEdqVmNwQmRnYk5zbEtnNEhINW9mMDhXekk0QmNIM0hmVFNrTVZOMFN4TVRJSHhUNEM3VUIxOVNKTEw4LVJGX0x1NDFJNE03dHhNVEtnOWo3YVNxcE5r?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-14T23:30:00Z",
+      "published_epoch": 1797291000,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "The Apothecary Diaries Season 3, Episode 11 Recap, “The Banquet” - Crunchyroll",
+      "summary_original": "The Apothecary Diaries Season 3, Episode 11 Recap, “The Banquet” Crunchyroll",
+      "title_ar": "ملخص الحلقة 11 من الموسم الثالث لـ The Apothecary Diaries، “المأدبة” - كرانشي رول",
+      "summary_ar": "ملخص الحلقة الحادية عشرة من الموسم الثالث لسلسلة The Apothecary Diaries، حيث تُعقد مأدبة كبيرة تكشف عن أسرار جديدة وتعمّق العلاقات بين الشخصيات.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "55c0d977aec09e72d651480803fe9d27",
       "url": "https://www.animenewsnetwork.com/news/2026-12-14/k-manga-adds-downtime-in-the-dragon-belly-manga/.244783",
       "source": "Anime News Network",
@@ -7723,28 +7744,6 @@
       "work_info": null
     },
     {
-      "id": "566454dd41f71599fa6f9003cae562a6",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-14/jujutsu-kaisen-manga-gets-6th-stage-play-in-april-2027/.244765",
-      "source": "Anime News Network",
-      "category": "manga",
-      "published_at": "2026-12-14T20:00:00Z",
-      "published_epoch": 1797278400,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFW/cms/news.10/244765/jjk6.png.jpg",
-      "title_original": "Jujutsu Kaisen Manga Gets 6th Stage Play in April 2027",
-      "summary_original": "Sequel of \"Shibuya Incident\" arc stage play to run in Osaka, Tokyo",
-      "title_ar": "Jujutsu Kaisen Manga ستبدأ المرحلة السادسة في أبريل 2027",
-      "summary_ar": "تتمة مسرحية \"حادثة شيبويا\" في أوساكا، طوكيو",
-      "youtube_id": null,
-      "genres": [
-        "Action",
-        "Drama"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "e92030cd081c45557ade3f7bd05720cb",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYzlZYktvVTA5S0NOZ2xfT2pSYUl3VThyZk9HdEJDdlZVaThXcEpKbnhWdkNPU3ZmM3ZWRkx3YnJlZWtfd3JydzB2X2FaNWc0bjk0amJQQTduYldSdTBpUWF5VnphVW1DNkwyOHhHMnA0djNzVFdaVTgwb3F6T0VhVVhlM2JHOTQ3ZEthNF9ET3BuUzIyWGFITWVIMzRpbWRjaWRrcE5MSTJsajZ3NXpj?oc=5",
       "source": "Crunchyroll News",
@@ -7756,6 +7755,28 @@
       "summary_original": "JUJUTSU KAISEN, The Vermilion Mask and More Anime Music Videos Now Available on Crunchyroll Crunchyroll",
       "title_ar": "JUJUTSU KAISEN وThe Vermilion Mask والمزيد من مقاطع فيديو الأنمي الموسيقية متاحة الآن على Crunchyroll - Crunchyroll",
       "summary_ar": "JUJUTSU KAISEN وThe Vermilion Mask والمزيد من مقاطع فيديو موسيقى الأنمي متاحة الآن على Crunchyroll Crunchyroll",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "566454dd41f71599fa6f9003cae562a6",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-14/jujutsu-kaisen-manga-gets-6th-stage-play-in-april-2027/.244765",
+      "source": "Anime News Network",
+      "category": "manga",
+      "published_at": "2026-12-14T20:00:00Z",
+      "published_epoch": 1797278400,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFW/cms/news.10/244765/jjk6.png.jpg",
+      "title_original": "Jujutsu Kaisen Manga Gets 6th Stage Play in April 2027",
+      "summary_original": "Sequel of \"Shibuya Incident\" arc stage play to run in Osaka, Tokyo",
+      "title_ar": "Jujutsu Kaisen Manga ستبدأ المرحلة السادسة في أبريل 2027",
+      "summary_ar": "تتمة مسرحية \"حادثة شيبويا\" في أوساكا، طوكيو",
       "youtube_id": null,
       "genres": [
         "Action",
@@ -7788,6 +7809,27 @@
       "work_info": null
     },
     {
+      "id": "8a6fafafa815f214b53df8369793f425",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90RFlKMWhXWTZkN1pURTNzTjVDZTdHRTJaeklETktHVWJKaDNxSXFaTG5HQ1Q5VkgyZ2RRMC1YWE51RThlTEFjb2lrNzI1dw?oc=5",
+      "source": "MAL Manga",
+      "category": "manga",
+      "published_at": "2026-12-14T18:07:04Z",
+      "published_epoch": 1797271624,
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797267890-b82fe5edfed7ff1f3418c18bd278ebed.jpeg",
+      "title_original": "Web Manga 'Fantasy Bishoujo Juniku Ojisan to' Concludes Serialization - MyAnimeList.net",
+      "summary_original": "Web Manga 'Fantasy Bishoujo Juniku Ojisan to' Concludes Serialization MyAnimeList.net",
+      "title_ar": "مانها ويب 'فانتازي بيوشوجو جونيكو أوجيسان تو' ينهي النشر",
+      "summary_ar": "أعلن موقع MyAnimeList.net عن انتهاء نشر المانها الويب 'فانتازي بيوشوجو جونيكو أوجيسان تو' رسمياً، مما يضع حداً لسلسلة القصص التي حظيت بمتابعة واسعة بين القراء.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "8b25a174ff0acd92ea12e61cb425db63",
       "url": "https://www.animenewsnetwork.com/news/2026-12-14/kocca-survey-reveals-72.7-percent-of-koreans-read-webtoons-at-least-once-a-week/.244768",
       "source": "Anime News Network",
@@ -7802,29 +7844,6 @@
       "youtube_id": null,
       "genres": [
         "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "b0a2883e2e485a72b9989b62602aa817",
-      "url": "https://myanimelist.net/news/75055936?_location=rss",
-      "source": "MyAnimeList",
-      "category": "manga",
-      "published_at": "2026-12-14T17:08:27Z",
-      "published_epoch": 1797268107,
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797267890-b82fe5edfed7ff1f3418c18bd278ebed.jpeg",
-      "title_original": "Web Manga 'Fantasy Bishoujo Juniku Ojisan to' Concludes Serialization",
-      "summary_original": "Yuu Tsurusaki and Chibimaru's Fantasy Bishoujo Juniku Ojisan to (Life with an Ordinary Guy Who Reincarnated into a Total Fantasy Knockout) manga ended its serialization on Monday. The 277th and final chapter marked the end of its over eighth-year run. Tsurusaki also revealed that an epilogue-like final chapter is scheduled to be released on December 21. The manga will conclude with its 20th volume. Tsurusaki and Chibimaru began serializing the adventure fantasy manga on the Cycomics platfo...",
-      "title_ar": "مانجا الويب \"Fantasy Bishoujo Juniku Ojisan to\" تختتم تسلسلها",
-      "summary_ar": "أنهت مانغا Yuu Tsurusaki وChibimaru's Fantasy Bishoujo Juniku Ojisan إلى (الحياة مع رجل عادي تجسد من جديد في ضربة Total Fantasy Knockout) تسلسلها يوم الاثنين. كان الفصل 277 والأخير بمثابة نهاية لانتهاءه.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy",
-        "Adventure",
-        "Isekai"
       ],
       "score": null,
       "isNSFW": false,
@@ -8624,20 +8643,21 @@
       "work_info": null
     },
     {
-      "id": "f078aa991cb3c1b1d7ae74d102dbcff0",
-      "url": "https://myanimelist.net/news/75051511?_location=rss",
-      "source": "MyAnimeList",
-      "category": "manga",
-      "published_at": "2026-12-13T09:58:26Z",
-      "published_epoch": 1797155906,
+      "id": "0a8ccb7cac1556f449d190ce4abee27d",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5PZDRJSGRLLXh5bW5DdzhQOVlKUUhIb2ZfaUZaVU5kb3ZEME91LVcxMG9YSGRSNl9HWUgxNUhjX0VFWW1wOGw3SWlVUkRxdw?oc=5",
+      "source": "MAL Manga",
+      "category": "anime",
+      "published_at": "2026-12-13T10:04:40Z",
+      "published_epoch": 1797156280,
       "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797155819-00cc159d88230d39a6319e03ec0a1fce.jpeg",
-      "title_original": "'Ramen Akaneko 2nd Season' Reveals Additional Cast Pair",
-      "summary_original": "The official website for the Ramen Akaneko (Red Cat Ramen) anime revealed additional cast pair for the 2nd Season on Sunday. The second season adapting Angyaman's comdey manga will premiere on January 10 at 5.30 p.m. on TV Tokyo Network, followed by BS11, AT-X, IBC Iwate Broadcasting, and TV Kochi. Voice actors Show Hayami (Otome Game Sekai wa Mob ni Kibishii Sekai) and Shiori Izawa (Yani Neko) are joining the cast as Ushimitsumaru and Tetra, respectively. Hisatoshi Shimizu (Taisou Zamurai...",
-      "title_ar": "يكشف \"Ramen Akaneko الموسم الثاني\" عن زوج إضافي من الممثلين",
-      "summary_ar": "كشف الموقع الرسمي لأنمي Ramen Akaneko (Red Cat Ramen) عن طاقم إضافي للموسم الثاني يوم الأحد. سيتم عرض الموسم الثاني المقتبس من مانجا Angyaman الكوميدية في 10 يناير الساعة 5.30 مساءً بتوقيت كوريا. على شاشة تلفزيون طوكيو...",
+      "title_original": "'Ramen Akaneko 2nd Season' Reveals Additional Cast Pair - MyAnimeList.net",
+      "summary_original": "'Ramen Akaneko 2nd Season' Reveals Additional Cast Pair MyAnimeList.net",
+      "title_ar": "يُعلن عن زوج إضافي في الموسم الثاني من رامين أكانeko",
+      "summary_ar": "يُعلن عن زوج إضافي في الموسم الثاني من رامين أكانeko",
       "youtube_id": null,
       "genres": [
-        "Adventure"
+        "Comedy",
+        "Slice of Life"
       ],
       "score": null,
       "isNSFW": false,
@@ -8814,6 +8834,29 @@
       "work_info": null
     },
     {
+      "id": "86e05acaac79e2b59b0b33cf1c0e2044",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb21OMzhYdDhZVlpmakVLQVlpWHhqY0tZenFmc1JOeEVGUExHTTNldzRUZTNybUdTbGlDQldmMm96WVlERGFkR1R4YklRNXAtUVdOOE8tRmdiWlhXb3g2Ui1FZ0hfeW5VbHVmUVRlQW5sQnFxMExUb2tjNUNrRGZyTVM3Y29lemlMa2NxYlpvSjlNVFZMNmhTRVpzREljaEdo?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-12T15:25:00Z",
+      "published_epoch": 1797089100,
+      "image": "https://static.animecorner.me/2026/12/1797088083-717bec6c5d430c3cb88e6bbb2742dfbe.jpg",
+      "title_original": "Girl meets Rock! TV Anime Announced for July 2027 - Crunchyroll",
+      "summary_original": "Girl meets Rock! TV Anime Announced for July 2027 Crunchyroll",
+      "title_ar": "تم الإعلان عن أنمي تلفزيوني \"Girl Meets Rock!\" في يوليو 2027",
+      "summary_ar": "تم الإعلان عن أنمي تلفزيوني \"Girl Meets Rock!\" في يوليو 2027",
+      "youtube_id": null,
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Slice of Life"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "660d6ac22e2e89e11b8c2cc64a16a5ae",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xOHVkTkJQYkZRa2NvUnJGRGdBbDVRemtlNGd5cGFBcEd6X2JDZkNUX181bUNuUlk0US1pQXpWN3RVbjBDbE5tNjk0c0xhdw?oc=5",
       "source": "MAL Manga",
@@ -8828,48 +8871,6 @@
       "youtube_id": null,
       "genres": [
         "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "cc5eda437478ab50bb45903d85e63e38",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-12/girl-meets-rock-manga-gets-tv-anime-in-july-2027/.244707",
-      "source": "Anime News Network",
-      "category": "manga",
-      "published_at": "2026-12-12T15:01:00Z",
-      "published_epoch": 1797087660,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ8/cms/news.10/244707/girl-meets-rock-visual.jpg",
-      "title_original": "Girl Meets Rock! Manga Gets TV Anime in July 2027",
-      "summary_original": "A-1 Pictures, Psyde Kick Studio produce anime of Kuwahali, Tetsuo Ideuchi's manga",
-      "title_ar": "فتاة تلتقي بالروك! المانغا تحصل على أنمي تلفزيوني في يوليو 2027",
-      "summary_ar": "A-1 Pictures وPsyde Kick Studio ينتجان أنمي Kuwahali ومانجا Tetsuo Ideuchi",
-      "youtube_id": null,
-      "genres": [
-        "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "849e7915f8d094a2782ae653159959c7",
-      "url": "https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-59/.244724",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-12T14:30:00Z",
-      "published_epoch": 1797085800,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gBB/cms/episode-review.5/244724/apothecary-59.png.jpg",
-      "title_original": "The Apothecary Diaries Season 3 ‒ Episode 59",
-      "summary_original": "Who is more dangerous, Jinshi or a lion?",
-      "title_ar": "يوميات الصيدلي الموسم 3 – الحلقة 59",
-      "summary_ar": "من هو الأخطر جينشي أم الأسد؟",
-      "youtube_id": null,
-      "genres": [
-        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -8919,20 +8920,22 @@
       "work_info": null
     },
     {
-      "id": "7fd636636676a10e91646ea69f79589d",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-12/the-cat-and-the-dragon-season-2-2nd-video-unveils-more-cast-january-9-tv-debut/.244718",
-      "source": "Anime News Network",
+      "id": "e2e7c1f9e156c4a70aa9ba7976acea64",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGNFbEMteERzUDlyMi1uczN2eVQ5Q2FvcGR1SGlzcG5QalQyRHFvYXk3S1V3YWJJNFdkcnFTa1FpbG5nMk5IeHRmSFhuTDZyaEN4NGY3dUd6d1h1Yl9nQWZxLTg5Sm9lbHg4VVJIM2QxdUlEZXZzY0JXS2M5dHF1c1plYnQ2T1VDTl9zcXVvT3BQUHpXTFI1eHlFaDRXMVk0ZGlyRk11bmhNNHgxdE1BOGgtZEwtUEN3WWM2cHpweXRBdEk?oc=5",
+      "source": "Crunchyroll News",
       "category": "anime",
-      "published_at": "2026-12-12T11:34:05Z",
-      "published_epoch": 1797075245,
+      "published_at": "2026-12-12T10:52:00Z",
+      "published_epoch": 1797072720,
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKK/youtube/PPBZK_tA8C0.jpg",
-      "title_original": "The Cat and the Dragon Season 2's 2nd Video Unveils More Cast, January 9 TV Debut",
-      "summary_original": "Miharu Hanai, Anji Iwata, Kujira, Rikako Aikawa, Ken Narita join cast",
-      "title_ar": "يكشف الفيديو الثاني للموسم الثاني من The Cat and the Dragon عن المزيد من الممثلين، وسيُعرض لأول مرة على التلفاز في 9 يناير",
-      "summary_ar": "ميهارو هاناي وأنجي إيواتا وكوجيرا وريكاكو أيكاوا وكين ناريتا ينضمون إلى فريق التمثيل",
+      "title_original": "The Cat and the Dragon Season 2 Anime Reveals Premiere Date, More Cast in New Trailer - Crunchyroll",
+      "summary_original": "The Cat and the Dragon Season 2 Anime Reveals Premiere Date, More Cast in New Trailer Crunchyroll",
+      "title_ar": "يُعلن عن تاريخ العرض للموسم الثاني من أنمي \"The Cat and the Dragon\" مع المزيد من الأدوار في المقطع الدعائي الجديد",
+      "summary_ar": "يُعلن عن تاريخ العرض للموسم الثاني من أنمي \"The Cat and the Dragon\" مع المزيد من الأدوار في المقطع الدعائي الجديد",
       "youtube_id": null,
       "genres": [
-        "Fantasy"
+        "Fantasy",
+        "Adventure",
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -8962,17 +8965,17 @@
       "work_info": null
     },
     {
-      "id": "59fbbc46aa01afaa1f8dcb40e65b48ab",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-12/the-unwanted-undead-adventurer-tv-anime-2nd-season-debuts-in-april-2027/.244706",
-      "source": "Anime News Network",
+      "id": "ac362e8cb39f8ee36580c4898550f7fc",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR0pMZk56b081UzNCQTYtMTdvWDFCd0tMY3ZLRktJUVF6aWwzUHhJWHYtVnFiVnRGbTFweU1oSng0eW8wcGZqYThXQzd5VTlSNVJyZTNYeXFyeE5KaWZ1ZFdyTWYwNmJLVHBZeHhkN0w2MU1UWXV1NGdaY3RXQU5naGw4YnBwTEYtUDdtZmV2cG9tTkZUb3dyQ0NOMnhrQUhMSzZPdXRPSWpkVUV3OXAwSFNhX1hIaWtMRFdLQ1o4Z0tYVzJEVnNRczRmOV9pZ3M?oc=5",
+      "source": "Crunchyroll News",
       "category": "anime",
-      "published_at": "2026-12-12T09:00:00Z",
-      "published_epoch": 1797066000,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gL0/cms/news.10/244706/unwanted-undead-adventure-teaser-visual-season-2.jpg",
-      "title_original": "The Unwanted Undead Adventurer TV Anime's 2nd Season Debuts in April 2027",
-      "summary_original": "Visual, recap video unveiled",
-      "title_ar": "سيتم عرض الموسم الثاني من أنمي Unwanted Undead Adventurer TV في أبريل 2027",
-      "summary_ar": "تم الكشف عن فيديو مرئي وملخص",
+      "published_at": "2026-12-12T09:31:00Z",
+      "published_epoch": 1797067860,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "The Unwanted Undead Adventurer Season 2 Anime Reveals April 2027 Broadcast, Teaser Visual - Crunchyroll",
+      "summary_original": "The Unwanted Undead Adventurer Season 2 Anime Reveals April 2027 Broadcast, Teaser Visual Crunchyroll",
+      "title_ar": "الموسم الثاني من أنيمي \"المغامر غير المرغوب فيه غير الميت\" يُعلن عن بثه في أبريل 2027 وصورة تمهيدية",
+      "summary_ar": "أعلنت كرانش رول أن الموسم الثاني من أنيمي \"المغامر غير المرغوب فيه غير الميت\" سيُبث في أبريل 2027، مع كشف صورة تمهيدية جديدة.",
       "youtube_id": null,
       "genres": [
         "Action"
@@ -9046,30 +9049,6 @@
       "work_info": null
     },
     {
-      "id": "9d6dd9a2e75b76126ac524b2f7b8c65a",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/north-american-anime-manga-releases-december-6-12/.244568",
-      "source": "Anime News Network",
-      "category": "manga",
-      "published_at": "2026-12-11T22:30:00Z",
-      "published_epoch": 1797028200,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gTR/herald/203792/hero-without-a-class.jpg",
-      "title_original": "North American Anime, Manga Releases, December 6-12",
-      "summary_original": "Hero Without a Class: Who Even Needs Skills?!, Campfire Cooking in Another World with My Absurd Skill Season 2 anime; Break Blade, Yakuza vs. Cat manga ship",
-      "title_ar": "إصدارات المانغا والأنيمي في أمريكا الشمالية، في الفترة من 6 إلى 12 ديسمبر",
-      "summary_ar": "بطل بلا فئة: من يحتاج حتى إلى المهارات؟!، نار المعسكر الطبخ في عالم آخر مع مهارتي السخيفة الموسم الثاني أنيمي؛ بريك بليد، ياكوزا ضد كات مانغا",
-      "youtube_id": null,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Slice of Life",
-        "Isekai"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "3e353b412d80c68f8e263510c998631f",
       "url": "https://www.animenewsnetwork.com/review/magic-knight-rayearth/episode-10/.244708",
       "source": "Anime News Network",
@@ -9133,27 +9112,6 @@
       "work_info": null
     },
     {
-      "id": "ec01f5d52aaab764d07aa7900135ff82",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-11/witch-on-the-holy-night-anime-film-reveals-english-dub-trailer-cast/.244704",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-11T19:15:53Z",
-      "published_epoch": 1797016553,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY0/youtube/r0YiGg2e15Q.jpg",
-      "title_original": "Witch on the Holy Night Anime Film Reveals English Dub Trailer, Cast",
-      "summary_original": "Abby Trott, Emi Lo, Caleb Yen, more star in film opening in U.S., Canada on January 29",
-      "title_ar": "فيلم الأنمي Witch on the Holy Night يكشف عن مقطع الدوبلاج الإنجليزي، الطاقم",
-      "summary_ar": "تم إصدار مقطع دعائي للدوبلاج الإنجليزي لفيلم الأنمي Witch on the Holy Night، مع الإعلان عن طاقم الأصوات بما في ذلك Abby Trott، Emi Lo، Caleb Yen وغيرهم، وسيُعرض في الولايات المتحدة وكندا في 29 يناير.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "a4a95fbcc3b93d19fa7d836144bbc63d",
       "url": "https://www.animenewsnetwork.com/news/2026-12-11/sumida-penguin-renai-hakusho-tv-anime-announced-based-on-observed-love-lives-of-real-penguins/.244703",
       "source": "Anime News Network",
@@ -9186,6 +9144,48 @@
       "summary_original": "Masayoshi Ōishi performs opening theme song feat. Riinu",
       "title_ar": "خام إلى يو نيي !! الفيديو الترويجي الرئيسي للأنمي التلفزيوني يكشف عن المزيد من الممثلين، وأغنية البداية، وسيُعرض لأول مرة في 10 يناير",
       "summary_ar": "ماسايوشي شيشي يؤدي الأغنية الافتتاحية. رينو",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "1070eb4d1c37dfb5a065b839f4ca37e8",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQekxHZkVnZW51aFpmZk8wWXZ6aWMxMml1Mmp5emduZkpfYU5QVTlVSWpFSi1VMFlLNE00aUFzQzRZSjdrbFNWQ2RpdG1xN0Z0ZjV0TGZ0dy1mbm1tYS1EWUxGNXdPQ3NJdU9tNGU4R0Z0V1p5OEMzRmNuaHE2eFhyVlN1OWdKVTE0c2lGdlFaWGZIa0dZYmR5QWhlWjBnMWZUb2ZiTw?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-11T16:00:00Z",
+      "published_epoch": 1797004800,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Cosmyx, The Time Witch Creator Alysia Anderson on Developing Her Cute, Scrappy Magical Girl - Crunchyroll",
+      "summary_original": "Cosmyx, The Time Witch Creator Alysia Anderson on Developing Her Cute, Scrappy Magical Girl Crunchyroll",
+      "title_ar": "أليسيا أندرسون، المبدعة في Cosmyx وThe Time Witch تتحدث عن تطوير فتاتها السحرية اللطيفة والمتشككة - Crunchyroll",
+      "summary_ar": "Cosmyx وThe Time Witch المبدعة أليسيا أندرسون تتحدث عن تطوير فتاتها السحرية اللطيفة والمتقلبة Crunchyroll",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "406e01dc10c96125b7167b23b558b8c1",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/arcanadea-tv-anime-reveals-more-cast-theme-song-artists-january-9-premiere/.244701",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-11T15:42:09Z",
+      "published_epoch": 1797003729,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ8/cms/news.10/244701/arcanadea-cast.jpg",
+      "title_original": "Arcanadea TV Anime Reveals More Cast, Theme Song Artists, January 9 Premiere",
+      "summary_original": "Yoko Hikasa, Ryōtarō Okiayu, Tomokazu Sugita join cast",
+      "title_ar": "أنمي Arcanadea TV يكشف عن المزيد من الممثلين وفناني الأغاني، وسيُعرض في 9 يناير",
+      "summary_ar": "ينضم يوكو هيكاسا، وريوتارو أوكيايو، وتوموكازو سوجيتا إلى فريق التمثيل",
       "youtube_id": null,
       "genres": [
         "Action"
