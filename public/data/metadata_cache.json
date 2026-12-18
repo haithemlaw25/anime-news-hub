@@ -770,6 +770,17 @@
       ],
       "attempts": 3,
       "exhausted": true
+    },
+    "al:197619": {
+      "title": "Bride of the Barrier Master",
+      "category": "anime",
+      "anilist_id": 197619,
+      "mal_id": 62311,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
     }
   }
 }
