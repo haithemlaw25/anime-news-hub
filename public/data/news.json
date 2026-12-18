@@ -1,6 +1,57 @@
 {
-  "last_updated": "2026-12-18T08:11:39Z",
+  "last_updated": "2026-12-18T09:05:42Z",
   "articles": [
+    {
+      "id": "2bb928e3376c5bca1b8f1ae883ac4e31",
+      "url": "https://animecorner.me/yu-yu-hakusho-announces-new-mobile-game-burning-spirit/",
+      "source": "Anime Corner",
+      "category": "anime",
+      "published_at": "2026-12-18T08:05:04Z",
+      "published_epoch": 1797581104,
+      "image": "https://static.animecorner.me/2026/12/1797579813-cb2f6e77dc96b7b97a3df1fe85458fd4-1024x576.png",
+      "title_original": "Yu Yu Hakusho Announces New Mobile Game, Burning Spirit",
+      "summary_original": "Yu Yu Hakusho franchise has announced a new mobile game titled Yu Yu Hakusho: Chojo Bujutsukai - BURNING SPIRIT -.",
+      "title_ar": "يو يو هاكوشو تعلن عن لعبة جوال جديدة بعنوان Burning Spirit",
+      "summary_ar": "أعلنت سلسلة يو يو هاكوشو عن لعبة جوال جديدة تحمل عنوان Yu Yu Hakusho: Chojo Bujutsukai - BURNING SPIRIT -.",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Supernatural"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 392,
+        "mal_id": 392,
+        "title_en": "Yu Yu Hakusho: Ghostfiles",
+        "title_romaji": "Yuu☆Yuu☆Hakusho",
+        "title_native": "幽☆遊☆白書",
+        "format": "TV",
+        "episodes": 112,
+        "chapters": null,
+        "status": "FINISHED",
+        "score": 83,
+        "anilist_score": 8.3,
+        "studio_or_author": "Studio Pierrot",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx392-z90299zIvYmx.png",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy",
+          "Supernatural"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/392",
+        "mal_url": "https://myanimelist.net/anime/392",
+        "trailer_url": "https://www.youtube.com/watch?v=UuRNnGmwVc4",
+        "description": "Urameshi Yusuke, 14 years of age, is about as troublesome and violent as teenagers come. He is constantly ditching school, causing trouble, and getting into numerous fights everyday. One day however, he does the unexpected, sacrificing himself to save a young child. Such an action, was never ever expected, especially coming from someone as troublesome as Urameshi Yusuke. The afterlife is not prepared for Yusuke, as they never thought he would make such a sacrifice. Nowhere to go, and dead, Yusuke becomes a ghost and must earn his way back into existence. Yusuke is \"employed\" by Koenma, who is in charge while his father and ruler of the afterlife, King Enma, is away. Under Koenma's...",
+        "mal_score": 8.5,
+        "description_ar": "يوسوكي أورايشي، البالغ من العمر 14 عامًا، شابٌ مشاغب وعنيف إلى حدٍّ كبير. فهو يهجر المدرسة باستمرار، ويسبب الفوضى، ويدخل في عراكات لا تُحصى كل يوم. لكن في يومٍ ما، قام بفعلٍ غير متوقع، حيث ضحّى بنفسه لإنقاذ طفلٍ صغير. لم يكن أحدٌ يتوقع مثل هذا التصرف، خاصةً من شخصٍ مشاغب مثل يوسوكي أورايشي. عالمُ ما بعد الموت لم يكن مستعدًا ليوسوكي، إذ لم يتوقعوا أبدًا أن يقدم على مثل هذا التضحية. وبما أنه لا مكان له يذهب إليه، وقد مات، أصبح يوسوكي شبحًا، وعليه أن يكسب طريقه للعودة إلى الحياة. وظّفه \"كوانما\"، الذي يتولى المسؤولية في غياب والده، ملك إنما، حاكم عالم ما بعد الموت. تحت إشراف كوانما..."
+      }
+    },
     {
       "id": "04112ffd8881c21ce5d39c2de4a9121a",
       "url": "https://anilist.co/manga/221275",
@@ -2410,9 +2461,7 @@
       "summary_ar": "في المستقبل البعيد، تُغطي الغيوم الكثيفة الأرض، ولم يعد للشمس ضوء. تذبل النباتات، ويصبح الأكسجين شحيحاً. لمحاربة الانقراض، طوّر البشر تقنية تحوّل الإنسان إلى نبات، مما يوفر كمية صغيرة من الأكسجين. هل هذه العملية مستدامة؟ وهل هي أخلاقية؟ يجب على توشيرو كاميا أن يفكر في هذه الأسئلة وهو يواجه خياراً صعباً: إنقاذ عائلته أم إنقاذ نفسه. كاميا في آخر حباله. أمّه مريضة، وراتبه بالكاد يكفي لدفع ثمن أدويتها، ناهيك عن الطعام. ومع قلة الخيارات المتبقية، يفكر في عملية التحوّل النباتي التي تغيّر الحياة. مستعداً للتضحية بجسده مقابل المال، على وشك كاميا أن يستكشف حدود المجتمع...",
       "youtube_id": null,
       "genres": [
-        "Drama",
-        "Psychological",
-        "Sci-Fi"
+        "Drama"
       ],
       "score": null,
       "isNSFW": false,
@@ -7266,6 +7315,7 @@
       ],
       "score": null,
       "isNSFW": false,
+      "is_adult": false,
       "work_info": null
     },
     {
@@ -7290,17 +7340,17 @@
       "work_info": null
     },
     {
-      "id": "408963474c4d5b01d67512904e9ae441",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5takFrU2hHNUxtaGtRVUFOcE83dEJPQkZ2Z2ZJWDNYQWpZbVlaQkUzMVV4MnUtVmw3cWtvaGZ6WGdrV3NUYUZWZXNod3JpaXkyS2duLVJadExsVkZyTVViY09SR1BYU0RvN3RkajkwVWl5SHVVTUUySV9jUDl1RUE?oc=5",
+      "id": "9adb6192f274ae6529c0010fedf64ee0",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GczB5LUEwa0VJQWRLdmF3SEFMT1hUQ1hzTWRzMFZ0M0xBeHhIQlYyYkNjWEtXaHJEa2wtSnRMUkZSY1B6eEJ5UUNnSnIyeVdOX21DM2NNLXlKWVF1dlVjb0FTTEkwbUNiRW91MkJrOUtBOTNmLVkzS1JrMFU?oc=5",
       "source": "Seven Seas Entertainment",
       "category": "novel",
       "published_at": "2026-12-15T08:00:00Z",
       "published_epoch": 1797321600,
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Book Silent Reading: Mo Du (Novel) Vol. 5 - Seven Seas Entertainment",
-      "summary_original": "Book Silent Reading: Mo Du (Novel) Vol. 5 Seven Seas Entertainment",
-      "title_ar": "كتاب Silent Reading: Mo Du (رواية) المجلد 5 – Seven Seas Entertainment",
-      "summary_ar": "يُصدر Seven Seas Entertainment المجلد الخامس من سلسلة رواية Mo Du، التي تُعرف بأسلوبها الخيالي المغامر. تتضمن القصة مغامرات فانتازيا مع عناصر إيسكايا، وتستهدف جمهورًا واسعًا من القراء.",
+      "title_original": "Series Seizing Dreams: Duo Meng (Novel) - Seven Seas Entertainment",
+      "summary_original": "Series Seizing Dreams: Duo Meng (Novel) Seven Seas Entertainment",
+      "title_ar": "رواية Seizing Dreams: Duo Meng من Seven Seas Entertainment",
+      "summary_ar": "صفحة إصدار الرواية Seizing Dreams: Duo Meng الصادرة عن دار النشر Seven Seas Entertainment.",
       "youtube_id": null,
       "genres": [
         "Fantasy"
@@ -7322,6 +7372,90 @@
       "summary_original": "Release Dates (Audio Books & Print) Seven Seas Entertainment",
       "title_ar": "تواريخ الإصدار (الكتب الصوتية والطباعة) - Seven Seas Entertainment",
       "summary_ar": "قائمة تواريخ إصدار الكتب الصوتية والنسخ المطبوعة من Seven Seas Entertainment.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "9a4a9eb779fd44c403f929a6ff8ac14f",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmVlM3ZFMtYUo1Vy14cUdVakl3ZWctMmQ3TU9ZQTV4VzFmdVB3ektoMnhSa2xDYnFFU09XY00xcGI2dFZhYTF4SlBIU1lPcXRxdFVxZVlOUzF6d3J4akE?oc=5",
+      "source": "Seven Seas Entertainment",
+      "category": "novel",
+      "published_at": "2026-12-15T08:00:00Z",
+      "published_epoch": 1797321600,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Ryuto - Seven Seas Entertainment",
+      "summary_original": "Ryuto Seven Seas Entertainment",
+      "title_ar": "Ryuto - شركة Seven Seas Entertainment",
+      "summary_ar": "صفحة مخصصة للعنوان أو المبدع Ryuto ضمن منشورات Seven Seas Entertainment.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "faeb2546b524d4d63932db920285cf37",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcWFZMnBQc3g4YXhVOWV2b2lUbjNCamFCcVZ5OGUxWVVWWktJQ3FBLWstS2FLX1B4bllWSGtyT0F4c0lsV3FfUDRkMkQ1N3d4WmtnR1RwTUw3RmVsUkhkaWY4SXNlaTdGblE4bHA1MGp2V3oxTEpYODk0Sng1ZUJhYnlKbWZ2Rkt3RHpRZFBIZw?oc=5",
+      "source": "Seven Seas Entertainment",
+      "category": "novel",
+      "published_at": "2026-12-15T08:00:00Z",
+      "published_epoch": 1797321600,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Book Little Mushroom (Deluxe Hardcover Novel) Vol. 2 - Seven Seas Entertainment",
+      "summary_original": "Book Little Mushroom (Deluxe Hardcover Novel) Vol. 2 Seven Seas Entertainment",
+      "title_ar": "المجلد الثاني من الرواية الفاخرة Little Mushroom من Seven Seas Entertainment",
+      "summary_ar": "تفاصيل إصدار المجلد الثاني ذو الغلاف المقوى الفاخر للرواية الشهيرة Little Mushroom الصادر عن دار Seven Seas Entertainment.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "964742f85e735e57d47e709c7e5c9c96",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50SXp0U09WLXg0X20yb3d6SjBYb0NyNGR6amg1aXZUNUlrTkZ3VGY1M2lGd2s0azl4M2NRanVRRGo1Ni1qWDRmY1RaSDlxZmJGUzAxckFoVGVHSG5PTGc?oc=5",
+      "source": "Seven Seas Entertainment",
+      "category": "novel",
+      "published_at": "2026-12-15T08:00:00Z",
+      "published_epoch": 1797321600,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Series: Imprint (Danmei) - Seven Seas Entertainment",
+      "summary_original": "Series: Imprint (Danmei) Seven Seas Entertainment",
+      "title_ar": "سلسلة: Imprint (دانمي) - Seven Seas Entertainment",
+      "summary_ar": "سلسلة: Imprint (دانمي) - Seven Seas Entertainment",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "408963474c4d5b01d67512904e9ae441",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5takFrU2hHNUxtaGtRVUFOcE83dEJPQkZ2Z2ZJWDNYQWpZbVlaQkUzMVV4MnUtVmw3cWtvaGZ6WGdrV3NUYUZWZXNod3JpaXkyS2duLVJadExsVkZyTVViY09SR1BYU0RvN3RkajkwVWl5SHVVTUUySV9jUDl1RUE?oc=5",
+      "source": "Seven Seas Entertainment",
+      "category": "novel",
+      "published_at": "2026-12-15T08:00:00Z",
+      "published_epoch": 1797321600,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Book Silent Reading: Mo Du (Novel) Vol. 5 - Seven Seas Entertainment",
+      "summary_original": "Book Silent Reading: Mo Du (Novel) Vol. 5 Seven Seas Entertainment",
+      "title_ar": "كتاب Silent Reading: Mo Du (رواية) المجلد 5 – Seven Seas Entertainment",
+      "summary_ar": "يُصدر Seven Seas Entertainment المجلد الخامس من سلسلة رواية Mo Du، التي تُعرف بأسلوبها الخيالي المغامر. تتضمن القصة مغامرات فانتازيا مع عناصر إيسكايا، وتستهدف جمهورًا واسعًا من القراء.",
       "youtube_id": null,
       "genres": [
         "Fantasy"
@@ -7364,195 +7498,6 @@
       "summary_original": "Series The Lucky Egg Game: Cai Dan You Xi (Novel) Seven Seas Entertainment",
       "title_ar": "السلسلة The Lucky Egg Game: Cai Dan You Xi (رواية) - Seven Seas Entertainment",
       "summary_ar": "سلسلة رواية The Lucky Egg Game: Cai Dan You Xi التي تنشرها Seven Seas Entertainment.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "3258ca1a841b8569aa1efca95dd1fe1a",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRElxVDJJMVc2OEVSaEFYNkNERnBXTnZYSFZvZzQ3d2dVLTdKTURINmQ2YWUyMnR3Sl9kS2pkR2VxMkxHa0UyUTJOZjIxQXBZN0pWQmtkaTBuOUVCa1BhbEF0U1ZMc3BadGczd2cwb09CR3gzNHlQSmRHLXMwUng1ZQ?oc=5",
-      "source": "Seven Seas Entertainment",
-      "category": "novel",
-      "published_at": "2026-12-15T08:00:00Z",
-      "published_epoch": 1797321600,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Series Stars of Chaos: Sha Po Lang (Novel) - Seven Seas Entertainment",
-      "summary_original": "Series Stars of Chaos: Sha Po Lang (Novel) Seven Seas Entertainment",
-      "title_ar": "السلسلة Stars of Chaos: Sha Po Lang (رواية) - Seven Seas Entertainment",
-      "summary_ar": "سلسلة رواية Stars of Chaos: Sha Po Lang التي تنشرها Seven Seas Entertainment.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "cf6eacfaa393f4f70fadd70a4a58006c",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWHdreTJXb1ZKQkVRR1VWWnQyV1JTTHF4LXVBM2RZQlEwQTJoT3FFSkg0Q0tGNDlWZm53ZVBBWDZCTnZMX0Exem05VlpYLVN3cHFNM3A3TDhMbkNjTjE3QmdIazJCMUFhSlFlTEpBcXNuVElqYjVKb0JnMDV3THNmeFpTSmc?oc=5",
-      "source": "Seven Seas Entertainment",
-      "category": "novel",
-      "published_at": "2026-12-15T08:00:00Z",
-      "published_epoch": 1797321600,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Series Golden Assistant: Jinpai Zhuli (Novel) - Seven Seas Entertainment",
-      "summary_original": "Series Golden Assistant: Jinpai Zhuli (Novel) Seven Seas Entertainment",
-      "title_ar": "سلسلة Golden Assistant: Jinpai Zhuli (رواية) - Seven Seas Entertainment",
-      "summary_ar": "سلسلة Golden Assistant: Jinpai Zhuli (رواية) - Seven Seas Entertainment",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "964742f85e735e57d47e709c7e5c9c96",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50SXp0U09WLXg0X20yb3d6SjBYb0NyNGR6amg1aXZUNUlrTkZ3VGY1M2lGd2s0azl4M2NRanVRRGo1Ni1qWDRmY1RaSDlxZmJGUzAxckFoVGVHSG5PTGc?oc=5",
-      "source": "Seven Seas Entertainment",
-      "category": "novel",
-      "published_at": "2026-12-15T08:00:00Z",
-      "published_epoch": 1797321600,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Series: Imprint (Danmei) - Seven Seas Entertainment",
-      "summary_original": "Series: Imprint (Danmei) Seven Seas Entertainment",
-      "title_ar": "سلسلة: Imprint (دانمي) - Seven Seas Entertainment",
-      "summary_ar": "سلسلة: Imprint (دانمي) - Seven Seas Entertainment",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "f12092859f5c5c18a38fa6daa1d0cc7a",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lSl83Y2FzVzFMU0hlaUNRb21ZWDgxV1Vhdlk5RkNwVU9ZUDhnZGJST2lKOS11aC1RZTlOUUhLYVhtaXY0RGkyV3ExWF8yb19BLUE?oc=5",
-      "source": "Seven Seas Entertainment",
-      "category": "novel",
-      "published_at": "2026-12-15T08:00:00Z",
-      "published_epoch": 1797321600,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "manga and novel publisher - Seven Seas Entertainment",
-      "summary_original": "manga and novel publisher Seven Seas Entertainment",
-      "title_ar": "ناشر المانجا والروايات - Seven Seas Entertainment",
-      "summary_ar": "ناشر المانجا والروايات - Seven Seas Entertainment",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "9adb6192f274ae6529c0010fedf64ee0",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GczB5LUEwa0VJQWRLdmF3SEFMT1hUQ1hzTWRzMFZ0M0xBeHhIQlYyYkNjWEtXaHJEa2wtSnRMUkZSY1B6eEJ5UUNnSnIyeVdOX21DM2NNLXlKWVF1dlVjb0FTTEkwbUNiRW91MkJrOUtBOTNmLVkzS1JrMFU?oc=5",
-      "source": "Seven Seas Entertainment",
-      "category": "novel",
-      "published_at": "2026-12-15T08:00:00Z",
-      "published_epoch": 1797321600,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Seizing Dreams: Duo Meng (Novel) - Seven Seas Entertainment",
-      "summary_original": "Seizing Dreams: Duo Meng (Novel) Seven Seas Entertainment",
-      "title_ar": "رواية Seizing Dreams: Duo Meng من Seven Seas Entertainment",
-      "summary_ar": "صفحة إصدار الرواية Seizing Dreams: Duo Meng الصادرة عن دار النشر Seven Seas Entertainment.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "9a4a9eb779fd44c403f929a6ff8ac14f",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmVlM3ZFMtYUo1Vy14cUdVakl3ZWctMmQ3TU9ZQTV4VzFmdVB3ektoMnhSa2xDYnFFU09XY00xcGI2dFZhYTF4SlBIU1lPcXRxdFVxZVlOUzF6d3J4akE?oc=5",
-      "source": "Seven Seas Entertainment",
-      "category": "novel",
-      "published_at": "2026-12-15T08:00:00Z",
-      "published_epoch": 1797321600,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Ryuto - Seven Seas Entertainment",
-      "summary_original": "Ryuto Seven Seas Entertainment",
-      "title_ar": "Ryuto - شركة Seven Seas Entertainment",
-      "summary_ar": "صفحة مخصصة للعنوان أو المبدع Ryuto ضمن منشورات Seven Seas Entertainment.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "62ab75e6c10b368094659118d22e15ad",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMU5wQUJBc0lhYTM2cXVScVZnd3NYenlmMUZ0WkRPYUt1QkRNWGlLaVljdFVQLWNjWEdJRDZ4YUhvSjNYaVVkY09XSjZ3SDk5a0YxMmdmeHdRZ0Q1cF9NY0lfZlZUanhVUER2OGw5bC1JZWRIT09GUmhWOWJLVkw2MlVMc1YwT00?oc=5",
-      "source": "Seven Seas Entertainment",
-      "category": "novel",
-      "published_at": "2026-12-15T08:00:00Z",
-      "published_epoch": 1797321600,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Series Beacon of Light in the Dark Sea (Novel) - Seven Seas Entertainment",
-      "summary_original": "Series Beacon of Light in the Dark Sea (Novel) Seven Seas Entertainment",
-      "title_ar": "سلسلة الروايات Beacon of Light in the Dark Sea من Seven Seas Entertainment",
-      "summary_ar": "معلومات حول سلسلة الروايات Beacon of Light in the Dark Sea الصادرة عن دار النشر Seven Seas Entertainment.",
-      "youtube_id": null,
-      "genres": [
-        "Psychological"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "cf5af754fbb6a94f26eddb87a5073974",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBNzJzUmlwM0ctbVc1X1dWX2RRMEg2QnJzY0F3aklOdTNzRmZGNFdrRXpfcDlsZlpxZ3gxdHVuR1dQYk5PS2FqSFd1ZTYtVTlRYWhyNlItdGlTdw?oc=5",
-      "source": "Seven Seas Entertainment",
-      "category": "novel",
-      "published_at": "2026-12-15T08:00:00Z",
-      "published_epoch": 1797321600,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Jobs - Seven Seas Entertainment",
-      "summary_original": "Jobs Seven Seas Entertainment",
-      "title_ar": "فرص العمل لدى Seven Seas Entertainment",
-      "summary_ar": "صفحة الوظائف الشاغرة وفرص العمل لدى شركة النشر Seven Seas Entertainment.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "faeb2546b524d4d63932db920285cf37",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcWFZMnBQc3g4YXhVOWV2b2lUbjNCamFCcVZ5OGUxWVVWWktJQ3FBLWstS2FLX1B4bllWSGtyT0F4c0lsV3FfUDRkMkQ1N3d4WmtnR1RwTUw3RmVsUkhkaWY4SXNlaTdGblE4bHA1MGp2V3oxTEpYODk0Sng1ZUJhYnlKbWZ2Rkt3RHpRZFBIZw?oc=5",
-      "source": "Seven Seas Entertainment",
-      "category": "novel",
-      "published_at": "2026-12-15T08:00:00Z",
-      "published_epoch": 1797321600,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Book Little Mushroom (Deluxe Hardcover Novel) Vol. 2 - Seven Seas Entertainment",
-      "summary_original": "Book Little Mushroom (Deluxe Hardcover Novel) Vol. 2 Seven Seas Entertainment",
-      "title_ar": "المجلد الثاني من الرواية الفاخرة Little Mushroom من Seven Seas Entertainment",
-      "summary_ar": "تفاصيل إصدار المجلد الثاني ذو الغلاف المقوى الفاخر للرواية الشهيرة Little Mushroom الصادر عن دار Seven Seas Entertainment.",
       "youtube_id": null,
       "genres": [
         "Fantasy"
@@ -8615,27 +8560,6 @@
       "work_info": null
     },
     {
-      "id": "e51f7948f9d1f0e45f5846130a9328dd",
-      "url": "https://animecorner.me/ultimate-exorcist-kiyoshi-tv-anime-announced-trailer-scheduled-for-december-19/",
-      "source": "Anime Corner",
-      "category": "manga",
-      "published_at": "2026-12-13T15:09:21Z",
-      "published_epoch": 1797174561,
-      "image": "https://static.animecorner.me/2026/12/1797174528-7b3be474726ce64c241a4eb5dc05cc3b-1024x576.png",
-      "title_original": "Ultimate Exorcist Kiyoshi TV Anime Announced, Trailer Scheduled for December 19",
-      "summary_original": "Shoichi Usui's Ultimate Exorcist Kiyoshi manga is officially getting a TV anime adaptation, with a teaser trailer scheduled for December 19.",
-      "title_ar": "تم الإعلان عن أنمي Ultimate Exorcist Kiyoshi على التلفاز، ومن المقرر عرض العرض الترويجي له في 19 ديسمبر",
-      "summary_ar": "حصلت مانجا Ultimate Exorcist Kiyoshi للمانغا Shoichi Usui على أنمي تلفزيوني رسميًا، مع عرض تشويقي مقرر عرضه في 19 ديسمبر.",
-      "youtube_id": null,
-      "genres": [
-        "Supernatural"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
       "id": "edef6c6bb757aa612cd7b75470e71806",
       "url": "https://www.animenewsnetwork.com/news/2026-12-13/red-cat-ramen-anime-season-2-casts-show-hayami-shiori-izawa/.244743",
       "source": "Anime News Network",
@@ -8692,6 +8616,29 @@
       "youtube_id": null,
       "genres": [
         "Fantasy",
+        "Adventure"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "ddb12e2ca5106c5353e57252a0b1fd6b",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNS3ZPNUQ4ZFlFM0tlemt5RERFNVJXVERNZ0F1SFRaTHJBRWp4VTJtWnBXQnJQNFFUdnFGdkQ4U0l5clFTSWpJZnlvRy05LTFPMnVUYzBYSFU2MEppYVhPS3UxdkM4RzJoQ3BIZHBXWF9iT1VaY0ItT2U0QkMxLUZ3aGkxR1hnRno5aTR5b0ZkT2pmMURKSHVHZktpQkM0dlA4clEwSTNqZEJHTlgtdjJTWnQwcFNOSkNxM3dJa3Z5YkZtdXNzdVJPSmdGNW5QdDMwSW1xVUMyX2N2Z2JnNFZHRUxrVnVvNjJjUm1manJjcGdsaXhyVnpnRGNUOVoxQnp3dnVv?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-13T13:07:00Z",
+      "published_epoch": 1797167220,
+      "image": "https://static.animecorner.me/2026/12/1797245410-f3d71b1c2dec4439456666abd772bf65.png",
+      "title_original": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2 Anime Reveals Tarte Battle Edition Trailer - Crunchyroll",
+      "summary_original": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2 Anime Reveals Tarte Battle Edition Trailer Crunchyroll",
+      "title_ar": "أفضل قاتل في العالم يتجسد من جديد في عالم آخر باعتباره أرستقراطيًا في الموسم الثاني من الأنمي يكشف عن العرض الترويجي لإصدار Tarte Battle - Crunchyroll",
+      "summary_ar": "أفضل قاتل في العالم يتجسد من جديد في عالم آخر باعتباره أرستقراطيًا في الموسم الثاني من الأنمي يكشف عن إعلان Tarte Battle Edition Crunchyroll",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Isekai",
         "Adventure"
       ],
       "score": null,
@@ -9265,6 +9212,90 @@
       "youtube_id": null,
       "genres": [
         "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "a4a95fbcc3b93d19fa7d836144bbc63d",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/sumida-penguin-renai-hakusho-tv-anime-announced-based-on-observed-love-lives-of-real-penguins/.244703",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-11T17:58:27Z",
+      "published_epoch": 1797011907,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH2/cms/news.10/244703/sumida-penguin-renai-hakusho.webp",
+      "title_original": "Sumida Penguin Renai Hakusho TV Anime Announced Based on Observed Love Lives of Real Penguins",
+      "summary_original": "Trailer, visual, cast, staff unveiled for anime debuting in April 2027",
+      "title_ar": "الإعلان عن الأنمي التلفزيوني Sumida Penguin Renai Hakusho بناءً على حياة الحب الملحوظة لطيور البطريق الحقيقية",
+      "summary_ar": "تم الكشف عن العرض الترويجي والمرئي وطاقم العمل وطاقم العمل للأنمي لأول مرة في أبريل 2027",
+      "youtube_id": null,
+      "genres": [
+        "Romance"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "c516e9909646e51f3a92b9842bf61010",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/ore-to-yu-nii-tv-anime-main-promo-video-reveals-more-cast-opening-theme-song-january-10-debut/.244702",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-11T16:43:11Z",
+      "published_epoch": 1797007391,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEC/youtube/gVausulga54.jpg",
+      "title_original": "Ore to Yu Nii!! TV Anime's Main Promo Video Reveals More Cast, Opening Theme Song, January 10 Debut",
+      "summary_original": "Masayoshi Ōishi performs opening theme song feat. Riinu",
+      "title_ar": "خام إلى يو نيي !! الفيديو الترويجي الرئيسي للأنمي التلفزيوني يكشف عن المزيد من الممثلين، وأغنية البداية، وسيُعرض لأول مرة في 10 يناير",
+      "summary_ar": "ماسايوشي شيشي يؤدي الأغنية الافتتاحية. رينو",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "1070eb4d1c37dfb5a065b839f4ca37e8",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQekxHZkVnZW51aFpmZk8wWXZ6aWMxMml1Mmp5emduZkpfYU5QVTlVSWpFSi1VMFlLNE00aUFzQzRZSjdrbFNWQ2RpdG1xN0Z0ZjV0TGZ0dy1mbm1tYS1EWUxGNXdPQ3NJdU9tNGU4R0Z0V1p5OEMzRmNuaHE2eFhyVlN1OWdKVTE0c2lGdlFaWGZIa0dZYmR5QWhlWjBnMWZUb2ZiTw?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-11T16:00:00Z",
+      "published_epoch": 1797004800,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Cosmyx, The Time Witch Creator Alysia Anderson on Developing Her Cute, Scrappy Magical Girl - Crunchyroll",
+      "summary_original": "Cosmyx, The Time Witch Creator Alysia Anderson on Developing Her Cute, Scrappy Magical Girl Crunchyroll",
+      "title_ar": "أليسيا أندرسون، المبدعة في Cosmyx وThe Time Witch تتحدث عن تطوير فتاتها السحرية اللطيفة والمتشككة - Crunchyroll",
+      "summary_ar": "Cosmyx وThe Time Witch المبدعة أليسيا أندرسون تتحدث عن تطوير فتاتها السحرية اللطيفة والمتقلبة Crunchyroll",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "406e01dc10c96125b7167b23b558b8c1",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/arcanadea-tv-anime-reveals-more-cast-theme-song-artists-january-9-premiere/.244701",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-11T15:42:09Z",
+      "published_epoch": 1797003729,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ8/cms/news.10/244701/arcanadea-cast.jpg",
+      "title_original": "Arcanadea TV Anime Reveals More Cast, Theme Song Artists, January 9 Premiere",
+      "summary_original": "Yoko Hikasa, Ryōtarō Okiayu, Tomokazu Sugita join cast",
+      "title_ar": "أنمي Arcanadea TV يكشف عن المزيد من الممثلين وفناني الأغاني، وسيُعرض في 9 يناير",
+      "summary_ar": "ينضم يوكو هيكاسا، وريوتارو أوكيايو، وتوموكازو سوجيتا إلى فريق التمثيل",
+      "youtube_id": null,
+      "genres": [
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
