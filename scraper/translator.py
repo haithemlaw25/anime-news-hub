@@ -111,7 +111,7 @@ FALLBACK_REQUEST_TIMEOUT = min(10, REQUEST_TIMEOUT)
 FALLBACK_HTTP_TIMEOUT: tuple[float, float] = (4.0, FALLBACK_REQUEST_TIMEOUT)
 DISCOVERY_HTTP_TIMEOUT: tuple[float, float] = (4.0, min(10, REQUEST_TIMEOUT))
 PER_BATCH_DEADLINE_SECONDS = 45.0
-PROVIDER_PRIORITY = ("gemini", "groq", "openrouter")
+PROVIDER_PRIORITY = ("groq", "gemini")
 model_cooldowns: dict[str, float] = {}
 _provider_failures: dict[str, int] = {}
 _provider_tripped: set[str] = set()
@@ -295,7 +295,7 @@ def discover_groq_models(api_key: str) -> list[str]:
     """Query Groq's /models endpoint, exclude non-chat/120b models, and rank preferred models first."""
     if not api_key:
         return []
-    excluded = _NON_CHAT_MODEL_TOKENS + ("120b",)
+    excluded = _NON_CHAT_MODEL_TOKENS + ("120b", "allam")
     try:
         resp = requests.get(
             GROQ_MODELS_URL,
@@ -860,18 +860,14 @@ def _discover_active_providers(groq_api_key: str | None = None) -> list[tuple[st
     groq_key = (groq_api_key or os.environ.get("GROQ_API_KEY") or "").strip()
     openrouter_key = (os.environ.get("OPENROUTER_API_KEY") or "").strip()
 
-    if gemini_key:
-        models = discover_gemini_models(gemini_key)
-        if models:
-            providers.append(("gemini", gemini_key, models))
     if groq_key:
         models = discover_groq_models(groq_key)
         if models:
             providers.append(("groq", groq_key, models))
-    if openrouter_key:
-        models = discover_openrouter_models(openrouter_key)
+    if gemini_key:
+        models = discover_gemini_models(gemini_key)
         if models:
-            providers.append(("openrouter", openrouter_key, models))
+            providers.append(("gemini", gemini_key, models))
     return providers
 
 
@@ -918,7 +914,7 @@ def translate_articles(
                 ]
                 chunks.append((chunk_idx, chunk, batch_payload))
 
-            max_workers = min(4, max(1, len(active_providers)))
+            max_workers = 1
             logger.info(
                 "Dispatching %d batches across %d providers (max_workers=%d)",
                 total_chunks,
@@ -1193,7 +1189,7 @@ def translate_work_descriptions(
                 payload = [{"id": idx, "description": desc} for idx, (_, desc) in enumerate(chunk)]
                 chunks.append((chunk_idx, chunk, payload))
 
-            max_workers = min(4, max(1, len(active_providers)))
+            max_workers = 1
             executor = ThreadPoolExecutor(max_workers=max_workers)
             pool_timeout = min(
                 180.0,
