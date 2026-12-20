@@ -1284,6 +1284,7 @@ def _fetch_mal_v2_item(mal_id: int, endpoint: str) -> dict[str, Any] | None:
             return None
         pic = data.get("main_picture") or {}
         alt = data.get("alternative_titles") or {}
+        logger.info("MAL v2 poster/meta hit: %s/%s", endpoint, mal_id)
         return {
             "mal_id": data.get("id"),
             "url": f"https://myanimelist.net/{endpoint}/{data.get('id')}",
@@ -1300,6 +1301,46 @@ def _fetch_mal_v2_item(mal_id: int, endpoint: str) -> dict[str, Any] | None:
         }
     except Exception as exc:
         logger.debug("MAL v2 lookup failed for %s/%s: %s", endpoint, mal_id, exc)
+    return None
+
+
+def _fetch_mal_v2_search(search_title: str, endpoint: str) -> dict[str, Any] | None:
+    client_id = (os.environ.get("MAL_CLIENT_ID") or "").strip()
+    if not client_id or not search_title:
+        return None
+    fields = "id,title,alternative_titles,main_picture,mean,genres,synopsis,status,num_episodes,num_chapters,nsfw,media_type"
+    url = f"https://api.myanimelist.net/v2/{endpoint}"
+    try:
+        resp = requests.get(url, params={"q": search_title, "limit": 1, "fields": fields}, headers={"X-MAL-CLIENT-ID": client_id}, timeout=8)
+        if resp.status_code != 200:
+            return None
+        nodes = (resp.json().get("data") or [])
+        if not nodes:
+            return None
+        data = nodes[0].get("node") if isinstance(nodes[0], dict) else None
+        if not isinstance(data, dict) or not data.get("id"):
+            return None
+        alt = data.get("alternative_titles") or {}
+        if not _is_plausible_title_match(search_title, alt.get("en"), data.get("title")):
+            return None
+        pic = data.get("main_picture") or {}
+        logger.info("MAL v2 search hit: %s/%s for %s", endpoint, data.get("id"), search_title)
+        return {
+            "mal_id": data.get("id"),
+            "url": f"https://myanimelist.net/{endpoint}/{data.get('id')}",
+            "title": data.get("title"),
+            "title_english": alt.get("en") or None,
+            "synopsis": data.get("synopsis"),
+            "score": data.get("mean"),
+            "status": data.get("status"),
+            "episodes": data.get("num_episodes"),
+            "chapters": data.get("num_chapters"),
+            "genres": [{"name": g.get("name")} for g in (data.get("genres") or []) if isinstance(g, dict) and g.get("name")],
+            "rating": "Rx - Hentai" if data.get("nsfw") == "black" else None,
+            "images": {"jpg": {"large_image_url": pic.get("large") or pic.get("medium") or "", "image_url": pic.get("medium") or pic.get("large") or ""}},
+        }
+    except Exception as exc:
+        logger.debug("MAL v2 search failed for %s: %s", search_title, exc)
     return None
 
 
@@ -1351,6 +1392,15 @@ def fetch_jikan_metadata(
         if not search_title or len(search_title) < 3:
             return None
 
+        mal_item = _fetch_mal_v2_search(search_title, endpoint)
+        if isinstance(mal_item, dict):
+            work_info = _build_work_info_from_jikan(mal_item, endpoint)
+            return {
+                "work_info": work_info,
+                "image": work_info["cover_image"],
+                "genres": work_info["genres"],
+                "is_adult": work_info["is_adult"],
+            }
         resp = _request_with_retry(
             f"https://api.jikan.moe/v4/{endpoint}",
             params={"q": search_title, "limit": 1},
