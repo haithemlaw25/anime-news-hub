@@ -1,6 +1,57 @@
 {
-  "last_updated": "2026-12-20T18:31:07Z",
+  "last_updated": "2026-12-20T19:19:57Z",
   "articles": [
+    {
+      "id": "d818512f5b5bc66c43eadc26f1bbe8d3",
+      "url": "https://anilist.co/manga/221243",
+      "source": "AniList Manhwa Releases",
+      "category": "manhwa",
+      "published_at": "2026-12-20T19:19:08Z",
+      "published_epoch": 1797794348,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/banner/221243-gA8A4Sq0wjEj.jpg",
+      "title_original": "New Manhwa Announcement: New Turn",
+      "summary_original": "New Manhwa Announcement: New Turn has been added to AniList. Check the official work card below for details and synopsis.",
+      "title_ar": "إعلان مانهوا جديد: نيو تورن",
+      "summary_ar": "لي ساك يعزف الباص في فرقة غير معروفة. قبل الجولة التمهيدية لمسابقة الفرق، يصاب عازف الجيتار. عندما يوشك ساك على الاستسلام، يكتشف أن الجار الجديد كان عضوًا سابقًا في فرقة مشهورة. يرى في ذلك فرصة من السماء، فيطلب من الجار أن يعزف الجيتار مؤقتًا... لكن الرجل الذي كان يقدّره يطلب منه علاقة ليلة واحدة مقابل ذلك.",
+      "youtube_id": null,
+      "genres": [
+        "Drama",
+        "Slice of Life",
+        "Romance"
+      ],
+      "score": null,
+      "isNSFW": true,
+      "is_adult": true,
+      "work_info": {
+        "anilist_id": 221243,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "New Turn",
+        "title_native": "뉴 턴",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": null,
+        "status": "RELEASING",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Gwang O",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221243-1pD5edQvBkuw.jpg",
+        "genres": [
+          "Drama",
+          "Music",
+          "Romance"
+        ],
+        "is_adult": true,
+        "anilist_url": "https://anilist.co/manga/221243",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": "Lee Sak plays bass for an unknown band. Unfortunately, right before the preliminary round of a band competition, their guitarist gets injured. Just as he's about to give up on performing, Sak finds out that the guy who just moved in next door is a former member of a famous band. Seeing it as a heaven-sent opportunity, Sak asks his next-door neighbor to temporarily play guitar... only for the man he has long admired to demand a one-night stand in return.",
+        "match_confidence": 1.0,
+        "status_verified": true,
+        "trailer_verified": false,
+        "description_ar": "لي ساك يعزف الباس لفرقة غير معروفة. لسوء الحظ، قبل الجولة التمهيدية لمسابقة الفرقة مباشرة، أصيب عازف الجيتار الخاص بهم. تمامًا كما هو على وشك التخلي عن الأداء، يكتشف \"ساك\" أن الرجل الذي انتقل للتو إلى المنزل المجاور هو عضو سابق في فرقة مشهورة. نظرًا لأنها فرصة مرسلة من السماء، يطلب ساك من جاره المجاور أن يعزف على الجيتار مؤقتًا... فقط للرجل الذي أعجب به منذ فترة طويلة ليطالب بوقفة لليلة واحدة في المقابل."
+      }
+    },
     {
       "id": "dd5f7ae4b1a4c1b85cc2deaf288ac75e",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM19oZWNkYThxTnJCU0hyc3p4bXdXem1UUmJLVzEwelV6eUJ2ODJQcGt2LXZNQ3l5Vk9uWkFoUDJ1TzF6cFYzTlhMVEYtY2tLcUQ4bmZlcmZxUGE0Vzg4a19jOWxGS01VclRQVVVSaU9Jd2Z6cEhEYzlGdU1mWnNfOHpn?oc=5",
@@ -466,7 +517,7 @@
         "score": null,
         "anilist_score": null,
         "studio_or_author": "Seven Arcs",
-        "cover_image": "https://cdn.myanimelist.net/images/anime/1365/162074l.jpg",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1365/162074l.webp",
         "genres": [
           "Romance",
           "School",
@@ -3846,7 +3897,38 @@
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": null,
+        "mal_id": 162479,
+        "title_en": "Kagurabachi",
+        "title_romaji": "Kagurabachi",
+        "title_native": null,
+        "format": null,
+        "episodes": null,
+        "chapters": 0,
+        "status": "currently_publishing",
+        "score": 81,
+        "mal_score": 8.1,
+        "studio_or_author": null,
+        "cover_image": "https://cdn.myanimelist.net/images/manga/3/296327l.jpg",
+        "genres": [
+          "Action",
+          "Eligible Titles for You Should Read This",
+          "Fantasy",
+          "Gore",
+          "Shounen",
+          "Urban Fantasy"
+        ],
+        "is_adult": false,
+        "anilist_url": null,
+        "mal_url": "https://myanimelist.net/manga/162479",
+        "trailer_url": null,
+        "description": "Eighteen years ago, during the Seitei War, Kunishige Rokuhira was the most renowned man in Japan. As a master swordsmith, he forged six enchanted blades, each imbued with a special power that secured the nation's victory. After the war, Kunishige retired to the mountains with his son, Chihiro, who began diligently learning the craft. Nearing his 15th birthday, the level-headed Chihiro resolved to one day succeed his father. However, his plans were derailed when he witnessed a group of powerful sorcerers kill his father and steal the sacred blades. Three years after the incident, Chihiro lives on with hatred in his heart and an intense desire for revenge. Wielding the Enten, the seventh...",
+        "match_confidence": 0.95,
+        "status_verified": false,
+        "trailer_verified": false,
+        "description_ar": "قبل ثمانية عشر عامًا، خلال حرب سايتي، كان كونيغيه روكوهيرا الرجل الأكثر شهرة في اليابان. بصفته حدّادًا أسلحةً خارقًا، صاغ ستّ سيوف مسحورة، كلٌّ منها مُشبع بقوة خاصة ضمنت انتصار الأمة. بعد انتهاء الحرب، اعتزل كونيغيه في الجبال مع ابنه تشيهيرو، الذي بدأ يتعلم الحرفة بجدّ واجتهاد. ومع اقتراب عيد ميلاده الخامس عشر، عزم تشيهيرو، صاحب العقل الرصين، على أن يخلف والده يومًا ما. لكنّ خططه انقلبت رأسًا على عقب عندما شهد مجموعة من السحرة الأقوياء يقتلون والده ويسرقون السيوف المقدسة. بعد ثلاث سنوات من الحادثة، يعيش تشيهيرو وهو يحمل في قلبه كراهية عميقة ورغبة شديدة في الانتقام. ممسكًا بسيف «إنتِن»، السيف السابع..."
+      }
     },
     {
       "id": "6a3ece6ad128aa956b592e755acd6354",
@@ -5423,8 +5505,7 @@
       "summary_ar": "تُعلن Seven Seas Entertainment عن إصدار سلسلة Grandmaster of Demonic Cultivation: Mo Dao Zu Shi (رواية).",
       "youtube_id": null,
       "genres": [
-        "Fantasy",
-        "Drama"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -6054,96 +6135,6 @@
         "mal_url": null,
         "trailer_url": null
       }
-    },
-    {
-      "id": "e3949d3132479cb887a6faa0963b7953",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVHNvcEd0Qm1qZmZYcEJzMmIyYWw4bEI1N21USDlsX2Nva0xmRXUzbUd0a3N5SnFnaEp1NlZYQ3ZiQnRpMmt0NXhrRjZ1eWowMUxWcHdfbzV6SUlEN0xQenNHMXc1ajNJTHB3WFViOW9tRXRVS1dsRWV0cEJfZ19UYUNiSXd3QVVuZnhrTlBTTjlYVGROUnhVb0lGdTFCVmhpXzYzdnhxX2R3ODM3a1J0Q2k0NXNsSGFybkE?oc=5",
-      "source": "ANN Manga",
-      "category": "manga",
-      "published_at": "2026-12-17T19:03:10Z",
-      "published_epoch": 1797534190,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNjRlM2IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMxMGI5ODEiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMTBiOTgxIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzEwYjk4MSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5HQTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Mangamo Manga Subscription App Ends Service After December 31 - Anime News Network",
-      "summary_original": "Mangamo Manga Subscription App Ends Service After December 31 Anime News Network",
-      "title_ar": "تطبيق Mangamo للاشتراك في المانغا ينهي خدماته بعد 31 ديسمبر",
-      "summary_ar": "أعلنت شركة Mangamo عن إنهاء خدمات تطبيق الاشتراك في المانغا بعد 31 ديسمبر.",
-      "youtube_id": null,
-      "genres": [
-        "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "d818512f5b5bc66c43eadc26f1bbe8d3",
-      "url": "https://anilist.co/manga/221243",
-      "source": "AniList Manhwa Releases",
-      "category": "manhwa",
-      "published_at": "2026-12-17T18:55:33Z",
-      "published_epoch": 1797533733,
-      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221243-1pD5edQvBkuw.jpg",
-      "title_original": "New Manhwa Announcement: New Turn",
-      "summary_original": "Lee Sak plays bass for an unknown band. Unfortunately, right before the preliminary round of a band competition, their guitarist gets injured. Just as he's about to give up on performing, Sak finds out that the guy who just moved in next door is a former member of a famous band. Seeing it as a heaven-sent opportunity, Sak asks his next-door neighbor to temporarily play guitar... only for the man he has long admired to demand a one-night stand in return.",
-      "title_ar": "إعلان مانهوا جديد: نيو تورن",
-      "summary_ar": "لي ساك يعزف الباص في فرقة غير معروفة. قبل الجولة التمهيدية لمسابقة الفرق، يصاب عازف الجيتار. عندما يوشك ساك على الاستسلام، يكتشف أن الجار الجديد كان عضوًا سابقًا في فرقة مشهورة. يرى في ذلك فرصة من السماء، فيطلب من الجار أن يعزف الجيتار مؤقتًا... لكن الرجل الذي كان يقدّره يطلب منه علاقة ليلة واحدة مقابل ذلك.",
-      "youtube_id": null,
-      "genres": [
-        "Drama",
-        "Slice of Life",
-        "Romance",
-        "Comedy"
-      ],
-      "score": null,
-      "isNSFW": true,
-      "is_adult": true,
-      "work_info": {
-        "anilist_id": 221243,
-        "mal_id": null,
-        "title_en": null,
-        "title_romaji": "New Turn",
-        "title_native": "뉴 턴",
-        "format": "MANGA",
-        "episodes": null,
-        "chapters": null,
-        "status": "RELEASING",
-        "score": null,
-        "studio_or_author": "Gwang O",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221243-1pD5edQvBkuw.jpg",
-        "genres": [
-          "Drama",
-          "Music",
-          "Romance"
-        ],
-        "is_adult": true,
-        "anilist_url": "https://anilist.co/manga/221243",
-        "mal_url": null,
-        "trailer_url": null,
-        "description": "Lee Sak plays bass for an unknown band. Unfortunately, right before the preliminary round of a band competition, their guitarist gets injured. Just as he's about to give up on performing, Sak finds out that the guy who just moved in next door is a former member of a famous band. Seeing it as a heaven-sent opportunity, Sak asks his next-door neighbor to temporarily play guitar... only for the man he has long admired to demand a one-night stand in return.",
-        "description_ar": "لي ساك يعزف الباس لفرقة غير معروفة. لسوء الحظ، قبل الجولة التمهيدية لمسابقة الفرقة مباشرة، أصيب عازف الجيتار الخاص بهم. تمامًا كما هو على وشك التخلي عن الأداء، يكتشف \"ساك\" أن الرجل الذي انتقل للتو إلى المنزل المجاور هو عضو سابق في فرقة مشهورة. نظرًا لأنها فرصة مرسلة من السماء، يطلب ساك من جاره المجاور أن يعزف على الجيتار مؤقتًا... فقط للرجل الذي أعجب به منذ فترة طويلة ليطالب بوقفة لليلة واحدة في المقابل."
-      }
-    },
-    {
-      "id": "5f3339a5041a6c999eb582adc0399f03",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Da0FSV1kxaWxRTXNOSk02Y2hJTmY5cTByTkN2WFJTcW03VG94ZzFEYzAtMnV3M1U1OGFYdXZ1azhndTNEcUpHN0V2QUR0VEhuSHJVVi1Bdm51OEVj?oc=5",
-      "source": "Korean Webtoon News",
-      "category": "manhwa",
-      "published_at": "2026-12-17T18:41:44Z",
-      "published_epoch": 1797532904,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
-      "title_original": "They Betrayed His Father, But His Revenge Is Only Beginning | Manhwa Recap - YouTube",
-      "summary_original": "They Betrayed His Father, But His Revenge Is Only Beginning | Manhwa Recap YouTube",
-      "title_ar": "خيانة والده، لكن انتقامه لم يبدَء بعد | ملخص مانهاو - YouTube",
-      "summary_ar": "يُقدّم فيديو على YouTube ملخّصًا للمانهاو الذي يتناول خيانة الأب وبدء انتقام البطل.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
     },
     {
       "id": "d4435a23ec4736886283c65a0258e29a",
