@@ -144,7 +144,7 @@
       "exhausted": true
     },
     "al:221222": {
-      "title": "Window between us",
+      "title": "Window Between Us",
       "category": "anime",
       "anilist_id": 221222,
       "mal_id": 65775,
@@ -1134,7 +1134,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     }
   }

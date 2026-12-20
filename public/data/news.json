@@ -1,6 +1,57 @@
 {
-  "last_updated": "2026-12-20T20:51:47Z",
+  "last_updated": "2026-12-20T21:37:53Z",
   "articles": [
+    {
+      "id": "48a626677848810c4b3c5c60dd90fac2",
+      "url": "https://anilist.co/manga/221259",
+      "source": "Light Novel Releases",
+      "category": "novel",
+      "published_at": "2026-12-20T21:37:00Z",
+      "published_epoch": 1797802620,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221259-qjTtN9UzVkm2.jpg",
+      "title_original": "New Light Novel Release: Kakushigo? Ie, Tsuma desu!: Danna-sama, Sono Kahogo na to Ai wa Chotto Gokai wo Maneku to Omou no",
+      "summary_original": "New Light Novel Release: Kakushigo? Ie, Tsuma desu!: Danna-sama, Sono Kahogo na to Ai wa Chotto Gokai wo Maneku to Omou no has been added to AniList. Check the official work card below for details and synopsis.",
+      "title_ar": "إصدار رواية خفيفة جديدة: Kakushigo? Ie, Tsuma desu!: Danna-sama, Sono Kahogo na to Ai wa Chotto Gokai wo Maneku to Omou no",
+      "summary_ar": "تم تسجيل إصدار رواية خفيفة جديدة بعنوان Kakushigo? Ie, Tsuma desu!: Danna-sama, Sono Kahogo na to Ai wa Chotto Gokai wo Maneku to Omou no عبر منصة AniList.",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221259,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Kakushigo? Ie, Tsuma desu!: Danna-sama, Sono Kahogo na to Ai wa Chotto Gokai wo Maneku to Omou no",
+        "title_native": "隠し子？いいえ、妻です！～旦那様、その過保護な執愛はちょっと誤解を招くと思うの～",
+        "format": "NOVEL",
+        "episodes": null,
+        "chapters": null,
+        "status": "FINISHED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Ryou Hasumi",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221259-qjTtN9UzVkm2.jpg",
+        "genres": [
+          "Comedy",
+          "Fantasy",
+          "Romance"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/221259",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null,
+        "match_confidence": 1.0,
+        "status_verified": true,
+        "trailer_verified": false
+      }
+    },
     {
       "id": "f2e5ce8daaf5b90c10fafa305b26f0b8",
       "url": "https://anilist.co/manga/221251",
@@ -1689,6 +1740,53 @@
       }
     },
     {
+      "id": "c82215c6b40afeb04f901a81600cc408",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WdHBvV1JyU3lYODFKRG9CODllRkNjdFd6RXY4cHpORl9vb3ZESTFDc25XdzVycDNVQ3JVd1UxbnlQbGVKVHlPZUp3eXhyZw?oc=5",
+      "source": "MAL Manga",
+      "category": "anime",
+      "published_at": "2026-12-20T14:51:48Z",
+      "published_epoch": 1797778308,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221222-ggBkzocO2NYk.jpg",
+      "title_original": "Makoto Shinkai Announces 'Mado' Anime Movie for 2027 - MyAnimeList.net",
+      "summary_original": "Makoto Shinkai Announces 'Mado' Anime Movie for 2027 MyAnimeList.net",
+      "title_ar": "ماكوتو شينكاي يعلن عن فيلم أنمي 'مادو' للعام 2027",
+      "summary_ar": "أعلن مخرج الأنمي الياباني الشهير ماكوتو شينكاي عن إنتاج فيلم أنمي جديد بعنوان 'مادو'، مع موعد إصدار محدد للعام 2027. يُتوقع أن يتضمن الفيلم عناصر من الدراما والخيال الرومانسي، مستفيدا من أسلوبه المميز في السرد البصري والموضوعات العاطفية.",
+      "youtube_id": null,
+      "genres": [
+        "Supernatural"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221222,
+        "mal_id": 65775,
+        "title_en": "Window Between Us",
+        "title_romaji": "Mado",
+        "title_native": "窓 (2027)",
+        "format": "MOVIE",
+        "episodes": 1,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "CoMix Wave",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1949/162150l.jpg",
+        "genres": [
+          "Adventure"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/221222",
+        "mal_url": "https://myanimelist.net/anime/65775",
+        "trailer_url": null,
+        "description": "“The Window is about to open. Take a good look at the world.” A place called Asia, 200 million kilometers from home. Here, there is something resembling seasons. Land and sea stretch endlessly across the sky. Inaho lives alone with her father, having lost her mother as a child. Things long forgotten. Dreams of what could have been. Music from an old radio awakens something deep within Inaho and her friends. Children who have yet to discover the truth. When their “Window” finally opens, the young girl will change the world. (Source: Press Release)",
+        "match_confidence": 0.95,
+        "status_verified": true,
+        "trailer_verified": false,
+        "description_ar": "\"النافذة على وشك أن تُفتح. ألقِ نظرة فاحصة على العالم.\" مكان اسمه آسيا، على بعد 200 مليون كيلومتر من الوطن. هنا، هناك شيء يشبه الفصول. تمتد الأرض والبحر إلى ما لا نهاية عبر السماء. تعيش Inaho بمفردها مع والدها، بعد أن فقدت والدتها عندما كانت طفلة. الأشياء المنسية منذ فترة طويلة. أحلام ما كان يمكن أن يكون. توقظ الموسيقى الصادرة من الراديو القديم شيئًا عميقًا داخل Inaho وأصدقائها. الأطفال الذين لم يكتشفوا الحقيقة بعد. عندما تفتح \"نافذتهم\" أخيرًا، ستغير الفتاة العالم. (المصدر: بيان صحفي)"
+      }
+    },
+    {
       "id": "8b41165c3392b5bc4e405c7cf7f5c628",
       "url": "https://animecorner.me/though-i-am-an-inept-villainess-cour-2-reveals-main-trailer-featuring-ending-song/",
       "source": "Anime Corner",
@@ -2419,9 +2517,7 @@
       "summary_ar": "أعلنت منصة Crunchyroll عن إصدار مرئيات جديدة لمسلسل أنمي Mr. Clice، حيث تُظهر الصور التحديثات على تصميم الشخصيات والبيئة، وتُبرز طابع السخرية والخيال في القصة. يُعد هذا الإعلان خطوة نحو تعزيز التفاعل مع الجمهور وإعطاء لمحة عن محتوى الموسم القادم.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Comedy"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -6237,49 +6333,6 @@
         "mal_url": null,
         "trailer_url": null,
         "description": null
-      }
-    },
-    {
-      "id": "48a626677848810c4b3c5c60dd90fac2",
-      "url": "https://anilist.co/manga/221259",
-      "source": "Light Novel Releases",
-      "category": "novel",
-      "published_at": "2026-12-17T21:06:14Z",
-      "published_epoch": 1797541574,
-      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221259-qjTtN9UzVkm2.jpg",
-      "title_original": "New Light Novel Release: Kakushigo? Ie, Tsuma desu!: Danna-sama, Sono Kahogo na to Ai wa Chotto Gokai wo Maneku to Omou no",
-      "summary_original": "New Light Novel Release on AniList.",
-      "title_ar": "إصدار رواية خفيفة جديدة: Kakushigo? Ie, Tsuma desu!: Danna-sama, Sono Kahogo na to Ai wa Chotto Gokai wo Maneku to Omou no",
-      "summary_ar": "تم تسجيل إصدار رواية خفيفة جديدة بعنوان Kakushigo? Ie, Tsuma desu!: Danna-sama, Sono Kahogo na to Ai wa Chotto Gokai wo Maneku to Omou no عبر منصة AniList.",
-      "youtube_id": null,
-      "genres": [
-        "Sci-Fi"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": {
-        "anilist_id": 221259,
-        "mal_id": null,
-        "title_en": null,
-        "title_romaji": "Kakushigo? Ie, Tsuma desu!: Danna-sama, Sono Kahogo na to Ai wa Chotto Gokai wo Maneku to Omou no",
-        "title_native": "隠し子？いいえ、妻です！～旦那様、その過保護な執愛はちょっと誤解を招くと思うの～",
-        "format": "NOVEL",
-        "episodes": null,
-        "chapters": null,
-        "status": "FINISHED",
-        "score": null,
-        "studio_or_author": "Ryou Hasumi",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221259-qjTtN9UzVkm2.jpg",
-        "genres": [
-          "Comedy",
-          "Fantasy",
-          "Romance"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/manga/221259",
-        "mal_url": null,
-        "trailer_url": null
       }
     },
     {
