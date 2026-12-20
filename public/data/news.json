@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T23:08:56Z",
+  "last_updated": "2026-12-20T23:49:11Z",
   "articles": [
     {
       "id": "6a88a982fa4823a1d850f7ac1757c741",
@@ -15,9 +15,6 @@
       "summary_ar": "بقلم كاميهارا وشيرو46. نُشر في اليابان بعنوان \"Tensei Reijo to Sūki na Jinsei o\" من قبل هاياكاوا شوبو، وفي أمريكا الشمالية من قبل J-Novel Heart، مع ترجمة هنغتي ليم. كون كارين راوية غير موثوقة هو أمر شائع في هذه السلسلة، لكن هذا الكتاب يبرز بشكل خاص في ذلك، حيث يصعب تصديق كلامها. فعندما يسألها أي شخص عن حالتها، تكون إجابتها كذبة كبيرة. وفي منتصف الكتاب تقريباً، تمنيت وجود بعض الصور التوضيحية، إذ يبدو أن الجميع ينظرون إلى وجهها بنوع من الرعب الخامل.",
       "youtube_id": null,
       "genres": [
-        "Fantasy",
-        "Romance",
-        "Drama",
         "Horror"
       ],
       "score": null,
@@ -312,6 +309,56 @@
         "status_verified": true,
         "trailer_verified": false,
         "description_ar": "لي ساك يعزف الباس لفرقة غير معروفة. لسوء الحظ، قبل الجولة التمهيدية لمسابقة الفرقة مباشرة، أصيب عازف الجيتار الخاص بهم. تمامًا كما هو على وشك التخلي عن الأداء، يكتشف \"ساك\" أن الرجل الذي انتقل للتو إلى المنزل المجاور هو عضو سابق في فرقة مشهورة. نظرًا لأنها فرصة مرسلة من السماء، يطلب ساك من جاره المجاور أن يعزف على الجيتار مؤقتًا... فقط للرجل الذي أعجب به منذ فترة طويلة ليطالب بوقفة لليلة واحدة في المقابل."
+      }
+    },
+    {
+      "id": "2bf4d00f1ea28493c4e34814e6baa6ad",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQbE9xckc0N0p3ci1rQnZrZWFiVDdvN1J3ZWlkX2RxNG55aW03TVdPaDNrMldFSk9sSWphQzJhdVlqZFJjZzVfWjNfeUlVa3pCTWVLQm1CekFtaGNqcS1hTzE0dDhnR0ljRENabW1Qa1hDdXgwSnF1SUE3NUljSl92ZFVSR1VqcnpRNW4xaHFrekEwZTl6ODVETHNWSF9Ga2xWNHhzLWtXMDQ4T25qd3JHbG9wZ0JwN05icU4ycXJQekZ5cWtNeHhqNEpjU3lSQWZNdzlWeWlNM0ZPMlpIN2VJY3dLRVJlMGRNRzZ1LXdPb0xiVVhXMG42SXhpSTR5eGFwOWNYbDJITTJJMmM0QXNnZjliVU5CVkpwd2tmWVZn?oc=5",
+      "source": "Anime Trending",
+      "category": "anime",
+      "published_at": "2026-12-20T17:09:32Z",
+      "published_epoch": 1797786572,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219621-1Knelst55abX.jpg",
+      "title_original": "Booty Royale Never Go Down Without a Fight! anime commemoration illustration - Anime Trending",
+      "summary_original": "Booty Royale Never Go Down Without a Fight! anime commemoration illustration Anime Trending",
+      "title_ar": "لوحة تذكارية لأنمي Booty Royale Never Go Down Without a Fight!",
+      "summary_ar": "أصدرت شركة أنمي تريندينغ (Anime Trending) لوحة تذكارية خاصة لأنمي Booty Royale Never Go Down Without a Fight!، وهي عمل يركز على عناصر الأكشن والمغامرة ضمن سياق خيالي.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 219621,
+        "mal_id": 65326,
+        "title_en": "Hagure Idol: Jigoku-hen",
+        "title_romaji": "Hagure Idol: Jigoku-hen",
+        "title_native": "はぐれアイドル 地獄変",
+        "format": "TV",
+        "episodes": 0,
+        "chapters": null,
+        "status": "not_yet_aired",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Raiose",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1953/161504l.jpg",
+        "genres": [
+          "Action",
+          "Erotica",
+          "Martial Arts",
+          "Seinen"
+        ],
+        "is_adult": true,
+        "anilist_url": "https://anilist.co/anime/219621",
+        "mal_url": "https://myanimelist.net/anime/65326",
+        "trailer_url": null,
+        "description": "Eighteen-year-old karate expert Misora Haebaru moves to Tokyo to pursue her dream of becoming a famous singer. Unfortunately, her sleazy handlers trick her into the adult entertainment industry instead. Her only way out is to survive a martial arts tournament where she must fight her way through one hundred lustful male opponents. If she loses, she will pay the ultimate erotic price! (Source: Seven Seas Entertainment)",
+        "match_confidence": 0.15,
+        "status_verified": false,
+        "trailer_verified": false,
+        "description_ar": "تنتقل ميسورا هيهابارو، خبيرة الكاراتيه البالغة من العمر ثمانية عشر عامًا، إلى طوكيو لملاحقة حلمها في أن تصبح مغنية مشهورة. لكن، للأسف، خدعها وكلاؤها المريبون ودفعوها إلى صناعة الترفيه للبالغين بدلاً من ذلك. الطريقة الوحيدة للخروج من هذا المأزق هي البقاء على قيد الحياة في بطولة فنون قتالية، حيث يجب أن تتغلب على مئة خصم ذكور مهووسين بالجنس. إذا خسرت، ستدفع الثمن الجنسي الأقصى! (المصدر: Seven Seas Entertainment)"
       }
     },
     {
@@ -5998,6 +6045,27 @@
       "work_info": null
     },
     {
+      "id": "c163e36208cd081bed7715d128b6b70a",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBNUtwWnVTc051U0xWcnpKbHpTTE1yU3llUU5zRXlSUy1qdGVfWFc0OS1XUk1MSmlxLUhHRVJrdmJfbXduMVByN1hFU0pUMVAweE9MMHhmYWQwaEIzYVFhaWllU2Y?oc=5",
+      "source": "Seven Seas Entertainment",
+      "category": "novel",
+      "published_at": "2026-12-18T08:00:00Z",
+      "published_epoch": 1797580800,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Audiobook - Seven Seas Entertainment",
+      "summary_original": "Audiobook Seven Seas Entertainment",
+      "title_ar": "كتاب صوتي - Seven Seas Entertainment",
+      "summary_ar": "أعلنت Seven Seas Entertainment عن إصدار كتاب صوتي جديد ضمن مجموعتها من الأعمال الأدبية والمترجمة، دون تحديد عنوان العمل الدقيق في الخبر.",
+      "youtube_id": null,
+      "genres": [
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "04112ffd8881c21ce5d39c2de4a9121a",
       "url": "https://anilist.co/manga/221275",
       "source": "AniList Manhwa Releases",
@@ -6310,28 +6378,6 @@
       "genres": [
         "Action",
         "Horror"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "60a7bf4adf308e5589c11da69c4c9bb5",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWWd4WHJFc3dHZHcxVmlqYlFvRGp2c1U2RF91c3o2U3pqWVh6WTN0QTJQRlhPVEJ2MGZWT0hVNmVVTmFtV0t3ZWFfNVZBT0IzbkRZNUxRVXItcjVfSnFLdlZpQlY5a3FoaW1hcVVwc1VjeGJXczQyYjI1T1MtcFl1VUdGcnp1THp5Z3NxQjlfbEE1V3pOMGVWVC15b2Zza3czbU9j?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-17T23:11:00Z",
-      "published_epoch": 1797549060,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Hollywood Attack on Titan Film Taps Jurassic World: Fallen Kingdom’s J.A. Bayona to Direct - Crunchyroll",
-      "summary_original": "Hollywood Attack on Titan Film Taps Jurassic World: Fallen Kingdom’s J.A. Bayona to Direct Crunchyroll",
-      "title_ar": "فيلم هوليوود Attack on Titan يختار مخرج Jurassic World: Fallen Kingdom J.A. Bayona للمخرج",
-      "summary_ar": "أعلن عن اختيار المخرج J.A. Bayona، المعروف بإخراجه لفيلم Jurassic World: Fallen Kingdom، لتولي إخراج فيلم هوليوود المرتقب عن سلسلة Attack on Titan. يمثل هذا القرار خطوة مهمة نحو تحويل السلسلة الشهيرة إلى عمل سينمائي غربي، حيث يُنتظر أن يجلب Bayona رؤيته الإخراجية المميزة إلى عالم الأنمي الشهير.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy",
-        "Adventure"
       ],
       "score": null,
       "isNSFW": false,

@@ -1136,6 +1136,17 @@
       ],
       "attempts": 3,
       "exhausted": true
+    },
+    "al:219621": {
+      "title": "Hagure Idol: Jigoku-hen",
+      "category": "anime",
+      "anilist_id": 219621,
+      "mal_id": 65326,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
     }
   }
 }
