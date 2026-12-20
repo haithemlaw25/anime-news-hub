@@ -1,6 +1,106 @@
 {
-  "last_updated": "2026-12-20T19:19:57Z",
+  "last_updated": "2026-12-20T19:59:44Z",
   "articles": [
+    {
+      "id": "f2e5ce8daaf5b90c10fafa305b26f0b8",
+      "url": "https://anilist.co/manga/221251",
+      "source": "Light Novel Releases",
+      "category": "novel",
+      "published_at": "2026-12-20T19:58:57Z",
+      "published_epoch": 1797796737,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221251-PRBN2I3LJsR1.jpg",
+      "title_original": "New Light Novel Release: Mitame Youjo na Akuyaku Reijou wa, Koori no Koutaishi (Tokidoki Kawaii) no Ude no Naka.",
+      "summary_original": "New Light Novel Release: Mitame Youjo na Akuyaku Reijou wa, Koori no Koutaishi (Tokidoki Kawaii) no Ude no Naka. has been added to AniList. Check the official work card below for details and synopsis.",
+      "title_ar": "إصدار رواية خفيفة جديدة: Mitame Youjo na Akuyaku Reijou wa, Koori no Koutaishi (Tokidoki Kawaii) no Ude no Naka",
+      "summary_ar": "إصدار رواية خفيفة جديدة على موقع AniList.",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221251,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Mitame Youjo na Akuyaku Reijou wa, Koori no Koutaishi (Tokidoki Kawaii) no Ude no Naka.",
+        "title_native": "見た目幼女な悪役令嬢は、氷の皇太子（時々可愛い）の腕の中。",
+        "format": "NOVEL",
+        "episodes": null,
+        "chapters": 6,
+        "status": "FINISHED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Eiju Usaki",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221251-PRBN2I3LJsR1.jpg",
+        "genres": [
+          "Comedy",
+          "Fantasy",
+          "Romance"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/221251",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null,
+        "match_confidence": 1.0,
+        "status_verified": true,
+        "trailer_verified": false
+      }
+    },
+    {
+      "id": "584464395f1f17a5c114acb81ad84a9b",
+      "url": "https://anilist.co/manga/221249",
+      "source": "Light Novel Releases",
+      "category": "novel",
+      "published_at": "2026-12-20T19:58:57Z",
+      "published_epoch": 1797796737,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221249-aQBcCLiybTal.jpg",
+      "title_original": "New Light Novel Release: Renai Fuyou na Konin no Hazu desu ga, Gunjin Koushaku-sama ni Mainichi Amayakasarete mo Yoroshii no Deshou ka?",
+      "summary_original": "New Light Novel Release: Renai Fuyou na Konin no Hazu desu ga, Gunjin Koushaku-sama ni Mainichi Amayakasarete mo Yoroshii no Deshou ka? has been added to AniList. Check the official work card below for details and synopsis.",
+      "title_ar": "إصدار رواية خفيفة جديدة: Renai Fuyou na Konin no Hazu desu ga, Gunjin Koushaku-sama ni Mainichi Amayakasarete mo Yoroshii no Deshou ka?",
+      "summary_ar": "إصدار رواية خفيفة جديدة على موقع AniList.",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221249,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Renai Fuyou na Konin no Hazu desu ga, Gunjin Koushaku-sama ni Mainichi Amayakasarete mo Yoroshii no Deshou ka?",
+        "title_native": "恋愛不要な婚姻のはずですが、軍人公爵様に毎日甘やかされてもよろしいのでしょうか？",
+        "format": "NOVEL",
+        "episodes": null,
+        "chapters": 8,
+        "status": "FINISHED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Rikka Tachibana",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221249-aQBcCLiybTal.jpg",
+        "genres": [
+          "Comedy",
+          "Fantasy",
+          "Romance"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/221249",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null,
+        "match_confidence": 1.0,
+        "status_verified": true,
+        "trailer_verified": false
+      }
+    },
     {
       "id": "d818512f5b5bc66c43eadc26f1bbe8d3",
       "url": "https://anilist.co/manga/221243",
@@ -51,6 +151,28 @@
         "trailer_verified": false,
         "description_ar": "لي ساك يعزف الباس لفرقة غير معروفة. لسوء الحظ، قبل الجولة التمهيدية لمسابقة الفرقة مباشرة، أصيب عازف الجيتار الخاص بهم. تمامًا كما هو على وشك التخلي عن الأداء، يكتشف \"ساك\" أن الرجل الذي انتقل للتو إلى المنزل المجاور هو عضو سابق في فرقة مشهورة. نظرًا لأنها فرصة مرسلة من السماء، يطلب ساك من جاره المجاور أن يعزف على الجيتار مؤقتًا... فقط للرجل الذي أعجب به منذ فترة طويلة ليطالب بوقفة لليلة واحدة في المقابل."
       }
+    },
+    {
+      "id": "07ba517e40fb399007bc6a886af5649c",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaFhZYWxMSlFTZE1LQ25HUG5nQjlPWDRFQ3JKN2RRakRFRmpkcDl5T2EwX0RBbTlGY2hWQjNDUG4zVHFtZ0RNT2oxVU5PLVA0U1JXM0N5ck43am5oTXN4amJXVHpWd2k4NEUzN2pzanZ6c1ZHVWR0UDhyemozNGxSbFMwR2ZzWVZ5M1FjR21iRlI5M2s?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-20T17:00:00Z",
+      "published_epoch": 1797786000,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Jump Festa 2027: All the Big News from the Event! - Crunchyroll",
+      "summary_original": "Jump Festa 2027: All the Big News from the Event! Crunchyroll",
+      "title_ar": "Jump Festa 2027: كل الأخبار الكبيرة من الحدث! - Crunchyroll",
+      "summary_ar": "Jump Festa 2027: كل الأخبار الكبيرة من الحدث! Crunchyroll",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
     },
     {
       "id": "dd5f7ae4b1a4c1b85cc2deaf288ac75e",
@@ -517,7 +639,7 @@
         "score": null,
         "anilist_score": null,
         "studio_or_author": "Seven Arcs",
-        "cover_image": "https://cdn.myanimelist.net/images/anime/1365/162074l.webp",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1365/162074l.jpg",
         "genres": [
           "Romance",
           "School",
@@ -5513,6 +5635,70 @@
       "work_info": null
     },
     {
+      "id": "ed3a4f876f4939d873e9f416fb29beda",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKT1dCTUF5cUtUU3BIOGhwZlVPWVdqaFlTNE8tb2UzSmt1UkZaOUpDNEU1ZGotVFBWeFYtYkVXT01DOXh1UU9WQldhV2tkTEVvR0hzaDZsT191SDEtYkE?oc=5",
+      "source": "Seven Seas Entertainment",
+      "category": "novel",
+      "published_at": "2026-12-18T08:00:00Z",
+      "published_epoch": 1797580800,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Release Dates (Audio Books & Print) - Seven Seas Entertainment",
+      "summary_original": "Release Dates (Audio Books & Print) Seven Seas Entertainment",
+      "title_ar": "تواريخ الإصدار (الكتب الصوتية والطباعة) - Seven Seas Entertainment",
+      "summary_ar": "قائمة تواريخ إصدار الكتب الصوتية والنسخ المطبوعة من Seven Seas Entertainment.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "9adb6192f274ae6529c0010fedf64ee0",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GczB5LUEwa0VJQWRLdmF3SEFMT1hUQ1hzTWRzMFZ0M0xBeHhIQlYyYkNjWEtXaHJEa2wtSnRMUkZSY1B6eEJ5UUNnSnIyeVdOX21DM2NNLXlKWVF1dlVjb0FTTEkwbUNiRW91MkJrOUtBOTNmLVkzS1JrMFU?oc=5",
+      "source": "Seven Seas Entertainment",
+      "category": "novel",
+      "published_at": "2026-12-18T08:00:00Z",
+      "published_epoch": 1797580800,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Series Seizing Dreams: Duo Meng (Novel) - Seven Seas Entertainment",
+      "summary_original": "Series Seizing Dreams: Duo Meng (Novel) Seven Seas Entertainment",
+      "title_ar": "رواية Seizing Dreams: Duo Meng من Seven Seas Entertainment",
+      "summary_ar": "صفحة إصدار الرواية Seizing Dreams: Duo Meng الصادرة عن دار النشر Seven Seas Entertainment.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "7b8416a80fbcf5718aff411e6e886306",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyYVh6bnFhN01laXg3d0ZoT0FpUmZoVmpXWEZHTTFKMDdnRDRpUlJNcC1RN3oxMGFLQWVDQ3ZuNFdxbGYwRDVkQjItbGRNaVVNZW9LanpHT1ppQnhKT2pJV1hBUWFndw?oc=5",
+      "source": "Seven Seas Entertainment",
+      "category": "novel",
+      "published_at": "2026-12-18T08:00:00Z",
+      "published_epoch": 1797580800,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Ghost Ship - Seven Seas Entertainment",
+      "summary_original": "Ghost Ship Seven Seas Entertainment",
+      "title_ar": "السفينة الشبح - سيفن سيز إنترتينمنت",
+      "summary_ar": "السفينة الشبحية «سيفن سيز إنترتينمنت»",
+      "youtube_id": null,
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "04112ffd8881c21ce5d39c2de4a9121a",
       "url": "https://anilist.co/manga/221275",
       "source": "AniList Manhwa Releases",
@@ -6049,92 +6235,6 @@
       "isNSFW": false,
       "is_adult": false,
       "work_info": null
-    },
-    {
-      "id": "f2e5ce8daaf5b90c10fafa305b26f0b8",
-      "url": "https://anilist.co/manga/221251",
-      "source": "Light Novel Releases",
-      "category": "novel",
-      "published_at": "2026-12-17T19:36:36Z",
-      "published_epoch": 1797536196,
-      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221251-PRBN2I3LJsR1.jpg",
-      "title_original": "New Light Novel Release: Mitame Youjo na Akuyaku Reijou wa, Koori no Koutaishi (Tokidoki Kawaii) no Ude no Naka.",
-      "summary_original": "New Light Novel Release on AniList.",
-      "title_ar": "إصدار رواية خفيفة جديدة: Mitame Youjo na Akuyaku Reijou wa, Koori no Koutaishi (Tokidoki Kawaii) no Ude no Naka",
-      "summary_ar": "إصدار رواية خفيفة جديدة على موقع AniList.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": {
-        "anilist_id": 221251,
-        "mal_id": null,
-        "title_en": null,
-        "title_romaji": "Mitame Youjo na Akuyaku Reijou wa, Koori no Koutaishi (Tokidoki Kawaii) no Ude no Naka.",
-        "title_native": "見た目幼女な悪役令嬢は、氷の皇太子（時々可愛い）の腕の中。",
-        "format": "NOVEL",
-        "episodes": null,
-        "chapters": 6,
-        "status": "FINISHED",
-        "score": null,
-        "studio_or_author": "Eiju Usaki",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221251-PRBN2I3LJsR1.jpg",
-        "genres": [
-          "Comedy",
-          "Fantasy",
-          "Romance"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/manga/221251",
-        "mal_url": null,
-        "trailer_url": null
-      }
-    },
-    {
-      "id": "584464395f1f17a5c114acb81ad84a9b",
-      "url": "https://anilist.co/manga/221249",
-      "source": "Light Novel Releases",
-      "category": "novel",
-      "published_at": "2026-12-17T19:36:36Z",
-      "published_epoch": 1797536196,
-      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221249-aQBcCLiybTal.jpg",
-      "title_original": "New Light Novel Release: Renai Fuyou na Konin no Hazu desu ga, Gunjin Koushaku-sama ni Mainichi Amayakasarete mo Yoroshii no Deshou ka?",
-      "summary_original": "New Light Novel Release on AniList.",
-      "title_ar": "إصدار رواية خفيفة جديدة: Renai Fuyou na Konin no Hazu desu ga, Gunjin Koushaku-sama ni Mainichi Amayakasarete mo Yoroshii no Deshou ka?",
-      "summary_ar": "إصدار رواية خفيفة جديدة على موقع AniList.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": {
-        "anilist_id": 221249,
-        "mal_id": null,
-        "title_en": null,
-        "title_romaji": "Renai Fuyou na Konin no Hazu desu ga, Gunjin Koushaku-sama ni Mainichi Amayakasarete mo Yoroshii no Deshou ka?",
-        "title_native": "恋愛不要な婚姻のはずですが、軍人公爵様に毎日甘やかされてもよろしいのでしょうか？",
-        "format": "NOVEL",
-        "episodes": null,
-        "chapters": 8,
-        "status": "FINISHED",
-        "score": null,
-        "studio_or_author": "Rikka Tachibana",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221249-aQBcCLiybTal.jpg",
-        "genres": [
-          "Comedy",
-          "Fantasy",
-          "Romance"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/manga/221249",
-        "mal_url": null,
-        "trailer_url": null
-      }
     },
     {
       "id": "d4435a23ec4736886283c65a0258e29a",
