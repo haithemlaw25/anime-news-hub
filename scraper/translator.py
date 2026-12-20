@@ -621,7 +621,10 @@ def _translate_batch_with_failover(
     active_providers: list[tuple[str, str, list[str]]],
 ) -> dict[int, dict[str, Any]]:
     """Translate one batch in quality/speed priority order with per-run circuit breaker & cooldown failover."""
-    time.sleep(random.uniform(0.05, 0.25))
+    if chunk_idx > 0:
+        time.sleep(2.5)
+    else:
+        time.sleep(random.uniform(0.05, 0.25))
     prompt = build_translation_prompt(batch_payload)
     deadline = time.monotonic() + PER_BATCH_DEADLINE_SECONDS
 
@@ -1071,7 +1074,10 @@ def _translate_desc_batch_with_failover(
     batch_payload: list[dict[str, Any]],
     active_providers: list[tuple[str, str, list[str]]],
 ) -> dict[int, str]:
-    time.sleep(random.uniform(0.05, 0.25))
+    if chunk_idx > 0:
+        time.sleep(2.5)
+    else:
+        time.sleep(random.uniform(0.05, 0.25))
     prompt = _build_description_prompt(batch_payload)
     deadline = time.monotonic() + PER_BATCH_DEADLINE_SECONDS
 
