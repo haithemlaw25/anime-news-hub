@@ -1134,8 +1134,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     }
   }
 }

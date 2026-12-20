@@ -1,6 +1,102 @@
 {
-  "last_updated": "2026-12-20T21:37:53Z",
+  "last_updated": "2026-12-20T22:24:11Z",
   "articles": [
+    {
+      "id": "7387ca144f09b096ac9b0ed049f31b27",
+      "url": "https://anilist.co/manga/221263",
+      "source": "Light Novel Releases",
+      "category": "novel",
+      "published_at": "2026-12-20T22:23:24Z",
+      "published_epoch": 1797805404,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221263-04REUNuOlL4f.jpg",
+      "title_original": "New Light Novel Release: Watashi no Kazoku wa High Spec desu! Ochikobore Tensei Suehime desu ga Dekiai saretsutsu Sekai Sukucchaimasu!",
+      "summary_original": "New Light Novel Release: Watashi no Kazoku wa High Spec desu! Ochikobore Tensei Suehime desu ga Dekiai saretsutsu Sekai Sukucchaimasu! has been added to AniList. Check the official work card below for details and synopsis.",
+      "title_ar": "إصدار جديد للمانغا الخفيفة: Watashi no Kazoku wa High Spec desu! Ochikobore Tensei Suehime desu ga Dekiai saretsutsu Sekai Sukucchaimasu!",
+      "summary_ar": "إصدار جديد للمانغا الخفيفة على AniList.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221263,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Watashi no Kazoku wa High Spec desu! Ochikobore Tensei Suehime desu ga Dekiai saretsutsu Sekai Sukucchaimasu!",
+        "title_native": "私の家族はハイスペックです! 落ちこぼれ転生末姫ですが溺愛されつつ世界救っちゃいます!",
+        "format": "NOVEL",
+        "episodes": null,
+        "chapters": null,
+        "status": "RELEASING",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Rii-san",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221263-04REUNuOlL4f.jpg",
+        "genres": [
+          "Fantasy"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/221263",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null,
+        "match_confidence": 1.0,
+        "status_verified": true,
+        "trailer_verified": false
+      }
+    },
+    {
+      "id": "bf33be329e7b672c70b07f30f3e07a01",
+      "url": "https://anilist.co/manga/221262",
+      "source": "Light Novel Releases",
+      "category": "novel",
+      "published_at": "2026-12-20T22:23:24Z",
+      "published_epoch": 1797805404,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221262-tkFhiP5s72aj.jpg",
+      "title_original": "New Light Novel Release: Botsuraku Reijou no Oki ni Mesu Mama: Konyaku Haki Sareta node Houseki Kanteishi to Shite Dokuritsu Shimasu",
+      "summary_original": "New Light Novel Release: Botsuraku Reijou no Oki ni Mesu Mama: Konyaku Haki Sareta node Houseki Kanteishi to Shite Dokuritsu Shimasu has been added to AniList. Check the official work card below for details and synopsis.",
+      "title_ar": "إصدار جديد للمانغا الخفيفة: Botsuraku Reijou no Oki ni Mesu Mama: Konyaku Haki Sareta node Houseki Kanteishi to Shite Dokuritsu Shimasu",
+      "summary_ar": "إصدار جديد للمانغا الخفيفة على AniList.",
+      "youtube_id": null,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221262,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Botsuraku Reijou no Oki ni Mesu Mama: Konyaku Haki Sareta node Houseki Kanteishi to Shite Dokuritsu Shimasu",
+        "title_native": "没落令嬢のお気に召すまま　～婚約破棄されたので宝石鑑定士として独立します～",
+        "format": "NOVEL",
+        "episodes": null,
+        "chapters": null,
+        "status": "RELEASING",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Yuto Yotsuba",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221262-tkFhiP5s72aj.jpg",
+        "genres": [
+          "Drama",
+          "Fantasy",
+          "Romance"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/221262",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null,
+        "match_confidence": 1.0,
+        "status_verified": true,
+        "trailer_verified": false
+      }
+    },
     {
       "id": "48a626677848810c4b3c5c60dd90fac2",
       "url": "https://anilist.co/manga/221259",
@@ -15,9 +111,6 @@
       "summary_ar": "تم تسجيل إصدار رواية خفيفة جديدة بعنوان Kakushigo? Ie, Tsuma desu!: Danna-sama, Sono Kahogo na to Ai wa Chotto Gokai wo Maneku to Omou no عبر منصة AniList.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Fantasy",
-        "Romance",
         "Sci-Fi"
       ],
       "score": null,
@@ -1753,7 +1846,7 @@
       "summary_ar": "أعلن مخرج الأنمي الياباني الشهير ماكوتو شينكاي عن إنتاج فيلم أنمي جديد بعنوان 'مادو'، مع موعد إصدار محدد للعام 2027. يُتوقع أن يتضمن الفيلم عناصر من الدراما والخيال الرومانسي، مستفيدا من أسلوبه المميز في السرد البصري والموضوعات العاطفية.",
       "youtube_id": null,
       "genres": [
-        "Supernatural"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -4868,6 +4961,28 @@
       }
     },
     {
+      "id": "c81cbda87df95fc19ea521516fc724ab",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMlAtc1I0TERDUU9Kay0wWTMwaExuZWpSNGZ0NXpwN3QyckwxNjVKc0VUaVhQbl9qTnZtcHhnQjhRcHRVc1hWUGd5enZOb0JTTGxxd1doNFFiUWNsSXZGZTd1eTBlbWd2SnEtS1NtVzgyOFhKRllSQXBpbXR3VXhtc3dxR24yb2x3Z2NLZ2M0MFFHOVV3U2ZNeWVtbDRDYUxWNGU4a01rcw?oc=5",
+      "source": "Light Novel Releases",
+      "category": "novel",
+      "published_at": "2026-12-18T13:55:06Z",
+      "published_epoch": 1797602106,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "[News] Witch Cult Translations (WCT), the Main English Fan-Translation Group for the Re:Zero Web Novel, Shuts Down Indefinitely After 8.5 Years - Reddit",
+      "summary_original": "[News] Witch Cult Translations (WCT), the Main English Fan-Translation Group for the Re:Zero Web Novel, Shuts Down Indefinitely After 8.5 Years Reddit",
+      "title_ar": "إغلاق مجموعة الترجمة الإنجليزية الرئيسية لرواية Re:Zero على الإنترنت بشكل غير محدد بعد 8.5 سنوات",
+      "summary_ar": "أعلنت مجموعة الترجمة الإنجليزية الرئيسية لرواية Re:Zero على الإنترنت، المعروفة باسم Witch Cult Translations (WCT)، عن إغلاقها بشكل غير محدد بعد 8.5 سنوات من النشاط. كانت المجموعة مسؤولة عن تقديم الترجمة الإنجليزية الرسمية لرواية Re:Zero على الإنترنت، مما جعلها مصدراً أساسياً للقراء حول العالم. جاء هذا القرار بعد فترة طويلة من العمل المتواصل في تقديم محتوى الرواية للقراء الناطقين بالإنجليزية، مما يثير تساؤلات حول مستقبل وصول القراء إلى هذه الأعمال الأدبية الشهيرة.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy",
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "1b24c75be0d4915bec11647a81c0822d",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSDhVTmF3cGVBLXdvNENqWjA5UmcyMWJCcjFoeXRRdnRwZHAyWjBuR255VWwtVzNLV2Q5bXc5aTQ1dF9VU0hGRVZidTVQY3E5QXV4OTVDdm9jUm1rTXRUcTQ3V0I4TzgyTS1XNERCYjdQRXdrNmtuRFNoZGpaUU5hQW12MFItNUJmSFd6TFc1TVh0MW12MHhQVlNBTVIwRUFKeEV1bG54ZmJMUE1qeEE?oc=5",
       "source": "ANN Manga",
@@ -6225,115 +6340,6 @@
       "isNSFW": false,
       "is_adult": false,
       "work_info": null
-    },
-    {
-      "id": "9dd96a01d601ba3592fe4b4f5d07a6e0",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNajJvbEN4bXVyaWFLQjRuSlM4WUR2Y0pPemJubm5MelR6VHlMLXpTY1FGRldkQVBxOXpLTHVWb1hmS01CTmsyb1cwNVFJNG5zWTBXc01obGpiRmtvTW1MM1pHNTRCN1JaUTkxdnd3N1NxaWltS1kzZW1KcmRYaDFCLVp1VzB3aXh4Q2lLd2JTYUgtTndtVi15TTRYcUx4U0p2bE5iWDZ3Mk9SNXU5MHZTSVMyOG9reTg2b0RwSkVEX290SEVfUkxmQUN5UQ?oc=5",
-      "source": "ANN Manga",
-      "category": "anime",
-      "published_at": "2026-12-17T22:00:00Z",
-      "published_epoch": 1797544800,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Mega Man: Dual Override Game's Trailer Reveals Robot Masters, April 23 Release - Anime News Network",
-      "summary_original": "Mega Man: Dual Override Game's Trailer Reveals Robot Masters, April 23 Release Anime News Network",
-      "title_ar": "مقطع دعائي للعبة Mega Man: Dual Override يكشف عن Robot Masters وتاريخ إصدار 23 أبريل",
-      "summary_ar": "كشف مقطع دعائي جديد للعبة Mega Man: Dual Override عن شخصيات Robot Masters، مع تأكيد موعد الإصدار في 23 أبريل.",
-      "youtube_id": null,
-      "genres": [
-        "Sci-Fi"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "7387ca144f09b096ac9b0ed049f31b27",
-      "url": "https://anilist.co/manga/221263",
-      "source": "Light Novel Releases",
-      "category": "novel",
-      "published_at": "2026-12-17T21:49:10Z",
-      "published_epoch": 1797544150,
-      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221263-04REUNuOlL4f.jpg",
-      "title_original": "New Light Novel Release: Watashi no Kazoku wa High Spec desu! Ochikobore Tensei Suehime desu ga Dekiai saretsutsu Sekai Sukucchaimasu!",
-      "summary_original": "New Light Novel Release on AniList.",
-      "title_ar": "إصدار جديد للمانغا الخفيفة: Watashi no Kazoku wa High Spec desu! Ochikobore Tensei Suehime desu ga Dekiai saretsutsu Sekai Sukucchaimasu!",
-      "summary_ar": "إصدار جديد للمانغا الخفيفة على AniList.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": {
-        "anilist_id": 221263,
-        "mal_id": null,
-        "title_en": null,
-        "title_romaji": "Watashi no Kazoku wa High Spec desu! Ochikobore Tensei Suehime desu ga Dekiai saretsutsu Sekai Sukucchaimasu!",
-        "title_native": "私の家族はハイスペックです! 落ちこぼれ転生末姫ですが溺愛されつつ世界救っちゃいます!",
-        "format": "NOVEL",
-        "episodes": null,
-        "chapters": null,
-        "status": "RELEASING",
-        "score": null,
-        "anilist_score": null,
-        "studio_or_author": "Rii-san",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221263-04REUNuOlL4f.jpg",
-        "genres": [
-          "Fantasy"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/manga/221263",
-        "mal_url": null,
-        "trailer_url": null,
-        "description": null
-      }
-    },
-    {
-      "id": "bf33be329e7b672c70b07f30f3e07a01",
-      "url": "https://anilist.co/manga/221262",
-      "source": "Light Novel Releases",
-      "category": "novel",
-      "published_at": "2026-12-17T21:49:10Z",
-      "published_epoch": 1797544150,
-      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221262-tkFhiP5s72aj.jpg",
-      "title_original": "New Light Novel Release: Botsuraku Reijou no Oki ni Mesu Mama: Konyaku Haki Sareta node Houseki Kanteishi to Shite Dokuritsu Shimasu",
-      "summary_original": "New Light Novel Release on AniList.",
-      "title_ar": "إصدار جديد للمانغا الخفيفة: Botsuraku Reijou no Oki ni Mesu Mama: Konyaku Haki Sareta node Houseki Kanteishi to Shite Dokuritsu Shimasu",
-      "summary_ar": "إصدار جديد للمانغا الخفيفة على AniList.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": {
-        "anilist_id": 221262,
-        "mal_id": null,
-        "title_en": null,
-        "title_romaji": "Botsuraku Reijou no Oki ni Mesu Mama: Konyaku Haki Sareta node Houseki Kanteishi to Shite Dokuritsu Shimasu",
-        "title_native": "没落令嬢のお気に召すまま　～婚約破棄されたので宝石鑑定士として独立します～",
-        "format": "NOVEL",
-        "episodes": null,
-        "chapters": null,
-        "status": "RELEASING",
-        "score": null,
-        "anilist_score": null,
-        "studio_or_author": "Yuto Yotsuba",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221262-tkFhiP5s72aj.jpg",
-        "genres": [
-          "Drama",
-          "Fantasy",
-          "Romance"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/manga/221262",
-        "mal_url": null,
-        "trailer_url": null,
-        "description": null
-      }
     },
     {
       "id": "d4435a23ec4736886283c65a0258e29a",
