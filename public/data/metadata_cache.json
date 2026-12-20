@@ -958,6 +958,28 @@
       "missing": [
         "mal_score"
       ],
+      "attempts": 2,
+      "exhausted": false
+    },
+    "al:177704": {
+      "title": "MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon Divine Visionary Final Exam Arc",
+      "category": "anime",
+      "anilist_id": 177704,
+      "mal_id": 58934,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 2,
+      "exhausted": false
+    },
+    "al:204429": {
+      "title": "Chainsaw Man: Shikaku-hen",
+      "category": "manga",
+      "anilist_id": 204429,
+      "mal_id": 63143,
+      "missing": [
+        "mal_score"
+      ],
       "attempts": 1,
       "exhausted": false
     }
