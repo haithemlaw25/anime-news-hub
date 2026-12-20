@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T17:45:50Z",
+  "last_updated": "2026-12-20T18:31:07Z",
   "articles": [
     {
       "id": "dd5f7ae4b1a4c1b85cc2deaf288ac75e",
@@ -466,7 +466,7 @@
         "score": null,
         "anilist_score": null,
         "studio_or_author": "Seven Arcs",
-        "cover_image": "https://cdn.myanimelist.net/images/anime/1365/162074l.webp",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1365/162074l.jpg",
         "genres": [
           "Romance",
           "School",
@@ -5360,8 +5360,7 @@
       "summary_ar": "Raven of the Inner Palace (رواية خفيفة) Seven Seas Entertainment",
       "youtube_id": null,
       "genres": [
-        "Fantasy",
-        "Adventure"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -5403,8 +5402,28 @@
       "summary_ar": "Book Lout of Count’s Family (رواية) Vol. 10 Seven Seas Entertainment",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Romance",
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "5fcde596ea834165356c8aed61fbd141",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcGstaFNDMmptZXdXbUtZNWJZbEg0LTV6TTY0U1Zfa1lWRDNfTVVvT3VmTUJ0RjRtRjNGSk5nbjhyVk1abTY4ajVmWEdrby1zb240NDdzamFXbEhvUjBCOVU4QlJ1R2ZCRGtCYWpSWTRWY2MwUEcybFRMSEhqZzBjd3V5MjJreHh3RS11UzQxaEtpQS1OWHFFdjVxbUczUQ?oc=5",
+      "source": "Seven Seas Entertainment",
+      "category": "donghua",
+      "published_at": "2026-12-18T08:00:00Z",
+      "published_epoch": 1797580800,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiM4YjVjZjYiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjOGI1Y2Y2IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzhiNWNmNiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5ET05HSFVBPC90ZXh0Pjx0ZXh0IHg9IjQwMCIgeT0iMjc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgbGV0dGVyLXNwYWNpbmc9IjIiPk9UQUtVIE5FV1MgSFVCPC90ZXh0Pjwvc3ZnPg==",
+      "title_original": "Series Grandmaster of Demonic Cultivation: Mo Dao Zu Shi (Novel) - Seven Seas Entertainment",
+      "summary_original": "Series Grandmaster of Demonic Cultivation: Mo Dao Zu Shi (Novel) Seven Seas Entertainment",
+      "title_ar": "سلسلة Grandmaster of Demonic Cultivation: Mo Dao Zu Shi (رواية) - Seven Seas Entertainment",
+      "summary_ar": "تُعلن Seven Seas Entertainment عن إصدار سلسلة Grandmaster of Demonic Cultivation: Mo Dao Zu Shi (رواية).",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy",
         "Drama"
       ],
       "score": null,
@@ -6117,27 +6136,6 @@
       "summary_original": "They Betrayed His Father, But His Revenge Is Only Beginning | Manhwa Recap YouTube",
       "title_ar": "خيانة والده، لكن انتقامه لم يبدَء بعد | ملخص مانهاو - YouTube",
       "summary_ar": "يُقدّم فيديو على YouTube ملخّصًا للمانهاو الذي يتناول خيانة الأب وبدء انتقام البطل.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "9888f012e55b66c738f60f9d58a2d9c5",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdGY3TEl0dVpua0F5MnlDc1dYd0ZHaHFfLXFQcUFFZ2J0QzUxN3lLSkxkZ1pUcFBPSjhzZEFtdGFBYTNKaW1TcHM1cHdxVkhTV0RjRGkxREFGdm1OS0NWRGtSaFFVMThoSGNMTXVyNmJfSXBZdjBYS2tFODEwNE1MRDM2emgzYUtndm9pZ0lGYzczUHZsRFZqYWJGWHlyd282NTNfbW9aX2gxQkFlNmNOOGhTaVAwZTM4dGY0NFRqTmJ5ZGlfMElrM2xyUzNyZGdGb3hCNVl1cXZpdk0?oc=5",
-      "source": "ANN Manga",
-      "category": "anime",
-      "published_at": "2026-12-17T18:30:00Z",
-      "published_epoch": 1797532200,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Fatal Fury City of the Wolves Game's New Animated Trailer by Masami Ōbari Features Reina - Anime News Network",
-      "summary_original": "Fatal Fury City of the Wolves Game's New Animated Trailer by Masami Ōbari Features Reina Anime News Network",
-      "title_ar": "عرض ترويجي أنمي جديد للعبة Fatal Fury: City of the Wolves من إخراج Masami Ōbari يركز على شخصية Reina",
-      "summary_ar": "كشفت شبكة Anime News Network عن عرض ترويجي أنمي جديد للعبة Fatal Fury: City of the Wolves من إخراج Masami Ōbari، حيث يسلط الضوء على شخصية Reina.",
       "youtube_id": null,
       "genres": [
         "Action"
