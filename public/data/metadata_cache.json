@@ -947,16 +947,16 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
-    "al:176276": {
-      "title": "Chained Soldier Season 2",
+    "al:198966": {
+      "title": "DAN DA DAN Season 3",
       "category": "anime",
-      "anilist_id": 176276,
-      "mal_id": 58505,
+      "anilist_id": 198966,
+      "mal_id": 62516,
       "missing": [
-        "description"
+        "mal_score"
       ],
       "attempts": 1,
       "exhausted": false

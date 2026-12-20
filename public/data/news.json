@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T14:48:54Z",
+  "last_updated": "2026-12-20T15:03:56Z",
   "articles": [
     {
       "id": "8b41165c3392b5bc4e405c7cf7f5c628",
@@ -1883,8 +1883,7 @@
       "summary_ar": "اقرأ دليل باي للبقاء على قيد الحياة :: الحلقة الأخيرة (نوعاً ما xD) | مجتمع Tapas tapas.io",
       "youtube_id": null,
       "genres": [
-        "Slice of Life",
-        "Comedy"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -2253,42 +2252,52 @@
       "category": "anime",
       "published_at": "2026-12-20T04:58:00Z",
       "published_epoch": 1797742680,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214650-yjbJc0iQkJIW.jpg",
       "title_original": "Chained Soldier Season 3 Anime Casts Yui Ishikawa as Waruwala Piripenko - Crunchyroll",
       "summary_original": "Chained Soldier Season 3 Anime Casts Yui Ishikawa as Waruwala Piripenko Crunchyroll",
       "title_ar": "مسلسل الأنمي «Chained Soldier» في موسمه الثالث يختار يوي إيشيكاوا لتجسيد شخصية واروالا بيريبينكو - Crunchyroll",
       "summary_ar": "مسلسل الأنمي «Chained Soldier» في موسمه الثالث يختار يوي إيشيكاوا لتجسيد شخصية واروالا بيريبينكو - Crunchyroll",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy"
       ],
       "score": null,
-      "isNSFW": false,
-      "is_adult": false,
+      "isNSFW": true,
+      "is_adult": true,
       "work_info": {
-        "anilist_id": 176276,
-        "mal_id": 58505,
-        "title_en": "Chained Soldier Season 2",
-        "title_romaji": "Mato Seihei no Slave 2",
-        "title_native": "魔都精兵のスレイブ2",
+        "anilist_id": 214650,
+        "mal_id": 64726,
+        "title_en": null,
+        "title_romaji": "Mato Seihei no Slave 3",
+        "title_native": "魔都精兵のスレイブ",
         "format": "TV",
         "episodes": null,
         "chapters": null,
-        "status": "FINISHED",
+        "status": "NOT_YET_RELEASED",
         "score": null,
         "anilist_score": null,
-        "studio_or_author": null,
-        "cover_image": null,
-        "genres": [],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/anime/176276",
-        "mal_url": "https://myanimelist.net/anime/58505",
-        "trailer_url": null,
-        "description": null,
-        "match_confidence": 0.5,
+        "studio_or_author": "Takahiro",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214650-yjbJc0iQkJIW.jpg",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Drama",
+          "Ecchi",
+          "Fantasy",
+          "Romance"
+        ],
+        "is_adult": true,
+        "anilist_url": "https://anilist.co/anime/214650",
+        "mal_url": "https://myanimelist.net/anime/64726",
+        "trailer_url": "https://www.youtube.com/watch?v=m-gn28edpIc",
+        "description": "The third season of Mato Seihei no Slave .",
+        "match_confidence": 0.32,
         "status_verified": false,
         "trailer_verified": false,
-        "mal_score": 7.5
+        "description_ar": "الموسم الثالث من أنمي ماتو سيهاي نو سلايف."
       }
     },
     {
@@ -2326,12 +2335,46 @@
       "summary_ar": "كشف الموسم الثالث من دانت دان صورة جديدة وتحديد موعد الإصدار في يوليو 2027، مع تفاصيل حول التصميم الجديد للبطاقات والملصقات.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Action",
+        "Comedy",
+        "Drama",
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 198966,
+        "mal_id": 62516,
+        "title_en": "DAN DA DAN Season 3",
+        "title_romaji": "Dandadan 3rd Season",
+        "title_native": "ダンダダン 第3期",
+        "format": "TV",
+        "episodes": null,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Science SARU",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198966-haEbqTzCjuim.jpg",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Drama",
+          "Fantasy",
+          "Sci-Fi",
+          "Supernatural"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/198966",
+        "mal_url": "https://myanimelist.net/anime/62516",
+        "trailer_url": null,
+        "description": "The third season of Dandadan .",
+        "match_confidence": 0.85,
+        "status_verified": true,
+        "trailer_verified": false,
+        "description_ar": "الموسم الثالث من أنمي دان دان دان."
+      }
     },
     {
       "id": "ea50a4d27f6b7cf82a0b01cb0802c0bd",
@@ -4623,6 +4666,27 @@
       "work_info": null
     },
     {
+      "id": "964742f85e735e57d47e709c7e5c9c96",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50SXp0U09WLXg0X20yb3d6SjBYb0NyNGR6amg1aXZUNUlrTkZ3VGY1M2lGd2s0azl4M2NRanVRRGo1Ni1qWDRmY1RaSDlxZmJGUzAxckFoVGVHSG5PTGc?oc=5",
+      "source": "Seven Seas Entertainment",
+      "category": "novel",
+      "published_at": "2026-12-18T08:00:00Z",
+      "published_epoch": 1797580800,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Series: Imprint (Danmei) - Seven Seas Entertainment",
+      "summary_original": "Series: Imprint (Danmei) Seven Seas Entertainment",
+      "title_ar": "سلسلة: Imprint (دانمي) - Seven Seas Entertainment",
+      "summary_ar": "سلسلة: Imprint (دانمي) - Seven Seas Entertainment",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "04112ffd8881c21ce5d39c2de4a9121a",
       "url": "https://anilist.co/manga/221275",
       "source": "AniList Manhwa Releases",
@@ -5734,27 +5798,6 @@
         "description": "When you're the infamous prodigy hitman known only as “Fable,” many things come easy. Being a normal person, however, isn't one of them. In fact, being told that he can't kill anyone for a while may just be the hardest job Fable’s ever taken... (Source: Kodansha USA)",
         "description_ar": "عندما تكون القاتل المأجور سيئ السمعة والمعروف باسم \"Fable\"، فإن العديد من الأشياء تأتي بسهولة. لكن كونك شخصًا عاديًا ليس واحدًا منهم. في الواقع، قد يكون إخباره بأنه لا يستطيع قتل أي شخص لفترة من الوقت هو أصعب مهمة قام بها Fable على الإطلاق... (المصدر: Kodansha USA)"
       }
-    },
-    {
-      "id": "a29ca3c83c4023e7989789997271c8d4",
-      "url": "https://www.animenewsnetwork.com/this-week-in-anime/2026-12-17/.244858",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-17T15:00:00Z",
-      "published_epoch": 1797519600,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG0/cms/this-week-in-anime/244858/sylvia27.jpg",
-      "title_original": "This Week in Anime - Wizards 'n' Shit",
-      "summary_original": "Why watch that one boy wizard with the scar when you could watch anime?",
-      "title_ar": "هذا الأسبوع في الأنمي - Wizards 'n' Shit",
-      "summary_ar": "لماذا تشاهد ذلك الساحر الصبي ذو الندبة بينما يمكنك مشاهدة الأنمي؟",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
     },
     {
       "id": "d4435a23ec4736886283c65a0258e29a",
