@@ -2391,8 +2391,7 @@ def main() -> None:
 
     save_poster_cache(poster_cache)
 
-    if False:
-        repair_suspicious_work_info(sorted_articles, max_repairs=12)
+    repair_suspicious_work_info(sorted_articles, max_repairs=12)
 
     if False:
         translate_work_descriptions(sorted_articles, groq_api_key=groq_api_key)
