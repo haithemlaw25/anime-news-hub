@@ -1211,14 +1211,22 @@ def fetch_anilist_metadata_batch(
     return results
 
 
+_JIKAN_FAILS = 0
+_JIKAN_TRIPPED = False
+
+
 def _request_with_retry(
     url: str,
     *,
     params: dict[str, Any] | None = None,
-    timeout: int = 8,
-    max_retries: int = 2,
+    timeout: int = 4,
+    max_retries: int = 1,
 ) -> requests.Response | None:
-    """Perform a GET request with 8s timeout and exponential backoff (2s, 4s) on timeout, 429, or 5xx."""
+    """Perform a GET request with 4s timeout, retry once, and trip Jikan after 2 consecutive failures."""
+    global _JIKAN_FAILS, _JIKAN_TRIPPED
+    is_jikan = "api.jikan.moe" in url
+    if is_jikan and _JIKAN_TRIPPED:
+        return None
     for attempt in range(max_retries + 1):
         try:
             resp = requests.get(
@@ -1228,14 +1236,28 @@ def _request_with_retry(
                 timeout=timeout,
             )
             if resp.status_code == 429 or 500 <= resp.status_code < 600:
+                if is_jikan:
+                    _JIKAN_FAILS += 1
+                    if _JIKAN_FAILS >= 2:
+                        _JIKAN_TRIPPED = True
+                        logger.warning("Jikan circuit breaker OPEN after %d failures (HTTP %d)", _JIKAN_FAILS, resp.status_code)
+                        return None
                 if attempt < max_retries:
                     delay = 2 ** (attempt + 1)
                     logger.debug("HTTP %d from %s; retrying in %ds", resp.status_code, url, delay)
                     time.sleep(delay)
                     continue
                 return None
+            if is_jikan:
+                _JIKAN_FAILS = 0
             return resp
         except (requests.Timeout, requests.ConnectionError, requests.RequestException) as exc:
+            if is_jikan:
+                _JIKAN_FAILS += 1
+                if _JIKAN_FAILS >= 2:
+                    _JIKAN_TRIPPED = True
+                    logger.warning("Jikan circuit breaker OPEN after %d failures (%s)", _JIKAN_FAILS, exc)
+                    return None
             if attempt < max_retries:
                 delay = 2 ** (attempt + 1)
                 logger.debug("Request error for %s (%s); retrying in %ds", url, exc, delay)
@@ -1398,13 +1420,15 @@ def _enrich_all_ratings(
     omdb_cache: dict[str, dict[str, Any]],
     *,
     media_type: str | None = None,
+    anilist_tried: bool = False,
+    jikan_tried: bool = False,
 ) -> tuple[bool, str | None]:
     """Populate anilist_score, mal_score, and imdb_score together without overwriting >0 scores."""
     omdb_dirty = False
     jikan_status: str | None = None
     wi_type = _infer_media_kind(category, wi.get("format"), wi.get("anilist_url") or wi.get("mal_url"), media_type)
 
-    if wi.get("anilist_score") in (None, 0, 0.0) and (wi.get("anilist_id") or wi.get("mal_id")):
+    if not anilist_tried and wi.get("anilist_score") in (None, 0, 0.0) and (wi.get("anilist_id") or wi.get("mal_id")):
         al_meta = fetch_anilist_metadata(
             "",
             category=category,
@@ -1417,7 +1441,7 @@ def _enrich_all_ratings(
 
     if wi.get("mal_score") in (None, 0, 0.0):
         jikan_title = wi.get("title_en") or wi.get("title_romaji") or ""
-        if wi.get("mal_id") or jikan_title:
+        if not jikan_tried and (wi.get("mal_id") or jikan_title):
             jk_meta = fetch_jikan_metadata(
                 jikan_title,
                 category=category,
@@ -1693,7 +1717,9 @@ def resolve_official_metadata(cached_posters: dict[str, str], items: list[dict[s
                 media_type=media_type,
                 canonical_title=canonical_title if isinstance(canonical_title, str) else None,
             )
+            jikan_tried = False
             if not meta or not meta.get("image"):
+                jikan_tried = True
                 wi_mal_id = (meta.get("work_info") or {}).get("mal_id") if meta else None
                 jikan_meta = fetch_jikan_metadata(
                     title,
@@ -1714,7 +1740,7 @@ def resolve_official_metadata(cached_posters: dict[str, str], items: list[dict[s
                             _merge_work_info_non_destructive(meta["work_info"], jikan_meta["work_info"])
             if meta and meta.get("work_info"):
                 wi = meta["work_info"]
-                enrich_omdb_dirty, jk_status = _enrich_all_ratings(wi, category, omdb_cache, media_type=media_type)
+                enrich_omdb_dirty, jk_status = _enrich_all_ratings(wi, category, omdb_cache, media_type=media_type, anilist_tried=True, jikan_tried=jikan_tried)
                 if enrich_omdb_dirty:
                     omdb_dirty = True
                 verify_work_metadata(
