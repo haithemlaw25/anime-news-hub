@@ -168,11 +168,11 @@ def extract_month(article: dict[str, Any]) -> str:
     published_at = str(article.get("published_at") or "").strip()
     if len(published_at) >= 7:
         candidate = published_at[:7]
-        if _MONTH_PATTERN.match(candidate):
+        if _MONTH_PATTERN.match(candidate) and candidate >= "2000-01":
             return candidate
 
     epoch = article.get("published_epoch")
-    if isinstance(epoch, (int, float)) and epoch > 0:
+    if isinstance(epoch, (int, float)) and epoch >= 946684800:
         return datetime.fromtimestamp(epoch, tz=timezone.utc).strftime("%Y-%m")
 
     return datetime.now(timezone.utc).strftime("%Y-%m")
