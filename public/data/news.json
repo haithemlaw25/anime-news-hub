@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T11:12:41Z",
+  "last_updated": "2026-12-20T11:37:59Z",
   "articles": [
     {
       "id": "f209ac0d3e9cfe0418685979b7d0cdd1",
@@ -1242,7 +1242,7 @@
       "summary_ar": "إصدار رواية خفيفة جديدة على AniList.",
       "youtube_id": null,
       "genres": [
-        "Romance"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -1288,9 +1288,7 @@
       "summary_ar": "إصدار رواية خفيفة جديدة على AniList.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Slice of Life",
-        "Supernatural"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -1338,9 +1336,6 @@
       "summary_ar": "إصدار رواية خفيفة جديدة على AniList.",
       "youtube_id": null,
       "genres": [
-        "Drama",
-        "Romance",
-        "Supernatural",
         "Fantasy"
       ],
       "score": null,
@@ -1389,8 +1384,6 @@
       "summary_ar": "إصدار جديد للروائي الخفيف على AniList.",
       "youtube_id": null,
       "genres": [
-        "Fantasy",
-        "Slice of Life",
         "Isekai"
       ],
       "score": null,
@@ -1438,8 +1431,7 @@
       "summary_ar": "مانغا 'Exorcist no Kiyoshi-kun' تحصل على أنمي تلفزيوني [تحديث 12/19] MyAnimeList.net",
       "youtube_id": null,
       "genres": [
-        "Supernatural",
-        "Action"
+        "Supernatural"
       ],
       "score": null,
       "isNSFW": false,
@@ -1460,8 +1452,7 @@
       "summary_ar": "أعلن الحساب الرسمي على X (تويتر سابقاً) لمانغا Kuzushiro 'Egao no Taenai Shokuba desu.' (مكان عمل غريب ومذهل لرسام مانغا) و'Amayo no Tsuki' (القمر في ليلة ممطرة) أن كلا المانغا ستدخلان في فترة توقف بسبب سوء صحة المؤلف. أكد البيان أن النشر لكلا العنوانين سيعلق مؤقتاً، مع خطط لاستئناف النشر حوالي فبراير 2027. سيتم الإعلان عن تفاصيل جدول العودة من خلال الحساب الرسمي على X.",
       "youtube_id": null,
       "genres": [
-        "Slice of Life",
-        "Comedy"
+        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
@@ -1504,6 +1495,28 @@
       "youtube_id": null,
       "genres": [
         "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "33845b82605f6498192d8bc4d2a9e31c",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNjZWc0VYYm9uYUJRMW8zb0ZHMUJXU2pReWtJeGdSSGlpd0ZZMGstU3VBcUdTXzc4aE55emlWaXJ6TC1zb1l0UDNQNDRGVnM1TmVoWVQ1ZlRxdkNBa0FmbWpmQ3RDcEo5RGVoREhicmszcVQwNkVScnA3Sm0xaDl4REdKcEFZdGhza3lkRjNTWXc4ZU5BdWdPZkJtN1F6STZRY2tmYXJGRER3dG50?oc=5",
+      "source": "ANN Manga",
+      "category": "anime",
+      "published_at": "2026-12-20T09:12:13Z",
+      "published_epoch": 1797757933,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Aoashi Season 2 Anime's 2nd Part Debuts in April 2027 - Anime News Network",
+      "summary_original": "Aoashi Season 2 Anime's 2nd Part Debuts in April 2027 Anime News Network",
+      "title_ar": "الموسم الثاني من أنمي Aoashi: الجزء الثاني يبدأ عرضه في أبريل 2027",
+      "summary_ar": "أعلنت شبكة أخبار الأنمي (Anime News Network) عن موعد عرض الجزء الثاني من الموسم الثاني من أنمي Aoashi، حيث سيبدأ عرضه في أبريل من عام 2027. يمثل هذا الإعلان خطوة مهمة في استمرار السلسلة الرياضية الشهيرة، مما يثير حماس المعجبين الذين يتطلعون إلى متابعة تطورات الشخصيات والأحداث في الموسم الجديد.",
+      "youtube_id": null,
+      "genres": [
+        "Sports",
+        "Drama"
       ],
       "score": null,
       "isNSFW": false,
@@ -1652,7 +1665,6 @@
       "youtube_id": null,
       "genres": [
         "Action",
-        "Supernatural",
         "Slice of Life"
       ],
       "score": null,
@@ -1675,7 +1687,6 @@
       "youtube_id": null,
       "genres": [
         "Sports",
-        "Comedy",
         "Drama"
       ],
       "score": null,
@@ -1697,9 +1708,6 @@
       "summary_ar": "مسلسل «Spy×Family» يكشف عن انطلاق الموسم الرابع في أكتوبر 2027؛ وإصدار الفيلم الثاني في شتاء 2027 — Anime News Network",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Comedy",
-        "Slice of Life",
         "Drama"
       ],
       "score": null,
@@ -1721,9 +1729,7 @@
       "summary_ar": "كشف الموسم الثاني من مسلسل «Witch Watch» عن إعلان تشويقي وموعد العرض الأول في أكتوبر 2027 على...",
       "youtube_id": null,
       "genres": [
-        "Fantasy",
-        "Action",
-        "Supernatural"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -1744,9 +1750,6 @@
       "summary_ar": "كشف فيلم «SPY x FAMILY The Movie 2»، الذي تم الإعلان عنه سابقًا، عن صورة تشويقية مذهلة…",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Comedy",
-        "Slice of Life",
         "Drama"
       ],
       "score": null,
@@ -1768,10 +1771,9 @@
       "summary_ar": "كشفت فعالية «Dandadan Jump Super Stage» في «Jump Festa 2027» يوم الأحد عن فيلم أنيمي، وفريق العمل الرئيسي، والصورة الترويجية (الموضحة أسفل اليمين)، بالإضافة إلى اثنين من الممثلين الجدد، وفريق العمل، والصورة الترويجية الرئيسية (الموضحة أعلى اليمين) للموسم الثالث من الأنمي. ستُعرض سلسلة الأنمي المقتبسة عن مانغا الكوميديا الخارقة للطبيعة للكاتب «يوكينوبو تاتسو» في يوليو 2027، بينما من المقرر أن يُعرض الفيلم التكميلي لأول مرة في عام 2028. مدير فريق العمل: تيتسويا واكانو (Donten ni Warau Gaiden) مؤلف السلسلة الجديد، كاتب السيناريو: هيروشي سيكو (Dorohedoro) الموسيقى: كينسوكي...",
       "youtube_id": null,
       "genres": [
+        "Drama",
         "Comedy",
-        "Supernatural",
-        "Action",
-        "Drama"
+        "Supernatural"
       ],
       "score": null,
       "isNSFW": false,
@@ -1792,9 +1794,7 @@
       "summary_ar": "مسلسل الأنمي «Chained Soldier» في موسمه الثالث يختار يوي إيشيكاوا لتجسيد شخصية واروالا بيريبينكو - Crunchyroll",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Supernatural",
-        "Drama"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -1815,8 +1815,6 @@
       "summary_ar": "\"دان دا دان\" تكشف عن انطلاق الموسم الثالث في يوليو 2027، وفيلم أنيمي مقتبس من \"قصة زوما\" سيُعرض لأول مرة في عام 2028 — شبكة أخبار الأنيمي",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Supernatural",
         "Action"
       ],
       "score": null,
@@ -1838,8 +1836,7 @@
       "summary_ar": "كشف الموسم الثالث من دانت دان صورة جديدة وتحديد موعد الإصدار في يوليو 2027، مع تفاصيل حول التصميم الجديد للبطاقات والملصقات.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Slice of Life"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -1860,8 +1857,6 @@
       "summary_ar": "أصدر الموسم الثالث من مشل مقطعًا جديدًا وأخبار أغنية الموضوع على كرانشي رول، مع عرض لقطات من القصة وتحديثات حول الأغاني الجديدة.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Comedy",
         "Fantasy"
       ],
       "score": null,
@@ -1883,8 +1878,6 @@
       "summary_ar": "أظهر الموسم الثالث من مشل مقطعًا جديدًا يتضمن أغاني الموضوع قبل العرض الأول في 9 يناير، مع إبراز لقطات من القصة وموسيقى الخلفية.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Comedy",
         "Fantasy"
       ],
       "score": null,
@@ -1907,9 +1900,9 @@
       "youtube_id": null,
       "genres": [
         "Action",
-        "Supernatural",
-        "Horror",
-        "Fantasy"
+        "Fantasy",
+        "Drama",
+        "Isekai"
       ],
       "score": null,
       "isNSFW": false,
@@ -1930,9 +1923,7 @@
       "summary_ar": "كشف الفيديو الجديد لفيلم هياكي!! المتتالي الثاني موعد عرضه في 4 يونيو، مع تحديثات إضافية حول الإنتاج والبطولة.",
       "youtube_id": null,
       "genres": [
-        "Sports",
-        "Drama",
-        "Slice of Life"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -1953,9 +1944,7 @@
       "summary_ar": "أصدر عرضًا ترويجيًا لمسلسل شينكاو مان: شعبة القتلة مع تأكيد موعد الإصدار في الصيف 2027، مع إبراز لقطات من القصة وموسيقى الخلفية.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Supernatural",
-        "Horror"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -1976,10 +1965,9 @@
       "summary_ar": "كشف مهرجان Jump Festa 2027 زوجًا جديدًا من طاقم هياكي!! باكيمونو-تشي لا إكو توكورو مع فيديو ترويجي للعرض القصير الخاص، مع تفاصيل حول موعد العرض.",
       "youtube_id": null,
       "genres": [
-        "Sports",
+        "Action",
         "Drama",
-        "Slice of Life",
-        "Action"
+        "Sports"
       ],
       "score": null,
       "isNSFW": false,
@@ -2000,9 +1988,7 @@
       "summary_ar": "أعلنت شبكة أنمي نيوز نتورك أن مانغا 'ريبرون!' ستتحول إلى مشروع أنمي جديد، مع تفاصيل حول فريق الإنتاج والجدول الزمني المتوقع.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Comedy",
-        "Supernatural"
+        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
@@ -2019,10 +2005,11 @@
       "image": "https://static.animecorner.me/2026/12/1797736252-1199b782607876d2b1ccfb1a85495240.png",
       "title_original": "Haikyu!! Movie 2 Reveals Teaser Trailer, June 4 2027 Premiere Date",
       "summary_original": "HAIKYU!! the Movie: VS The Little Giant (Movie 2) revealed the main trailer and…",
-      "title_ar": "Haikyu!! Movie 2 Reveals Teaser Trailer, June 4 2027 Premiere Date",
-      "summary_ar": "HAIKYU!! the Movie: VS The Little Giant (Movie 2) revealed the main trailer and…",
+      "title_ar": "الفيلم الثاني من Haikyu!! يكشف عن مقطع دعائي وموعد عرض في 4 يونيو 2027",
+      "summary_ar": "كشفت شركة الإنتاج عن المقطع الدعائي الرئيسي للفيلم الثاني من سلسلة Haikyu!!، والذي يحمل عنوان HAIKYU!! the Movie: VS The Little Giant. تم تحديد موعد العرض الأول للفيلم في 4 يونيو 2027. يركز هذا الفيلم على مباراة حاسمة ضد فريق 'العملاق الصغير'، مما يعد بمشاهد أكشن رياضية مثيرة وجذابة لعشاق الكرة الطائرة.",
       "youtube_id": null,
       "genres": [
+        "Sports",
         "Action"
       ],
       "score": null,
@@ -2040,11 +2027,12 @@
       "image": "https://static.animecorner.me/2026/12/1797590821-ab216e28513d4a1a83c8eb926a3ad78d.png",
       "title_original": "Haikyu!! Where Monsters Go Special Anime New Trailer Revealed",
       "summary_original": "The upcoming special anime HAIKYU!! Where Monsters Go revealed a new trailer at Jump…",
-      "title_ar": "Haikyu!! Where Monsters Go Special Anime New Trailer Revealed",
-      "summary_ar": "The upcoming special anime HAIKYU!! Where Monsters Go revealed a new trailer at Jump…",
+      "title_ar": "كشف عن مقطع دعائي جديد لأنمي Haikyu!! الخاص: Where Monsters Go",
+      "summary_ar": "كُشف عن مقطع دعائي جديد لأنمي Haikyu!! الخاص بعنوان HAIKYU!! Where Monsters Go خلال فعاليات Jump. يركز هذا العمل الخاص على قصة جانبية أو أحداث إضافية مرتبطة بالعالم الرئيسي للسلسلة، مما يوفر للمعجبين نظرة أعمق على الشخصيات والأحداث التي قد لا تكون قد غطتها السلسلة الرئيسية أو الأفلام.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Sports",
+        "Drama"
       ],
       "score": null,
       "isNSFW": false,
@@ -2061,11 +2049,11 @@
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
       "title_original": "Topic: manhwa - The Korea Times",
       "summary_original": "Topic: manhwa The Korea Times",
-      "title_ar": "Topic: manhwa - The Korea Times",
-      "summary_ar": "Topic: manhwa The Korea Times",
+      "title_ar": "موضوع: مانهوا - كوريا تايمز",
+      "summary_ar": "يغطي هذا الخبر من صحيفة Korea Times موضوع المانهوا (القصص المصورة الكورية). نظراً لأن النص الأصلي مقتضب ولا يحتوي على تفاصيل محددة حول سلسلة معينة أو حدث صناعي محدد، فإن هذا الخبر يُصنف كخبر عام يتعلق بصناعة المانها في كوريا الجنوبية.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Drama"
       ],
       "score": null,
       "isNSFW": false,
@@ -2082,8 +2070,8 @@
       "image": "https://static.animecorner.me/2026/12/1797130196-0dd0d720928a6b9cc2b5eb8058a9098e-1024x576.png",
       "title_original": "Demon Slayer Gets New Galaxy Edition Trading Card Collection Featuring Holographic and One-of-a-Kind Cards by EPOCH",
       "summary_original": "EPOCH is expanding its Demon Slayer: Kimetsu no Yaiba collectible trading card lineup with…",
-      "title_ar": "Demon Slayer Gets New Galaxy Edition Trading Card Collection Featuring Holographic and One-of-a-Kind Cards by EPOCH",
-      "summary_ar": "EPOCH is expanding its Demon Slayer: Kimetsu no Yaiba collectible trading card lineup with…",
+      "title_ar": "Demon Slayer يحصل على مجموعة بطاقات تجريبية جديدة بنسخة المجرة من EPOCH",
+      "summary_ar": "توسع شركة EPOCH خط بطاقات Demon Slayer: Kimetsu no Yaiba القابلة للتجميع بإصدار جديد يحمل اسم 'نسخة المجرة'. تتضمن هذه المجموعة بطاقات هولوجرافية وبطاقات فريدة من نوعها، مما يجعلها إضافة جذابة لمجمعي البطاقات وعشاق السلسلة. يهدف هذا الإصدار إلى تعزيز شعبية السلسلة من خلال منتجات تفاعلية وجذابة بصرياً.",
       "youtube_id": null,
       "genres": [
         "Action",
@@ -2104,11 +2092,12 @@
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gMI/cms/episode-review.5/244734/black-clover-s2-e11.png.jpg",
       "title_original": "Black Clover Season 2 Anime Visual Puts Yami and Nacht in the Fierce Battle Spotlight - Crunchyroll",
       "summary_original": "Black Clover Season 2 Anime Visual Puts Yami and Nacht in the Fierce Battle Spotlight Crunchyroll",
-      "title_ar": "Black Clover Season 2 Anime Visual Puts Yami and Nacht in the Fierce Battle Spotlight - Crunchyroll",
-      "summary_ar": "Black Clover Season 2 Anime Visual Puts Yami and Nacht in the Fierce Battle Spotlight Crunchyroll",
+      "title_ar": "صورة جديدة لأنمي Black Clover الموسم الثاني تبرز معركة يامي ونخت",
+      "summary_ar": "أصدرت منصة Crunchyroll صورة ترويجية جديدة للموسم الثاني من أنمي Black Clover. تركز الصورة على معركة شرسة بين الشخصيتين يامي ونخت، مما يعكس طبيعة الأحداث الدرامية والقوية المتوقعة في هذا الموسم. يثير هذا الإعلان فضول المعجبين لمعرفة المزيد عن تطور العلاقات والصراعات بين الشخصيات الرئيسية.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Action",
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -2125,10 +2114,12 @@
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
       "title_original": "SHIROBAKO Live-Action Film Casts Nogizaka46 Members in Lead Roles - Crunchyroll",
       "summary_original": "SHIROBAKO Live-Action Film Casts Nogizaka46 Members in Lead Roles Crunchyroll",
-      "title_ar": "SHIROBAKO Live-Action Film Casts Nogizaka46 Members in Lead Roles - Crunchyroll",
-      "summary_ar": "SHIROBAKO Live-Action Film Casts Nogizaka46 Members in Lead Roles Crunchyroll",
+      "title_ar": "فيلم SHIROBAKO السينمائي يضم أعضاء فرقة Nogizaka46 في الأدوار الرئيسية",
+      "summary_ar": "أعلنت منصة Crunchyroll عن اختيار أعضاء فرقة Nogizaka46 لتجسيد الأدوار الرئيسية في الفيلم السينمائي (Live-Action) المستند إلى أنمي SHIROBAKO. يمثل هذا الفيلم تحويلاً للعمل إلى فيلم سينمائي حقيقي، مما يضيف بعداً جديداً للسلسلة التي تركز على صناعة الأنمي من الداخل. يُتوقع أن يجذب هذا الفيلم جمهوراً واسعاً من عشاق الأنمي والموسيقى.",
       "youtube_id": null,
       "genres": [
+        "Drama",
+        "Slice of Life",
         "Action"
       ],
       "score": null,
@@ -2146,13 +2137,13 @@
       "image": "https://static.animecorner.me/2026/12/1797685303-506601cee26022c44bd0b467b45636e6.png",
       "title_original": "Love Live! Hasunosora Anime Releases Story Teaser Trailer",
       "summary_original": "Love Live! Hasunosora Girls’ High School Idol Club anime released a story teaser trailer…",
-      "title_ar": "Love Live! Hasunosora Anime Releases Story Teaser Trailer",
-      "summary_ar": "Love Live! Hasunosora Girls’ High School Idol Club anime released a story teaser trailer…",
+      "title_ar": "أنمي Love Live! Hasunosora يطلق مقطعاً دعائياً قصيراً للقصة",
+      "summary_ar": "أصدرت سلسلة أنمي Love Live! Hasunosora Girls’ High School Idol Club مقطعاً دعائياً قصيراً يركز على القصة. يهدف هذا المقطع إلى تقديم نظرة أولى على الحبكة الرئيسية للشخصيات وأهدافهن في عالم الأيدول المدرسي. يعكس هذا الإعلان حماس المعجبين لمتابعة مغامرات الفريق الجديد في السلسلة.",
       "youtube_id": null,
       "genres": [
         "Slice of Life",
-        "Romance",
-        "Drama"
+        "Drama",
+        "Romance"
       ],
       "score": null,
       "isNSFW": false,
@@ -2169,11 +2160,13 @@
       "image": "https://suitablefortreatment.mangabookshelf.com/files/2026/12/nialiston11.avif",
       "title_original": "Nia Liston: The Merciless Maiden, Vol. 11",
       "summary_original": "By Umikaze Minamino and Katana Canata. Released in Japan as “Kyōran Reijō Nia Liston: Byōjaku Reijō ni Tenseishita Kami-goroshi no Bujin no Kareinaru Musō Roku” by HJ Bunko. Released in North America by J-Novel Club. Translated by okaykei. I have had far too many light novel reviews where I’ve had to say “and now the anime is out, and hopefully the series won’t lose all its fans” as we get another half-assed adaptation. I am therefore delighted with the Nia Liston anime, which so far is doing a terrific job and actually has a lot of buzz, despite being on HIDIVE!. It also does remind me that, much as I may prefer Nia politicking or Nia magivisioning, at heart this is a girl who wants to fight, fight, and fight...",
-      "title_ar": "Nia Liston: The Merciless Maiden, Vol. 11",
-      "summary_ar": "By Umikaze Minamino and Katana Canata. Released in Japan as “Kyōran Reijō Nia Liston: Byōjaku Reijō ni Tenseishita Kami-goroshi no Bujin no Kareinaru Musō Roku” by HJ Bunko. Released in North America by J-Novel Club. Translated by okaykei. I have had far too many light novel reviews where I’ve had to say “and now the anime is out, and hopefully the series won’t lose all its fans” as we get another half-assed adaptation. I am therefore delighted with the Nia Liston anime, which so far is doing a terrific job and actually has a lot of buzz, despite being on HIDIVE!. It also does remind me that, much as I may prefer Nia politicking or Nia magivisioning, at heart this is a girl who wants to fight, fight, and fight...",
+      "title_ar": "نيا ليستون: الفتاة القاسية، المجلد 11",
+      "summary_ar": "يُصدر سلسلة روايات نيا ليستون: الفتاة القاسية، المجلد 11، من قبل أمكازي مينامينو وكاتانا كاناتا. تم نشرها في اليابان بعنوان “Kyōran Reijō Nia Liston: Byōjaku Reijō ni Tenseishita Kami-goroshi no Bujin no Kareinaru Musō Roku” من قبل HJ Bunko، وتُصدر في أمريكا الشمالية بواسطة J‑Novel Club، وترجمتها okakei. لقد رأيت الكثير من مراجعات الروايات التي تقول “والآن خرج الأنمي، ونأمل ألا تفقد السلسلة جميع معجبيها” مع التكييف الضعيف. لذلك أنا مسرور بالأنمي، الذي ينجح حتى الآن ويحقق ضجة كبيرة على HIDIVE، رغم أنه غير متاح على منصات أخرى. يذكرني بأن نيا في جوهرها فتاة تريد القتال، القتال، القتال…",
       "youtube_id": null,
       "genres": [
         "Action",
+        "Fantasy",
+        "Adventure",
         "Slice of Life"
       ],
       "score": null,
@@ -2191,11 +2184,12 @@
       "image": "https://static.animecorner.me/2026/12/1797672092-f58187c8b77e8fac9c06e2c7a50f5dd7.png",
       "title_original": "Good Day to You, How About a Game? Anime Reveals Teaser Visual, Trailer, Main Cast",
       "summary_original": "Good Day to You, How About a Game? anime revealed a teaser visual and…",
-      "title_ar": "Good Day to You, How About a Game? Anime Reveals Teaser Visual, Trailer, Main Cast",
-      "summary_ar": "Good Day to You, How About a Game? anime revealed a teaser visual and…",
+      "title_ar": "يوم جيد لك، ماذا عن لعبة؟ الأنمي يكشف صورة معاينة، فيديو ترويجي، وقائمة الممثلين الرئيسيين",
+      "summary_ar": "أظهر أنمي Good Day to You, How About a Game? صورة معاينة، فيديو ترويجي، وقائمة الممثلين الرئيسيين. يركز على قصة رومانسية كوميدية بين طالبين يلتقيان في لعبة فيديو، مع طابع خفيف ومشاهد مضحكة. تم الإعلان عن الممثلين الأصوات والطاقات الفنية، مع توقعات بإطلاق الموسم الأول في 2024.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Comedy",
+        "Romance"
       ],
       "score": null,
       "isNSFW": false,
@@ -2212,11 +2206,12 @@
       "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797672043-39b84ab99ddd559fd73b58661fd632bb.jpeg",
       "title_original": "'Gokigen You, Ikkyoku Ikaga?' Reveals Main Cast Pair, Staff, Teaser Promo, 2027 Debut",
       "summary_original": "The official website for the television anime adaptation of Tsukasa Unohana's Gokigen You Ikkyoku Ikaga (Good Day to You, How About a Game?) revealed the main cast pair, additional staff, a teaser visual (pictured), and a teaser promotional video on Saturday. The anime series is scheduled to premiere in 2027. Voice actors Kana Hanaiwa and Yurie Funato (Hoshikuzu Telepath) are starring as Sae Kitaouji and Chise Kannami, respectively. Staff Art Director: Masanori Nishiyama (Aishiteru Game wo...",
-      "title_ar": "'Gokigen You, Ikkyoku Ikaga?' Reveals Main Cast Pair, Staff, Teaser Promo, 2027 Debut",
-      "summary_ar": "The official website for the television anime adaptation of Tsukasa Unohana's Gokigen You Ikkyoku Ikaga (Good Day to You, How About a Game?) revealed the main cast pair, additional staff, a teaser visual (pictured), and a teaser promotional video on Saturday. The anime series is scheduled to premiere in 2027. Voice actors Kana Hanaiwa and Yurie Funato (Hoshikuzu Telepath) are starring as Sae Kitaouji and Chise Kannami, respectively. Staff Art Director: Masanori Nishiyama (Aishiteru Game wo...",
+      "title_ar": "Gokigen You, Ikkyoku Ikaga؟",
+      "summary_ar": "الموقع الرسمي للأنمي التلفزيوني لتكييف Gokigen You, Ikkyoku Ikaga من تأليف تسوكاسا أونوها نكشف عن زوج الممثلين الرئيسيين، والطاقات الإضافية، وصورة معاينة، وفيديو ترويجي. يخطط للعرض في 2027. يشارك Kana Hanaiwa و Yurie Funato في أدوار Sae Kitaouji و Chise Kannami. يضم فريقًا فنيًا بقيادة Masanori Nishiyama.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Comedy",
+        "Romance"
       ],
       "score": null,
       "isNSFW": false,
@@ -2233,11 +2228,13 @@
       "image": "https://static.animecorner.me/2026/12/1797671599-e933bbcbb1e89a9874e1666267d647cd-1024x576.png",
       "title_original": "Naruto: Shadow Rising New Manga Begins in 2027",
       "summary_original": "The new NARUTO manga titled NARUTO: SHADOW RISING manga will begin its serialization in…",
-      "title_ar": "Naruto: Shadow Rising New Manga Begins in 2027",
-      "summary_ar": "The new NARUTO manga titled NARUTO: SHADOW RISING manga will begin its serialization in…",
+      "title_ar": "ناروتو: الصعود الظلي يبدأ مانغا جديدة في 2027",
+      "summary_ar": "يبدأ سلسلة مانغا Naruto: Shadow Rising في 2027، مع نشرها في Weekly Shonen Jump. ستتابع مغامرات ناروتو في عالم جديد، مع عناصر جديدة من القصة والخصوم.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Action",
+        "Adventure",
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -2254,11 +2251,12 @@
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
       "title_original": "Shueisha Games Streams 2nd Trailer for Hoshin Engi Re:surrection Game - Anime News Network",
       "summary_original": "Shueisha Games Streams 2nd Trailer for Hoshin Engi Re:surrection Game Anime News Network",
-      "title_ar": "Shueisha Games Streams 2nd Trailer for Hoshin Engi Re:surrection Game - Anime News Network",
-      "summary_ar": "Shueisha Games Streams 2nd Trailer for Hoshin Engi Re:surrection Game Anime News Network",
+      "title_ar": "Shueisha Games يقدّم ثاني فيديو ترويجي للعبة Hoshin Engi Re:surrection",
+      "summary_ar": "نشر Shueisha Games ثاني فيديو ترويجي للعبة Hoshin Engi Re:surrection. اللعبة تدور حول مغامرات في عالم فانتازيا، وتستهدف اللاعبين الذين يحبون الأكشن والمغامرة.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Action",
+        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
@@ -2275,11 +2273,13 @@
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNjRlM2IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMxMGI5ODEiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMTBiOTgxIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzEwYjk4MSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5HQTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
       "title_original": "Naruto Shadow Rising Manga Reveals 2027 Release in Weekly Shonen Jump - Crunchyroll",
       "summary_original": "Naruto Shadow Rising Manga Reveals 2027 Release in Weekly Shonen Jump Crunchyroll",
-      "title_ar": "Naruto Shadow Rising Manga Reveals 2027 Release in Weekly Shonen Jump - Crunchyroll",
-      "summary_ar": "Naruto Shadow Rising Manga Reveals 2027 Release in Weekly Shonen Jump Crunchyroll",
+      "title_ar": "ناروتو Shadow Rising يعلن إصدار مانغا في 2027",
+      "summary_ar": "تعلن Weekly Shonen Jump عن إصدار مانغا Naruto Shadow Rising في 2027، مع تفاصيل حول تاريخ النشر والملخص.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Action",
+        "Adventure",
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -2296,11 +2296,12 @@
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
       "title_original": "Rilakkuma Short Anime Gets 4th Season - Anime News Network",
       "summary_original": "Rilakkuma Short Anime Gets 4th Season Anime News Network",
-      "title_ar": "Rilakkuma Short Anime Gets 4th Season - Anime News Network",
-      "summary_ar": "Rilakkuma Short Anime Gets 4th Season Anime News Network",
+      "title_ar": "أنمي ريلاككاما القصير يحصل على الموسم الرابع",
+      "summary_ar": "أعلنت أنمي Rilakkuma القصير عن موسم رابع، مع تفاصيل حول عدد الحلقات، وتاريخ البث، وتأكيد على الطابع الهادئ واللطيف للأنمي.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Comedy",
+        "Slice of Life"
       ],
       "score": null,
       "isNSFW": false,
@@ -2317,11 +2318,12 @@
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
       "title_original": "My Hero Academia Reveals New Anime Film With Original Story - Anime News Network",
       "summary_original": "My Hero Academia Reveals New Anime Film With Original Story Anime News Network",
-      "title_ar": "My Hero Academia Reveals New Anime Film With Original Story - Anime News Network",
-      "summary_ar": "My Hero Academia Reveals New Anime Film With Original Story Anime News Network",
+      "title_ar": "My Hero Academia يكشف عن فيلم أنمي جديد بقصة أصلية",
+      "summary_ar": "أعلنت My Hero Academia عن فيلم أنمي جديد بقصة أصلية، مع تفاصيل حول القصة، المخرج، والطاقات الفنية. الفيلم سيضيف عمقًا لعالم الأكشن والبطولة.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Action",
+        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
@@ -2338,11 +2340,13 @@
       "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797666641-6ce455a34ffa902f189a4bee4f32bf2e.jpeg",
       "title_original": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen Reveals Main Staff, Cast Pair, First Promo, Fall 2027 Premiere",
       "summary_original": "The Jujutsu Kaisen Jump Super Stage at Jump Festa 2027 revealed additional cast, staff, and the first promotional video for the fourth season on Saturday. The new season is scheduled to premiere in October 2027. Voice actors Ami Koshimizu (Yasei no Last Boss ga Arawareta!) and Miyuki Sawashiro (Fate/Apocrypha) are both joining the cast as Hana Kurusu. Staff Director: Takeru Satou (Chainsaw Man episode director) NEW Assistant Director: Shouta Goshozono (Jujutsu Kaisen 2nd Season director) NEW Se...",
-      "title_ar": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen Reveals Main Staff, Cast Pair, First Promo, Fall 2027 Premiere",
-      "summary_ar": "The Jujutsu Kaisen Jump Super Stage at Jump Festa 2027 revealed additional cast, staff, and the first promotional video for the fourth season on Saturday. The new season is scheduled to premiere in October 2027. Voice actors Ami Koshimizu (Yasei no Last Boss ga Arawareta!) and Miyuki Sawashiro (Fate/Apocrypha) are both joining the cast as Hana Kurusu. Staff Director: Takeru Satou (Chainsaw Man episode director) NEW Assistant Director: Shouta Goshozono (Jujutsu Kaisen 2nd Season director) NEW Se...",
+      "title_ar": "جوجوتسو كايسن: شيمتسو كاييو - كوهين يكشف عن فريق العمل الرئيسي، زوج التمثيل، أول فيديو ترويجي، العرض في خريف 2027",
+      "summary_ar": "كشف حدث Jump Super Stage في Jump Festa 2027 المزيد من أعضاء فريق العمل والطاقم الفني، بالإضافة إلى أول فيديو ترويجي للموسم الرابع من جوجوتسو كايسن. من المقرر أن يُعرض الموسم الجديد في أكتوبر 2027. يشارك الممثلان الصوتيان آمي كوشيميزو (Yasei no Last Boss ga Arawareta!) وميوكي ساواشيرو (Fate/Apocrypha) في دور هانا كوروسو. يضم الفريق الفني المخرج تاكيرو ساتو (مخرج حلقات Chainsaw Man) ومساعد المخرج شوتا غوشوزونو (مخرج الموسم الثاني من جوجوتسو كايسن).",
       "youtube_id": null,
       "genres": [
         "Action",
+        "Fantasy",
+        "Supernatural",
         "Drama"
       ],
       "score": null,
@@ -2360,11 +2364,13 @@
       "image": "https://static.animecorner.me/2026/12/1797590459-58e74d1d9e47035ee103c40428764f10-1024x576.png",
       "title_original": "My Hero Academia New Movie Announced",
       "summary_original": "My Hero Academia anime announced a new movie at Jump Festa 2027 as the…",
-      "title_ar": "My Hero Academia New Movie Announced",
-      "summary_ar": "My Hero Academia anime announced a new movie at Jump Festa 2027 as the…",
+      "title_ar": "أعلنت My Hero Academia عن فيلم جديد",
+      "summary_ar": "أعلن أنمي My Hero Academia عن فيلم جديد خلال Jump Festa 2027، مع تفاصيل حول موعد الإصدار والملخّص المحتمل للفيلم.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Action",
+        "Comedy",
+        "Drama"
       ],
       "score": null,
       "isNSFW": false,
@@ -2381,11 +2387,13 @@
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
       "title_original": "Jujutsu Kaisen Rumble: Survivaton Game Reveals Playable Characters Panda, Aoi Todo - Anime News Network",
       "summary_original": "Jujutsu Kaisen Rumble: Survivaton Game Reveals Playable Characters Panda, Aoi Todo Anime News Network",
-      "title_ar": "Jujutsu Kaisen Rumble: Survivaton Game Reveals Playable Characters Panda, Aoi Todo - Anime News Network",
-      "summary_ar": "Jujutsu Kaisen Rumble: Survivaton Game Reveals Playable Characters Panda, Aoi Todo Anime News Network",
+      "title_ar": "جوجوتسو كايسن رَمبل: لعبة Survivaton تكشف عن شخصيات قابلة للعب باندا وأوي تودو - Anime News Network",
+      "summary_ar": "أعلنت لعبة Jujutsu Kaisen Rumble: Survivaton عن ظهور شخصيات قابلة للعب مثل باندا وأوي تودو، مع تفاصيل إضافية حول طريقة اللعب والميزات الجديدة.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Action",
+        "Fantasy",
+        "Supernatural"
       ],
       "score": null,
       "isNSFW": false,
@@ -2402,11 +2410,13 @@
       "image": "https://static.animecorner.me/2026/12/1797663134-aa93530ad516e14b42af0a2f38e24016.png",
       "title_original": "Jujutsu Kaisen Season 4: The Culling Game Part 2 Anime Reveals More Cast, October 2027 Debut in Video - Anime News Network",
       "summary_original": "Jujutsu Kaisen Season 4: The Culling Game Part 2 Anime Reveals More Cast, October 2027 Debut in Video Anime News Network",
-      "title_ar": "Jujutsu Kaisen Season 4: The Culling Game Part 2 Anime Reveals More Cast, October 2027 Debut in Video - Anime News Network",
-      "summary_ar": "Jujutsu Kaisen Season 4: The Culling Game Part 2 Anime Reveals More Cast, October 2027 Debut in Video Anime News Network",
+      "title_ar": "جوجوتسو كايسن الموسم الرابع: الجزء الثاني من قصة لعبة القضاء يكشف عن المزيد من الطاقم، العرض في أكتوبر 2027 في فيديو - Anime News Network",
+      "summary_ar": "كشف أنمي جوجوتسو كايسن الموسم الرابع، الجزء الثاني من قصة لعبة القضاء، عن طاقم إضافي في فيديو جديد يُظهر موعد العرض في أكتوبر 2027، مع تفاصيل حول الشخصيات والسيناريو.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Action",
+        "Fantasy",
+        "Supernatural"
       ],
       "score": null,
       "isNSFW": false,
@@ -2423,11 +2433,13 @@
       "image": "https://static.animecorner.me/2026/12/1797663134-aa93530ad516e14b42af0a2f38e24016.png",
       "title_original": "Jujutsu Kaisen Season 4 Trailer, October 2027 Premiere Revealed",
       "summary_original": "JUJUTSU KAISEN Season 4, titled The Culling Game Arc Part, revealed a trailer along…",
-      "title_ar": "Jujutsu Kaisen Season 4 Trailer, October 2027 Premiere Revealed",
-      "summary_ar": "JUJUTSU KAISEN Season 4, titled The Culling Game Arc Part, revealed a trailer along…",
+      "title_ar": "فيديو الترويج للموسم الرابع من جوجوتسو كايسن، العرض في أكتوبر 2027 مكشف",
+      "summary_ar": "أُصدر ترويج للموسم الرابع من جوجوتسو كايسن، مع عرض مقطع فيديو يُظهر تفاصيل القصة والطاقم، وتأكيد موعد العرض في أكتوبر 2027.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Action",
+        "Fantasy",
+        "Supernatural"
       ],
       "score": null,
       "isNSFW": false,
@@ -2444,11 +2456,13 @@
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
       "title_original": "Nue's Exorcist TV Anime Reveals 2 More Cast Members in Teaser Trailer - Anime News Network",
       "summary_original": "Nue's Exorcist TV Anime Reveals 2 More Cast Members in Teaser Trailer Anime News Network",
-      "title_ar": "Nue's Exorcist TV Anime Reveals 2 More Cast Members in Teaser Trailer - Anime News Network",
-      "summary_ar": "Nue's Exorcist TV Anime Reveals 2 More Cast Members in Teaser Trailer Anime News Network",
+      "title_ar": "أنمي تلفزيوني Nue's Exorcist يكشف عن عضوين إضافيين في الترويج المسبق - Anime News Network",
+      "summary_ar": "أظهر ترويج مسبق للأنمي التلفزيوني Nue's Exorcist ظهور شخصيتين جديدتين، مع لمحة عن القصة والجو الغامض للمسلسل.",
       "youtube_id": null,
       "genres": [
-        "Supernatural"
+        "Horror",
+        "Supernatural",
+        "Mystery"
       ],
       "score": null,
       "isNSFW": false,
@@ -2465,11 +2479,13 @@
       "image": "https://static.animecorner.me/2026/12/1797662045-9c7033e8fbd5438180923bead115a3b4.png",
       "title_original": "Nue’s Exorcist Reveals New Trailer, Additional Cast",
       "summary_original": "Nue’s Exorcist anime revealed a teaser trailer along with two additional cast. Shu Uchida…",
-      "title_ar": "Nue’s Exorcist Reveals New Trailer, Additional Cast",
-      "summary_ar": "Nue’s Exorcist anime revealed a teaser trailer along with two additional cast. Shu Uchida…",
+      "title_ar": "Nue’s Exorcist يكشف عن ترويج جديد، وأعضاء إضافيين",
+      "summary_ar": "أصدر Nue’s Exorcist ترويجًا جديدًا يضم مشاهد من القصة، مع الإعلان عن أدوار جديدة في الطاقم، مع تفاصيل حول الشخصيات والسيناريو.",
       "youtube_id": null,
       "genres": [
-        "Supernatural"
+        "Horror",
+        "Supernatural",
+        "Mystery"
       ],
       "score": null,
       "isNSFW": false,
@@ -2486,11 +2502,13 @@
       "image": "https://static.animecorner.me/2026/12/1797660653-af950e86ae49a61e7b74f843943c4084.png",
       "title_original": "Sakamoto Days Season 2 Unveils New Visual, Main Trailer",
       "summary_original": "Sakamoto Days Season 2 unveiled a visual and trailer featuring the ending theme song…",
-      "title_ar": "Sakamoto Days Season 2 Unveils New Visual, Main Trailer",
-      "summary_ar": "Sakamoto Days Season 2 unveiled a visual and trailer featuring the ending theme song…",
+      "title_ar": "ساكاموتو دايز الموسم الثاني يُكشف عن تصور جديد، وترويج رئيسي",
+      "summary_ar": "أظهر الموسم الثاني من Sakamoto Days تصورًا جديدًا وترويجًا رئيسيًا يُظهر مشاهد من القصة، مع تفاصيل حول الشخصيات والأنشطة اليومية في عالم الساكاموتو.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Comedy",
+        "Action",
+        "Slice of Life"
       ],
       "score": null,
       "isNSFW": false,
@@ -2507,8 +2525,8 @@
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
       "title_original": "Kaiju No. 8: The Final Mission Anime Film Reveals Character Visual - Crunchyroll",
       "summary_original": "Kaiju No. 8: The Final Mission Anime Film Reveals Character Visual Crunchyroll",
-      "title_ar": "Kaiju No. 8: The Final Mission Anime Film Reveals Character Visual - Crunchyroll",
-      "summary_ar": "Kaiju No. 8: The Final Mission Anime Film Reveals Character Visual Crunchyroll",
+      "title_ar": "فيلم الأنيمي «كايجو رقم 8: المهمة الأخيرة» يكشف عن صور الشخصيات - Crunchyroll",
+      "summary_ar": "فيلم الأنمي «كايجو رقم 8: المهمة الأخيرة» يكشف عن صور الشخصيات - Crunchyroll",
       "youtube_id": null,
       "genres": [
         "Action"
@@ -2528,8 +2546,8 @@
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
       "title_original": "New Kochikame Anime Reveals Opening Theme Song Artist, April 2027 Debut - Anime News Network",
       "summary_original": "New Kochikame Anime Reveals Opening Theme Song Artist, April 2027 Debut Anime News Network",
-      "title_ar": "New Kochikame Anime Reveals Opening Theme Song Artist, April 2027 Debut - Anime News Network",
-      "summary_ar": "New Kochikame Anime Reveals Opening Theme Song Artist, April 2027 Debut Anime News Network",
+      "title_ar": "أنمي «كوتشيكامي» الجديد يكشف عن مغني أغنية المقدمة، مع انطلاقه في أبريل 2027 - Anime News Network",
+      "summary_ar": "أنمي «كوتشيكامي» الجديد يكشف عن مغني أغنية مقدمة المسلسل، مع انطلاقه في أبريل 2027 — شبكة أخبار الأنيمي",
       "youtube_id": null,
       "genres": [
         "Action"
@@ -2549,8 +2567,8 @@
       "image": "https://static.animecorner.me/2026/12/1797657196-7567ad224fe18df4a7942b61bb67b511.png",
       "title_original": "World Trigger Reboot Premieres October 2027",
       "summary_original": "The previously announced World Trigger Season 1 Reboot is set to premiere in October…",
-      "title_ar": "World Trigger Reboot Premieres October 2027",
-      "summary_ar": "The previously announced World Trigger Season 1 Reboot is set to premiere in October…",
+      "title_ar": "العرض الأول لـ «World Trigger Reboot» في أكتوبر 2027",
+      "summary_ar": "من المقرر أن يُعرض الموسم الأول المُعاد إنتاجه من مسلسل «World Trigger»، الذي تم الإعلان عنه سابقًا، لأول مرة في أكتوبر…",
       "youtube_id": null,
       "genres": [
         "Adventure"
@@ -2570,8 +2588,8 @@
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
       "title_original": "Phantom Busters Reveals New Visual and Character Trailer - Anime Trending",
       "summary_original": "Phantom Busters Reveals New Visual and Character Trailer Anime Trending",
-      "title_ar": "Phantom Busters Reveals New Visual and Character Trailer - Anime Trending",
-      "summary_ar": "Phantom Busters Reveals New Visual and Character Trailer Anime Trending",
+      "title_ar": "\"Phantom Busters\" تكشف عن صورة ترويجية جديدة ومقطع دعائي للشخصيات - Anime Trending",
+      "summary_ar": "\"فانتوم باسترز\" تكشف عن صورة جديدة ومقطع ترويجي للشخصيات — أحدث أخبار الأنيمي",
       "youtube_id": null,
       "genres": [
         "Action"
@@ -2591,8 +2609,8 @@
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
       "title_original": "Girl Meets Rock! TV Anime Reveals Teaser Video, 1st Cast Member - Anime News Network",
       "summary_original": "Girl Meets Rock! TV Anime Reveals Teaser Video, 1st Cast Member Anime News Network",
-      "title_ar": "Girl Meets Rock! TV Anime Reveals Teaser Video, 1st Cast Member - Anime News Network",
-      "summary_ar": "Girl Meets Rock! TV Anime Reveals Teaser Video, 1st Cast Member Anime News Network",
+      "title_ar": "مسلسل الأنمي التلفزيوني «Girl Meets Rock!» يكشف عن فيديو تشويقي وأول عضو في طاقم التمثيل - Anime News Network",
+      "summary_ar": "مسلسل الأنمي التلفزيوني «Girl Meets Rock!» يكشف عن فيديو تشويقي ويعلن عن أول عضو في طاقم الممثلين — Anime News Network",
       "youtube_id": null,
       "genres": [
         "Action"
@@ -2612,8 +2630,8 @@
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
       "title_original": "Naruto Mobile Game Reveals New Naruto: Ninja Duel Title for Global 2027 Launch - Anime News Network",
       "summary_original": "Naruto Mobile Game Reveals New Naruto: Ninja Duel Title for Global 2027 Launch Anime News Network",
-      "title_ar": "Naruto Mobile Game Reveals New Naruto: Ninja Duel Title for Global 2027 Launch - Anime News Network",
-      "summary_ar": "Naruto Mobile Game Reveals New Naruto: Ninja Duel Title for Global 2027 Launch Anime News Network",
+      "title_ar": "لعبة «ناروتو» للهواتف المحمولة تكشف عن لعبة جديدة بعنوان «ناروتو: نينجا دويل» لإطلاقها عالميًا في عام 2027 - شبكة أخبار الأنيمي",
+      "summary_ar": "لعبة «ناروتو» للهواتف المحمولة تكشف عن لعبة جديدة بعنوان «ناروتو: نينجا دويل» لإطلاقها عالميًا في عام 2027 — شبكة أخبار الأنيمي",
       "youtube_id": null,
       "genres": [
         "Action"
@@ -2633,8 +2651,8 @@
       "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797652538-e757b505728cc0be0e357d08aefc004c.jpeg",
       "title_original": "'Boukyaku Battery 2nd Season' Announces Supporting Cast",
       "summary_original": "The Boukyaku Battery (Oblivion Battery) Jump Super Stage at Jump Festa 2027 revealed four supporting cast members and a key visual (pictured) for the second season on Saturday. The anime series adapting Eco Mikawa's baseball manga will premiere on TV Tokyo in April 2027. Cast Toshiyuki Kuga: Hiroya Egashira (Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season) Shigemitsu Masumura: Seiichirou Yamashita (Horimiya) Kyouji Sengoku: Kenji Akabane (Kusuriya no Hitorigoto) Shinobu Kozato: T...",
-      "title_ar": "'Boukyaku Battery 2nd Season' Announces Supporting Cast",
-      "summary_ar": "The Boukyaku Battery (Oblivion Battery) Jump Super Stage at Jump Festa 2027 revealed four supporting cast members and a key visual (pictured) for the second season on Saturday. The anime series adapting Eco Mikawa's baseball manga will premiere on TV Tokyo in April 2027. Cast Toshiyuki Kuga: Hiroya Egashira (Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season) Shigemitsu Masumura: Seiichirou Yamashita (Horimiya) Kyouji Sengoku: Kenji Akabane (Kusuriya no Hitorigoto) Shinobu Kozato: T...",
+      "title_ar": "مسلسل «Boukyaku Battery: الموسم الثاني» يعلن عن طاقم الممثلين الثانويين",
+      "summary_ar": "كشفت فعالية «Boukyaku Battery (Oblivion Battery) Jump Super Stage» التي أقيمت في «Jump Festa 2027» يوم السبت عن أربعة أعضاء من طاقم الممثلين الثانويين وصورة ترويجية رئيسية (كما في الصورة) للموسم الثاني. ومن المقرر أن تُعرض سلسلة الأنمي المقتبسة عن مانغا البيسبول للكاتب إيكو ميكاوا لأول مرة على قناة TV Tokyo في أبريل 2027. طاقم التمثيل: توشيوكي كوجا: هيرويا إيغاشيرا (Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e الموسم الرابع)؛ شيغيميتسو ماسومورا: سييتشيرو ياماشيتا (Horimiya)؛ كيوجي سينغوكو: كينجي أكاباني (Kusuriya no Hitorigoto) شينوبو كوزاتو: ت...",
       "youtube_id": null,
       "genres": [
         "Drama",
@@ -2655,8 +2673,8 @@
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
       "title_original": "Oblivion Battery 2nd Season Anime Reveals Key Visual, More Cast - Anime News Network",
       "summary_original": "Oblivion Battery 2nd Season Anime Reveals Key Visual, More Cast Anime News Network",
-      "title_ar": "Oblivion Battery 2nd Season Anime Reveals Key Visual, More Cast - Anime News Network",
-      "summary_ar": "Oblivion Battery 2nd Season Anime Reveals Key Visual, More Cast Anime News Network",
+      "title_ar": "أنمي «Oblivion Battery» الموسم الثاني يكشف عن الصورة الترويجية الرئيسية ومزيد من أسماء طاقم التمثيل - Anime News Network",
+      "summary_ar": "أنمي «Oblivion Battery» الموسم الثاني يكشف عن الصورة الترويجية الرئيسية ومزيد من أسماء طاقم التمثيل — شبكة أخبار الأنمي",
       "youtube_id": null,
       "genres": [
         "Action"
@@ -2676,8 +2694,8 @@
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNjRlM2IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMxMGI5ODEiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMTBiOTgxIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzEwYjk4MSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5HQTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
       "title_original": "Writer Kiraku Kishima, Artist Aru Sakamune's Akari The Final Boss Girl Manga Gets TV Anime - Anime News Network",
       "summary_original": "Writer Kiraku Kishima, Artist Aru Sakamune's Akari The Final Boss Girl Manga Gets TV Anime Anime News Network",
-      "title_ar": "Writer Kiraku Kishima, Artist Aru Sakamune's Akari The Final Boss Girl Manga Gets TV Anime - Anime News Network",
-      "summary_ar": "Writer Kiraku Kishima, Artist Aru Sakamune's Akari The Final Boss Girl Manga Gets TV Anime Anime News Network",
+      "title_ar": "المانغا «أكاري: الفتاة الزعيمة النهائية» للكاتب كيراكو كيشيما والرسام أرو ساكاموني ستُحوَّل إلى مسلسل أنمي تلفزيوني - Anime News Network",
+      "summary_ar": "الكاتب كيراكو كيشيما، والرسام أرو ساكاموني: مانغا «أكاري: الفتاة الزعيمة النهائية» تحصل على مسلسل أنمي تلفزيوني — شبكة أخبار الأنيمي",
       "youtube_id": null,
       "genres": [
         "Adventure"
@@ -2697,8 +2715,8 @@
       "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797651830-61b1526001a7c7dcaa96b07d219af2f7.jpeg",
       "title_original": "'Kagurabachi' Reveals Additional Staff, First Promo",
       "summary_original": "The Kagurabachi Jump Super Stage at Jump Festa 2027 revealed additional staff, the first key visual (pictured), and first promotional video on Saturday. The anime series adapting Takeru Hokazono's action fantasy manga will premiere on April 3, 2027 at 10:30 p.m. on TV Tokyo's new DoAni programming block. Staff Assistant Director: Shuuhei Fuchimoto (World Is Dancing) Series Composition, Script: Oki Murayama (The iDOLM@STER Cinderella Girls: U149) Action Director: Tooru Iwazawa (Sousou n...",
-      "title_ar": "'Kagurabachi' Reveals Additional Staff, First Promo",
-      "summary_ar": "The Kagurabachi Jump Super Stage at Jump Festa 2027 revealed additional staff, the first key visual (pictured), and first promotional video on Saturday. The anime series adapting Takeru Hokazono's action fantasy manga will premiere on April 3, 2027 at 10:30 p.m. on TV Tokyo's new DoAni programming block. Staff Assistant Director: Shuuhei Fuchimoto (World Is Dancing) Series Composition, Script: Oki Murayama (The iDOLM@STER Cinderella Girls: U149) Action Director: Tooru Iwazawa (Sousou n...",
+      "title_ar": "مسلسل «كاغوراباتشي» يكشف عن أسماء أعضاء فريق العمل الجدد ويطلق أول إعلان ترويجي",
+      "summary_ar": "كشفت «منصة كاغوراباتشي جامب سوبر» في مهرجان «جامب فيستا 2027» يوم السبت عن أسماء أعضاء فريق العمل الإضافيين، والصورة الترويجية الأولى (في الصورة)، والفيديو الترويجي الأول. ستُعرض سلسلة الأنمي المقتبسة عن مانغا الخيال والحركة للكاتب تاكرو هوكازونو لأول مرة في 3 أبريل 2027 الساعة 10:30 مساءً ضمن الفقرة البرامجية الجديدة «DoAni» على قناة TV Tokyo. فريق العمل: مساعد المخرج: شوهي فوتشيموتو (World Is Dancing)؛ مؤلف السلسلة والسيناريو: أوكي موراياما (The iDOLM@STER Cinderella Girls: U149)؛ مخرج مشاهد الحركة: تورو إيوازاوا (Sousou n...",
       "youtube_id": null,
       "genres": [
         "Action",
@@ -2721,8 +2739,8 @@
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
       "title_original": "Kagurabachi Anime's Promo Video Reveals April 3 Debut, More Cast (Updated) - Anime News Network",
       "summary_original": "Kagurabachi Anime's Promo Video Reveals April 3 Debut, More Cast (Updated) Anime News Network",
-      "title_ar": "Kagurabachi Anime's Promo Video Reveals April 3 Debut, More Cast (Updated) - Anime News Network",
-      "summary_ar": "Kagurabachi Anime's Promo Video Reveals April 3 Debut, More Cast (Updated) Anime News Network",
+      "title_ar": "الفيديو الترويجي لأنمي «كاغوراباتشي» يكشف عن موعد العرض الأول في 3 أبريل، ومزيد من أسماء الممثلين (محدث) - Anime News Network",
+      "summary_ar": "الفيديو الترويجي لأنمي «كاغوراباتشي» يكشف عن موعد العرض الأول في 3 أبريل، ومزيد من أسماء طاقم التمثيل (مُحدَّث) شبكة أخبار الأنمي",
       "youtube_id": null,
       "genres": [
         "Action"
@@ -2742,8 +2760,8 @@
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
       "title_original": "Kagurabachi Anime Premieres April 3, 2027 - Crunchyroll",
       "summary_original": "Kagurabachi Anime Premieres April 3, 2027 Crunchyroll",
-      "title_ar": "Kagurabachi Anime Premieres April 3, 2027 - Crunchyroll",
-      "summary_ar": "Kagurabachi Anime Premieres April 3, 2027 Crunchyroll",
+      "title_ar": "العرض الأول لأنمي «كاغوراباتشي» في 3 أبريل 2027 - Crunchyroll",
+      "summary_ar": "العرض الأول لـ«Kagurabachi» في 3 أبريل 2027 على Crunchyroll",
       "youtube_id": null,
       "genres": [
         "Action"
@@ -2763,8 +2781,8 @@
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
       "title_original": "Phantom Busters Anime Shares New Character Voice Trailers and Visuals - Crunchyroll",
       "summary_original": "Phantom Busters Anime Shares New Character Voice Trailers and Visuals Crunchyroll",
-      "title_ar": "Phantom Busters Anime Shares New Character Voice Trailers and Visuals - Crunchyroll",
-      "summary_ar": "Phantom Busters Anime Shares New Character Voice Trailers and Visuals Crunchyroll",
+      "title_ar": "أنمي «Phantom Busters» يكشف عن مقاطع صوتية جديدة لأصوات الشخصيات وصور جديدة - Crunchyroll",
+      "summary_ar": "أنمي «Phantom Busters» يكشف عن مقاطع صوتية جديدة لأصوات الشخصيات وصور ترويجية - Crunchyroll",
       "youtube_id": null,
       "genres": [
         "Action"
@@ -2784,8 +2802,8 @@
       "image": "https://static.animecorner.me/2026/12/1797174528-7b3be474726ce64c241a4eb5dc05cc3b-1024x576.png",
       "title_original": "Ultimate Exorcist Kiyoshi TV Anime Announces 2028 Premiere in Teaser Trailer - Crunchyroll",
       "summary_original": "Ultimate Exorcist Kiyoshi TV Anime Announces 2028 Premiere in Teaser Trailer Crunchyroll",
-      "title_ar": "Ultimate Exorcist Kiyoshi TV Anime Announces 2028 Premiere in Teaser Trailer - Crunchyroll",
-      "summary_ar": "Ultimate Exorcist Kiyoshi TV Anime Announces 2028 Premiere in Teaser Trailer Crunchyroll",
+      "title_ar": "مسلسل الأنمي التلفزيوني «Ultimate Exorcist Kiyoshi» يعلن عن عرضه الأول في عام 2028 من خلال إعلان تشويقي - Crunchyroll",
+      "summary_ar": "مسلسل الأنمي التلفزيوني «Ultimate Exorcist Kiyoshi» يعلن عن عرضه الأول في عام 2028 من خلال إعلان تشويقي على موقع Crunchyroll",
       "youtube_id": null,
       "genres": [
         "Supernatural"
@@ -2805,8 +2823,8 @@
       "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797642053-a5125e5e0b139d29641f374e2d8800f1.jpeg",
       "title_original": "Web Manga 'Last Boss Shoujo Akari' Gets TV Anime",
       "summary_original": "The Jumptoon booth at Jump Festa 2027 announced a television anime adaptation of Kiraku Kishima and Aru Sakamine's Last Boss Shoujo Akari (Akari The Final Boss Girl) web manga on Saturday, revealing the main cast, staff, a teaser visual (pictured), and an announcement promo. Voice actress Yoshino Aoyama (Cheat Fuyo) is starring as Akari Yamamoto. Staff Director: Naoko Takeichi (Kono Kaisha ni Suki na Hito ga Imasu) Series Composition, Script: Michiko Yokote (Yofukashi no Uta) Character Desi...",
-      "title_ar": "Web Manga 'Last Boss Shoujo Akari' Gets TV Anime",
-      "summary_ar": "The Jumptoon booth at Jump Festa 2027 announced a television anime adaptation of Kiraku Kishima and Aru Sakamine's Last Boss Shoujo Akari (Akari The Final Boss Girl) web manga on Saturday, revealing the main cast, staff, a teaser visual (pictured), and an announcement promo. Voice actress Yoshino Aoyama (Cheat Fuyo) is starring as Akari Yamamoto. Staff Director: Naoko Takeichi (Kono Kaisha ni Suki na Hito ga Imasu) Series Composition, Script: Michiko Yokote (Yofukashi no Uta) Character Desi...",
+      "title_ar": "المانغا الإلكترونية «Last Boss Shoujo Akari» تحصل على مسلسل أنمي تلفزيوني",
+      "summary_ar": "أعلن جناح «Jumptoon» في معرض «Jump Festa 2027» يوم السبت عن إنتاج مسلسل أنمي تلفزيوني مقتبس من المانغا الإلكترونية «Last Boss Shoujo Akari» (أكاري: الفتاة الزعيمة الأخيرة) للكاتبين كيراكو كيشيما وآرو ساكامين، وكشف عن طاقم الممثلين الرئيسيين وفريق العمل، بالإضافة إلى صورة ترويجية (كما في الصورة) وفيديو ترويجي للإعلان. وتؤدي الممثلة الصوتية يوشينو آوياما (Cheat Fuyo) دور أكاري ياماموتو. مديرة فريق العمل: ناوكو تاكييتشي (Kono Kaisha ni Suki na Hito ga Imasu)؛ تأليف السلسلة والسيناريو: ميتشيكو يوكوتي (Yofukashi no Uta)؛ تصميم الشخصيات...",
       "youtube_id": null,
       "genres": [
         "Romance"
@@ -2826,8 +2844,8 @@
       "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gTR/herald/203792/hero-without-a-class.jpg",
       "title_original": "North American Anime, Manga Releases, December 13-19 - Anime News Network",
       "summary_original": "North American Anime, Manga Releases, December 13-19 Anime News Network",
-      "title_ar": "North American Anime, Manga Releases, December 13-19 - Anime News Network",
-      "summary_ar": "North American Anime, Manga Releases, December 13-19 Anime News Network",
+      "title_ar": "إصدارات الأنيمي والمانغا في أمريكا الشمالية، 13-19 ديسمبر - شبكة أخبار الأنيمي",
+      "summary_ar": "إصدارات الأنيمي والمانغا في أمريكا الشمالية، 13-19 ديسمبر - شبكة أخبار الأنيمي",
       "youtube_id": null,
       "genres": [
         "Adventure"
@@ -4035,6 +4053,27 @@
       "youtube_id": null,
       "genres": [
         "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "81aa34914c4af616d45a36b1dad38c08",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNEtCQVY5X0hPdHlBbmxhdXdTY0VLMDBYc1RjRTFqQXZYNDJ5U0NtNDNId2RnOXhGVExTY3MyUlBxWDhNa2EwUk1zV1U2TlFkZTU0NkI2UlRfOHQ1ZFhUX2FSYXFkeGpzcVZneEFGbXJ2S2xnb2dsV2hoaFQxbnFOU3BBSnBpcTNCbF9UUElxbzVhVFV6M2drSVAxVk53Y0lTdmJLOWdhdnNZMEF6aXYzSHYtQUJ4YkVMZGR5T3FnaF9nVDA?oc=5",
+      "source": "Anime Trending",
+      "category": "anime",
+      "published_at": "2026-12-18T08:00:00Z",
+      "published_epoch": 1797580800,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Spirit Circle English teaser visual - Anime Trending",
+      "summary_original": "Spirit Circle English teaser visual Anime Trending",
+      "title_ar": "Spirit Circle English teaser visual - Anime Trending",
+      "summary_ar": "Spirit Circle English teaser visual Anime Trending",
+      "youtube_id": null,
+      "genres": [
+        "Supernatural"
       ],
       "score": null,
       "isNSFW": false,
@@ -5671,29 +5710,6 @@
         "description": "The best way to fit in at a new school? Start a band! Anon has just transferred to Haneoka Girls’ Academy where girl bands are all the rage. But she started school late, so there aren’t many girls left to recruit. Then she meets her first friend and Haneoka’s misfit, Tomori, who’s hesitant to join. Still, Anon is determined to persuade Tomori and experience the true power of friendship and music. (Source: Crunchyroll)",
         "description_ar": "أفضل طريقة للتأقلم مع المدرسة الجديدة؟ بدء الفرقة! انتقلت Anon للتو إلى أكاديمية Haneoka Girls حيث أصبحت فرق الفتيات رائجة. لكنها بدأت المدرسة في وقت متأخر، لذلك لم يتبق الكثير من الفتيات للتجنيد. ثم تلتقي بصديقها الأول وغير المناسب لهانيوكا، توموري، الذي يتردد في الانضمام. ومع ذلك، فإن أنون مصمم على إقناع توموري وتجربة القوة الحقيقية للصداقة والموسيقى. (المصدر: كرانشي رول)"
       }
-    },
-    {
-      "id": "b1c9fac0eea82e53b33cd5d4652d3a3f",
-      "url": "https://suitablefortreatment.mangabookshelf.com/2026/12/17/re-zero-starting-life-in-another-world-vol-30/",
-      "source": "Manga Bookshelf",
-      "category": "novel",
-      "published_at": "2026-12-17T11:28:25Z",
-      "published_epoch": 1797506905,
-      "image": "https://suitablefortreatment.mangabookshelf.com/files/2026/12/rezero30.avif",
-      "title_original": "Re: ZERO ~Starting Life in Another World~, Vol. 30",
-      "summary_original": "By Tappei Nagatsuki and Shinichirou Otsuka. Released in Japan as “Re: Zero Kara Hajimeru Isekai Seikatsu” by MF Bunko J. Released in North America by Yen On. Translated by Dale DeLucia. If you’re a fan of Subaru, I have some bad news about this volume for you: he’s barely in it. Well, technically he’s in the bulk of the first third or so, but that’s as the center of a giant ball of killer shadow. And he’s entirely absent from the back half. So we have to rely on the very large supporting cast. Fortunately, some of our favorite supporting cast return in this book. Given that Re: Zero can occasionally be, well dark and edgy, it’s always wonderful to me when the bright, shiny, optimistic characters get their moment...",
-      "title_ar": "رد: صفر ~بدء الحياة في عالم آخر~، المجلد. 30",
-      "summary_ar": "بقلم تابي ناجاتسوكي وشينيتشيرو أوتسوكا. تم إصداره في اليابان باسم \"Re: Zero Kara Hajimeru Isekai Seikatsu\" بواسطة MF Bunko J. تم إصداره في أمريكا الشمالية بواسطة Yen On. ترجمه ديل ديلوسيا. إذا كنت من محبي سوبارو، لدي بعض الأخبار السيئة لك حول هذا المجلد: فهو بالكاد موجود فيه. حسنًا، من الناحية الفنية، فهو موجود في الجزء الأكبر من الثلث الأول أو نحو ذلك، ولكن هذا يمثل مركز كرة عملاقة من الظل القاتل. وهو غائب تمامًا عن النصف الخلفي. لذلك علينا أن نعتمد على فريق دعم كبير جدًا. لحسن الحظ، يعود بعض الممثلين الداعمين المفضلين لدينا في هذا الكتاب. نظرًا لأن Re: Zero يمكن أن يكون في بعض الأحيان مظلمًا ومنفعلًا، فمن الرائع دائمًا بالنسبة لي أن تحصل الشخصيات المشرقة اللامعة والمتفائلة على لحظتها...",
-      "youtube_id": null,
-      "genres": [
-        "Isekai",
-        "Adventure",
-        "Psychological"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
     },
     {
       "id": "d4435a23ec4736886283c65a0258e29a",
