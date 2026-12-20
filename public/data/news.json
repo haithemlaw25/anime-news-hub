@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T19:59:44Z",
+  "last_updated": "2026-12-20T20:51:47Z",
   "articles": [
     {
       "id": "f2e5ce8daaf5b90c10fafa305b26f0b8",
@@ -15,9 +15,7 @@
       "summary_ar": "إصدار رواية خفيفة جديدة على موقع AniList.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Fantasy",
-        "Romance"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -65,9 +63,7 @@
       "summary_ar": "إصدار رواية خفيفة جديدة على موقع AniList.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Fantasy",
-        "Romance"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -166,8 +162,7 @@
       "summary_ar": "Jump Festa 2027: كل الأخبار الكبيرة من الحدث! Crunchyroll",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Adventure"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -2154,6 +2149,27 @@
       }
     },
     {
+      "id": "ac0d41af5e7444cb6469e7bbb1e32d2c",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE45ZC1SdXhvdldxVXZ4czlRRldCRUVlZ1UyV09Qd25YSW1VODJhenVZQkVTN1FienFwdTZzYlk0OXBVanNzT1E?oc=5",
+      "source": "Tapas News",
+      "category": "manhwa",
+      "published_at": "2026-12-20T07:55:21Z",
+      "published_epoch": 1797753321,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
+      "title_original": "Read Pie's Guide To Surviving Life :: FinalEp(sorta xD) | Tapas Community - tapas.io",
+      "summary_original": "Read Pie's Guide To Surviving Life :: FinalEp(sorta xD) | Tapas Community tapas.io",
+      "title_ar": "اقرأ دليل باي للبقاء على قيد الحياة :: الحلقة الأخيرة (نوعاً ما xD) | مجتمع Tapas",
+      "summary_ar": "اقرأ دليل باي للبقاء على قيد الحياة :: الحلقة الأخيرة (نوعاً ما xD) | مجتمع Tapas tapas.io",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "cddeb87cb6b68eb12f762a95fddc085b",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSFM3aWlaaDZhd1ltN2RIYjBnejRGSkFsNXlmbTBfYjEzY0xtYVE4X3pweGprbTBCZGRXNVdNbmlxMkFkRm5WU3AtazVfd1JEYkQ3TGRsaXllbDFYMFRtaF9La01FLWV2dVVMLUN1NDhQZktfcEpGM0RtM295T2hPU0JFek54MUtacjUwOW9pSUdfRDFyUkZhMnJUaG5PQ3YwMXVtMDVuYm42UjQ?oc=5",
       "source": "ANN Manga",
@@ -2387,6 +2403,58 @@
         "status_verified": false,
         "trailer_verified": false,
         "description_ar": "الفيلم السينمائي الثاني والأخير من سلسلة Haikyuu!!."
+      }
+    },
+    {
+      "id": "347d0117fe744286f50635a9304ab639",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQdlpNN195Tm5CY1VvMXRwc1RrWXJBYXNwRzJ1TkpDRWVwVWpMa0RHNjB6M3RhbEdfWi1sYUJqUUlmTlBRbEJ4UE1BRjEtUXZIUGpiQV8wLUhjbGJRZVZyeTYzU0N4Y2xOZDJ1OER0TXVNQjdPa0FUaUdQZlA?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-20T06:20:00Z",
+      "published_epoch": 1797747600,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204357-XGIg3PtEqCAR.jpg",
+      "title_original": "Mr. Clice Anime Releases New Visual - Crunchyroll",
+      "summary_original": "Mr. Clice Anime Releases New Visual Crunchyroll",
+      "title_ar": "يصدر أنمي Mr. Clice مرئيات جديدة - Crunchyroll",
+      "summary_ar": "أعلنت منصة Crunchyroll عن إصدار مرئيات جديدة لمسلسل أنمي Mr. Clice، حيث تُظهر الصور التحديثات على تصميم الشخصيات والبيئة، وتُبرز طابع السخرية والخيال في القصة. يُعد هذا الإعلان خطوة نحو تعزيز التفاعل مع الجمهور وإعطاء لمحة عن محتوى الموسم القادم.",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 204357,
+        "mal_id": 63135,
+        "title_en": "Mr. Clice",
+        "title_romaji": "Mr. Clice",
+        "title_native": "ミスタークリス",
+        "format": null,
+        "episodes": 0,
+        "chapters": null,
+        "status": "not_yet_aired",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Osamu Akimoto",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1808/162228l.jpg",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy",
+          "Shounen"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/204357",
+        "mal_url": "https://myanimelist.net/anime/63135",
+        "trailer_url": null,
+        "description": "Mr. Clice is a story centering on a super dashing spy, the special agent member of Japan's elite espionage program Jin Clice, whose body was mortally wounded by the KGB. The agency had already invested a lot of money in him, so they would not allow him to die so easily. In an act of desperation, in order to save him the government transferred Jin Clice's personality into a new body, which happens to be that of a lovely young beautiful woman! (a recently dead tennis player), because they could not afford the cost to make him into a cyborg. The dashing ladies man has, in essence, gone from being Bond to being the Bond girl!",
+        "match_confidence": 0.85,
+        "status_verified": false,
+        "trailer_verified": false,
+        "description_ar": "تدور قصة Mr. Clice حول جاسوسٍ أنيقٍ للغاية، وهو عضو في برنامج التجسس النخبوي الياباني، جين Clice، الذي أصيب بجروح قاتلة من قبل الكي بي جي. لقد استثمرت الوكالة بالفعل مبلغًا كبيرًا في شخصيته، لذا لم تكن ستسمح له بالموت بسهولة. في لحظة يأس، ولإخراجه من المأساة، نقلت الحكومة شخصية جين Clice إلى جسد جديد، وهو جسد امرأة شابة وجميلة! (لاعبة تنس توفيت حديثًا)، لأنهم لم يقدّروا تكلفة تحويله إلى سايبرغ. أصبح الرجل الأنيق، في جوهره، من كونها بوند إلى أن تصبح بوند جيرل!"
       }
     },
     {
@@ -5690,8 +5758,7 @@
       "summary_ar": "السفينة الشبحية «سيفن سيز إنترتينمنت»",
       "youtube_id": null,
       "genres": [
-        "Horror",
-        "Mystery"
+        "Horror"
       ],
       "score": null,
       "isNSFW": false,
@@ -6214,27 +6281,6 @@
         "mal_url": null,
         "trailer_url": null
       }
-    },
-    {
-      "id": "d0405efbf15dde807b055818aaf25bdd",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZm9rUFVDV2NGQ0dZR3RHeWI0anYyeXp3UE1uYXZXRWdYbVJYbzdIQThmWVdPRnRlOV9JT3lQdmtDalh2NXRRUTNtc3g1ZHNGYmJ2cHZXWG4wNnVSUWl0ZFRRb2hZQ0djd3kyWmQ1cE9sOXN4a0t5MmtiTlZxaXlnYkFDS2IzakJKRVI0dVNPangyOHBqel9sTDZkcVREZWxzbnFEaElrOWdVcGpOMEd6TTlmSzYxcjViRHRZam51R2JVZ21hdnRNYkc4aE0tX09a?oc=5",
-      "source": "ANN Manga",
-      "category": "anime",
-      "published_at": "2026-12-17T20:00:00Z",
-      "published_epoch": 1797537600,
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
-      "title_original": "Spirit Circle TV Anime Streams Creditless Opening Theme Song Ahead of Premiere - Anime News Network",
-      "summary_original": "Spirit Circle TV Anime Streams Creditless Opening Theme Song Ahead of Premiere Anime News Network",
-      "title_ar": "مقاطع فيديو أنمي Spirit Circle تُعرض أغنية افتتاحية بدون ائتمانات قبل العرض الأول - شبكة أخبار الأنمي",
-      "summary_ar": "مقاطع فيديو أنمي Spirit Circle تُعرض أغنية افتتاحية بدون ائتمانات قبل العرض الأول على Anime News Network.",
-      "youtube_id": null,
-      "genres": [
-        "Supernatural"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
     },
     {
       "id": "d4435a23ec4736886283c65a0258e29a",
