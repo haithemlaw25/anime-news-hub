@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T13:21:01Z",
+  "last_updated": "2026-12-20T14:31:31Z",
   "articles": [
     {
       "id": "8b41165c3392b5bc4e405c7cf7f5c628",
@@ -15,12 +15,42 @@
       "summary_ar": "كشفت الأنمي \"Though I Am an Inept Villainess\" عن مقطع دعائي قبل البث للجزء الثاني، يتضمن عرضاً لأغنية النهاية. يسلط الإعلان الضوء على الأحداث القادمة في الموسم الجديد، مما يثير حماس المعجبين لمعرفة المزيد عن تطور القصة والشخصيات. يُعد هذا الجزء استمراراً لأحداث الجزء الأول، حيث تستمر البطلة في محاولاتها للتعامل مع دورها كشريرة في عالم مليء بالمفاجآت والتحديات.",
       "youtube_id": null,
       "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance",
         "Isekai"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 217070,
+        "mal_id": 65032,
+        "title_en": "Though I Am an Inept Villainess Cour 2",
+        "title_romaji": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
+        "title_native": "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～ 第二幕",
+        "format": "TV",
+        "episodes": null,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Doga Kobo",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217070-Muh7Kjw4RQsi.jpg",
+        "genres": [
+          "Drama",
+          "Fantasy",
+          "Romance"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/217070",
+        "mal_url": "https://myanimelist.net/anime/65032",
+        "trailer_url": "https://www.youtube.com/watch?v=XSNbpXDBms0",
+        "description": "The second cour of Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den . Through the actions of Reirin and Keigetsu, the series of disturbances caused by a curse in the inner court have settled down. Through their swap, Reirin and Keigetsu learned of each other’s character, and a friendship was budding between the two of them. Seasons pass, and we are now at early autumn. The location of the ritual where the Crown Prince and the Maidens wish for a bountiful harvest (the Harvest Festival) has been set within the southern lands ruled by the Shu clan. With no consort as guardian, Keigetsu arduously continues with preparations despite feeling the pressure as the host of the...",
+        "match_confidence": 0.85,
+        "status_verified": true,
+        "trailer_verified": true
+      }
     },
     {
       "id": "f209ac0d3e9cfe0418685979b7d0cdd1",
@@ -1445,19 +1475,49 @@
       "category": "manga",
       "published_at": "2026-12-20T10:12:33Z",
       "published_epoch": 1797761553,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNjRlM2IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMxMGI5ODEiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMTBiOTgxIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzEwYjk4MSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5HQTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx178509-Iyc0m68gQv8U.png",
       "title_original": "Manga 'Exorcist no Kiyoshi-kun' Gets TV Anime [Update 12/19] - MyAnimeList.net",
       "summary_original": "Manga 'Exorcist no Kiyoshi-kun' Gets TV Anime [Update 12/19] MyAnimeList.net",
       "title_ar": "مانغا 'Exorcist no Kiyoshi-kun' تحصل على أنمي تلفزيوني [تحديث 12/19] - MyAnimeList.net",
       "summary_ar": "مانغا 'Exorcist no Kiyoshi-kun' تحصل على أنمي تلفزيوني [تحديث 12/19] MyAnimeList.net",
       "youtube_id": null,
       "genres": [
+        "Action",
+        "Comedy",
         "Supernatural"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 178509,
+        "mal_id": 171195,
+        "title_en": "Ultimate Exorcist Kiyoshi",
+        "title_romaji": "Exorcist no Kiyoshi-kun",
+        "title_native": "悪祓士のキヨシくん",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": null,
+        "status": "RELEASING",
+        "score": 69,
+        "anilist_score": 6.9,
+        "studio_or_author": "Shouichi Usui",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx178509-Iyc0m68gQv8U.png",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Supernatural"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/178509",
+        "mal_url": "https://myanimelist.net/manga/171195",
+        "trailer_url": "https://www.youtube.com/watch?v=XOx1mRXgWjU",
+        "description": "The most powerful exorcist in history--Kiyoshi! In order to protect that which is precious to him, Kiyoshi has attained ultimate strength. But he has a secret he can't tell anyone... Become a sword that slays evil! Become a shield that protects the weak! It all comes together in this new dramatic exorcist battle comedy series! (Source: MANGA Plus)",
+        "match_confidence": 0.95,
+        "status_verified": true,
+        "trailer_verified": true,
+        "mal_score": 7.2
+      }
     },
     {
       "id": "80c027cb7094de2c1e32b1d64c4c18ae",
@@ -1473,12 +1533,40 @@
       "summary_ar": "أعلن الحساب الرسمي على X (تويتر سابقاً) لمانغا Kuzushiro 'Egao no Taenai Shokuba desu.' (مكان عمل غريب ومذهل لرسام مانغا) و'Amayo no Tsuki' (القمر في ليلة ممطرة) أن كلا المانغا ستدخلان في فترة توقف بسبب سوء صحة المؤلف. أكد البيان أن النشر لكلا العنوانين سيعلق مؤقتاً، مع خطط لاستئناف النشر حوالي فبراير 2027. سيتم الإعلان عن تفاصيل جدول العودة من خلال الحساب الرسمي على X.",
       "youtube_id": null,
       "genres": [
-        "Adventure"
+        "Comedy",
+        "Slice of Life"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 110826,
+        "mal_id": 123086,
+        "title_en": null,
+        "title_romaji": "Egao no Taenai Shokuba Desu.",
+        "title_native": "笑顔のたえない職場です。",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": null,
+        "status": "RELEASING",
+        "score": 64,
+        "anilist_score": 6.4,
+        "studio_or_author": "Kuzushiro",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx110826-VgsDQWVyUWUS.jpg",
+        "genres": [
+          "Comedy",
+          "Slice of Life"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/110826",
+        "mal_url": "https://myanimelist.net/manga/123086",
+        "trailer_url": null,
+        "description": "New shoujo manga artist Nana Futami works hard every day while being supported by Kaede Satou, her female editor who is older than her, and Mizuki Hazama, her assistant. According to the girl herself, she sometimes drums up intense daydream delusions of occupational illness! A working girls comedy set in the entertainment industry, brought to you by an author who always draws various girls.",
+        "match_confidence": 0.95,
+        "status_verified": true,
+        "trailer_verified": false,
+        "mal_score": 7.0
+      }
     },
     {
       "id": "92900b8b4cd29f5db2e58f5fd9509cfa",
@@ -1494,12 +1582,42 @@
       "summary_ar": "كشفت حلقة «Regicide» من عملية «Bellflower» في كيوتو، ضمن الموسم الثاني من مسلسل «Dark Gathering» الذي تم الإعلان عنه سابقًا، عن...",
       "youtube_id": null,
       "genres": [
+        "Adventure",
+        "Horror",
+        "Supernatural",
         "Psychological"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 201388,
+        "mal_id": 62865,
+        "title_en": null,
+        "title_romaji": "Dark Gathering 2nd Season",
+        "title_native": "ダークギャザリング 第2期",
+        "format": "TV",
+        "episodes": null,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "OLM",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx201388-YCEfdfCgY3Yi.png",
+        "genres": [
+          "Adventure",
+          "Horror",
+          "Supernatural"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/201388",
+        "mal_url": "https://myanimelist.net/anime/62865",
+        "trailer_url": "https://www.youtube.com/watch?v=tbMEC689ZVI",
+        "description": "The second season of Dark Gathering .",
+        "match_confidence": 0.85,
+        "status_verified": true,
+        "trailer_verified": true
+      }
     },
     {
       "id": "be14b9b64c0a72e83846810af1dd733d",
@@ -1515,12 +1633,37 @@
       "summary_ar": "كشف الموسم الثاني من مسلسل «أكانيه-باناشي» عن إعلان ترويجي رئيسي يتضمن أغنيتي الافتتاحية والختامية…",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Drama"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 213360,
+        "mal_id": 64439,
+        "title_en": "Akane-banashi Season 2",
+        "title_romaji": "Akane-banashi 2nd Season",
+        "title_native": "あかね噺 第2期",
+        "format": "TV",
+        "episodes": null,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "ZEXCS",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213360-xNEWCLeQkXkI.jpg",
+        "genres": [
+          "Drama"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/213360",
+        "mal_url": "https://myanimelist.net/anime/64439",
+        "trailer_url": "https://www.youtube.com/watch?v=xTfYOaa6gck",
+        "description": "“What you’re about to experience is nothing less than the living history of Rakugo.” Inspired by her Rakugoka father, Akane Ousaki aims to become a Shin'uchi. After graduating high school, she formally joins Shiguma's school. Now known as Akane Arakawa, she takes her first steps as a Rakugoka. She arrives at Yasaka-tei, a traditional, bustling Rakugo theater. Surrounded by Shin'uchi, Akane finally begins her training at the heart of Rakugo performers. A full-fledged story of Rakugo, where master storytellers compete. The Zenza Arc begins! (Source: Akane-banashi Global, edited)",
+        "match_confidence": 0.85,
+        "status_verified": true,
+        "trailer_verified": true
+      }
     },
     {
       "id": "33845b82605f6498192d8bc4d2a9e31c",
@@ -1529,19 +1672,44 @@
       "category": "anime",
       "published_at": "2026-12-20T09:12:13Z",
       "published_epoch": 1797757933,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221350-hmQWMqWWKQdH.jpg",
       "title_original": "Aoashi Season 2 Anime's 2nd Part Debuts in April 2027 - Anime News Network",
       "summary_original": "Aoashi Season 2 Anime's 2nd Part Debuts in April 2027 Anime News Network",
       "title_ar": "الموسم الثاني من أنمي Aoashi: الجزء الثاني يبدأ عرضه في أبريل 2027",
       "summary_ar": "أعلنت شبكة أخبار الأنمي (Anime News Network) عن موعد عرض الجزء الثاني من الموسم الثاني من أنمي Aoashi، حيث سيبدأ عرضه في أبريل من عام 2027. يمثل هذا الإعلان خطوة مهمة في استمرار السلسلة الرياضية الشهيرة، مما يثير حماس المعجبين الذين يتطلعون إلى متابعة تطورات الشخصيات والأحداث في الموسم الجديد.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Sports"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 221350,
+        "mal_id": 65766,
+        "title_en": null,
+        "title_romaji": "Aoashi 2nd Season Part 2",
+        "title_native": "アオアシ 第2期第2クール",
+        "format": "TV",
+        "episodes": 12,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "TMS Entertainment",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221350-hmQWMqWWKQdH.jpg",
+        "genres": [
+          "Sports"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/221350",
+        "mal_url": "https://myanimelist.net/anime/65766",
+        "trailer_url": "https://www.youtube.com/watch?v=2jdS8F4WujI",
+        "description": "The second cour of the second season of Aoashi .",
+        "match_confidence": 0.85,
+        "status_verified": true,
+        "trailer_verified": true
+      }
     },
     {
       "id": "6e431a93a6466f049d0951b79cb9b9db",
@@ -1578,12 +1746,92 @@
       "summary_ar": "كشف فيلم الأنيمي المرتقب «ONE PIECE FILM GOD VALLEY» عن أول إعلان تشويقي، كما أعلن عن موعد العرض الأول في اليابان في 6 أغسطس 2027.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Action",
+        "Adventure",
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 215855,
+        "mal_id": 64858,
+        "title_en": null,
+        "title_romaji": "ONE PIECE FILM: GOD VALLEY",
+        "title_native": "ONE PIECE FILM GOD VALLEY",
+        "format": "MOVIE",
+        "episodes": 1,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Eiichirou Oda",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215855-7eNLZc0JZZZb.jpg",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/215855",
+        "mal_url": "https://myanimelist.net/anime/64858",
+        "trailer_url": "https://www.youtube.com/watch?v=cywJXkBtHMY",
+        "description": null,
+        "match_confidence": 0.95,
+        "status_verified": true,
+        "trailer_verified": true
+      }
+    },
+    {
+      "id": "1f4029030593e1672d4fb96d24e849ec",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbDNkYlRYS09jQW90NlZBWERhdTF0V2h4bERLVk5kemlxVHRZT2x4Y1ZzSWVheEtzdzFGeVNqX0xpQ3BaZF9ta3h3Ry1ZUkg4Y3JhRkE3dmhnNHlxcnhxeVZVT1k1cUZuZzlxU05Qd3pNbHNWVWFoYnFVWGNrTWlfemFqOWFQYlpVQ1NCUGZzdWV1N0lLM3QtQTA4V0JrcEQzYlBaMlZTUVI5TmxBa2REVnNHMjJBMzlqU2hheW54VjVyRUZMR0otTE4xWlFiVVNFWWc?oc=5",
+      "source": "ANN Manga",
+      "category": "anime",
+      "published_at": "2026-12-20T08:38:07Z",
+      "published_epoch": 1797755887,
+      "image": "https://static.animecorner.me/2026/12/1797760021-d3bcd0a190142352328b985502293af0.png",
+      "title_original": "Dark Gathering Season 2 Reveals New Cast Member, July 2027 Debut in Teaser Video - Anime News Network",
+      "summary_original": "Dark Gathering Season 2 Reveals New Cast Member, July 2027 Debut in Teaser Video Anime News Network",
+      "title_ar": "Dark Gathering الموسم الثاني يكشف عن عضو جديد في الطاقم، ويبدأ عرضه في يوليو 2027 في فيديو ترويجي",
+      "summary_ar": "كشفت الحلقة الترويجية للموسم الثاني من سلسلة Dark Gathering عن انضمام عضو جديد إلى طاقم الأداء الصوتي. كما أكدت الحلقة موعد بدء العرض الرسمي في يوليو 2027، مما أثار حماس المعجبين الذين يتطلعون إلى استكشاف المزيد من الأحداث والشخصيات في هذا الموسم الجديد.",
+      "youtube_id": null,
+      "genres": [
+        "Adventure",
+        "Horror",
+        "Supernatural",
+        "Psychological"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 201388,
+        "mal_id": 62865,
+        "title_en": null,
+        "title_romaji": "Dark Gathering 2nd Season",
+        "title_native": "ダークギャザリング 第2期",
+        "format": "TV",
+        "episodes": null,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "OLM",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx201388-YCEfdfCgY3Yi.png",
+        "genres": [
+          "Adventure",
+          "Horror",
+          "Supernatural"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/201388",
+        "mal_url": "https://myanimelist.net/anime/62865",
+        "trailer_url": "https://www.youtube.com/watch?v=tbMEC689ZVI",
+        "description": "The second season of Dark Gathering .",
+        "match_confidence": 0.85,
+        "status_verified": true,
+        "trailer_verified": true
+      }
     },
     {
       "id": "96c05afe220787cc1273ce79d668cf48",
@@ -1629,6 +1877,27 @@
       "work_info": null
     },
     {
+      "id": "4b5162bc4cf91ca412b55fb33476d923",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LUU1WRWRXajBlLUpzQko0S0N6LUtyQWFLd1plY2djYS02VVVwRUtNc0pFQmhleDd1WjN4WmZheEE4RGtIc1o4V0ZSbzlQOGdnOVd1dnZBU09rM1k?oc=5",
+      "source": "Anime Trending",
+      "category": "anime",
+      "published_at": "2026-12-20T07:01:28Z",
+      "published_epoch": 1797750088,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Anime Archives - Page 1000 of 1000 - Anime Trending | Your Voice in Anime! - Anime Trending",
+      "summary_original": "Anime Archives - Page 1000 of 1000 - Anime Trending | Your Voice in Anime! Anime Trending",
+      "title_ar": "أرشيف أنمي - الصفحة 1000 من 1000 - Anime Trending | صوتك في عالم الأنمي!",
+      "summary_ar": "هذا هو أرشيف الموقع الخاص بأخبار ومحتوى الأنمي، حيث يعرض الصفحة 1000 من أصل 1000 صفحة. يهدف الموقع إلى توفير منصة للمناقشات والأخبار المتعلقة بمجال الأنمي، مما يجعله مصدراً مهماً لعشاق هذا الفن الياباني.",
+      "youtube_id": null,
+      "genres": [
+        "Slice of Life"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "59b1b8f9b7494e5a9cbaebbc72cb7946",
       "url": "https://animecorner.me/bleach-creator-tite-kubo-draws-new-illustration-for-bleach-ex-ii-exhibition-sets-july-2027-opening/",
       "source": "Anime Corner",
@@ -1663,12 +1932,37 @@
       "summary_ar": "أنمي «أكانيه-باناشي» الموسم الثاني يكشف عن أول فيديو ترويجي، وعضو جديد في طاقم التمثيل، وفنان أغاني المسلسل — Anime News Network",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Drama"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 213360,
+        "mal_id": 64439,
+        "title_en": "Akane-banashi Season 2",
+        "title_romaji": "Akane-banashi 2nd Season",
+        "title_native": "あかね噺 第2期",
+        "format": "TV",
+        "episodes": null,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "ZEXCS",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213360-xNEWCLeQkXkI.jpg",
+        "genres": [
+          "Drama"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/213360",
+        "mal_url": "https://myanimelist.net/anime/64439",
+        "trailer_url": "https://www.youtube.com/watch?v=xTfYOaa6gck",
+        "description": "“What you’re about to experience is nothing less than the living history of Rakugo.” Inspired by her Rakugoka father, Akane Ousaki aims to become a Shin'uchi. After graduating high school, she formally joins Shiguma's school. Now known as Akane Arakawa, she takes her first steps as a Rakugoka. She arrives at Yasaka-tei, a traditional, bustling Rakugo theater. Surrounded by Shin'uchi, Akane finally begins her training at the heart of Rakugo performers. A full-fledged story of Rakugo, where master storytellers compete. The Zenza Arc begins! (Source: Akane-banashi Global, edited)",
+        "match_confidence": 0.85,
+        "status_verified": true,
+        "trailer_verified": true
+      }
     },
     {
       "id": "fa13fbd399e839efe36f104b4a0b1e27",
@@ -1749,12 +2043,45 @@
       "summary_ar": "كشف الموسم الثاني من مسلسل «Witch Watch» عن إعلان تشويقي وموعد العرض الأول في أكتوبر 2027 على...",
       "youtube_id": null,
       "genres": [
-        "Fantasy"
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Romance"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 199793,
+        "mal_id": 62650,
+        "title_en": null,
+        "title_romaji": "Witch Watch 2nd Season",
+        "title_native": "ウィッチウォッチ(第2期)",
+        "format": "TV",
+        "episodes": null,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Bibury Animation Studios",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199793-iud36DyT5X1K.png",
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Fantasy",
+          "Romance",
+          "Slice of Life",
+          "Supernatural"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/199793",
+        "mal_url": "https://myanimelist.net/anime/62650",
+        "trailer_url": "https://www.youtube.com/watch?v=7ZjS3dmaE0M",
+        "description": "The second season of Witch Watch .",
+        "match_confidence": 0.85,
+        "status_verified": true,
+        "trailer_verified": true
+      }
     },
     {
       "id": "f5adae34ce91d6c4df108a4981cf621c",
@@ -1763,20 +2090,49 @@
       "category": "manga",
       "published_at": "2026-12-20T05:32:28Z",
       "published_epoch": 1797744748,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNjRlM2IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMxMGI5ODEiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMTBiOTgxIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzEwYjk4MSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5HQTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx56125-91v1JgluRYe8.jpg",
       "title_original": "Manga 'Midori no Makibao' Gets New Anime for Spring 2027 - MyAnimeList.net",
       "summary_original": "Manga 'Midori no Makibao' Gets New Anime for Spring 2027 MyAnimeList.net",
       "title_ar": "مانغا 'Midori no Makibao' تحصل على أنمي جديد في ربيع 2027",
       "summary_ar": "أُعلن رسمياً عن إنتاج مسلسل أنمي جديد مقتبس من مانغا 'Midori no Makibao'، ومن المقرر عرضه في موسم ربيع 2027. يمثل هذا الإعلان خطوة مهمة في مسيرة العمل، حيث ينتظر المعجبون بفارغ الصبر رؤية الشخصيات والأحداث التي أحببوها في المانغا على الشاشة. لم تُكشف بعد تفاصيل إضافية حول طاقم الإنتاج أو موعد العرض الدقيق، لكن مجرد تأكيد الإنتاج يثير الحماس لدى مجتمع المعجبين. يُعد هذا العمل إضافة متوقعة لموسم ربيع 2027، مما يعزز تنوع العروض المتوفرة خلال تلك الفترة.",
       "youtube_id": null,
       "genres": [
+        "Comedy",
         "Drama",
-        "Slice of Life"
+        "Sports"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 56125,
+        "mal_id": 26125,
+        "title_en": null,
+        "title_romaji": "Midori no Makibao",
+        "title_native": "みどりのマキバオー",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": 150,
+        "status": "FINISHED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Tsunomaru",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx56125-91v1JgluRYe8.jpg",
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Sports"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/56125",
+        "mal_url": "https://myanimelist.net/manga/26125",
+        "trailer_url": null,
+        "description": "Midori Makibao is a small white racehorse. Compared to other thoroughbred horses, he looks more like a donkey with wide nostrils. However, with his guts and speed as his weapon, Makibao wins in every big race. In the beginning of his career, Makibao had a trouble making his debut as a racehorse, because of his appearance and various disadvantages he had. But Makibao had reasons to overcome his difficulties; there was a lifelong rival horse called Superhorse Cascade, that Makibao needed to defeat. Plus, he was determined to win back his mother, a horse that had been taken away for pay back the debt on the farm. There are many hardships that Makibao has to overcome, but he thrives in the...",
+        "match_confidence": 0.7,
+        "status_verified": true,
+        "trailer_verified": false,
+        "mal_score": 7.3
+      }
     },
     {
       "id": "325946a1aaa020c454f78a58c2e3589a",
@@ -1813,14 +2169,48 @@
       "summary_ar": "كشفت فعالية «Dandadan Jump Super Stage» في «Jump Festa 2027» يوم الأحد عن فيلم أنيمي، وفريق العمل الرئيسي، والصورة الترويجية (الموضحة أسفل اليمين)، بالإضافة إلى اثنين من الممثلين الجدد، وفريق العمل، والصورة الترويجية الرئيسية (الموضحة أعلى اليمين) للموسم الثالث من الأنمي. ستُعرض سلسلة الأنمي المقتبسة عن مانغا الكوميديا الخارقة للطبيعة للكاتب «يوكينوبو تاتسو» في يوليو 2027، بينما من المقرر أن يُعرض الفيلم التكميلي لأول مرة في عام 2028. مدير فريق العمل: تيتسويا واكانو (Donten ni Warau Gaiden) مؤلف السلسلة الجديد، كاتب السيناريو: هيروشي سيكو (Dorohedoro) الموسيقى: كينسوكي...",
       "youtube_id": null,
       "genres": [
-        "Drama",
+        "Action",
         "Comedy",
-        "Supernatural"
+        "Drama",
+        "Romance"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 132029,
+        "mal_id": 135496,
+        "title_en": "Dandadan",
+        "title_romaji": "Dandadan",
+        "title_native": "ダンダダン",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": null,
+        "status": "RELEASING",
+        "score": 82,
+        "anilist_score": 8.2,
+        "studio_or_author": "Yukinobu Tatsu",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx132029-prGF4gePdSKv.jpg",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Drama",
+          "Romance",
+          "Sci-Fi",
+          "Supernatural"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/132029",
+        "mal_url": "https://myanimelist.net/manga/135496",
+        "trailer_url": "https://www.youtube.com/watch?v=v7XFmPo4NcU",
+        "description": "Momo Ayase strikes up an unusual friendship with her school’s UFO fanatic, whom she nicknames “Okarun” because he has a name that is not to be said aloud. While Momo believes in spirits, she thinks aliens are nothing but nonsense. Her new friend, meanwhile, thinks the exact opposite. To settle matters, the two set out to prove each other wrong—Momo to a UFO hotspot and Okarun to a haunted tunnel! What unfolds next is a beautiful story of young love…and oddly horny aliens and spirits? (Source: VIZ Media) Note: Nominated for the 15th Manga Taisho Award in 2022.",
+        "match_confidence": 0.45,
+        "status_verified": false,
+        "trailer_verified": false,
+        "mal_score": 8.4,
+        "imdb_score": 8.3,
+        "imdb_url": "https://www.imdb.com/title/tt30217403/"
+      }
     },
     {
       "id": "a6c38268764d13949845b047e2758e53",
@@ -1841,7 +2231,31 @@
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 176276,
+        "mal_id": 58505,
+        "title_en": "Chained Soldier Season 2",
+        "title_romaji": "Mato Seihei no Slave 2",
+        "title_native": "魔都精兵のスレイブ2",
+        "format": "TV",
+        "episodes": null,
+        "chapters": null,
+        "status": "FINISHED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": null,
+        "cover_image": null,
+        "genres": [],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/176276",
+        "mal_url": "https://myanimelist.net/anime/58505",
+        "trailer_url": null,
+        "description": null,
+        "match_confidence": 0.5,
+        "status_verified": false,
+        "trailer_verified": false,
+        "mal_score": 7.5
+      }
     },
     {
       "id": "29f5fe994d1ca0e445018f4ef5d0cd34",
@@ -3924,9 +4338,6 @@
       "summary_ar": "كشفت سلسلة الأنمي 'Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre' عن تفاصيل جديدة تشمل طاقم الإنتاج المسؤول عن العمل، بالإضافة إلى الأغنية الافتتاحية الرسمية. كما تم إصدار الإعلان الترويجي الثاني الذي يعرض لقطات أولى من الأحداث والشخصيات. يثير هذا الكشف حماس المعجبين الذين يتطلعون إلى استكشاف المزيد من قصص الشخصيات الثانوية والأحداث المرتبطة بها ضمن هذا الفصل الجديد من السلسلة الشهيرة. يُعد هذا الجزء جزءاً من توسيع عالم Monogatari الغني بالأحداث الخارقة والمغامرات النفسية.",
       "youtube_id": null,
       "genres": [
-        "Supernatural",
-        "Drama",
-        "Romance",
         "Horror"
       ],
       "score": null,
@@ -4170,7 +4581,7 @@
       "summary_ar": "تقدم Seven Seas Entertainment نظرة شاملة على تصنيفات السلاسل التي تنشرها، مما يساعد القراء على استكشاف الأعمال المناسبة لأذواقهم. تشمل هذه التصنيفات مجموعة متنوعة من الأنواع الأدبية والفنية، مما يعكس تنوع المحفظة الإبداعية للناشر. يهدف هذا القسم إلى تسهيل عملية اكتشاف عناوين جديدة للمعجبين الذين يبحثون عن تجارب قراءة مختلفة، سواء كانت مغامرات خيالية، دراما عاطفية، أو قصص خارقة. يوفر هذا التنظيم للمستخدمين أداة عملية لتصفية المحتوى بناءً على النوع المفضل لديهم، مما يعزز تجربة التصفح والشراء على المنصة.",
       "youtube_id": null,
       "genres": [
-        "Drama"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -5310,254 +5721,6 @@
       "isNSFW": false,
       "is_adult": false,
       "work_info": null
-    },
-    {
-      "id": "578914b1387f015c59e37ec3d240d15f",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX2JmWFM0elBBWU0zd0dPT1dQRExMZUZGbjJ1bW5Tak15YmItam1pSjNlUVJJNlZJOWlGaDJaVzZKa1JNRFN5Nl8xUlNrWk1CaEpKMXA2ZnlkQ3FUdWhreGViRXJNU1o1TVRmLVRmTF96eVc1VXdGUVQtWjE2d3J6ZWRaSGR4bDNBUVRxdzJQbEZndw?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-17T14:25:00Z",
-      "published_epoch": 1797517500,
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
-      "title_original": "Spirit Circle Anime Shares Opening Animation Sequence - Crunchyroll",
-      "summary_original": "Spirit Circle Anime Shares Opening Animation Sequence Crunchyroll",
-      "title_ar": "مسلسل الأنمي Spirit Circle يشارك مشهد الافتتاح - Crunchyroll",
-      "summary_ar": "يستطيع فوتا أوكيا، وهو طالب يبلغ من العمر 14 عامًا، رؤية الأشباح ويرتدي ضمادة على خده الأيسر لإخفاء الوحمة اللافتة للنظر. في أحد الأيام، انتقلت فتاة ذات ندبة على جبهتها تدعى كوكو إيشيغامي، برفقة شبح رجل طويل القامة وودود، إلى فصله. سرعان ما أعجب فوتا بـ Kouko، متسائلاً عما إذا كان قد يكون حبًا من النظرة الأولى. بعد الاستيقاظ باكيًا من حلم غريب يتعلق بها، يشعر بالحنين إلى كوكو ويصبح مصممًا على مصادقتها. ومع ذلك، فإن سلسلة من الأحداث تجبر فوتا على الكشف عن الوحمة الخاصة به لـ Kouko، والتي تعلن أنه عدو حياتها. يوضح كوكو الغاضب أن الاثنين مرتبطان بالتناسخ، وأن...",
-      "youtube_id": null,
-      "genres": [
-        "Supernatural"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": {
-        "anilist_id": 219548,
-        "mal_id": 65323,
-        "title_en": "Spirit Circle",
-        "title_romaji": "Spirit Circle",
-        "title_native": "スピリットサークル",
-        "format": "TV",
-        "episodes": 18,
-        "chapters": null,
-        "status": "NOT_YET_RELEASED",
-        "score": null,
-        "studio_or_author": "EOTA",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
-        "genres": [
-          "Action",
-          "Comedy",
-          "Romance",
-          "Sci-Fi",
-          "Supernatural"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/anime/219548",
-        "mal_url": "https://myanimelist.net/anime/65323",
-        "trailer_url": "https://www.youtube.com/watch?v=gpmQFJ8Rvh8",
-        "description": "Fuuta Okeya, a 14-year-old student, can see ghosts and wears a bandage on his left cheek to hide his striking birthmark. One day, a girl with a scar on her forehead named Kouko Ishigami, accompanied by a ghost of a tall and friendly man, transfers into his class. Fuuta quickly takes a liking to Kouko, wondering if it might be love at first sight. After waking up crying from a strange dream involving her, he feels a nostalgic connection to Kouko and becomes determined to befriend her. However, a chain of events forces Fuuta to reveal his birthmark to Kouko, to which she declares him to be the enemy of her life. A furious Kouko explains that the two are bound by reincarnation, and that...",
-        "description_ar": "يستطيع فوتا أوكيا، وهو طالب يبلغ من العمر 14 عامًا، رؤية الأشباح ويرتدي ضمادة على خده الأيسر لإخفاء الوحمة اللافتة للنظر. في أحد الأيام، انتقلت فتاة ذات ندبة على جبهتها تدعى كوكو إيشيغامي، برفقة شبح رجل طويل القامة وودود، إلى فصله. سرعان ما أعجب فوتا بـ Kouko، متسائلاً عما إذا كان قد يكون حبًا من النظرة الأولى. بعد الاستيقاظ باكيًا من حلم غريب يتعلق بها، يشعر بالحنين إلى كوكو ويصبح مصممًا على مصادقتها. ومع ذلك، فإن سلسلة من الأحداث تجبر فوتا على الكشف عن الوحمة الخاصة به لـ Kouko، والتي تعلن أنه عدو حياتها. يوضح كوكو الغاضب أن الاثنين مرتبطان بالتناسخ، وأن..."
-      }
-    },
-    {
-      "id": "0e5c06230753c42a1eeff669435a03f5",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQenlQTG9XdHctUmZpNDFUV2FoaTJhSHFXcGpkSlV3aDY0dDN5REVBeWtCbkJUNkNBc2o4d19kQ3g2VnpVZ2h4TFMxVlpnQV9ZUFNaM2FlcWxBSFR1TGcyTm5BUVhwUDZQOVVKR05MNU9IU3lPWlRuSVp0UmpIczAweHc2MHpZYUhPb1lxUmI1eGlBTGM2ZVZ5aWdveHVmTHlWclNRMUZJa0kxSU9iTGViZQ?oc=5",
-      "source": "Anime Trending",
-      "category": "anime",
-      "published_at": "2026-12-17T14:07:37Z",
-      "published_epoch": 1797516457,
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210309-Wpu4ENxifjA2.jpg",
-      "title_original": "Cherry and Virgin Reveals Trailer; Main Visual; March 19, 2027 Release Date - Anime Trending",
-      "summary_original": "Cherry and Virgin Reveals Trailer; Main Visual; March 19, 2027 Release Date Anime Trending",
-      "title_ar": "Cherry and Virgin يُكشف عنه مقطع دعائي؛ الصورة الرئيسية؛ تاريخ الإصدار 19 مارس 2027 - Anime Trending",
-      "summary_ar": "يُعلن Anime Trending عن مقطع دعائي جديد لسلسلة 'Cherry and Virgin' مع الصورة الرئيسية وتاريخ الإصدار في 19 مارس 2027.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "e702c5c440f75bacdf9ec1a3e250b257",
-      "url": "https://www.animenewsnetwork.com/press-release/2026-12-17/molotov-announces-dragon-ball-daima-in-french-live-and-on-replay-through-gulli/.244448",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-17T14:05:00Z",
-      "published_epoch": 1797516300,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHH/cms/press-release.2/244448/animenewsnetwork-r183-molotov-350x200.png.jpg",
-      "title_original": "Molotov Announces Dragon Ball Daima in French, Live and on Replay Through Gulli",
-      "summary_original": "FOR IMMEDIATE RELEASEMolotov Announces Dragon Ball Daima in French, Live and on Replay Through GulliThe first French dub of the 20-episode Toei Animation...",
-      "title_ar": "Molotov تعلن عن بث Dragon Ball Daima بالفرنسية مباشرة وعلى الإعادة عبر قناة Gulli",
-      "summary_ar": "أعلنت شركة Molotov عن بث النسخة الفرنسية من سلسلة Dragon Ball Daima مباشرةً وعلى الإعادة عبر قناة Gulli، وهي النسخة الأولى المدبلجة بالفرنسية للموسم المكوّن من 20 حلقة من إنتاج Toei Animation.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": {
-        "anilist_id": 170083,
-        "mal_id": 56894,
-        "title_en": "Dragon Ball DAIMA",
-        "title_romaji": "Dragon Ball DAIMA",
-        "title_native": "ドラゴンボールDAIMA",
-        "format": "TV",
-        "episodes": 20,
-        "chapters": null,
-        "status": "FINISHED",
-        "score": 75,
-        "studio_or_author": "Akira Toriyama",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx170083-GTwRrhTApcLR.png",
-        "genres": [
-          "Action",
-          "Adventure"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/anime/170083",
-        "mal_url": "https://myanimelist.net/anime/56894",
-        "trailer_url": "https://www.youtube.com/watch?v=ezbYAglQoxI",
-        "description": "Goku and company were living peaceful lives when they suddenly turned small due to a conspiracy! When they discover that the reason for this may lie in a world known as the \"Demon Realm\", a mysterious young Majin named Glorio appears before them. (Source: Crunchyroll)",
-        "description_ar": "كان جوكو ورفاقه يعيشون حياة سلمية عندما تحولوا فجأة إلى صغار بسبب مؤامرة! عندما يكتشفون أن السبب في ذلك قد يكمن في عالم يُعرف باسم \"عالم الشياطين\"، يظهر أمامهم شاب غامض يدعى ماجين يُدعى جلوريو. (المصدر: كرانشي رول)"
-      }
-    },
-    {
-      "id": "a5ef197873f42f1b52cf2358f5d666fe",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdGNXVDdvckFGLTZSeDFIS0g1RFN6VFZJYkhqVWdaWWZqakhrVmNHcExOSjF4RTU0cTV6UEhfb3pfVk5BWUdEbVJReWc0b0FMeHJVdGVvNktyanBDbkg3aWk3VWJDVTNpbEY5WURoMXVYQTR2WVlKc0lxcTBBbmxpYkJ6dHRVbG8ySlI2Njc2dlRIeG9iUlU5UkJPalU?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-17T14:05:00Z",
-      "published_epoch": 1797516300,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "BanG Dream! MyGO!!!!! // Ave Mujica Anime Reveals Main Trailer - Crunchyroll",
-      "summary_original": "BanG Dream! MyGO!!!!! // Ave Mujica Anime Reveals Main Trailer Crunchyroll",
-      "title_ar": "BanG Dream! MyGO!!!!! // Ave Mujica يُكشف عنه المقطع الدعائي الرئيسي - Crunchyroll",
-      "summary_ar": "يُعرض Crunchyroll المقطع الدعائي الرئيسي لمسلسل 'BanG Dream! MyGO!!!!!' مع شخصية Ave Mujica.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "43a39096b4097195d740b8e83f8c450b",
-      "url": "https://www.animenewsnetwork.com/convention/2026/all-the-news-and-reviews-from-new-york-comic-con/getting-the-dub-cast-back-together-for-gundam-seed-freedom-zero/.243537",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-17T14:00:00Z",
-      "published_epoch": 1797516000,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gOD/cms/interview/243537/04-mobile-suit-gundam-seed-freedom-zero-at-nycc.png.jpg",
-      "title_original": "Getting The Dub Cast Back Together For Gundam Seed FREEDOM ZERO",
-      "summary_original": "The newest Gundam installment, Gundam Seed FREEDOM ZERO , will bring back Matt Hill, Samuel Vincent, and Matthew Erickson. At NYCC, Anime News Network sat down with these industry veterans to talk about their past with the franchise and their excitement about returning.",
-      "title_ar": "إعادة جمع طاقم الدوبلاج لسلسلة Gundam Seed FREEDOM ZERO",
-      "summary_ar": "في مؤتمر NYCC، أجرت شبكة Anime News Network مقابلة مع الممثلين مات هيل، صامويل فنسنت، وماثيو إريكسون الذين سيعودون لتقديم الدوبلاج لسلسلة Mobile Suit Gundam SEED FREEDOM، وهو الجزء الأحدث من سلسلة Gundam.",
-      "youtube_id": null,
-      "genres": [
-        "Sci-Fi"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": {
-        "anilist_id": 134761,
-        "mal_id": 49073,
-        "title_en": "Mobile Suit Gundam SEED FREEDOM",
-        "title_romaji": "Kidou Senshi Gundam SEED FREEDOM",
-        "title_native": "機動戦士ガンダムSEED FREEDOM",
-        "format": "MOVIE",
-        "episodes": 1,
-        "chapters": null,
-        "status": "FINISHED",
-        "score": 72,
-        "studio_or_author": "Sunrise",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx134761-UCVG3V6t6gJq.jpg",
-        "genres": [
-          "Action",
-          "Drama",
-          "Mecha",
-          "Romance",
-          "Sci-Fi"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/anime/134761",
-        "mal_url": "https://myanimelist.net/anime/49073",
-        "trailer_url": "https://www.youtube.com/watch?v=Gsj6ToFTGgc",
-        "description": "A new Gundam SEED Movie announced as part of the project \"Mobile Suit Gundam SEED PROJECT Ignited\" in celebration of Gundam SEED's upcoming 20th anniversary in 2022. It is now Cosmic Era (C.E.) 75, two years after the dismantlement of the Destiny Plan, but warfare still continues to rage on between Naturals and Coordinators. Independence movements are now sprouting up across Earth, and invasions by Blue Cosmos grow exponentially stronger... To deal with these predicaments, a World Peace Supervision Organization known as COMPASS has been established, with PLANT Chairwoman Lacus Clyne as the founding leader. Kira Yamato and the others, as its new members, intervene into various battles...",
-        "description_ar": "تم الإعلان عن فيلم Gundam SEED جديد كجزء من مشروع \"Mobile Suit Gundam SEED PROJECT Ignited\" احتفالاً بالذكرى السنوية العشرين القادمة لـ Gundam SEED في عام 2022. لقد أصبح الآن Cosmic Era (CE) 75، بعد عامين من تفكيك Destiny Plan، لكن الحرب لا تزال مستمرة بين العناصر الطبيعية والمنسقين. تنتشر الآن حركات الاستقلال عبر الأرض، وتزداد غزوات Blue Cosmos بشكل أقوى ... للتعامل مع هذه المآزق، تم إنشاء منظمة مراقبة السلام العالمية المعروفة باسم COMPASS، مع رئيسة PLANT Lacus Clyne كقائدة مؤسسية. يتدخل كيرا ياماتو والآخرون، كأعضائها الجدد، في معارك مختلفة..."
-      }
-    },
-    {
-      "id": "3e9c02fe22ac5bcfa9937ea12b2a6467",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHQXN4dDlfYnRrVVVaRGFLZDFpUjhKcjJucnlGdkFKUG9lQTFfYXVNenJ3WkVuNG9RZUwxa3VycEd5UTJzQmlCVnQ4U3JTVGpUMGo3cWd1cS1mQQ?oc=5",
-      "source": "Anime Trending",
-      "category": "anime",
-      "published_at": "2026-12-17T13:31:04Z",
-      "published_epoch": 1797514264,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Anime Archives - Page 998 of 998 - Anime Trending | Your Voice in Anime! - Anime Trending",
-      "summary_original": "Anime Archives - Page 998 of 998 - Anime Trending | Your Voice in Anime! Anime Trending",
-      "title_ar": "أرشيف الأنمي - الصفحة 998 من 998 - Anime Trending | صوتك في الأنمي!",
-      "summary_ar": "صفحة الأرشيف الأخيرة على موقع Anime Trending.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "7b10d2df5920a11dcc46bc07423e9a53",
-      "url": "https://www.animenewsnetwork.com/review/the-world-strongest-witch/episode-11/.244912",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-17T13:30:00Z",
-      "published_epoch": 1797514200,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI0/cms/episode-review.5/244912/strongest-witch-episode-11-review-image.png.jpg",
-      "title_original": "The World's Strongest Witch ‒ Episode 11",
-      "summary_original": "The last thing I expected from a LitRPG anime in 2026 is an actually funny bikini armor joke that doesn’t just play into the sexism it’s claiming to critique.",
-      "title_ar": "أقوى ساحرة في العالم (The World's Strongest Witch) ‒ الحلقة 11",
-      "summary_ar": "أخيرًا ما توقعت من أنمي LitRPG في عام 2026 هو نكتة مضحكة حقيقية عن درع بنكي، لا تلعب فقط بالتحيز الجنسي الذي يدعي أنه ينتقده.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy",
-        "Adventure",
-        "Comedy"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": {
-        "anilist_id": 211778,
-        "mal_id": 64084,
-        "title_en": "The World's Strongest Witch",
-        "title_romaji": "Sekai Saikyou no Majo, Hajimemashita",
-        "title_native": "世界最強の魔女、始めました",
-        "format": "TV",
-        "episodes": null,
-        "chapters": null,
-        "status": "RELEASING",
-        "score": 71,
-        "studio_or_author": "Bridge",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211778-0MXK5HqVFBYH.jpg",
-        "genres": [
-          "Action",
-          "Comedy",
-          "Fantasy"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/anime/211778",
-        "mal_url": "https://myanimelist.net/anime/64084",
-        "trailer_url": "https://www.youtube.com/watch?v=snJZD9vxfHY",
-        "description": "After using her SSS-Rank skill, Internet, to crush her former family’s ambitions, Lorna is free to travel the world. Her next stop is the port town of Aquas, where she hopes to see the sights and chow down on some fresh seafood. But when she arrives, the place is on the brink of destruction thanks to a certain Weekly Quest… Good thing Lorna has the gods on her side! (Source: Crunchyroll)",
-        "description_ar": "بعد استخدام مهارتها في تصنيف SSS، الإنترنت، لسحق طموحات عائلتها السابقة، أصبحت لورنا حرة في السفر حول العالم. محطتها التالية هي مدينة أكواس الساحلية، حيث تأمل أن ترى المعالم السياحية وتتناول بعض المأكولات البحرية الطازجة. ولكن عندما تصل، يكون المكان على شفا الدمار بفضل مهمة أسبوعية معينة... من الجيد أن لورنا لديها الآلهة إلى جانبها! (المصدر: كرانشي رول)"
-      }
     },
     {
       "id": "d4435a23ec4736886283c65a0258e29a",

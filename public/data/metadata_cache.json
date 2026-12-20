@@ -866,7 +866,86 @@
       "anilist_id": 117545,
       "mal_id": 140739,
       "missing": [
+        "description",
         "mal_score"
+      ],
+      "attempts": 2,
+      "exhausted": false
+    },
+    "al:217070": {
+      "title": "Though I Am an Inept Villainess Cour 2",
+      "category": "anime",
+      "anilist_id": 217070,
+      "mal_id": 65032,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "al:201388": {
+      "title": "Dark Gathering 2nd Season",
+      "category": "anime",
+      "anilist_id": 201388,
+      "mal_id": 62865,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "al:213360": {
+      "title": "Akane-banashi Season 2",
+      "category": "anime",
+      "anilist_id": 213360,
+      "mal_id": 64439,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "al:221350": {
+      "title": "Aoashi 2nd Season Part 2",
+      "category": "anime",
+      "anilist_id": 221350,
+      "mal_id": 65766,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "al:215855": {
+      "title": "ONE PIECE FILM: GOD VALLEY",
+      "category": "anime",
+      "anilist_id": 215855,
+      "mal_id": 64858,
+      "missing": [
+        "description",
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "al:199793": {
+      "title": "Witch Watch 2nd Season",
+      "category": "anime",
+      "anilist_id": 199793,
+      "mal_id": 62650,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "al:176276": {
+      "title": "Chained Soldier Season 2",
+      "category": "anime",
+      "anilist_id": 176276,
+      "mal_id": 58505,
+      "missing": [
+        "description"
       ],
       "attempts": 1,
       "exhausted": false
