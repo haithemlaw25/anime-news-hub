@@ -2355,10 +2355,8 @@ def main() -> None:
         key=lambda a: a.get("published_epoch", 0),
         reverse=True,
     )
-    logger.info('TEMP: skipping enrichment')
-    missing_cover_assignments = {}
-    if False:
-        missing_cover_assignments = resolve_official_metadata(poster_cache, items_needing_metadata)
+    logger.info('TEMP: running resolve_official_metadata only (others still skipped)')
+    missing_cover_assignments = resolve_official_metadata(poster_cache, items_needing_metadata)
     for article_id, cover_url in missing_cover_assignments.items():
         if article_id in merged_by_id:
             merged_by_id[article_id]["image"] = cover_url
