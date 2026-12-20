@@ -880,8 +880,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:201388": {
       "title": "Dark Gathering 2nd Season",
@@ -891,8 +891,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:213360": {
       "title": "Akane-banashi Season 2",
@@ -902,8 +902,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:221350": {
       "title": "Aoashi 2nd Season Part 2",
@@ -913,8 +913,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:215855": {
       "title": "ONE PIECE FILM: GOD VALLEY",
@@ -925,8 +925,8 @@
         "description",
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:199793": {
       "title": "Witch Watch 2nd Season",
@@ -936,8 +936,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:214650": {
       "title": "Mato Seihei no Slave 3",
@@ -945,8 +945,18 @@
       "anilist_id": 214650,
       "mal_id": 64726,
       "missing": [
-        "description",
         "mal_score"
+      ],
+      "attempts": 2,
+      "exhausted": false
+    },
+    "al:176276": {
+      "title": "Chained Soldier Season 2",
+      "category": "anime",
+      "anilist_id": 176276,
+      "mal_id": 58505,
+      "missing": [
+        "description"
       ],
       "attempts": 1,
       "exhausted": false
