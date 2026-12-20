@@ -2007,7 +2007,9 @@
       dom.modalShareBtn.setAttribute('aria-label', t('share_article'));
     }
 
-    if (article.image) {
+    const workCover = (article.work_info && article.work_info.cover_image) ? String(article.work_info.cover_image).trim() : '';
+    const sameAsWorkCover = Boolean(article.image && workCover && String(article.image).trim() === workCover);
+    if (article.image && !sameAsWorkCover) {
       dom.modalPosterWrap.hidden = false;
       dom.modalPoster.src = article.image;
       dom.modalPoster.alt = getArticleTitle(article);

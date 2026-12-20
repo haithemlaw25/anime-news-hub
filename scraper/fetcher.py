@@ -453,6 +453,7 @@ _ANILIST_MEDIA_FIELDS = """
   nextAiringEpisode { episode airingAt }
   averageScore
   coverImage { extraLarge large }
+  bannerImage
   genres
   isAdult
   trailer { id site }
@@ -2018,7 +2019,7 @@ def fetch_anilist_announcements() -> list[dict[str, Any]]:
                     "category": category,
                     "published_at": now_iso,
                     "published_epoch": now_epoch,
-                    "image_candidate": img_url if is_valid_image_url(img_url) else None,
+                    "image_candidate": next((u for u in ((media.get("bannerImage") or "").strip(), f"https://i.ytimg.com/vi/{youtube_id}/hqdefault.jpg" if youtube_id else None, img_url) if u and is_valid_image_url(u)), None),
                     "title_original": full_title,
                     "summary_original": f"{prefix}: {title} has been added to AniList. Check the official work card below for details and synopsis.",
                     "youtube_id": youtube_id,
