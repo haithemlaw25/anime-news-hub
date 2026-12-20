@@ -869,8 +869,8 @@
         "description",
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:217070": {
       "title": "Though I Am an Inept Villainess Cour 2",
@@ -880,7 +880,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:201388": {
@@ -891,7 +891,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:213360": {
@@ -902,7 +902,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221350": {
@@ -913,7 +913,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:215855": {
@@ -925,7 +925,7 @@
         "description",
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:199793": {
@@ -936,16 +936,17 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
-    "al:176276": {
-      "title": "Chained Soldier Season 2",
+    "al:214650": {
+      "title": "Mato Seihei no Slave 3",
       "category": "anime",
-      "anilist_id": 176276,
-      "mal_id": 58505,
+      "anilist_id": 214650,
+      "mal_id": 64726,
       "missing": [
-        "description"
+        "description",
+        "mal_score"
       ],
       "attempts": 1,
       "exhausted": false
