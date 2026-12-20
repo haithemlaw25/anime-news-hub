@@ -2020,7 +2020,7 @@ def fetch_anilist_announcements() -> list[dict[str, Any]]:
                     "published_epoch": now_epoch,
                     "image_candidate": img_url if is_valid_image_url(img_url) else None,
                     "title_original": full_title,
-                    "summary_original": desc,
+                    "summary_original": f"{prefix}: {title} has been added to AniList. Check the official work card below for details and synopsis.",
                     "youtube_id": youtube_id,
                     "genres": genres,
                     "anilist_genres": raw_genres,
