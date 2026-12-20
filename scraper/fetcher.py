@@ -1269,6 +1269,40 @@ def _request_with_retry(
     return None
 
 
+def _fetch_mal_v2_item(mal_id: int, endpoint: str) -> dict[str, Any] | None:
+    client_id = (os.environ.get("MAL_CLIENT_ID") or "").strip()
+    if not client_id or not mal_id:
+        return None
+    fields = "id,title,alternative_titles,main_picture,mean,genres,synopsis,status,num_episodes,num_chapters,nsfw,media_type"
+    url = f"https://api.myanimelist.net/v2/{endpoint}/{int(mal_id)}"
+    try:
+        resp = requests.get(url, params={"fields": fields}, headers={"X-MAL-CLIENT-ID": client_id}, timeout=8)
+        if resp.status_code != 200:
+            return None
+        data = resp.json()
+        if not isinstance(data, dict) or not data.get("id"):
+            return None
+        pic = data.get("main_picture") or {}
+        alt = data.get("alternative_titles") or {}
+        return {
+            "mal_id": data.get("id"),
+            "url": f"https://myanimelist.net/{endpoint}/{data.get('id')}",
+            "title": data.get("title"),
+            "title_english": alt.get("en") or None,
+            "synopsis": data.get("synopsis"),
+            "score": data.get("mean"),
+            "status": data.get("status"),
+            "episodes": data.get("num_episodes"),
+            "chapters": data.get("num_chapters"),
+            "genres": [{"name": g.get("name")} for g in (data.get("genres") or []) if isinstance(g, dict) and g.get("name")],
+            "rating": "Rx - Hentai" if data.get("nsfw") == "black" else None,
+            "images": {"jpg": {"large_image_url": pic.get("large") or pic.get("medium") or "", "image_url": pic.get("medium") or pic.get("large") or ""}},
+        }
+    except Exception as exc:
+        logger.debug("MAL v2 lookup failed for %s/%s: %s", endpoint, mal_id, exc)
+    return None
+
+
 def fetch_jikan_metadata(
     title: str,
     category: str = "anime",
@@ -1284,6 +1318,15 @@ def fetch_jikan_metadata(
     )
     try:
         if mal_id:
+            mal_item = _fetch_mal_v2_item(mal_id, endpoint)
+            if isinstance(mal_item, dict):
+                work_info = _build_work_info_from_jikan(mal_item, endpoint)
+                return {
+                    "work_info": work_info,
+                    "image": work_info["cover_image"],
+                    "genres": work_info["genres"],
+                    "is_adult": work_info["is_adult"],
+                }
             resp = _request_with_retry(f"https://api.jikan.moe/v4/{endpoint}/{mal_id}")
             if resp is None or resp.status_code == 404:
                 return None
