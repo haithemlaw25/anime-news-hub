@@ -2218,8 +2218,6 @@ def fix_google_images(articles: list[dict[str, Any]]) -> list[dict[str, Any]]:
 
 
 def main() -> None:
-    import faulthandler
-    faulthandler.dump_traceback_later(180, repeat=False)
     groq_api_key = os.environ.get("GROQ_API_KEY", "").strip()
     if not groq_api_key:
         logger.warning("GROQ_API_KEY is not set; using Google Translate fallback.")
@@ -2381,7 +2379,6 @@ def main() -> None:
         key=lambda a: a.get("published_epoch", 0),
         reverse=True,
     )
-    logger.info('TEMP: running resolve_official_metadata only (others still skipped)')
     missing_cover_assignments = resolve_official_metadata(poster_cache, items_needing_metadata)
     for article_id, cover_url in missing_cover_assignments.items():
         if article_id in merged_by_id:
