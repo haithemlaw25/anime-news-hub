@@ -2393,8 +2393,7 @@ def main() -> None:
 
     repair_suspicious_work_info(sorted_articles, max_repairs=12)
 
-    if False:
-        translate_work_descriptions(sorted_articles, groq_api_key=groq_api_key)
+    translate_work_descriptions(sorted_articles, groq_api_key=groq_api_key)
 
     for art in sorted_articles:
         art.pop("anilist_genres", None)
