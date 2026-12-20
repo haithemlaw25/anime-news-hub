@@ -929,7 +929,7 @@
       "exhausted": true
     },
     "al:199793": {
-      "title": "Witch Watch 2nd Season",
+      "title": "Witch Watch Season 2",
       "category": "anime",
       "anilist_id": 199793,
       "mal_id": 62650,
@@ -951,7 +951,7 @@
       "exhausted": true
     },
     "al:198966": {
-      "title": "DAN DA DAN Season 3",
+      "title": "Dan Da Dan Season 3",
       "category": "anime",
       "anilist_id": 198966,
       "mal_id": 62516,
@@ -962,7 +962,7 @@
       "exhausted": true
     },
     "al:177704": {
-      "title": "MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon Divine Visionary Final Exam Arc",
+      "title": "Mashle: Magic and Muscles - The Tri-Magicathlon Divine Visionary Final Exam Arc",
       "category": "anime",
       "anilist_id": 177704,
       "mal_id": 58934,
@@ -973,7 +973,7 @@
       "exhausted": true
     },
     "al:204429": {
-      "title": "Chainsaw Man: Shikaku-hen",
+      "title": "Oshioki! Kana-chan",
       "category": "manga",
       "anilist_id": 204429,
       "mal_id": 63143,
@@ -981,8 +981,8 @@
         "description",
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:220887": {
       "title": "VATZ",
@@ -992,7 +992,7 @@
       "missing": [
         "description"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     }
   }

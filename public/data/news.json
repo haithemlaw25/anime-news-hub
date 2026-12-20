@@ -1,6 +1,27 @@
 {
-  "last_updated": "2026-12-20T15:46:43Z",
+  "last_updated": "2026-12-20T16:13:37Z",
   "articles": [
+    {
+      "id": "dd5f7ae4b1a4c1b85cc2deaf288ac75e",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM19oZWNkYThxTnJCU0hyc3p4bXdXem1UUmJLVzEwelV6eUJ2ODJQcGt2LXZNQ3l5Vk9uWkFoUDJ1TzF6cFYzTlhMVEYtY2tLcUQ4bmZlcmZxUGE0Vzg4a19jOWxGS01VclRQVVVSaU9Jd2Z6cEhEYzlGdU1mWnNfOHpn?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-20T16:00:00Z",
+      "published_epoch": 1797782400,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "All Anime Watch Order and Episode Guides (Full List) - Crunchyroll",
+      "summary_original": "All Anime Watch Order and Episode Guides (Full List) Crunchyroll",
+      "title_ar": "ترتيب مشاهدة جميع الأنمي وأدلة الحلقات (القائمة الكاملة) - كرانكي رول",
+      "summary_ar": "ترتيب مشاهدة جميع الأنمي وأدلة الحلقات (القائمة الكاملة) كرانكي رول",
+      "youtube_id": null,
+      "genres": [
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
     {
       "id": "c2b9fb08b32ba16858d1f6b0ec21f5fd",
       "url": "https://anilist.co/anime/221356",
@@ -24,20 +45,21 @@
       "work_info": {
         "anilist_id": 221356,
         "mal_id": 65799,
-        "title_en": null,
-        "title_romaji": "TANK CHAIR: Sensha Isu Season 2",
+        "title_en": "Tank Chair Season 2",
+        "title_romaji": "Tank Chair Season 2",
         "title_native": "TANK CHAIR-戦車椅子- Season 2",
         "format": "TV",
-        "episodes": null,
+        "episodes": 0,
         "chapters": null,
-        "status": "NOT_YET_RELEASED",
+        "status": "not_yet_aired",
         "score": null,
         "anilist_score": null,
         "studio_or_author": "Manabu Yashiro",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221356-cThtMTNLO97h.jpg",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1013/162240l.jpg",
         "genres": [
           "Action",
-          "Sci-Fi"
+          "Gore",
+          "Super Power"
         ],
         "is_adult": false,
         "anilist_url": "https://anilist.co/anime/221356",
@@ -45,8 +67,8 @@
         "trailer_url": "https://www.youtube.com/watch?v=jMP6f4lvekI",
         "description": "Second season of TANK CHAIR: Sensha Isu .",
         "match_confidence": 1.0,
-        "status_verified": true,
-        "trailer_verified": true,
+        "status_verified": false,
+        "trailer_verified": false,
         "description_ar": "الموسم الثاني من TANK CHAIR: Sensha Isu."
       }
     },
@@ -72,19 +94,21 @@
       "work_info": {
         "anilist_id": 221350,
         "mal_id": 65766,
-        "title_en": null,
-        "title_romaji": "Aoashi 2nd Season Part 2",
+        "title_en": "Ao Ashi Season 2 Part 2",
+        "title_romaji": "Ao Ashi Season 2 Part 2",
         "title_native": "アオアシ 第2期第2クール",
         "format": "TV",
         "episodes": 12,
         "chapters": null,
-        "status": "NOT_YET_RELEASED",
+        "status": "not_yet_aired",
         "score": null,
         "anilist_score": null,
         "studio_or_author": "TMS Entertainment",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221350-hmQWMqWWKQdH.jpg",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1689/162230l.jpg",
         "genres": [
-          "Sports"
+          "Seinen",
+          "Sports",
+          "Team Sports"
         ],
         "is_adult": false,
         "anilist_url": "https://anilist.co/anime/221350",
@@ -92,8 +116,8 @@
         "trailer_url": "https://www.youtube.com/watch?v=2jdS8F4WujI",
         "description": "The second cour of the second season of Aoashi .",
         "match_confidence": 1.0,
-        "status_verified": true,
-        "trailer_verified": true,
+        "status_verified": false,
+        "trailer_verified": false,
         "description_ar": "الجزء الثاني من الموسم الثاني لمسلسل \"أواسشي\"."
       }
     },
@@ -121,20 +145,21 @@
       "work_info": {
         "anilist_id": 221347,
         "mal_id": 65794,
-        "title_en": null,
+        "title_en": "Dandadan Movie",
         "title_romaji": "Dandadan Movie",
         "title_native": "劇場版 ダンダダン",
         "format": "MOVIE",
         "episodes": 1,
         "chapters": null,
-        "status": "NOT_YET_RELEASED",
+        "status": "not_yet_aired",
         "score": null,
         "anilist_score": null,
         "studio_or_author": "Science SARU",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221347-wNJe2uFxCCoq.jpg",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1085/162225l.jpg",
         "genres": [
-          "Adventure",
-          "Sci-Fi",
+          "Action",
+          "Comedy",
+          "Shounen",
           "Supernatural"
         ],
         "is_adult": false,
@@ -143,7 +168,7 @@
         "trailer_url": null,
         "description": "A standalone movie for Dandadan , adapting the \"Zuma\" Arc. Note: Title is provisional and subject to change.",
         "match_confidence": 1.0,
-        "status_verified": true,
+        "status_verified": false,
         "trailer_verified": false,
         "description_ar": "فيلم مستقل لمسلسل \"دان دان\"، يتناول قوس \"زوما\". ملاحظة: العنوان مؤقت وقابل للتغيير."
       }
@@ -172,21 +197,22 @@
       "work_info": {
         "anilist_id": 221311,
         "mal_id": 65786,
-        "title_en": null,
-        "title_romaji": "Boku no Hero Academia Movie (Provisional Title)",
+        "title_en": "Boku no Hero Academia the Movie 5",
+        "title_romaji": "Boku no Hero Academia the Movie 5",
         "title_native": "劇場版 僕のヒーローアカデミア （仮）",
         "format": "MOVIE",
         "episodes": 1,
         "chapters": null,
-        "status": "NOT_YET_RELEASED",
+        "status": "not_yet_aired",
         "score": null,
         "anilist_score": null,
         "studio_or_author": "bones film",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221311-vY4rvkd7FxSO.jpg",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1998/162199l.jpg",
         "genres": [
           "Action",
-          "Drama",
-          "Fantasy"
+          "School",
+          "Shounen",
+          "Super Power"
         ],
         "is_adult": false,
         "anilist_url": "https://anilist.co/anime/221311",
@@ -194,8 +220,8 @@
         "trailer_url": "https://www.youtube.com/watch?v=CLBcMyp377c",
         "description": "A new movie for Boku no Hero Academia . Kouhei Horikoshi: \"The exact moment when One For All—its last remaining embers—completely faded from within Deku. I hope we can show that to you.\" (Source: TOHO animation, edited) Note: Title and relations are provisional and subject to change.",
         "match_confidence": 1.0,
-        "status_verified": true,
-        "trailer_verified": true,
+        "status_verified": false,
+        "trailer_verified": false,
         "description_ar": "فيلم جديد لمسلسل \"أكاديميتي هيرو\". كوهيهي هوريكوشي: \"اللحظة الدقيقة التي اختفت فيها آخر جمرات \"وان فور أول\" تمامًا من داخل ديكو. آمل أن نتمكن من إظهار ذلك لكم.\" (المصدر: توهو أنيميشن، معدّل). ملاحظة: العنوان والعلاقات مؤقتة وقابلة للتغيير."
       }
     },
@@ -225,20 +251,21 @@
         "anilist_id": 221308,
         "mal_id": 65785,
         "title_en": "Akari The Final Boss Girl",
-        "title_romaji": "Last Boss Shoujo Akari: Watashi yori Tsuyoi Yatsu no Ai ni Gendai ni Iku",
+        "title_romaji": "Last Boss Shoujo Akari: Watashi yori Tsuyoi Yatsu ni Ai ni Gendai ni Iku",
         "title_native": "ラスボス少女アカリ ～ワタシより強いやつに会いに現代に行く～",
         "format": "TV",
-        "episodes": null,
+        "episodes": 0,
         "chapters": null,
-        "status": "NOT_YET_RELEASED",
+        "status": "not_yet_aired",
         "score": null,
         "anilist_score": null,
         "studio_or_author": "LIDENFILMS",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221308-vAKQHWKVofMr.jpg",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1992/162191l.jpg",
         "genres": [
-          "Adventure",
-          "Drama",
-          "Fantasy"
+          "Action",
+          "Fantasy",
+          "Isekai",
+          "Reincarnation"
         ],
         "is_adult": false,
         "anilist_url": "https://anilist.co/anime/221308",
@@ -246,8 +273,8 @@
         "trailer_url": "https://www.youtube.com/watch?v=XpkyhK845M8",
         "description": "After 10,000 years in the final dungeon of another world, the demon king Avalon is weary of being unbeatable and waits for an opponent worthy of him. He reincarnates to find someone strong enough to defeat him, but he wakes in the body of Akari, a high school girl whose life was cut short by bullying. In this world, humans wage war against monsters that emerge from gates. Akari attends a school where future hunters train relentlessly to battle monsters. But her classmates are still determined to bully her, just as they always have. Little do they know that the ultimate final boss now resides within her… In search of someone stronger than herself, an unstoppable, overpowered school...",
         "match_confidence": 1.0,
-        "status_verified": true,
-        "trailer_verified": true,
+        "status_verified": false,
+        "trailer_verified": false,
         "description_ar": "بعد 10,000 عام في الزنزانة الأخيرة في عالم آخر، تعب ملك الشياطين أفالون من كونه لا يُهزم، وينتظر خصمًا يستحقه. يعيد تجسيده ليبحث عن شخص قوي بما يكفي ليهزمه، لكنه يستيقظ في جسد أكاري، طالبة ثانوية كانت حياتها قصيرة بسبب التنمر. في هذا العالم، تخوض البشرية حربًا ضد الوحوش التي تظهر من البوابات. تحضر أكاري مدرسة يتدرب فيها الصيادون المستقبليون بلا هوادة لمحاربة الوحوش. لكن زملاءها في الفصل لا يزالون مصممين على التنمر عليها، تمامًا كما كانوا دائمًا. لا يعلمون أن الزعيم النهائي الأقوى يسكن الآن داخلها... في بحثها عن شخص أقوى منها، مدرسة لا يمكن إيقافها..."
       }
     },
@@ -327,18 +354,19 @@
       "work_info": {
         "anilist_id": 221229,
         "mal_id": 65778,
-        "title_en": null,
-        "title_romaji": "Hoshitabi Shounen",
+        "title_en": "Star Tripper",
+        "title_romaji": "Hoshi Tabi Shounen",
         "title_native": "星旅少年",
         "format": "TV",
-        "episodes": null,
+        "episodes": 0,
         "chapters": null,
-        "status": "NOT_YET_RELEASED",
+        "status": "not_yet_aired",
         "score": null,
         "anilist_score": null,
         "studio_or_author": "Ajiado",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221229-0Fy7nrll8VXy.jpg",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1335/162156l.jpg",
         "genres": [
+          "Fantasy",
           "Sci-Fi",
           "Slice of Life"
         ],
@@ -348,8 +376,8 @@
         "trailer_url": "https://www.youtube.com/watch?v=KlWt-uUQgzo",
         "description": "A planet of slumber where most of the inhabitants have fallen asleep due to the poison of the \"Tobias Tree.\" This is the story of a star traveler, registration number 303, who travels to the planet on behalf of the Planetarium Ghost Travel company (a.k.a. PGT, Inc.) to record and preserve its culture. The story is about the people and things 303 meets, his encounters and partings, the mysteries of the \"Tobias Tree,\" PGT Inc., and himself...... (Source: PIE International, translated)",
         "match_confidence": 1.0,
-        "status_verified": true,
-        "trailer_verified": true,
+        "status_verified": false,
+        "trailer_verified": false,
         "description_ar": "كوكب سبات حيث نام معظم سكانه بسبب سم \"شجرة توبياس\". هذه قصة مسافر نجم، رقم التسجيل 303، الذي يسافر إلى الكوكب نيابة عن شركة Planetarium Ghost Travel (المعروفة أيضًا باسم PGT, Inc.) لتسجيل ثقافتها والحفاظ عليها. تدور القصة حول الأشخاص والأشياء التي يلتقي بها 303، ولقاءاته وفراقه، وأسرار \"شجرة توبياس\"، وشركة PGT، ونفسه...... (المصدر: PIE International، مترجم)"
       }
     },
@@ -377,19 +405,19 @@
       "work_info": {
         "anilist_id": 221222,
         "mal_id": 65775,
-        "title_en": "Window between us",
-        "title_romaji": "Mado (2027)",
+        "title_en": "Window Between Us",
+        "title_romaji": "Mado",
         "title_native": "窓 (2027)",
         "format": "MOVIE",
         "episodes": 1,
         "chapters": null,
-        "status": "NOT_YET_RELEASED",
+        "status": "not_yet_aired",
         "score": null,
         "anilist_score": null,
         "studio_or_author": "CoMix Wave",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221222-ggBkzocO2NYk.jpg",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1949/162150l.jpg",
         "genres": [
-          "Supernatural"
+          "Adventure"
         ],
         "is_adult": false,
         "anilist_url": "https://anilist.co/anime/221222",
@@ -397,7 +425,7 @@
         "trailer_url": null,
         "description": "“The Window is about to open. Take a good look at the world.” A place called Asia, 200 million kilometers from home. Here, there is something resembling seasons. Land and sea stretch endlessly across the sky. Inaho lives alone with her father, having lost her mother as a child. Things long forgotten. Dreams of what could have been. Music from an old radio awakens something deep within Inaho and her friends. Children who have yet to discover the truth. When their “Window” finally opens, the young girl will change the world. (Source: Press Release)",
         "match_confidence": 1.0,
-        "status_verified": true,
+        "status_verified": false,
         "trailer_verified": false,
         "description_ar": "\"النافذة على وشك أن تُفتح. ألقِ نظرة فاحصة على العالم.\" مكان اسمه آسيا، على بعد 200 مليون كيلومتر من الوطن. هنا، هناك شيء يشبه الفصول. تمتد الأرض والبحر إلى ما لا نهاية عبر السماء. تعيش Inaho بمفردها مع والدها، بعد أن فقدت والدتها عندما كانت طفلة. الأشياء المنسية منذ فترة طويلة. أحلام ما كان يمكن أن يكون. توقظ الموسيقى الصادرة من الراديو القديم شيئًا عميقًا داخل Inaho وأصدقائها. الأطفال الذين لم يكتشفوا الحقيقة بعد. عندما تفتح \"نافذتهم\" أخيرًا، ستغير الفتاة العالم. (المصدر: بيان صحفي)"
       }
@@ -427,20 +455,21 @@
       "work_info": {
         "anilist_id": 221027,
         "mal_id": 65758,
-        "title_en": null,
+        "title_en": "Spring Storm and Monster",
         "title_romaji": "Haru no Arashi to Monster",
         "title_native": "春の嵐とモンスター",
         "format": "TV",
-        "episodes": null,
+        "episodes": 0,
         "chapters": null,
-        "status": "NOT_YET_RELEASED",
+        "status": "not_yet_aired",
         "score": null,
         "anilist_score": null,
         "studio_or_author": "Seven Arcs",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221027-UhCc86BnAOro.png",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1365/162074l.jpg",
         "genres": [
-          "Drama",
-          "Romance"
+          "Romance",
+          "School",
+          "Shoujo"
         ],
         "is_adult": false,
         "anilist_url": "https://anilist.co/anime/221027",
@@ -448,8 +477,8 @@
         "trailer_url": "https://www.youtube.com/watch?v=-j59bOzNeuU",
         "description": "High school freshman Ranko Haruno's sole desire in life is to keep her head down and get by with as little human interaction as possible. It's working well until a random guy is literally hurled into her path (and knocked out when his head hits the wall). The one responsible? A guy she later finds out is her new stepbrother, Kaya Amamine…How exactly is she supposed to live with such a creepy jerk who seemingly has a penchant for violence?! (Source: Yen Press)",
         "match_confidence": 1.0,
-        "status_verified": true,
-        "trailer_verified": true,
+        "status_verified": false,
+        "trailer_verified": false,
         "description_ar": "الرغبة الوحيدة لطالبة المدرسة الثانوية رانكو هارونو في الحياة هي إبقاء رأسها منخفضًا والتعامل مع أقل قدر ممكن من التفاعل البشري. إنها تعمل بشكل جيد حتى يتم إلقاء رجل عشوائي في طريقها (ويُطرد عندما يضرب رأسه بالحائط). المسؤول ؟ الرجل الذي اكتشفته لاحقًا هو أخيها غير الشقيق الجديد، كايا أماني... كيف من المفترض أن تعيش مع مثل هذا الأحمق المخيف الذي يبدو أن لديه ميلًا للعنف؟! (المصدر: ين برس)"
       }
     },
@@ -476,17 +505,17 @@
       "work_info": {
         "anilist_id": 220974,
         "mal_id": 65739,
-        "title_en": null,
+        "title_en": "Suieibu Kanojo wa Kashidashi-chuu.",
         "title_romaji": "Suieibu Kanojo wa Kashidashi-chuu.",
         "title_native": "水泳部カノジョは貸出中",
         "format": "OVA",
-        "episodes": null,
+        "episodes": 0,
         "chapters": null,
-        "status": "NOT_YET_RELEASED",
+        "status": "not_yet_aired",
         "score": null,
         "anilist_score": null,
         "studio_or_author": "8000",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220974-aFROTtp7Ip85.png",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1843/162063l.jpg",
         "genres": [
           "Hentai"
         ],
@@ -496,7 +525,7 @@
         "trailer_url": null,
         "description": "Rental Suieibu Kanojo Kiyotaka Kawai confessed his feelings to his childhood friend Junna Miyashiki—who is two years his senior—on the day he passed his entrance exam, and the two transitioned from a sibling-like relationship to that of a couple. After he began attending school, Kiyotaka caught the attention of an upperclassman named Ryo Henmi, who proceeded to harass him almost every single day. Upon witnessing the scene, Junna—seeking to protect Kiyotaka—challenged Henmi to a swimming contest, with the condition that if she lost, she would become his girlfriend until Friday; however, she ended up losing. Junna had assumed it would only be a one-week charade, but she found herself...",
         "match_confidence": 1.0,
-        "status_verified": true,
+        "status_verified": false,
         "trailer_verified": false,
         "description_ar": "اعترف Rental Suieibu Kanojo Kiyotaka Kawai بمشاعره لصديق طفولته Junna Miyashiki - الذي يكبره بعامين - في اليوم الذي اجتاز فيه امتحان القبول، وانتقل الاثنان من علاقة تشبه الأخوة إلى علاقة زوجين. بعد أن بدأ في الذهاب إلى المدرسة، لفت كيوتاكا انتباه أحد كبار الطلاب يُدعى ريو هنمي، الذي شرع في مضايقته كل يوم تقريبًا. عند مشاهدة المشهد، تحدى جونا - الذي كان يسعى لحماية كيوتاكا - هينمي في مسابقة للسباحة، بشرط أنها إذا خسرت، ستصبح صديقته حتى يوم الجمعة؛ ومع ذلك، انتهى بها الأمر بالخسارة. لقد افترضت جونا أنها ستكون تمثيلية لمدة أسبوع واحد فقط، لكنها وجدت نفسها..."
       }
@@ -1267,7 +1296,7 @@
       "summary_ar": "إصدار رواية خفيفة جديدة على AniList.",
       "youtube_id": null,
       "genres": [
-        "Romance"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -1313,9 +1342,7 @@
       "summary_ar": "إصدار رواية خفيفة جديدة على AniList.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Slice of Life",
-        "Supernatural"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -1363,9 +1390,7 @@
       "summary_ar": "إصدار رواية خفيفة جديدة على AniList.",
       "youtube_id": null,
       "genres": [
-        "Drama",
-        "Romance",
-        "Supernatural"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -1413,8 +1438,6 @@
       "summary_ar": "إصدار جديد للروائي الخفيف على AniList.",
       "youtube_id": null,
       "genres": [
-        "Fantasy",
-        "Slice of Life",
         "Isekai"
       ],
       "score": null,
@@ -1510,9 +1533,6 @@
       "summary_ar": "كشفت الأنمي \"Though I Am an Inept Villainess\" عن مقطع دعائي قبل البث للجزء الثاني، يتضمن عرضاً لأغنية النهاية. يسلط الإعلان الضوء على الأحداث القادمة في الموسم الجديد، مما يثير حماس المعجبين لمعرفة المزيد عن تطور القصة والشخصيات. يُعد هذا الجزء استمراراً لأحداث الجزء الأول، حيث تستمر البطلة في محاولاتها للتعامل مع دورها كشريرة في عالم مليء بالمفاجآت والتحديات.",
       "youtube_id": null,
       "genres": [
-        "Drama",
-        "Fantasy",
-        "Romance",
         "Isekai"
       ],
       "score": null,
@@ -1562,8 +1582,6 @@
       "summary_ar": "مانغا 'Exorcist no Kiyoshi-kun' تحصل على أنمي تلفزيوني [تحديث 12/19] MyAnimeList.net",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Comedy",
         "Supernatural"
       ],
       "score": null,
@@ -1614,8 +1632,7 @@
       "summary_ar": "أعلن الحساب الرسمي على X (تويتر سابقاً) لمانغا Kuzushiro 'Egao no Taenai Shokuba desu.' (مكان عمل غريب ومذهل لرسام مانغا) و'Amayo no Tsuki' (القمر في ليلة ممطرة) أن كلا المانغا ستدخلان في فترة توقف بسبب سوء صحة المؤلف. أكد البيان أن النشر لكلا العنوانين سيعلق مؤقتاً، مع خطط لاستئناف النشر حوالي فبراير 2027. سيتم الإعلان عن تفاصيل جدول العودة من خلال الحساب الرسمي على X.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Slice of Life"
+        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
@@ -1664,9 +1681,6 @@
       "summary_ar": "كشفت حلقة «Regicide» من عملية «Bellflower» في كيوتو، ضمن الموسم الثاني من مسلسل «Dark Gathering» الذي تم الإعلان عنه سابقًا، عن...",
       "youtube_id": null,
       "genres": [
-        "Adventure",
-        "Horror",
-        "Supernatural",
         "Psychological"
       ],
       "score": null,
@@ -1716,7 +1730,7 @@
       "summary_ar": "كشف الموسم الثاني من مسلسل «أكانيه-باناشي» عن إعلان ترويجي رئيسي يتضمن أغنيتي الافتتاحية والختامية…",
       "youtube_id": null,
       "genres": [
-        "Drama"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -1763,7 +1777,7 @@
       "summary_ar": "أعلنت شبكة أخبار الأنمي (Anime News Network) عن موعد عرض الجزء الثاني من الموسم الثاني من أنمي Aoashi، حيث سيبدأ عرضه في أبريل من عام 2027. يمثل هذا الإعلان خطوة مهمة في استمرار السلسلة الرياضية الشهيرة، مما يثير حماس المعجبين الذين يتطلعون إلى متابعة تطورات الشخصيات والأحداث في الموسم الجديد.",
       "youtube_id": null,
       "genres": [
-        "Sports"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -1810,9 +1824,7 @@
       "summary_ar": "كشف فيلم الأنيمي المرتقب «ONE PIECE FILM GOD VALLEY» عن أول إعلان تشويقي، كما أعلن عن موعد العرض الأول في اليابان في 6 أغسطس 2027.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -1860,9 +1872,6 @@
       "summary_ar": "كشفت الحلقة الترويجية للموسم الثاني من سلسلة Dark Gathering عن انضمام عضو جديد إلى طاقم الأداء الصوتي. كما أكدت الحلقة موعد بدء العرض الرسمي في يوليو 2027، مما أثار حماس المعجبين الذين يتطلعون إلى استكشاف المزيد من الأحداث والشخصيات في هذا الموسم الجديد.",
       "youtube_id": null,
       "genres": [
-        "Adventure",
-        "Horror",
-        "Supernatural",
         "Psychological"
       ],
       "score": null,
@@ -1919,6 +1928,60 @@
       "isNSFW": false,
       "is_adult": false,
       "work_info": null
+    },
+    {
+      "id": "cddeb87cb6b68eb12f762a95fddc085b",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSFM3aWlaaDZhd1ltN2RIYjBnejRGSkFsNXlmbTBfYjEzY0xtYVE4X3pweGprbTBCZGRXNVdNbmlxMkFkRm5WU3AtazVfd1JEYkQ3TGRsaXllbDFYMFRtaF9La01FLWV2dVVMLUN1NDhQZktfcEpGM0RtM295T2hPU0JFek54MUtacjUwOW9pSUdfRDFyUkZhMnJUaG5PQ3YwMXVtMDVuYm42UjQ?oc=5",
+      "source": "ANN Manga",
+      "category": "anime",
+      "published_at": "2026-12-20T07:21:09Z",
+      "published_epoch": 1797751269,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx3545-rhUDPxf7DsBQ.png",
+      "title_original": "Kochikame Game Reveals 'Episode 2' Promotional Video - Anime News Network",
+      "summary_original": "Kochikame Game Reveals 'Episode 2' Promotional Video Anime News Network",
+      "title_ar": "لعبة كوتشيكامي تكشف عن مقطع ترويجي لـ \"الحلقة 2\" - شبكة أخبار الأنمي",
+      "summary_ar": "لعبة كوتشيكامي تكشف عن مقطع ترويجي لـ \"الحلقة 2\" شبكة أخبار الأنمي",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 3545,
+        "mal_id": 3545,
+        "title_en": "KochiKame",
+        "title_romaji": "Kochira Katsushikaku Kameari Kouenmae Hashutsujo",
+        "title_native": "こちら葛飾区亀有公園前派出所 (1996)",
+        "format": "TV",
+        "episodes": 373,
+        "chapters": null,
+        "status": "finished_airing",
+        "score": 75,
+        "anilist_score": 7.5,
+        "studio_or_author": "Studio Gallop",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/5/21196l.webp",
+        "genres": [
+          "Adult Cast",
+          "Comedy",
+          "Gag Humor",
+          "Shounen"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/3545",
+        "mal_url": "https://myanimelist.net/anime/3545",
+        "trailer_url": "https://www.youtube.com/watch?v=PpKUfuVLod8",
+        "description": "Ryoutsu, being an underpayed policeman, is always coming up with ways to make some quick money. But in the end, his plans which are ridiculous from the beginning always go wrong and land him in big trouble with the Buchou.",
+        "match_confidence": 0.0,
+        "status_verified": false,
+        "trailer_verified": false,
+        "mal_score": 7.8,
+        "imdb_score": 6.5,
+        "imdb_url": "https://www.imdb.com/title/tt1705877/",
+        "description_ar": "كونه ضابط شرطة يُدفع له راتب زهيد، يُفكّر ريووتسو دائماً في طرق لكسب المال بسرعة. لكن في النهاية، تخرج خططه، التي تكون سخيفة من البداية، عن السيطرة وتُورّطه في مشاكل كبيرة مع رئيسه (بوتشو)."
+      }
     },
     {
       "id": "18f4b69df8157f061c66c9735aa9e69c",
@@ -1997,7 +2060,7 @@
       "summary_ar": "أنمي «أكانيه-باناشي» الموسم الثاني يكشف عن أول فيديو ترويجي، وعضو جديد في طاقم التمثيل، وفنان أغاني المسلسل — Anime News Network",
       "youtube_id": null,
       "genres": [
-        "Drama"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -2109,10 +2172,7 @@
       "summary_ar": "أعلن أنمي Chained Soldier عن انضمام يوي إيشيكاوا إلى طاقم التمثيل الصوتي في الموسم الثالث، وفقاً لشبكة أخبار الأنمي.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
-        "Fantasy"
+        "Action"
       ],
       "score": null,
       "isNSFW": true,
@@ -2164,12 +2224,44 @@
       "summary_ar": "كشف الموسم الثاني من مسلسل «Witch Watch» عن إعلان تشويقي وموعد العرض الأول في أكتوبر 2027 على...",
       "youtube_id": null,
       "genres": [
-        "Fantasy"
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Romance"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 199793,
+        "mal_id": 62650,
+        "title_en": "Witch Watch Season 2",
+        "title_romaji": "Witch Watch 2nd Season",
+        "title_native": "ウィッチウォッチ(第2期)",
+        "format": "TV",
+        "episodes": 0,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Bibury Animation Studios",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1602/161184l.jpg",
+        "genres": [
+          "Comedy",
+          "Fantasy",
+          "Shounen",
+          "Urban Fantasy"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/199793",
+        "mal_url": "https://myanimelist.net/anime/62650",
+        "trailer_url": "https://www.youtube.com/watch?v=7ZjS3dmaE0M",
+        "description": "The second season of Witch Watch .",
+        "match_confidence": 0.85,
+        "status_verified": true,
+        "trailer_verified": true,
+        "description_ar": "الموسم الثاني من Witch Watch."
+      }
     },
     {
       "id": "f5adae34ce91d6c4df108a4981cf621c",
@@ -2185,12 +2277,45 @@
       "summary_ar": "أُعلن رسمياً عن إنتاج مسلسل أنمي جديد مقتبس من مانغا 'Midori no Makibao'، ومن المقرر عرضه في موسم ربيع 2027. يمثل هذا الإعلان خطوة مهمة في مسيرة العمل، حيث ينتظر المعجبون بفارغ الصبر رؤية الشخصيات والأحداث التي أحببوها في المانغا على الشاشة. لم تُكشف بعد تفاصيل إضافية حول طاقم الإنتاج أو موعد العرض الدقيق، لكن مجرد تأكيد الإنتاج يثير الحماس لدى مجتمع المعجبين. يُعد هذا العمل إضافة متوقعة لموسم ربيع 2027، مما يعزز تنوع العروض المتوفرة خلال تلك الفترة.",
       "youtube_id": null,
       "genres": [
-        "Adventure"
+        "Comedy",
+        "Drama",
+        "Sports"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 56125,
+        "mal_id": 26125,
+        "title_en": "Midori no Makibao",
+        "title_romaji": "Midori no Makibao",
+        "title_native": "みどりのマキバオー",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": 150,
+        "status": "FINISHED",
+        "score": 74,
+        "anilist_score": null,
+        "studio_or_author": "Tsunomaru",
+        "cover_image": "https://cdn.myanimelist.net/images/manga/1/172672l.jpg",
+        "genres": [
+          "Award Winning",
+          "Comedy",
+          "Drama",
+          "Shounen",
+          "Sports"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/56125",
+        "mal_url": "https://myanimelist.net/manga/26125",
+        "trailer_url": null,
+        "description": "Midori Makibao is a small white racehorse. Compared to other thoroughbred horses, he looks more like a donkey with wide nostrils. However, with his guts and speed as his weapon, Makibao wins in every big race. In the beginning of his career, Makibao had a trouble making his debut as a racehorse, because of his appearance and various disadvantages he had. But Makibao had reasons to overcome his difficulties; there was a lifelong rival horse called Superhorse Cascade, that Makibao needed to defeat. Plus, he was determined to win back his mother, a horse that had been taken away for pay back the debt on the farm. There are many hardships that Makibao has to overcome, but he thrives in the...",
+        "match_confidence": 0.7,
+        "status_verified": true,
+        "trailer_verified": false,
+        "mal_score": 7.4,
+        "description_ar": "ميدوري ماكيباو هو حصان سباق أبيض صغير. بالمقارنة مع الخيول الأصيلة الأخرى، فهو يشبه الحمار ذو الخياشيم الواسعة. ومع ذلك، بفضل شجاعته وسرعته كسلاح له، يفوز ماكيباو في كل سباق كبير. في بداية حياته المهنية، واجه ماكيباو مشكلة في الظهور لأول مرة كحصان سباق، بسبب مظهره والعيوب المختلفة التي كان يعاني منها. لكن ماكيباو كان لديه أسباب للتغلب على الصعوبات التي يواجهها؛ كان هناك حصان منافس مدى الحياة يُدعى Superhorse Cascade، والذي احتاج ماكيباو إلى هزيمته. بالإضافة إلى ذلك، كان مصممًا على استعادة والدته، الحصان الذي تم أخذه لسداد ديون المزرعة. هناك العديد من الصعوبات التي يتعين على ماكيباو التغلب عليها، لكنه يزدهر في..."
+      }
     },
     {
       "id": "325946a1aaa020c454f78a58c2e3589a",
@@ -2227,14 +2352,47 @@
       "summary_ar": "كشفت فعالية «Dandadan Jump Super Stage» في «Jump Festa 2027» يوم الأحد عن فيلم أنيمي، وفريق العمل الرئيسي، والصورة الترويجية (الموضحة أسفل اليمين)، بالإضافة إلى اثنين من الممثلين الجدد، وفريق العمل، والصورة الترويجية الرئيسية (الموضحة أعلى اليمين) للموسم الثالث من الأنمي. ستُعرض سلسلة الأنمي المقتبسة عن مانغا الكوميديا الخارقة للطبيعة للكاتب «يوكينوبو تاتسو» في يوليو 2027، بينما من المقرر أن يُعرض الفيلم التكميلي لأول مرة في عام 2028. مدير فريق العمل: تيتسويا واكانو (Donten ni Warau Gaiden) مؤلف السلسلة الجديد، كاتب السيناريو: هيروشي سيكو (Dorohedoro) الموسيقى: كينسوكي...",
       "youtube_id": null,
       "genres": [
-        "Drama",
+        "Action",
         "Comedy",
-        "Supernatural"
+        "Drama",
+        "Romance"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 132029,
+        "mal_id": 135496,
+        "title_en": "Dandadan",
+        "title_romaji": "Dandadan",
+        "title_native": "ダンダダン",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": 0,
+        "status": "currently_publishing",
+        "score": 82,
+        "anilist_score": 8.2,
+        "studio_or_author": "Yukinobu Tatsu",
+        "cover_image": "https://cdn.myanimelist.net/images/manga/2/248746l.jpg",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Shounen",
+          "Supernatural"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/132029",
+        "mal_url": "https://myanimelist.net/manga/135496",
+        "trailer_url": "https://www.youtube.com/watch?v=v7XFmPo4NcU",
+        "description": "Momo Ayase strikes up an unusual friendship with her school’s UFO fanatic, whom she nicknames “Okarun” because he has a name that is not to be said aloud. While Momo believes in spirits, she thinks aliens are nothing but nonsense. Her new friend, meanwhile, thinks the exact opposite. To settle matters, the two set out to prove each other wrong—Momo to a UFO hotspot and Okarun to a haunted tunnel! What unfolds next is a beautiful story of young love…and oddly horny aliens and spirits? (Source: VIZ Media) Note: Nominated for the 15th Manga Taisho Award in 2022.",
+        "match_confidence": 0.45,
+        "status_verified": false,
+        "trailer_verified": false,
+        "mal_score": 8.4,
+        "imdb_score": 8.3,
+        "imdb_url": "https://www.imdb.com/title/tt30217403/",
+        "description_ar": "تُقيم مومو آياسه صداقة غير عادية مع مهووس الأقراص الطائرة غير المعروفة (UFO) في مدرستها، والذي تُلَقِّبه بـ«أوكارون» لأن له اسماً لا يُنطق بصوت عالٍ. بينما تؤمن مومو بالأرواح، فإنها تعتبر الكائنات الفضائية مجرد هراء. في المقابل، يعتقد صديقها الجديد العكس تماماً. لحسم الأمر، تخرج الاثنتان لإثبات خطأ بعضهما البعض — مومو إلى نقطة ساخنة للأقراص الطائرة غير المعروفة، وأوكارون إلى نفق مسكون! ما يتبع ذلك هو قصة جميلة عن الحبّ الشبابي... وكائنات فضائية وأرواح غريبة الأطوار؟ (ملاحظة: مرشّحة لجائزة مانغا تايشو في دورتها الخامسة عشرة عام 2022.)"
+      }
     },
     {
       "id": "29f5fe994d1ca0e445018f4ef5d0cd34",
@@ -2271,12 +2429,44 @@
       "summary_ar": "كشف الموسم الثالث من دانت دان صورة جديدة وتحديد موعد الإصدار في يوليو 2027، مع تفاصيل حول التصميم الجديد للبطاقات والملصقات.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Action",
+        "Comedy",
+        "Drama",
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 198966,
+        "mal_id": 62516,
+        "title_en": "Dan Da Dan Season 3",
+        "title_romaji": "Dandadan 3rd Season",
+        "title_native": "ダンダダン 第3期",
+        "format": "TV",
+        "episodes": 0,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Science SARU",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1152/162224l.jpg",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Shounen",
+          "Supernatural"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/198966",
+        "mal_url": "https://myanimelist.net/anime/62516",
+        "trailer_url": null,
+        "description": "The third season of Dandadan .",
+        "match_confidence": 0.85,
+        "status_verified": true,
+        "trailer_verified": false,
+        "description_ar": "الموسم الثالث من أنمي دان دان دان."
+      }
     },
     {
       "id": "d7bc0b377ed3625e942ec06fa6fc22fa",
@@ -2292,12 +2482,46 @@
       "summary_ar": "أظهر الموسم الثالث من مشل مقطعًا جديدًا يتضمن أغاني الموضوع قبل العرض الأول في 9 يناير، مع إبراز لقطات من القصة وموسيقى الخلفية.",
       "youtube_id": null,
       "genres": [
+        "Action",
+        "Comedy",
         "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 177704,
+        "mal_id": 58934,
+        "title_en": "Mashle: Magic and Muscles - The Tri-Magicathlon Divine Visionary Final Exam Arc",
+        "title_romaji": "Mashle: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+        "title_native": "マッシュル-MASHLE- 三魔対争神覚者最終試験編",
+        "format": "TV",
+        "episodes": 0,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "A-1 Pictures",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1442/162165l.jpg",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Fantasy",
+          "Gag Humor",
+          "Parody",
+          "School",
+          "Shounen"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/177704",
+        "mal_url": "https://myanimelist.net/anime/58934",
+        "trailer_url": "https://www.youtube.com/watch?v=R67NmkIwhco",
+        "description": "The third season of MASHLE . This is a world of magic. A world where everyone wields magic, and where magic determines a person's worth. In this world lives Mash Burnedead, a boy who cannot use magic.To reclaim the peaceful life he shares with his family, he sets his sights on becoming a Divine Visionary—the highest honor in the magical world! After overcoming the Divine Visionary Candidate Exam despite an attack by Innocent Zero, Mash and his friends finally face the ultimate challenge: the Tri-Magicathlon Divine Visionary Final Exam. But as the finest students from the elite magic schools gather for the exam, new assassins begin to move in the shadows. This unusual magical fantasy...",
+        "match_confidence": 0.85,
+        "status_verified": true,
+        "trailer_verified": true,
+        "description_ar": "الموسم الثالث من MASHLE. هذا عالمٌ سحري، حيث يمارس الجميع السحر، ويُحدَّد قيمة الإنسان بقدرته السحرية. في هذا العالم يعيش مَاش برنديد، فتى لا يستطيع استخدام السحر. لاستعادة الحياة الهادئة التي يعيشها مع عائلته، يضع عينيه على أن يصبح \"رؤية إلهية\"، وهو أعلى شرف في العالم السحري! بعد تجاوزه لامتحان المرشحين للرؤية الإلهية رغم هجوم إنوسنت زيرو، يواجه مَاش وأصدقاؤه أخيرًا التحدي الأسمى: الامتحان النهائي للرؤية الإلهية في مسابقة الثلاثي السحري. لكن بينما يجتمع أفضل الطلاب من المدارس السحرية النخبوية للامتحان، تبدأ اغتيالات جديدة بالتحرّك في الظلال. هذه الفانتازيا السحرية غير العادية..."
+      }
     },
     {
       "id": "8b3cff8e0804cacfe2aad6567f16c697",
@@ -2314,12 +2538,45 @@
       "youtube_id": null,
       "genres": [
         "Action",
+        "Comedy",
         "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 177704,
+        "mal_id": 58934,
+        "title_en": "Mashle: Magic and Muscles - The Tri-Magicathlon Divine Visionary Final Exam Arc",
+        "title_romaji": "Mashle: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+        "title_native": "マッシュル-MASHLE- 三魔対争神覚者最終試験編",
+        "format": "TV",
+        "episodes": 0,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "A-1 Pictures",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1442/162165l.jpg",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Fantasy",
+          "Gag Humor",
+          "Parody",
+          "School",
+          "Shounen"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/177704",
+        "mal_url": "https://myanimelist.net/anime/58934",
+        "trailer_url": "https://www.youtube.com/watch?v=R67NmkIwhco",
+        "description": "The third season of MASHLE . This is a world of magic. A world where everyone wields magic, and where magic determines a person's worth. In this world lives Mash Burnedead, a boy who cannot use magic.To reclaim the peaceful life he shares with his family, he sets his sights on becoming a Divine Visionary—the highest honor in the magical world! After overcoming the Divine Visionary Candidate Exam despite an attack by Innocent Zero, Mash and his friends finally face the ultimate challenge: the Tri-Magicathlon Divine Visionary Final Exam. But as the finest students from the elite magic schools gather for the exam, new assassins begin to move in the shadows. This unusual magical fantasy...",
+        "match_confidence": 0.85,
+        "status_verified": true,
+        "trailer_verified": true,
+        "description_ar": "الموسم الثالث من MASHLE. هذا عالمٌ سحري، حيث يمارس الجميع السحر، ويُحدَّد قيمة الإنسان بقدرته السحرية. في هذا العالم يعيش مَاش برنديد، فتى لا يستطيع استخدام السحر. لاستعادة الحياة الهادئة التي يعيشها مع عائلته، يضع عينيه على أن يصبح \"رؤية إلهية\"، وهو أعلى شرف في العالم السحري! بعد تجاوزه لامتحان المرشحين للرؤية الإلهية رغم هجوم إنوسنت زيرو، يواجه مَاش وأصدقاؤه أخيرًا التحدي الأسمى: الامتحان النهائي للرؤية الإلهية في مسابقة الثلاثي السحري. لكن بينما يجتمع أفضل الطلاب من المدارس السحرية النخبوية للامتحان، تبدأ اغتيالات جديدة بالتحرّك في الظلال. هذه الفانتازيا السحرية غير العادية..."
+      }
     },
     {
       "id": "0a987ad4e7914b15f22869a5cb76525b",
@@ -5509,8 +5766,7 @@
       "summary_ar": "يعرض المقطع التشويقي لأنمي The Fable الموسم الثاني أغنية النهاية التي أدتها OKAMOTO، وفقاً لـ Crunchyroll.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Fantasy"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -5672,51 +5928,6 @@
         "trailer_url": "https://www.youtube.com/watch?v=YxPhhpgovlk",
         "description": "Oriko Fujido, heiress of Fujido Zaibatsu, the world’s largest beverage and vending machine company, was given a town as a present for her 4th birthday. Ever since, Oriko has worked hard to help the town grow with the help of her butler and researcher, Dr. Sebastian. Now, a little over 10 years later, the town is suddenly invaded by an enormous kaiju and the ever boastful Oriko declares she must protect it! To aid her, Dr Sebastian creates an experimental energy drink. Upon drinking it, Oriko grows almost instantly into a skyscraper-sized giant. However, in her zeal to protect the town and battle the kaiju invader, Oriko also unintentionally creates havoc! (Source: HIDIVE)",
         "description_ar": "حصلت أوريكو فوجيدو، وريثة فوجيدو زايباتسو، أكبر شركة في العالم لآلات بيع المشروبات وآلات البيع، على مدينة كهدية بمناسبة عيد ميلادها الرابع. منذ ذلك الحين، عملت أوريكو بجد لمساعدة المدينة على النمو بمساعدة كبير خدمها والباحث الدكتور سيباستيان. الآن، بعد ما يزيد قليلاً عن 10 سنوات، تم غزو المدينة فجأة بواسطة كايجو هائل وتعلن أوريكو المتفاخرة دائمًا أنها يجب أن تحميها! ولمساعدتها، ابتكر الدكتور سيباستيان مشروب طاقة تجريبيًا. عند شربه، ينمو أوريكو على الفور تقريبًا ليصبح عملاقًا بحجم ناطحة سحاب. ومع ذلك، في حماستها لحماية المدينة ومحاربة غزاة الكايجو، تسبب أوريكو أيضًا الفوضى عن غير قصد! (المصدر: هيديف)"
-      }
-    },
-    {
-      "id": "f443abac17f9e3c092e7b2e06c97c6bf",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa0RsaS1oRVFHUV9TTlJyUDVraHVrbVBfX0hiMUNnTVkyWUZXNW1zVnBnY2dwMjNBZFZoVnh6WkpITEc0blZEMjNLa0x5WUdsbEh6SHFYNnlncWZ3eWxVNXhpaEpSWlNNX2pPTUd5a21XUXQzanBPdVR6YWo4Y2xoRE1fWVliNDNsWmNnc0FVbnR3NnpLZmhIOHhCenFqUTZDYWNCbDY1Zw?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-17T16:00:00Z",
-      "published_epoch": 1797523200,
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195571-fvj7u5GI7BRT.jpg",
-      "title_original": "10 of the Most Notable Masks in The Vermilion Mask So Far - Crunchyroll",
-      "summary_original": "10 of the Most Notable Masks in The Vermilion Mask So Far Crunchyroll",
-      "title_ar": "10 من أكثر الأقنعة بروزًا في The Vermilion Mask حتى الآن - Crunchyroll",
-      "summary_ar": "\"القناع\" يمنح القوة لمن يرتديه. في بعض الأحيان، يعني ذلك احتمالًا لا نهاية له، أو مأساة لا يمكن تصورها... بيرو، تلميذ صانع الأقنعة الأسطوري غاستون رو، يصبح تحت سيطرة \"قناع الإله المحارب\"، ويقتل أصدقاءه عن غير قصد، وحتى سيده. ومن أجل منع تكرار هذا النوع من المأساة، تقسم بيرو على تدمير جميع أقنعة جاستون المنتشرة حول العالم. في مواجهة الذنوب التي ارتكبها، يبدأ رحلته. التعرف على أصدقاء جدد، ثم مواجهة الأعداء الأقوياء. يستمر الصبي. حتى يأتي اليوم الذي يستطيع فيه التكفير عن خطاياه ضد سيده. (المصدر: موقع The Vermillion Mask باللغة الإنجليزية)",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": {
-        "anilist_id": 195571,
-        "mal_id": 61999,
-        "title_en": "The Vermilion Mask",
-        "title_romaji": "Shuiro no Kamen",
-        "title_native": "朱色の仮面",
-        "format": "TV",
-        "episodes": null,
-        "chapters": null,
-        "status": "RELEASING",
-        "score": 67,
-        "studio_or_author": "100studio",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195571-fvj7u5GI7BRT.jpg",
-        "genres": [
-          "Action",
-          "Drama",
-          "Supernatural"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/anime/195571",
-        "mal_url": "https://myanimelist.net/anime/61999",
-        "trailer_url": "https://www.youtube.com/watch?v=iX4N-Z5Hbxw",
-        "description": "\"The Mask” gives power to anyone who wears it. At times, that means endless possibility, or unimaginable tragedy… Peru, pupil of the legendary mask maker Gaston Roux, becomes controlled by the “Mask of the Warrior God,” and unintentionally kills his friends, and even his own master. In order to prevent this type of tragedy from reoccurring, Peru swears to destroy all of Gaston’s masks that are spread around the world. Confronting the sins that he has committed, he embarks on his voyage. Meeting new friends, then confronting powerful foes. The boy continues on. Until the day he can atone for his sins against his master. (Source: The Vermillion Mask English Site)",
-        "description_ar": "\"القناع\" يمنح القوة لمن يرتديه. في بعض الأحيان، يعني ذلك احتمالًا لا نهاية له، أو مأساة لا يمكن تصورها... بيرو، تلميذ صانع الأقنعة الأسطوري غاستون رو، يصبح تحت سيطرة \"قناع الإله المحارب\"، ويقتل أصدقاءه عن غير قصد، وحتى سيده. ومن أجل منع تكرار هذا النوع من المأساة، تقسم بيرو على تدمير جميع أقنعة جاستون المنتشرة حول العالم. في مواجهة الذنوب التي ارتكبها، يبدأ رحلته. التعرف على أصدقاء جدد، ثم مواجهة الأعداء الأقوياء. يستمر الصبي. حتى يأتي اليوم الذي يستطيع فيه التكفير عن خطاياه ضد سيده. (المصدر: موقع The Vermillion Mask باللغة الإنجليزية)"
       }
     },
     {
