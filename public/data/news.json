@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T16:13:37Z",
+  "last_updated": "2026-12-20T16:21:05Z",
   "articles": [
     {
       "id": "dd5f7ae4b1a4c1b85cc2deaf288ac75e",
@@ -15,7 +15,7 @@
       "summary_ar": "ترتيب مشاهدة جميع الأنمي وأدلة الحلقات (القائمة الكاملة) كرانكي رول",
       "youtube_id": null,
       "genres": [
-        "Drama"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -301,30 +301,31 @@
       "is_adult": false,
       "work_info": {
         "anilist_id": 221292,
-        "mal_id": null,
-        "title_en": null,
-        "title_romaji": "Tougen Anki: Nikko・Kegon no Taki-hen Part 2",
+        "mal_id": 65023,
+        "title_en": "Tougen Anki: Nikko Kegon Falls Arc Part 2",
+        "title_romaji": "Tougen Anki: Nikko Kegon no Taki-hen Part 2",
         "title_native": "桃源暗鬼 日光・華厳の滝編 二クール",
         "format": "TV",
-        "episodes": null,
+        "episodes": 12,
         "chapters": null,
-        "status": "NOT_YET_RELEASED",
+        "status": "not_yet_aired",
         "score": null,
         "anilist_score": null,
         "studio_or_author": "Studio Hibari",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221292-wWLi2MUTD980.jpg",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1155/161190l.jpg",
         "genres": [
           "Action",
-          "Mystery",
-          "Supernatural"
+          "Fantasy",
+          "Mythology",
+          "Shounen"
         ],
         "is_adult": false,
         "anilist_url": "https://anilist.co/anime/221292",
-        "mal_url": null,
+        "mal_url": "https://myanimelist.net/anime/65023",
         "trailer_url": null,
         "description": "The second cour of Tougen Anki: Nikko・Kegon no Taki-hen .",
         "match_confidence": 1.0,
-        "status_verified": true,
+        "status_verified": false,
         "trailer_verified": false,
         "description_ar": "الجزء الثاني من \"توغين أنكي: نيكو كيجون نو تاكي-هن\"."
       }
@@ -1921,13 +1922,44 @@
       "summary_ar": "كشفت منصة «The Dark Gathering Jump Studio» يوم الأحد عن أسماء جديدة ضمن طاقم الممثلين والفريق الفني، بالإضافة إلى عرض ترويجي مقتضب للموسم الثاني. وسيُعرض الموسم الجديد، الذي يحمل العنوان الفرعي «كيوتو - شيغياكو كيكيو-هين» (قوس عملية كيوتو: اغتيال الملك بيلفلاور)، لأول مرة في صيف عام 2027. ينضم الممثل الصوتي أكيرا إيشيدا (Yomi no Tsugai) إلى طاقم الممثلين في دور «جينجا نو أوجيسان» (الرجل في المعبد). مدير فريق العمل: هيروشي إيكيهاتا (Kaya-chan wa Kowakunai) مؤلف السلسلة: شيجيرو موراكوشي (Apocalypse Hotel) مصمم الشخصيات الجديد: يوري إيتشينو...",
       "youtube_id": null,
       "genres": [
+        "Horror",
+        "Supernatural",
         "Drama",
         "Psychological"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": null,
+        "mal_id": 62865,
+        "title_en": "Dark Gathering Season 2: Kyoto Operation Bellflower Regicide Arc",
+        "title_romaji": "Dark Gathering: Kyoto - Shiigyaku Kikyou-hen",
+        "title_native": null,
+        "format": null,
+        "episodes": 0,
+        "chapters": null,
+        "status": "not_yet_aired",
+        "score": null,
+        "mal_score": null,
+        "studio_or_author": null,
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1141/153080l.jpg",
+        "genres": [
+          "Gore",
+          "Horror",
+          "Shounen",
+          "Supernatural"
+        ],
+        "is_adult": false,
+        "anilist_url": null,
+        "mal_url": "https://myanimelist.net/anime/62865",
+        "trailer_url": null,
+        "description": "Second season of Dark Gathering.",
+        "match_confidence": 0.95,
+        "status_verified": false,
+        "trailer_verified": false,
+        "description_ar": "الموسم الثاني من Dark Gathering."
+      }
     },
     {
       "id": "cddeb87cb6b68eb12f762a95fddc085b",
@@ -1943,8 +1975,7 @@
       "summary_ar": "لعبة كوتشيكامي تكشف عن مقطع ترويجي لـ \"الحلقة 2\" شبكة أخبار الأنمي",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Slice of Life"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -2135,7 +2166,36 @@
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": null,
+        "mal_id": 58967,
+        "title_en": "Haikyuu!! Movie: vs. Chiisana Kyojin",
+        "title_romaji": "Haikyuu!! Movie: vs. Chiisana Kyojin",
+        "title_native": null,
+        "format": null,
+        "episodes": 1,
+        "chapters": null,
+        "status": "not_yet_aired",
+        "score": null,
+        "mal_score": null,
+        "studio_or_author": null,
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1550/162092l.jpg",
+        "genres": [
+          "School",
+          "Shounen",
+          "Sports",
+          "Team Sports"
+        ],
+        "is_adult": false,
+        "anilist_url": null,
+        "mal_url": "https://myanimelist.net/anime/58967",
+        "trailer_url": null,
+        "description": "The second Haikyuu!! Final movie.",
+        "match_confidence": 0.95,
+        "status_verified": false,
+        "trailer_verified": false,
+        "description_ar": "الفيلم السينمائي الثاني والأخير من سلسلة Haikyuu!!."
+      }
     },
     {
       "id": "9d417e3b8ff2e72f2ed8e1bf76871824",
@@ -2224,10 +2284,7 @@
       "summary_ar": "كشف الموسم الثاني من مسلسل «Witch Watch» عن إعلان تشويقي وموعد العرض الأول في أكتوبر 2027 على...",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Drama",
-        "Fantasy",
-        "Romance"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -2277,9 +2334,7 @@
       "summary_ar": "أُعلن رسمياً عن إنتاج مسلسل أنمي جديد مقتبس من مانغا 'Midori no Makibao'، ومن المقرر عرضه في موسم ربيع 2027. يمثل هذا الإعلان خطوة مهمة في مسيرة العمل، حيث ينتظر المعجبون بفارغ الصبر رؤية الشخصيات والأحداث التي أحببوها في المانغا على الشاشة. لم تُكشف بعد تفاصيل إضافية حول طاقم الإنتاج أو موعد العرض الدقيق، لكن مجرد تأكيد الإنتاج يثير الحماس لدى مجتمع المعجبين. يُعد هذا العمل إضافة متوقعة لموسم ربيع 2027، مما يعزز تنوع العروض المتوفرة خلال تلك الفترة.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Drama",
-        "Sports"
+        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
@@ -2331,12 +2386,44 @@
       "summary_ar": "كشف فيلم «SPY x FAMILY The Movie 2»، الذي تم الإعلان عنه سابقًا، عن صورة تشويقية مذهلة…",
       "youtube_id": null,
       "genres": [
+        "Action",
+        "Comedy",
         "Drama"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": null,
+        "mal_id": 65351,
+        "title_en": "Spy x Family Movie 2",
+        "title_romaji": "Spy x Family Movie 2",
+        "title_native": null,
+        "format": null,
+        "episodes": 1,
+        "chapters": null,
+        "status": "not_yet_aired",
+        "score": null,
+        "mal_score": null,
+        "studio_or_author": null,
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1420/162226l.jpg",
+        "genres": [
+          "Action",
+          "Childcare",
+          "Comedy",
+          "Shounen",
+          "Super Power"
+        ],
+        "is_adult": false,
+        "anilist_url": null,
+        "mal_url": "https://myanimelist.net/anime/65351",
+        "trailer_url": null,
+        "description": "Second Spy x Family movie.",
+        "match_confidence": 0.91,
+        "status_verified": false,
+        "trailer_verified": false,
+        "description_ar": "الفيلم السينمائي الثاني من سلسلة Spy x Family."
+      }
     },
     {
       "id": "615584b9648024170f059e756b7a81f7",
@@ -2352,10 +2439,9 @@
       "summary_ar": "كشفت فعالية «Dandadan Jump Super Stage» في «Jump Festa 2027» يوم الأحد عن فيلم أنيمي، وفريق العمل الرئيسي، والصورة الترويجية (الموضحة أسفل اليمين)، بالإضافة إلى اثنين من الممثلين الجدد، وفريق العمل، والصورة الترويجية الرئيسية (الموضحة أعلى اليمين) للموسم الثالث من الأنمي. ستُعرض سلسلة الأنمي المقتبسة عن مانغا الكوميديا الخارقة للطبيعة للكاتب «يوكينوبو تاتسو» في يوليو 2027، بينما من المقرر أن يُعرض الفيلم التكميلي لأول مرة في عام 2028. مدير فريق العمل: تيتسويا واكانو (Donten ni Warau Gaiden) مؤلف السلسلة الجديد، كاتب السيناريو: هيروشي سيكو (Dorohedoro) الموسيقى: كينسوكي...",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Comedy",
         "Drama",
-        "Romance"
+        "Comedy",
+        "Supernatural"
       ],
       "score": null,
       "isNSFW": false,
@@ -2429,10 +2515,7 @@
       "summary_ar": "كشف الموسم الثالث من دانت دان صورة جديدة وتحديد موعد الإصدار في يوليو 2027، مع تفاصيل حول التصميم الجديد للبطاقات والملصقات.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Comedy",
-        "Drama",
-        "Fantasy"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -2482,8 +2565,6 @@
       "summary_ar": "أظهر الموسم الثالث من مشل مقطعًا جديدًا يتضمن أغاني الموضوع قبل العرض الأول في 9 يناير، مع إبراز لقطات من القصة وموسيقى الخلفية.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Comedy",
         "Fantasy"
       ],
       "score": null,
@@ -2537,8 +2618,6 @@
       "summary_ar": "أعلن أنمي Mashle: Magic and Muscles عن فنانَي أغنية الثيم للموسم الثالث في فيديو، وفقاً لشبكة أخبار الأنمي.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Comedy",
         "Fantasy"
       ],
       "score": null,
@@ -2593,14 +2672,44 @@
       "youtube_id": null,
       "genres": [
         "Action",
-        "Fantasy",
         "Drama",
-        "Isekai"
+        "Horror",
+        "Supernatural"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 204429,
+        "mal_id": 63143,
+        "title_en": "Chainsaw Man: Assassins Arc",
+        "title_romaji": "Chainsaw Man: Shikaku-hen",
+        "title_native": "チェンソーマン 刺客篇",
+        "format": "TV",
+        "episodes": 0,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "MAPPA",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1432/154522l.jpg",
+        "genres": [
+          "Action",
+          "Fantasy",
+          "Gore",
+          "Shounen",
+          "Urban Fantasy"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/204429",
+        "mal_url": "https://myanimelist.net/anime/63143",
+        "trailer_url": "https://www.youtube.com/watch?v=FN42T38Ok4k",
+        "description": "Sequel to Chainsaw Man: Reze-hen .",
+        "match_confidence": 0.95,
+        "status_verified": true,
+        "trailer_verified": true,
+        "description_ar": "الجزء التالي من Chainsaw Man: Reze-hen."
+      }
     },
     {
       "id": "5502ca1420c7a5b6d212c7a48f46576f",
@@ -2658,14 +2767,44 @@
       "summary_ar": "كشف مهرجان Jump Festa 2027 زوجًا جديدًا من طاقم هياكي!! باكيمونو-تشي لا إكو توكورو مع فيديو ترويجي للعرض القصير الخاص، مع تفاصيل حول موعد العرض.",
       "youtube_id": null,
       "genres": [
-        "Action",
+        "Comedy",
         "Drama",
-        "Sports"
+        "Sports",
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 187261,
+        "mal_id": 61125,
+        "title_en": "Haikyuu!! Bakemono-tachi no Iku Tokoro",
+        "title_romaji": "Haikyuu!! Bakemono-tachi no Iku Tokoro",
+        "title_native": "ハイキュー!! バケモノたちの行くところ",
+        "format": "SPECIAL",
+        "episodes": 0,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Production I.G",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1212/159636l.jpg",
+        "genres": [
+          "School",
+          "Shounen",
+          "Sports",
+          "Team Sports"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/187261",
+        "mal_url": "https://myanimelist.net/anime/61125",
+        "trailer_url": "https://www.youtube.com/watch?v=uOzeiNsBN4g",
+        "description": "The quarterfinals of the Spring High School Volleyball Tournament, featuring Fukuroudani Academy, led by Koutarou Bokuto, and Mujinazaka High, led by Wakatsu Kiryuu. (Source: Official Site, translated)",
+        "match_confidence": 0.95,
+        "status_verified": true,
+        "trailer_verified": true,
+        "description_ar": "دور ربع النهائي من بطولة كرة الطائرة الثانوية الربيعية، بمشاركة أكاديمية فوكوروداني بقيادة كوتارو بوكوتو، ومدرسة موجينازاكا الثانوية بقيادة واطسو كيريو. (المصدر: الموقع الرسمي، مترجم)"
+      }
     },
     {
       "id": "02aa4697118525a7e6e5d502e4e6f8bb",
@@ -2702,12 +2841,41 @@
       "summary_ar": "كشفت شركة الإنتاج عن المقطع الدعائي الرئيسي للفيلم الثاني من سلسلة Haikyu!!، والذي يحمل عنوان HAIKYU!! the Movie: VS The Little Giant. تم تحديد موعد العرض الأول للفيلم في 4 يونيو 2027. يركز هذا الفيلم على مباراة حاسمة ضد فريق 'العملاق الصغير'، مما يعد بمشاهد أكشن رياضية مثيرة وجذابة لعشاق الكرة الطائرة.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Sports"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": null,
+        "mal_id": 52742,
+        "title_en": "Haikyu!! Movie: The Dumpster Battle",
+        "title_romaji": "Haikyuu!! Movie: Gomisuteba no Kessen",
+        "title_native": null,
+        "format": null,
+        "episodes": 1,
+        "chapters": null,
+        "status": "finished_airing",
+        "score": 86,
+        "mal_score": 8.6,
+        "studio_or_author": null,
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1665/140360l.webp",
+        "genres": [
+          "School",
+          "Shounen",
+          "Sports",
+          "Team Sports"
+        ],
+        "is_adult": false,
+        "anilist_url": null,
+        "mal_url": "https://myanimelist.net/anime/52742",
+        "trailer_url": null,
+        "description": "Kenma Kozume has never considered volleyball fun or thrilling: it is merely something he is good at. But now Nekoma High School's volleyball team has qualified for the Spring Nationals and prepares to battle their long-standing rivals—Karasuno. Now, Kenma has to analyze the most confounding and resilient team and lead Nekoma to victory against them. Moreover, he will play against his friend Shouyou Hinata, Karasuno's short but incredibly proficient middle blocker. Karasuno has never been able to beat Nekoma in practice matches. Even so, despite his usual indifference, Kenma feels a tinge of excitement at the prospect of facing Karasuno in a high-stakes official game with no do-overs. To...",
+        "match_confidence": 0.57,
+        "status_verified": false,
+        "trailer_verified": false,
+        "description_ar": "لم يعتبر كينما كوزومي كرة الطائرة ممتعة أو مثيرة قط؛ فهي مجرد شيء يتقنه. لكن الآن، تأهلت فريق كرة الطائرة في مدرسة نيكونا الثانوية إلى بطولة الدوري الوطني الربيعي، ويستعدون لمواجهة منافسيهم الأقدمين - كاراسونو. الآن، يجب على كينما تحليل الفريق الأكثر إرباكاً ومقاومة، وقود نيكونا إلى النصر عليهم. علاوة على ذلك، سيلعب ضد صديقه شويو هيناتا، حارس الوسط القصير في كاراسونو لكنه ماهر بشكل لا يصدق. لم يتمكن كاراسونو من هزيمة نيكونا في المباريات التدريبية قط. ومع ذلك، على الرغم من عدم مبالاة كينما المعتادة، يشعر بلمحة من الحماس عند التفكير في مواجهة كاراسونو في مباراة رسمية عالية المخاطر لا مجال فيها للتراجع. إلى..."
+      }
     },
     {
       "id": "4832b63d71d03ce1c05f14ea618fcf47",
@@ -2771,7 +2939,39 @@
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": null,
+        "mal_id": 38000,
+        "title_en": "Demon Slayer: Kimetsu no Yaiba",
+        "title_romaji": "Kimetsu no Yaiba",
+        "title_native": null,
+        "format": null,
+        "episodes": 26,
+        "chapters": null,
+        "status": "finished_airing",
+        "score": 84,
+        "mal_score": 8.4,
+        "studio_or_author": null,
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1286/99889l.jpg",
+        "genres": [
+          "Action",
+          "Award Winning",
+          "Historical",
+          "Shounen",
+          "Supernatural"
+        ],
+        "is_adult": false,
+        "anilist_url": null,
+        "mal_url": "https://myanimelist.net/anime/38000",
+        "trailer_url": null,
+        "description": "Ever since the death of his father, the burden of supporting the family has fallen upon Tanjirou Kamado's shoulders. Though living impoverished on a remote mountain, the Kamado family are able to enjoy a relatively peaceful and happy life. One day, Tanjirou decides to go down to the local village to make a little money selling charcoal. On his way back, night falls, forcing Tanjirou to take shelter in the house of a strange man, who warns him of the existence of flesh-eating demons that lurk in the woods at night. When he finally arrives back home the next day, he is met with a horrifying sight—his whole family has been slaughtered. Worse still, the sole survivor is his sister Nezuko...",
+        "imdb_score": 8.5,
+        "imdb_url": "https://www.imdb.com/title/tt9335498/",
+        "match_confidence": 0.85,
+        "status_verified": false,
+        "trailer_verified": false,
+        "description_ar": "منذ وفاة والده، وقع عبء إعالة العائلة على عاتق تانجيرو كامادو. وعلى الرغم من عيشهم في فقر على جبل نائي، كانت عائلة كامادو قادرة على الاستمتاع بحياة هادئة وسعيدة نسبياً. في يوم من الأيام، قرر تانجيرو النزول إلى القرية المحلية لكسب بعض المال من خلال بيع الفحم. في طريق عودته، حلّ الليل، ما أجبر تانجيرو على الاحتماء في منزل رجل غريب، الذي حذّره من وجود شياطين آكلة لحوم البشر تختبئ في الغابات ليلاً. عندما عاد أخيراً إلى المنزل في اليوم التالي، واجه مشهداً مرعباً - قُتل أفراد عائلته جميعاً. والأسوأ من ذلك، الناجي الوحيد هو أخته نيزوكو..."
+      }
     },
     {
       "id": "f15528137fa6beb44c60124a177aa125",
@@ -2787,12 +2987,43 @@
       "summary_ar": "أصدرت منصة Crunchyroll صورة ترويجية جديدة للموسم الثاني من أنمي Black Clover. تركز الصورة على معركة شرسة بين الشخصيتين يامي ونخت، مما يعكس طبيعة الأحداث الدرامية والقوية المتوقعة في هذا الموسم. يثير هذا الإعلان فضول المعجبين لمعرفة المزيد عن تطور العلاقات والصراعات بين الشخصيات الرئيسية.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Action",
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": null,
+        "mal_id": 34572,
+        "title_en": "Black Clover",
+        "title_romaji": "Black Clover",
+        "title_native": null,
+        "format": null,
+        "episodes": 170,
+        "chapters": null,
+        "status": "finished_airing",
+        "score": 82,
+        "mal_score": 8.2,
+        "studio_or_author": null,
+        "cover_image": "https://cdn.myanimelist.net/images/anime/2/88336l.jpg",
+        "genres": [
+          "Action",
+          "Fantasy",
+          "Shounen"
+        ],
+        "is_adult": false,
+        "anilist_url": null,
+        "mal_url": "https://myanimelist.net/anime/34572",
+        "trailer_url": null,
+        "description": "Asta and Yuno were abandoned at the same church on the same day. Raised together as children, they came to know of the \"Wizard King\"—a title given to the strongest mage in the kingdom—and promised that they would compete against each other for the position of the next Wizard King. However, as they grew up, the stark difference between them became evident. While Yuno is able to wield magic with amazing power and control, Asta cannot use magic at all and desperately tries to awaken his powers by training physically. When they reach the age of 15, Yuno is bestowed a spectacular Grimoire with a four-leaf clover, while Asta receives nothing. However, soon after, Yuno is attacked by a person...",
+        "imdb_score": 8.2,
+        "imdb_url": "https://www.imdb.com/title/tt7441658/",
+        "match_confidence": 0.95,
+        "status_verified": false,
+        "trailer_verified": false,
+        "description_ar": "تم التخلي عن أستا ويونو في نفس الكنيسة وفي نفس اليوم. نشآ معاً كأطفال، وعرفا عن \"ملك السحرة\" - لقب يُمنح لأقوى ساحر في المملكة - وتعهدا بأن يتنافسا على منصب ملك السحرة القادم. ومع ذلك، مع تقدمهما في العمر، أصبح الفارق الجلي بينهما واضحاً. بينما يستطيع يونو استخدام السحر بقوة وتحكم مذهلين، لا يستطيع أستا استخدام السحر على الإطلاق، ويجد نفسه في محاولة يائسة لإيقاظ قواه من خلال التدريب البدني. عندما بلغا سن الخامسة عشرة، مُنح يونو كتاب سحر (غريموار) مذهل بأربع أوراق، بينما لم يتلقَّ أستا شيئاً. ومع ذلك، بعد فترة وجيزة، هوجم يونو من قِبل شخص..."
+      }
     },
     {
       "id": "5b129353da9d851db06b1c46b7197254",
@@ -2895,12 +3126,40 @@
       "summary_ar": "الموقع الرسمي للأنمي التلفزيوني لتكييف Gokigen You, Ikkyoku Ikaga من تأليف تسوكاسا أونوها نكشف عن زوج الممثلين الرئيسيين، والطاقات الإضافية، وصورة معاينة، وفيديو ترويجي. يخطط للعرض في 2027. يشارك Kana Hanaiwa و Yurie Funato في أدوار Sae Kitaouji و Chise Kannami. يضم فريقًا فنيًا بقيادة Masanori Nishiyama.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Comedy"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": null,
+        "mal_id": 64468,
+        "title_en": "Good Day to You, How About a Game?",
+        "title_romaji": "Gokigen You, Ikkyoku Ikaga?",
+        "title_native": null,
+        "format": null,
+        "episodes": 0,
+        "chapters": null,
+        "status": "not_yet_aired",
+        "score": null,
+        "mal_score": null,
+        "studio_or_author": null,
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1397/162201l.webp",
+        "genres": [
+          "Comedy",
+          "School",
+          "Strategy Game"
+        ],
+        "is_adult": false,
+        "anilist_url": null,
+        "mal_url": "https://myanimelist.net/anime/64468",
+        "trailer_url": null,
+        "description": "Sae finds it difficult to fit in at a prestigious girls' high school. During lunch break, she secretly plays mahjong on an app by herself. Until one day, Chise, the most charismatic young lady in the school, finds out about it! Will Sae be able to show her through the wonders of mahjong? (Source: Houbunsha)",
+        "match_confidence": 0.95,
+        "status_verified": false,
+        "trailer_verified": false,
+        "description_ar": "تجد ساي صعوبة في الاندماج في مدرسة ثانوية نسائية مرموقة. خلال استراحة الغداء، تلعب الماهجونغ سراً على تطبيق بمفردها. حتى يومٍ ما، اكتشفت تشيز، أكثر فتاة كاريزمية في المدرسة، الأمر! هل ستتمكن ساي من إظهار عوالم الماهجونغ لها؟ (المصدر: هوبونشا)"
+      }
     },
     {
       "id": "48a8da202eb68433e89d14a3dd3d099b",
@@ -2993,7 +3252,7 @@
       "category": "anime",
       "published_at": "2026-12-19T08:31:40Z",
       "published_epoch": 1797669100,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "image": "https://cdn.myanimelist.net/images/anime/10/78745l.jpg",
       "title_original": "My Hero Academia Reveals New Anime Film With Original Story - Anime News Network",
       "summary_original": "My Hero Academia Reveals New Anime Film With Original Story Anime News Network",
       "title_ar": "My Hero Academia يكشف عن فيلم أنمي جديد بقصة أصلية",
@@ -3005,7 +3264,38 @@
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": null,
+        "mal_id": 31964,
+        "title_en": "My Hero Academia",
+        "title_romaji": "Boku no Hero Academia",
+        "title_native": null,
+        "format": null,
+        "episodes": 13,
+        "chapters": null,
+        "status": "finished_airing",
+        "score": 78,
+        "mal_score": 7.8,
+        "studio_or_author": null,
+        "cover_image": "https://cdn.myanimelist.net/images/anime/10/78745l.jpg",
+        "genres": [
+          "Action",
+          "School",
+          "Shounen",
+          "Super Power"
+        ],
+        "is_adult": false,
+        "anilist_url": null,
+        "mal_url": "https://myanimelist.net/anime/31964",
+        "trailer_url": null,
+        "description": "The appearance of \"quirks,\" newly discovered super powers, has been steadily increasing over the years, with 80 percent of humanity possessing various abilities from manipulation of elements to shapeshifting. This leaves the remainder of the world completely powerless, and Izuku Midoriya is one such individual. Since he was a child, the ambitious middle schooler has wanted nothing more than to be a hero. Izuku's unfair fate leaves him admiring heroes and taking notes on them whenever he can. But it seems that his persistence has borne some fruit: Izuku meets the number one hero and his personal idol, All Might. All Might's quirk is a unique ability that can be inherited, and he has...",
+        "imdb_score": 8.2,
+        "imdb_url": "https://www.imdb.com/title/tt5626028/",
+        "match_confidence": 0.95,
+        "status_verified": false,
+        "trailer_verified": false,
+        "description_ar": "ظهور \"القدرات الخارقة\"، وهي قوى جديدة اكتشفت حديثاً، قد ازداد باستمرار على مر السنين، حيث يمتلك 80٪ من البشرية قدرات متنوعة تتراوح من التحكم في العناصر إلى التغيير في الشكل. يترك هذا الباقي من العالم بلا قوة، ويُعد إيزوكو ميدوريا واحداً من هؤلاء. منذ طفولته، كان الطالب المتفوق في المدرسة المتوسطة يطمح إلى أن يصبح بطلاً. حظه غير العادل يجعله يقدّر الأبطال ويكتب ملاحظات عنهم كلما استطاع. لكن يبدو أن إصراره قد أثمر: يلتقي إيزوكو بأعلى بطلاً وإلهه الشخصي، All Might. قدرة All Might فريدة يمكن وراثتها، و..."
+      }
     },
     {
       "id": "c2c06cc100d49d86193ca5e0890162d5",
@@ -3022,12 +3312,41 @@
       "youtube_id": null,
       "genres": [
         "Action",
+        "Supernatural",
         "Drama"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": null,
+        "mal_id": 63824,
+        "title_en": "Jujutsu Kaisen: The Culling Game Part 2",
+        "title_romaji": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen",
+        "title_native": null,
+        "format": null,
+        "episodes": 0,
+        "chapters": null,
+        "status": "not_yet_aired",
+        "score": null,
+        "mal_score": null,
+        "studio_or_author": null,
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1915/159776l.jpg",
+        "genres": [
+          "Action",
+          "Shounen",
+          "Supernatural"
+        ],
+        "is_adult": false,
+        "anilist_url": null,
+        "mal_url": "https://myanimelist.net/anime/63824",
+        "trailer_url": null,
+        "description": "Part two of Jujutsu Kaisen: Shimetsu Kaiyuu.",
+        "match_confidence": 0.95,
+        "status_verified": false,
+        "trailer_verified": false,
+        "description_ar": "الجزء الثاني من Jujutsu Kaisen: Shimetsu Kaiyuu."
+      }
     },
     {
       "id": "2bcc8e5f1c9a6d9506f959e011700f57",
@@ -3085,12 +3404,45 @@
       "summary_ar": "كشف أنمي جوجوتسو كايسن الموسم الرابع، الجزء الثاني من قصة لعبة القضاء، عن طاقم إضافي في فيديو جديد يُظهر موعد العرض في أكتوبر 2027، مع تفاصيل حول الشخصيات والسيناريو.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Action",
+        "Supernatural"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": null,
+        "mal_id": 40748,
+        "title_en": "Jujutsu Kaisen",
+        "title_romaji": "Jujutsu Kaisen",
+        "title_native": null,
+        "format": null,
+        "episodes": 24,
+        "chapters": null,
+        "status": "finished_airing",
+        "score": 85,
+        "mal_score": 8.5,
+        "studio_or_author": null,
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1171/109222l.webp",
+        "genres": [
+          "Action",
+          "Award Winning",
+          "School",
+          "Shounen",
+          "Supernatural"
+        ],
+        "is_adult": false,
+        "anilist_url": null,
+        "mal_url": "https://myanimelist.net/anime/40748",
+        "trailer_url": null,
+        "description": "Idly indulging in baseless paranormal activities with the Occult Club, high schooler Yuuji Itadori spends his days at either the clubroom or the hospital, where he visits his bedridden grandfather. However, this leisurely lifestyle soon takes a turn for the strange when he unknowingly encounters a cursed item. Triggering a chain of supernatural occurrences, Yuuji finds himself suddenly thrust into the world of Curses—dreadful beings formed from human malice and negativity—after swallowing the said item, revealed to be a finger belonging to the demon Sukuna Ryoumen, the King of Curses. Yuuji experiences first-hand the threat these Curses pose to society as he discovers his own newfound...",
+        "imdb_score": 8.5,
+        "imdb_url": "https://www.imdb.com/title/tt12343534/",
+        "match_confidence": 0.95,
+        "status_verified": false,
+        "trailer_verified": false,
+        "description_ar": "يستغرق يوجي إيتادوري، الطالب في المدرسة الثانوية، وقته في أنشطة غير مبررة في مجال الظواهر الخارقة مع نادي الظواهر الغامضة، حيث يقضي أيامه إما في غرفة النادي أو في المستشفى لزيارة جده المريض. ومع ذلك، فإن هذا نمط الحياة الهادئ يتحول سريعاً إلى شيء غريب عندما يلتقي بطريق غير مدرك بقطعة ملعونة. يثير ذلك سلسلة من الأحداث الخارقة، ويجد يوجي نفسه فجأة مدفوعاً إلى عالم اللعنات—كائنات مخيفة تتكون من شر البشر وسلبية—بعد ابتلاعه للقطعة المذكورة، التي تكشف أنها إصبع ينتمي إلى الشيطان سوكونا ريو مين، ملك اللعنات. يختبر يوجي مباشرة التهديد الذي تشكله هذه اللعنات على المجتمع بينما يكتشف قوته الجديدة..."
+      }
     },
     {
       "id": "5f9eb547264d3f352e416dca49ce4365",
@@ -3106,12 +3458,45 @@
       "summary_ar": "أُصدر ترويج للموسم الرابع من جوجوتسو كايسن، مع عرض مقطع فيديو يُظهر تفاصيل القصة والطاقم، وتأكيد موعد العرض في أكتوبر 2027.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Action",
+        "Supernatural"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": null,
+        "mal_id": 40748,
+        "title_en": "Jujutsu Kaisen",
+        "title_romaji": "Jujutsu Kaisen",
+        "title_native": null,
+        "format": null,
+        "episodes": 24,
+        "chapters": null,
+        "status": "finished_airing",
+        "score": 85,
+        "mal_score": 8.5,
+        "studio_or_author": null,
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1171/109222l.webp",
+        "genres": [
+          "Action",
+          "Award Winning",
+          "School",
+          "Shounen",
+          "Supernatural"
+        ],
+        "is_adult": false,
+        "anilist_url": null,
+        "mal_url": "https://myanimelist.net/anime/40748",
+        "trailer_url": null,
+        "description": "Idly indulging in baseless paranormal activities with the Occult Club, high schooler Yuuji Itadori spends his days at either the clubroom or the hospital, where he visits his bedridden grandfather. However, this leisurely lifestyle soon takes a turn for the strange when he unknowingly encounters a cursed item. Triggering a chain of supernatural occurrences, Yuuji finds himself suddenly thrust into the world of Curses—dreadful beings formed from human malice and negativity—after swallowing the said item, revealed to be a finger belonging to the demon Sukuna Ryoumen, the King of Curses. Yuuji experiences first-hand the threat these Curses pose to society as he discovers his own newfound...",
+        "imdb_score": 8.5,
+        "imdb_url": "https://www.imdb.com/title/tt12343534/",
+        "match_confidence": 0.95,
+        "status_verified": false,
+        "trailer_verified": false,
+        "description_ar": "يستغرق يوجي إيتادوري، الطالب في المدرسة الثانوية، وقته في أنشطة غير مبررة في مجال الظواهر الخارقة مع نادي الظواهر الغامضة، حيث يقضي أيامه إما في غرفة النادي أو في المستشفى لزيارة جده المريض. ومع ذلك، فإن هذا نمط الحياة الهادئ يتحول سريعاً إلى شيء غريب عندما يلتقي بطريق غير مدرك بقطعة ملعونة. يثير ذلك سلسلة من الأحداث الخارقة، ويجد يوجي نفسه فجأة مدفوعاً إلى عالم اللعنات—كائنات مخيفة تتكون من شر البشر وسلبية—بعد ابتلاعه للقطعة المذكورة، التي تكشف أنها إصبع ينتمي إلى الشيطان سوكونا ريو مين، ملك اللعنات. يختبر يوجي مباشرة التهديد الذي تشكله هذه اللعنات على المجتمع بينما يكتشف قوته الجديدة..."
+      }
     },
     {
       "id": "3bf8ec33f1adaefc7914e5cd7492d327",
@@ -3169,12 +3554,45 @@
       "summary_ar": "أظهر الموسم الثاني من Sakamoto Days تصورًا جديدًا وترويجًا رئيسيًا يُظهر مشاهد من القصة، مع تفاصيل حول الشخصيات والأنشطة اليومية في عالم الساكاموتو.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Action",
+        "Comedy"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": null,
+        "mal_id": 58939,
+        "title_en": "Sakamoto Days",
+        "title_romaji": "Sakamoto Days",
+        "title_native": null,
+        "format": null,
+        "episodes": 11,
+        "chapters": null,
+        "status": "finished_airing",
+        "score": 76,
+        "mal_score": 7.6,
+        "studio_or_author": null,
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1026/146459l.webp",
+        "genres": [
+          "Action",
+          "Adult Cast",
+          "Comedy",
+          "Organized Crime",
+          "Shounen"
+        ],
+        "is_adult": false,
+        "anilist_url": null,
+        "mal_url": "https://myanimelist.net/anime/58939",
+        "trailer_url": null,
+        "description": "The name Tarou Sakamoto once instilled fear in every villain. No other professional hitman matched his prowess, and fellow assassins revered him. However, Sakamoto fell in love. In five short years, he married, became a father, put on some weight, and traded his weapons for an apron as he became the owner of a humble convenience store. Although Sakamoto is decidedly retired, he finds his old life of crime hard to shake off. His former partner, Shin Asakura, reappears and resolves to stay with Sakamoto's family under their strict no-kill rule. To make matters worse, a large bounty is placed on Sakamoto's head. Numerous assassins now pursue him—but they are in for a surprise. Sakamoto has...",
+        "imdb_score": 7.5,
+        "imdb_url": "https://www.imdb.com/title/tt17069148/",
+        "match_confidence": 0.95,
+        "status_verified": false,
+        "trailer_verified": false,
+        "description_ar": "كان اسم تارو ساكاموتو يثير الخوف في كل أشرار. لم يكن هناك أي قاتل محترف آخر يضاهي براعه، وكان القتلة الزملاء يقدروه. ومع ذلك، وقع ساكاموتو في الحب. خلال خمس سنوات قصيرة، تزوج، وأصبح أباً، وزاد وزنه، وتبدل أسلحته بغطاء كمٍّ عندما أصبح مالكاً لمتجر صغير للسلع اليومية. على الرغم من أن ساكاموتو متقاعد تماماً، إلا أنه يجد صعوبة في التخلص من حياته القديمة في الجريمة. يظهر شريكه السابق، شين أساكورا، ويقرر البقاء مع عائلة ساكاموتو تحت قاعدة عدم القتل الصارمة. لتفاقم الأمر، تم وضع مكافأة كبيرة على رأس ساكاموتو. يلاحق العديد من القتلة الآن، لكنهم سيواجهون مفاجأة. لدى ساكاموتو..."
+      }
     },
     {
       "id": "fd651a5992cda4d580243fc0eb49b990",
@@ -5882,53 +6300,6 @@
       "isNSFW": false,
       "is_adult": false,
       "work_info": null
-    },
-    {
-      "id": "1e5ab585dd0c7bc0f38ae2af189dccd9",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-17/giant-ojosama-anime-reveals-cast-member-ending-theme-song/.244926",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-17T16:18:31Z",
-      "published_epoch": 1797524311,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH0/cms/news.10/244926/fujido-orihito.png.jpg",
-      "title_original": "Giant Ojosama Anime Reveals Cast Member, Ending Theme Song",
-      "summary_original": "Hiroki Tōchi plays Orihito Fujido in January 11 anime",
-      "title_ar": "أنمي Giant Ojosama يكشف عن عضو في الطاقم وأغنية النهاية",
-      "summary_ar": "حصلت أوريكو فوجيدو، وريثة فوجيدو زايباتسو، أكبر شركة في العالم لآلات بيع المشروبات وآلات البيع، على مدينة كهدية بمناسبة عيد ميلادها الرابع. منذ ذلك الحين، عملت أوريكو بجد لمساعدة المدينة على النمو بمساعدة كبير خدمها والباحث الدكتور سيباستيان. الآن، بعد ما يزيد قليلاً عن 10 سنوات، تم غزو المدينة فجأة بواسطة كايجو هائل وتعلن أوريكو المتفاخرة دائمًا أنها يجب أن تحميها! ولمساعدتها، ابتكر الدكتور سيباستيان مشروب طاقة تجريبيًا. عند شربه، ينمو أوريكو على الفور تقريبًا ليصبح عملاقًا بحجم ناطحة سحاب. ومع ذلك، في حماستها لحماية المدينة ومحاربة غزاة الكايجو، تسبب أوريكو أيضًا الفوضى عن غير قصد! (المصدر: هيديف)",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": true,
-      "is_adult": true,
-      "work_info": {
-        "anilist_id": 187303,
-        "mal_id": 61135,
-        "title_en": "Giant Ojosama",
-        "title_romaji": "Giant Ojou-sama",
-        "title_native": "ジャイアントお嬢様",
-        "format": "TV",
-        "episodes": null,
-        "chapters": null,
-        "status": "NOT_YET_RELEASED",
-        "score": null,
-        "studio_or_author": "Tatsunoko Production",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187303-WjiSJzIFrNff.jpg",
-        "genres": [
-          "Action",
-          "Comedy",
-          "Ecchi",
-          "Fantasy",
-          "Sci-Fi"
-        ],
-        "is_adult": true,
-        "anilist_url": "https://anilist.co/anime/187303",
-        "mal_url": "https://myanimelist.net/anime/61135",
-        "trailer_url": "https://www.youtube.com/watch?v=YxPhhpgovlk",
-        "description": "Oriko Fujido, heiress of Fujido Zaibatsu, the world’s largest beverage and vending machine company, was given a town as a present for her 4th birthday. Ever since, Oriko has worked hard to help the town grow with the help of her butler and researcher, Dr. Sebastian. Now, a little over 10 years later, the town is suddenly invaded by an enormous kaiju and the ever boastful Oriko declares she must protect it! To aid her, Dr Sebastian creates an experimental energy drink. Upon drinking it, Oriko grows almost instantly into a skyscraper-sized giant. However, in her zeal to protect the town and battle the kaiju invader, Oriko also unintentionally creates havoc! (Source: HIDIVE)",
-        "description_ar": "حصلت أوريكو فوجيدو، وريثة فوجيدو زايباتسو، أكبر شركة في العالم لآلات بيع المشروبات وآلات البيع، على مدينة كهدية بمناسبة عيد ميلادها الرابع. منذ ذلك الحين، عملت أوريكو بجد لمساعدة المدينة على النمو بمساعدة كبير خدمها والباحث الدكتور سيباستيان. الآن، بعد ما يزيد قليلاً عن 10 سنوات، تم غزو المدينة فجأة بواسطة كايجو هائل وتعلن أوريكو المتفاخرة دائمًا أنها يجب أن تحميها! ولمساعدتها، ابتكر الدكتور سيباستيان مشروب طاقة تجريبيًا. عند شربه، ينمو أوريكو على الفور تقريبًا ليصبح عملاقًا بحجم ناطحة سحاب. ومع ذلك، في حماستها لحماية المدينة ومحاربة غزاة الكايجو، تسبب أوريكو أيضًا الفوضى عن غير قصد! (المصدر: هيديف)"
-      }
     },
     {
       "id": "d4435a23ec4736886283c65a0258e29a",

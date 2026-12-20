@@ -973,12 +973,11 @@
       "exhausted": true
     },
     "al:204429": {
-      "title": "Oshioki! Kana-chan",
+      "title": "Chainsaw Man: Assassins Arc",
       "category": "manga",
       "anilist_id": 204429,
       "mal_id": 63143,
       "missing": [
-        "description",
         "mal_score"
       ],
       "attempts": 3,
@@ -992,7 +991,73 @@
       "missing": [
         "description"
       ],
-      "attempts": 2,
+      "attempts": 3,
+      "exhausted": true
+    },
+    "mal:62865": {
+      "title": "Dark Gathering Season 2: Kyoto Operation Bellflower Regicide Arc",
+      "category": "anime",
+      "anilist_id": null,
+      "mal_id": 62865,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "mal:58967": {
+      "title": "Haikyuu!! Movie: vs. Chiisana Kyojin",
+      "category": "anime",
+      "anilist_id": null,
+      "mal_id": 58967,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "mal:65351": {
+      "title": "Spy x Family Movie 2",
+      "category": "anime",
+      "anilist_id": null,
+      "mal_id": 65351,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "al:187261": {
+      "title": "Haikyuu!! Bakemono-tachi no Iku Tokoro",
+      "category": "anime",
+      "anilist_id": 187261,
+      "mal_id": 61125,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "mal:64468": {
+      "title": "Good Day to You, How About a Game?",
+      "category": "anime",
+      "anilist_id": null,
+      "mal_id": 64468,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "mal:63824": {
+      "title": "Jujutsu Kaisen: The Culling Game Part 2",
+      "category": "anime",
+      "anilist_id": null,
+      "mal_id": 63824,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
       "exhausted": false
     }
   }
