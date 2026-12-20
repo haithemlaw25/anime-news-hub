@@ -1035,8 +1035,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "mal:64468": {
       "title": "Good Day to You, How About a Game?",
@@ -1068,8 +1068,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:221348": {
       "title": "Spy x Family Movie 2",
@@ -1079,8 +1079,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:213507": {
       "title": "Good Day to You, How About a Game?",
@@ -1090,8 +1090,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:209895": {
       "title": "Jujutsu Kaisen: The Culling Game Part 2",
@@ -1101,13 +1101,24 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "mal:65052": {
       "title": "Phantom Busters",
       "category": "anime",
       "anilist_id": null,
+      "mal_id": 65052,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "al:217283": {
+      "title": "Phantom Busters",
+      "category": "anime",
+      "anilist_id": 217283,
       "mal_id": 65052,
       "missing": [
         "mal_score"

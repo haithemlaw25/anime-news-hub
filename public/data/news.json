@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T16:47:55Z",
+  "last_updated": "2026-12-20T17:45:50Z",
   "articles": [
     {
       "id": "dd5f7ae4b1a4c1b85cc2deaf288ac75e",
@@ -466,7 +466,7 @@
         "score": null,
         "anilist_score": null,
         "studio_or_author": "Seven Arcs",
-        "cover_image": "https://cdn.myanimelist.net/images/anime/1365/162074l.jpg",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1365/162074l.webp",
         "genres": [
           "Romance",
           "School",
@@ -3682,8 +3682,7 @@
       "summary_ar": "\"فانتوم باسترز\" تكشف عن صورة جديدة ومقطع ترويجي للشخصيات — أحدث أخبار الأنيمي",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Supernatural"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -5348,6 +5347,72 @@
       "work_info": null
     },
     {
+      "id": "eac82c6a8e222d3d631f4005995a4d58",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOU9kNWZEb3VTM1pMSXU4ZlQ5cU43d2dPblFGMEtVY2YxQ2FRamlVR3ZFVWRMY2RZMHNVcm5qa3NXa0tEdmk1UHNxZVhFb1FVTFNmMjVYVlYzZkdkekotVHlhY2trLWVfa1R2dndNMmk3MnJJaUM5QU5QbVJReFFqaVhTWTh1Y28?oc=5",
+      "source": "Seven Seas Entertainment",
+      "category": "novel",
+      "published_at": "2026-12-18T08:00:00Z",
+      "published_epoch": 1797580800,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Raven of the Inner Palace (Light Novel) - Seven Seas Entertainment",
+      "summary_original": "Raven of the Inner Palace (Light Novel) Seven Seas Entertainment",
+      "title_ar": "Raven of the Inner Palace (رواية خفيفة) - Seven Seas Entertainment",
+      "summary_ar": "Raven of the Inner Palace (رواية خفيفة) Seven Seas Entertainment",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy",
+        "Adventure"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "ee3e7a118c660143b96b63296530f0f8",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41TnFhN0NzaE44dXpEdVMyTzlfMzlPVGZ1MGVlUWM2UnFIMWlmbklObUEzOUNhUFZHZlRLMEM3OEV6ZDh5MGxrcEJuN3o2SjRCcHpveg?oc=5",
+      "source": "Seven Seas Entertainment",
+      "category": "novel",
+      "published_at": "2026-12-18T08:00:00Z",
+      "published_epoch": 1797580800,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Series - Seven Seas Entertainment",
+      "summary_original": "Series Seven Seas Entertainment",
+      "title_ar": "السلسلة - Seven Seas Entertainment",
+      "summary_ar": "قائمة السلاسل المتوفرة لدى Seven Seas Entertainment.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "c0812fbbe483a81ab05fbcbb8082b060",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRlVaZVVqajdDbVZtMnNWUlFvbHlZbGJlSDdfLUh3cENsdGpvRklPZEQxNGhZV3ZCckFfX2JEbVhZclh6SjNVU2RBS0RSdE9ZRU9Wb3hjT3BIUW5MVGIyZktlNHFNSElYVkxXVGlUQVM0ZDRJRVQ3TnI0OFRDNzBhSTRR?oc=5",
+      "source": "Seven Seas Entertainment",
+      "category": "novel",
+      "published_at": "2026-12-18T08:00:00Z",
+      "published_epoch": 1797580800,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Book Lout of Count’s Family (Novel) Vol. 10 - Seven Seas Entertainment",
+      "summary_original": "Book Lout of Count’s Family (Novel) Vol. 10 Seven Seas Entertainment",
+      "title_ar": "Book Lout of Count’s Family (رواية) Vol. 10 - Seven Seas Entertainment",
+      "summary_ar": "Book Lout of Count’s Family (رواية) Vol. 10 Seven Seas Entertainment",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "04112ffd8881c21ce5d39c2de4a9121a",
       "url": "https://anilist.co/manga/221275",
       "source": "AniList Manhwa Releases",
@@ -6081,245 +6146,6 @@
       "isNSFW": false,
       "is_adult": false,
       "work_info": null
-    },
-    {
-      "id": "62d3fb44f6aad68134f04b16509ae12b",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaE5pQUlGcWstcm9EaG9peUhnNkRwa3dHVXNZV0lWem1XLXhDbFlCRkNtcnFaQWQ2Ul9IMk40ckFuaGNWWV94bkVjWUk0cVZDUHY5ZWw4Mlh0U1huX1RaUVBoTVQ0aEo1UGxPb1VweWd2MmJyZ2ZBRGI0TmZEbjVGRXpaUENRX25FSmdPb1hOc2dfXzZqZjNNZjBXaTFPVWhWdFFFM2VkTm42NHZpSkZ2ajVpSjhqQnJjSkxKOEhKX3hCeGppd1VjT2x0bFE3WVJ3dllUSnhxcWFkZy1CQnVhX2hn?oc=5",
-      "source": "ANN Manga",
-      "category": "anime",
-      "published_at": "2026-12-17T17:30:00Z",
-      "published_epoch": 1797528600,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Stranger Than Heaven Reveals Cast for Late Tupac's Character, Theme Song Release, Playable Demo - Anime News Network",
-      "summary_original": "Stranger Than Heaven Reveals Cast for Late Tupac's Character, Theme Song Release, Playable Demo Anime News Network",
-      "title_ar": "لعبة Stranger Than Heaven تكشف عن الممثل الصوتي لشخصية توباك، وإصدار الأغنية الرئيسية، وعينة قابلة للعب",
-      "summary_ar": "كشفت لعبة Stranger Than Heaven عن الممثل الصوتي لشخصية الراحل توباك، مع إصدار الأغنية الرئيسية وعينة قابلة للعب.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "f17ea60f1a81c829cf4289bf09887bc7",
-      "url": "https://anilist.co/manga/221242",
-      "source": "AniList Manhwa Releases",
-      "category": "manhwa",
-      "published_at": "2026-12-17T17:27:46Z",
-      "published_epoch": 1797528466,
-      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221242-bmJhAR91ohmw.jpg",
-      "title_original": "New Manhwa Announcement: Zenchiteki na Dokushinjutsushi ga Ikinokoru Houhou",
-      "summary_original": "Tantalos, the Abyssal Prison, is run by the militaristic nation of Militaria. Officially, it’s a “mental rehabilitation facility” meant to reform criminals—but in reality, it’s a prison for the world’s worst offenders. Then an unprecedented mass breakout takes place, and nearly all the inmates vanish. Soon after, a young man named Hughes is thrown into Tantalos for pickpocketing. Able to read people’s memories, he’s somehow appointed “instructor” to the three “students” left behind. But it seems they’re not ordinary humans…! With his silver tongue, Hughes skillfully keeps these students—each with their own peculiarities—in line. And so, he plays the “instructor” once more, just to survive. (Source: Piccoma, translated)",
-      "title_ar": "إعلان مانجا جديدة: Zenchiteki na Dokushinjutsushi ga Ikinokoru Houhou",
-      "summary_ar": "تنتالوس، سجن الأعماق، تديره الدولة العسكرية Militaria. يُعلن عنه كـ«مركز إعادة تأهيل نفسي» لإصلاح المجرمين، لكنه في الواقع سجن لأشد المخالفين في العالم. يحدث هروب جماعي غير مسبوق ويختفي معظم السجناء. بعد ذلك يُسلم شاب يُدعى Hughes إلى تانتالوس لتهمة النشل. بقدرته على قراءة ذكريات الآخرين، يُعين كـ«مدرس» للثلاثة «طلاب» المتبقين، الذين يبدون ليسوا بشرًا عاديين. يستخدم Hughes لسانه الفضي لإبقاء هؤلاء الطلاب، كلٌ بخصائصه الفريدة، تحت السيطرة، ويستمر في دور المدرب فقط للبقاء على قيد الحياة.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy",
-        "Action",
-        "Supernatural",
-        "Drama"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": {
-        "anilist_id": 221242,
-        "mal_id": null,
-        "title_en": null,
-        "title_romaji": "Zenchiteki na Dokushinjutsushi ga Ikinokoru Houhou",
-        "title_native": "全知的な読心術師が生き残る方法",
-        "format": "MANGA",
-        "episodes": null,
-        "chapters": null,
-        "status": "RELEASING",
-        "score": null,
-        "studio_or_author": "MIN",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221242-bmJhAR91ohmw.jpg",
-        "genres": [
-          "Fantasy"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/manga/221242",
-        "mal_url": null,
-        "trailer_url": null,
-        "description": "Tantalos, the Abyssal Prison, is run by the militaristic nation of Militaria. Officially, it’s a “mental rehabilitation facility” meant to reform criminals—but in reality, it’s a prison for the world’s worst offenders. Then an unprecedented mass breakout takes place, and nearly all the inmates vanish. Soon after, a young man named Hughes is thrown into Tantalos for pickpocketing. Able to read people’s memories, he’s somehow appointed “instructor” to the three “students” left behind. But it seems they’re not ordinary humans…! With his silver tongue, Hughes skillfully keeps these students—each with their own peculiarities—in line. And so, he plays the “instructor” once more, just to...",
-        "description_ar": "تانتالوس، السجن السحيق، تديره دولة ميليتاريا العسكرية. رسميًا، إنه \"منشأة لإعادة التأهيل العقلي\" تهدف إلى إصلاح المجرمين، لكنه في الواقع سجن لأسوأ المجرمين في العالم. ثم يحدث هروب جماعي غير مسبوق، ويختفي جميع السجناء تقريبًا. بعد فترة وجيزة، تم إلقاء شاب يدعى هيوز في تانتالوس بتهمة النشل. نظرًا لأنه قادر على قراءة ذكريات الناس، فقد تم تعيينه بطريقة ما \"مدرسًا\" لـ \"الطلاب\" الثلاثة الذين تركوا وراءهم. لكن يبدو أنهم ليسوا بشراً عاديين...! بفضل لسانه الفضي، يبقي هيوز بمهارة هؤلاء الطلاب - ولكل منهم خصوصياته الخاصة - في الصف. وهكذا، فهو يلعب دور \"المدرب\" مرة أخرى، فقط من أجل..."
-      }
-    },
-    {
-      "id": "b1c7af62e865060d7eadf346bd3b9ed6",
-      "url": "https://anilist.co/manga/221241",
-      "source": "AniList Manhwa Releases",
-      "category": "manhwa",
-      "published_at": "2026-12-17T17:27:46Z",
-      "published_epoch": 1797528466,
-      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221241-O1qtmQMNW9QD.jpg",
-      "title_original": "New Manhwa Announcement: Ibeon Saengeun Muyeogwang",
-      "summary_original": "New Manhwa Announcement on AniList.",
-      "title_ar": "إعلان مانجا جديدة: Ibeon Saengeun Muyeogwang",
-      "summary_ar": "إعلان جديد عن مانجا بعنوان Ibeon Saengeun Muyeogwang على موقع AniList.",
-      "youtube_id": null,
-      "genres": [
-        "Drama"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": {
-        "anilist_id": 221241,
-        "mal_id": null,
-        "title_en": null,
-        "title_romaji": "Ibeon Saengeun Muyeogwang",
-        "title_native": "이번 생은 무역왕",
-        "format": "MANGA",
-        "episodes": null,
-        "chapters": null,
-        "status": "RELEASING",
-        "score": null,
-        "studio_or_author": "Yeong-Wan",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221241-O1qtmQMNW9QD.jpg",
-        "genres": [
-          "Drama"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/manga/221241",
-        "mal_url": null,
-        "trailer_url": null
-      }
-    },
-    {
-      "id": "545fd2c1bf690d0f246de3e645baa919",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzgzU21zc2dzb1ljbGx3QklmbjVEQW9yTUZpajU2eVM0WEJydWMwY1p4aGtkRm9McE5IWXJ0RExlQ2NxNXF0VDE2WUFXa3dxNzVOcEVjR2tLVzJzWE9iZHRabkpKeWxaM3NZU2lRbllERkpmbUJmUWFIYTdaWENLRzA2enNFYk1yQ2N3MHlVdmZlUGhDY0VjM253?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-17T17:24:00Z",
-      "published_epoch": 1797528240,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Mega Man: Dual Override Release Date Announced - Crunchyroll",
-      "summary_original": "Mega Man: Dual Override Release Date Announced Crunchyroll",
-      "title_ar": "الإعلان عن موعد إطلاق Mega Man: Dual Override",
-      "summary_ar": "تم الإعلان رسمياً عن موعد إطلاق العمل المرتقب Mega Man: Dual Override، ليتعرف المتابعون على موعد وصول أحدث مشاريع السلسلة الشهيرة.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "6e98ef722575082898448d841d49d76d",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUVvY2YyNmwxclFOUHVTbWh3bFA1MjVKVG4xZXQxTjllQlNMb1hpRFVWMjZTVGpzaVQxYk5ES3N2a003cjJheUpuUXJrQVk3MTd6dnNBQmgyY2ZZOEgwakJkeGJOX2w3Z2hqTnJEU0ktR0pwVmhSYVVKLTdUelhMMVRVQWJnc0ZKYi1XbGgyU0poU0pPYVMwbW5YbXZOQ2w2V3VsN05OSQ?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-17T17:04:00Z",
-      "published_epoch": 1797527040,
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx166910-wI4LacRXICtI.png",
-      "title_original": "The Fable Season 2 Anime Trailer Previews OKAMOTO’s Ending Song - Crunchyroll",
-      "summary_original": "The Fable Season 2 Anime Trailer Previews OKAMOTO’s Ending Song Crunchyroll",
-      "title_ar": "مقطع تشويقي لأنمي The Fable الموسم الثاني يعرض أغنية النهاية لـ OKAMOTO - Crunchyroll",
-      "summary_ar": "يعرض المقطع التشويقي لأنمي The Fable الموسم الثاني أغنية النهاية التي أدتها OKAMOTO، وفقاً لـ Crunchyroll.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "5a1e448a4bd305a5de4e3100203646b9",
-      "url": "https://www.animenewsnetwork.com/review/grand-blue-dreaming-season-3/anime-series/.243617",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-17T17:00:00Z",
-      "published_epoch": 1797526800,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gBF/cms/review.2/243617/grand-blue-dreaming-s3.png.jpg",
-      "title_original": "Grand Blue Dreaming Season 3 Anime Series Review",
-      "summary_original": "If you thought this show was stupid and crass before, then, well, it still is. And, more or less, you’ve seen it twice over by now.",
-      "title_ar": "مراجعة مسلسل الأنمي Grand Blue Dreaming الموسم الثالث",
-      "summary_ar": "إذا كنت تعتقد أن هذا المسلسل كان ساذجًا وفاحشًا من قبل، فهو لا يزال كذلك. وبشكل عام، قد شاهدته مرتين الآن.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": {
-        "anilist_id": 100922,
-        "mal_id": 37105,
-        "title_en": "Grand Blue Dreaming",
-        "title_romaji": "Grand Blue",
-        "title_native": "ぐらんぶる",
-        "format": "TV",
-        "episodes": 12,
-        "chapters": null,
-        "status": "FINISHED",
-        "score": 82,
-        "studio_or_author": "Zero-G",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx100922-uxEhaCsqMMp3.png",
-        "genres": [
-          "Comedy",
-          "Slice of Life",
-          "Sports"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/anime/100922",
-        "mal_url": "https://myanimelist.net/anime/37105",
-        "trailer_url": "https://www.youtube.com/watch?v=m-nN3SlHwZk",
-        "description": "A new life begins for Kitahara Iori as he begins his college career near the ocean in Izu city, full of excitement for his new life. He will be moving into his Uncle's diving store \"Grand Blue.\" There he finds the beautiful ocean, beautiful women, and men that love diving and alcohol. Will Iori be able to live his dream college life?",
-        "description_ar": "تبدأ حياة جديدة لكيتاهارا إيوري حيث يبدأ مسيرته الجامعية بالقرب من المحيط في مدينة إيزو، مليئة بالإثارة لحياته الجديدة. سوف ينتقل إلى متجر الغوص الخاص بعمه \"جراند بلو\". هناك يجد المحيط الجميل والنساء الجميلات والرجال الذين يحبون الغوص والكحول. هل سيتمكن إيوري من أن يعيش حياته الجامعية التي يحلم بها؟"
-      }
-    },
-    {
-      "id": "abe2e9ac27ff6dc7c70111d418644cba",
-      "url": "https://anilist.co/manga/221240",
-      "source": "AniList Manhwa Releases",
-      "category": "manhwa",
-      "published_at": "2026-12-17T16:53:18Z",
-      "published_epoch": 1797526398,
-      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221240-VupleMnZnMAj.jpg",
-      "title_original": "New Manhwa Announcement: Badaseon An Doel Geoseul Badabeoryeotda",
-      "summary_original": "New Manhwa Announcement on AniList.",
-      "title_ar": "إعلان مانهوا جديد: Badaseon An Doel Geoseul Badabeoryeotda",
-      "summary_ar": "تم الإعلان عن مانهوا جديد على موقع AniList تحت العنوان Badaseon An Doel Geoseul Badabeoryeotda.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy",
-        "Romance",
-        "Drama"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": {
-        "anilist_id": 221240,
-        "mal_id": null,
-        "title_en": null,
-        "title_romaji": "Badaseon An Doel Geoseul Badabeoryeotda",
-        "title_native": "받아선 안 될 것을 받아버렸다",
-        "format": "MANGA",
-        "episodes": null,
-        "chapters": null,
-        "status": "RELEASING",
-        "score": null,
-        "studio_or_author": "Studio Urideul",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221240-VupleMnZnMAj.jpg",
-        "genres": [
-          "Fantasy",
-          "Romance"
-        ],
-        "is_adult": false,
-        "anilist_url": "https://anilist.co/manga/221240",
-        "mal_url": null,
-        "trailer_url": null
-      }
     },
     {
       "id": "d4435a23ec4736886283c65a0258e29a",
