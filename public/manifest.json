@@ -1,6 +1,6 @@
 {
-  "name": "نبض الأوتاكو | Otaku News - أخبار الأنمي والمانغا",
-  "short_name": "نبض الأوتاكو",
+  "name": "Otaku Zone",
+  "short_name": "Otaku Zone",
   "description": "نبض الأوتاكو (Otaku News) - منصتك الشاملة لمتابعة آخر أخبار الأنمي والمانغا والمانهوا لحظة بلحظة باللغتين العربية والإنجليزية",
   "start_url": "/",
   "display": "standalone",
@@ -11,7 +11,13 @@
   "theme_color": "#0B0D12",
   "icons": [
     {
-      "src": "icon.png",
+      "src": "assets/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/favicon.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
