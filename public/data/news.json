@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T07:17:21Z",
+  "last_updated": "2026-12-21T07:28:15Z",
   "articles": [
     {
       "id": "a1952fbf266f7afaf0d568931036c5ab",
@@ -208,40 +208,36 @@
       "summary_ar": "تم إضافة رواية خفيفة جديدة بعنوان Irekawatte Ita Bishoujo ga, Modotta Ato mo Yakeni Karande Kuru إلى AniList. يُرجى مراجعة بطاقة العمل الرسمية أدناه للحصول على التفاصيل والملخص.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Romance",
-        "Supernatural",
         "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
       "work_info": {
-        "anilist_id": 221379,
-        "mal_id": null,
+        "anilist_id": 178230,
+        "mal_id": 172287,
         "title_en": null,
-        "title_romaji": "Irekawatte Ita Bishoujo ga, Modotta Ato mo Yakeni Karande Kuru",
-        "title_native": "入れ替わっていた美少女が、戻ったあともやけに絡んでくる",
-        "format": "NOVEL",
+        "title_romaji": "Kimi ga Hoeru Tame no Uta wo,",
+        "title_native": "キミが吠えるための歌を、",
+        "format": "MANGA",
         "episodes": null,
         "chapters": null,
         "status": "RELEASING",
-        "score": null,
-        "anilist_score": null,
-        "studio_or_author": "Maroyaka Maromi",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221379-ngopd06KX9R8.jpg",
+        "score": 75,
+        "anilist_score": 7.5,
+        "studio_or_author": "Kashikaze",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b178230-gTULb9wRDQq9.jpg",
         "genres": [
-          "Comedy",
-          "Romance",
-          "Supernatural"
+          "Music",
+          "Romance"
         ],
         "is_adult": false,
-        "anilist_url": "https://anilist.co/manga/221379",
-        "mal_url": null,
+        "anilist_url": "https://anilist.co/manga/178230",
+        "mal_url": "https://myanimelist.net/manga/172287",
         "trailer_url": null,
         "description": "\"For some reason, I find myself strangely, intensely preoccupied with you — the person I’ve swapped bodies with......\" Kamiya Rui possesses a unique trait: he swaps bodies for thirty days with anyone who dreams about him. Preferring to live a quiet, inconspicuous life, Rui suddenly finds himself in the body of Hojo Arisa — a beautiful, trendy \"gyaru\" from his own class. After somehow surviving the grueling and embarrassing experience of living in each other’s bodies, Rui and Arisa come to learn each other’s secrets and personal struggles, forging an unexpected bond. And yet, even after they finally return to their original selves, Arisa continues to seek him out for some reason. To make...",
-        "match_confidence": 1.0,
-        "status_verified": true,
+        "match_confidence": 0.55,
+        "status_verified": false,
         "trailer_verified": false,
         "description_ar": "لسبب ما، أجد نفسي منشغلاً بشدة بك — الشخص الذي تبدلت معه أجسادنا. يمتلك كامييا روي سمة فريدة: يبدل أجساداً لمدة ثلاثين يومًا مع أي شخص يحلم به. يفضل أن يعيش حياة هادئة وغير ملحوظة، لكن روي يجد نفسه فجأة في جسد هوجو أريسا — فتاة جميلة وعصرية من نوع \"غايارو\" من صفه نفسه. بعد أن نجحوا في تحمل تجربة المعيشة في أجساد بعضهما البعض، يتعلم روي وأريسا أسرار بعضهما البعض وصراعاتهما الشخصية، ويكوّنان علاقة غير متوقعة. ومع ذلك، حتى بعد عودتهما إلى أجهزهما الأصلية، لا تزال أريسا تبحث عنه لسبب ما."
       }
@@ -260,9 +256,6 @@
       "summary_ar": "أعلنت مسرحية Hunter x Hunter Chimera Ant Arc (المسلسل الرابع) عن مجموعة من ثمانية صور جديدة تُظهر شخصيات من حلقة Ant Chimera، قبل عرضها في يناير 2027.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
         "Drama"
       ],
       "score": null,
@@ -316,10 +309,7 @@
       "summary_ar": "أعلنت One Piece رسميًا عن تواريخ ميلاد ثمانية أعضاء من قبيلة Rocks Pirates، بما في ذلك قائدهم Rocks D. Xebec، قبل عرض فيلم God Valley.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Comedy",
-        "Drama"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -372,9 +362,7 @@
       "summary_ar": "عاد فيلم Madoka Magica الجزء الثالث: Rebellion إلى دور السينما الأمريكية في 2 و 3 و 6 يناير، وفقًا لـ Anime News Network.",
       "youtube_id": null,
       "genres": [
-        "Drama",
-        "Fantasy",
-        "Psychological"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -426,9 +414,6 @@
       "summary_ar": "كشف التلميح للنسخة الواقعية من سلسلة 'The Long Summer of August 31' المزيد من أعضاء الطاقم، مع تفاصيل حول الشخصيات الجديدة التي ستظهر في الموسم القادم.",
       "youtube_id": null,
       "genres": [
-        "Drama",
-        "Romance",
-        "Slice of Life",
         "Action"
       ],
       "score": null,
@@ -450,8 +435,7 @@
       "summary_ar": "أصدر الموسم الثاني من 'Black Clover' صور معاينة الحلقة 13، مع ملخص (الحلقة 183 في المجمل والختامية للموسم) قبل عرضها في 26 ديسمبر، مع تأكيد تغيير موعد البث.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Fantasy"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -3757,9 +3741,7 @@
       "summary_ar": "تحصل مانغا 'Ochikobore Eishi Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha.' على تحويل إلى أنمي، مما يثير حماس المعجبين ويعد بتقديم قصة مليئة بالمغامرة والخيال.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Supernatural",
-        "Comedy"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -3821,6 +3803,29 @@
       }
     },
     {
+      "id": "c2bd6254870afe9c0423e1abfb720c0a",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVkZCVW1YTk5BeDdrcklVc1RQZ1Y4SWxwQ1ZJUnBPVEU0VW5jZDdkNS1oc2xNeGhlMnMzSzNSX3B6NUZvb2hSMWxIaDJCM2pjR0Y2amloSXI2eDFBX1ZOVngtanNxdGNqcGRvZmpBODNIOFlQMUYwVkVRVXRPMmNPYU4tRmlEeGJCcmRCdFVtSWQwSkZjZV9kNFRwcjkzMHlqYmwtNkFacTVJX0hZbFdCUVlSSlZOVDhZN1RlT2hoRjBzN25lSjJIbS1fb3ZjcWpTN3drRVlEZGxJZVFBa0hfMHhLMA?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-20T03:46:00Z",
+      "published_epoch": 1797738360,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "HAIKYU!!: VS The Little Giant Anime Film Reveals June 4, 2027 Japan Premiere in Teaser Trailer - Crunchyroll",
+      "summary_original": "HAIKYU!!: VS The Little Giant Anime Film Reveals June 4, 2027 Japan Premiere in Teaser Trailer Crunchyroll",
+      "title_ar": "فيلم HAIKYU!!: VS The Little Giant يُكشف عن عرضه الأول في اليابان في 4 يونيو 2027 في مقطع دعائي - Crunchyroll",
+      "summary_ar": "يُظهر مقطع الدعائي على Crunchyroll تفاصيل فيلم HAIKYU!!: VS The Little Giant، مع لقطات للكرة الطائرة ومشاهد من القصة التي تتبع فريق هياكيو في مواجهته مع فريق الجيانت الصغير، ويعلن موعد عرضه الأول في اليابان في 4 يونيو 2027.",
+      "youtube_id": null,
+      "genres": [
+        "Sports",
+        "Action",
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
       "id": "5502ca1420c7a5b6d212c7a48f46576f",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVmhnenZmWjNkYXJUbWIySjRscjZaeVhzX0lkaTdBRmZvdUo0Um1JMTBtS0xUcWlXeG03Z0RjczRDdGZrWnp6a3NEcXd0QlNLMEVzYTVfZkxrZ0dGSXZYUE9CQWF5M0NIbG1kVWNDT0FvRGFEVGlHdkFmWVBrYXJLSlE5MS1WUTdHeXpvSFEwUmdtS2xzTlRMTmJiT2lEZUpHNzVCUUhDUXIzaXhNRVFoc1pKc2pqVXhKWFE?oc=5",
       "source": "ANN Manga",
@@ -3855,12 +3860,41 @@
       "summary_ar": "أصدر عرضًا ترويجيًا لمسلسل شينكاو مان: شعبة القتلة مع تأكيد موعد الإصدار في الصيف 2027، مع إبراز لقطات من القصة وموسيقى الخلفية.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Action",
+        "Supernatural"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": null,
+        "mal_id": 63824,
+        "title_en": "Jujutsu Kaisen: The Culling Game Part 2",
+        "title_romaji": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen",
+        "title_native": null,
+        "format": null,
+        "episodes": 0,
+        "chapters": null,
+        "status": "not_yet_aired",
+        "score": null,
+        "mal_score": null,
+        "studio_or_author": null,
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1915/159776l.jpg",
+        "genres": [
+          "Action",
+          "Shounen",
+          "Supernatural"
+        ],
+        "is_adult": false,
+        "anilist_url": null,
+        "mal_url": "https://myanimelist.net/anime/63824",
+        "trailer_url": null,
+        "description": "Part two of Jujutsu Kaisen: Shimetsu Kaiyuu.",
+        "match_confidence": 0.67,
+        "status_verified": false,
+        "trailer_verified": false,
+        "description_ar": "الجزء الثاني من Jujutsu Kaisen: Shimetsu Kaiyuu."
+      }
     },
     {
       "id": "b7858711f8fdd41b60f9ee80e346a8fe",
@@ -4139,19 +4173,51 @@
       "category": "anime",
       "published_at": "2026-12-19T13:38:00Z",
       "published_epoch": 1797687480,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187303-WjiSJzIFrNff.jpg",
       "title_original": "SHIROBAKO Live-Action Film Casts Nogizaka46 Members in Lead Roles - Crunchyroll",
       "summary_original": "SHIROBAKO Live-Action Film Casts Nogizaka46 Members in Lead Roles Crunchyroll",
       "title_ar": "فيلم SHIROBAKO السينمائي يضم أعضاء فرقة Nogizaka46 في الأدوار الرئيسية",
       "summary_ar": "أعلنت منصة Crunchyroll عن اختيار أعضاء فرقة Nogizaka46 لتجسيد الأدوار الرئيسية في الفيلم السينمائي (Live-Action) المستند إلى أنمي SHIROBAKO. يمثل هذا الفيلم تحويلاً للعمل إلى فيلم سينمائي حقيقي، مما يضيف بعداً جديداً للسلسلة التي تركز على صناعة الأنمي من الداخل. يُتوقع أن يجذب هذا الفيلم جمهوراً واسعاً من عشاق الأنمي والموسيقى.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Sci-Fi"
       ],
       "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
+      "isNSFW": true,
+      "is_adult": true,
+      "work_info": {
+        "anilist_id": 187303,
+        "mal_id": 61135,
+        "title_en": "Giant Ojosama",
+        "title_romaji": "Giant Ojou-sama",
+        "title_native": "ジャイアントお嬢様",
+        "format": "TV",
+        "episodes": null,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "studio_or_author": "Tatsunoko Production",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187303-WjiSJzIFrNff.jpg",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Ecchi",
+          "Fantasy",
+          "Sci-Fi"
+        ],
+        "is_adult": true,
+        "anilist_url": "https://anilist.co/anime/187303",
+        "mal_url": "https://myanimelist.net/anime/61135",
+        "trailer_url": "https://www.youtube.com/watch?v=YxPhhpgovlk",
+        "description": "Oriko Fujido, heiress of Fujido Zaibatsu, the world’s largest beverage and vending machine company, was given a town as a present for her 4th birthday. Ever since, Oriko has worked hard to help the town grow with the help of her butler and researcher, Dr. Sebastian. Now, a little over 10 years later, the town is suddenly invaded by an enormous kaiju and the ever boastful Oriko declares she must protect it! To aid her, Dr Sebastian creates an experimental energy drink. Upon drinking it, Oriko grows almost instantly into a skyscraper-sized giant. However, in her zeal to protect the town and battle the kaiju invader, Oriko also unintentionally creates havoc! (Source: HIDIVE)",
+        "description_ar": "حصلت أوريكو فوجيدو، وريثة فوجيدو زايباتسو، أكبر شركة في العالم لآلات بيع المشروبات وآلات البيع، على مدينة كهدية بمناسبة عيد ميلادها الرابع. منذ ذلك الحين، عملت أوريكو بجد لمساعدة المدينة على النمو بمساعدة كبير خدمها والباحث الدكتور سيباستيان. الآن، بعد ما يزيد قليلاً عن 10 سنوات، تم غزو المدينة فجأة بواسطة كايجو هائل وتعلن أوريكو المتفاخرة دائمًا أنها يجب أن تحميها! ولمساعدتها، ابتكر الدكتور سيباستيان مشروب طاقة تجريبيًا. عند شربه، ينمو أوريكو على الفور تقريبًا ليصبح عملاقًا بحجم ناطحة سحاب. ومع ذلك، في حماستها لحماية المدينة ومحاربة غزاة الكايجو، تسبب أوريكو أيضًا الفوضى عن غير قصد! (المصدر: هيديف)",
+        "match_confidence": 0.0,
+        "status_verified": false,
+        "trailer_verified": false
+      }
     },
     {
       "id": "7f590cf7bb37655b57ca544e906cba8b",
@@ -4167,6 +4233,7 @@
       "summary_ar": "أصدرت سلسلة أنمي Love Live! Hasunosora Girls’ High School Idol Club مقطعاً دعائياً قصيراً يركز على القصة. يهدف هذا المقطع إلى تقديم نظرة أولى على الحبكة الرئيسية للشخصيات وأهدافهن في عالم الأيدول المدرسي. يعكس هذا الإعلان حماس المعجبين لمتابعة مغامرات الفريق الجديد في السلسلة.",
       "youtube_id": null,
       "genres": [
+        "Comedy",
         "Slice of Life",
         "Romance",
         "Drama"
@@ -4174,7 +4241,33 @@
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 173334,
+        "mal_id": 57821,
+        "title_en": null,
+        "title_romaji": "Wanpaku! Touken Ranbu",
+        "title_native": "わんぱく！刀剣乱舞",
+        "format": "TV_SHORT",
+        "episodes": null,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Fanworks",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx173334-rtALPI5XZ0nG.png",
+        "genres": [
+          "Comedy"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/173334",
+        "mal_url": "https://myanimelist.net/anime/57821",
+        "trailer_url": "https://www.youtube.com/watch?v=c_fxfl9-3Ow",
+        "description": "Announced at Touken Ranbu Online Ninth Anniversary's Eve! Nine Big Announcements Starting at Nine .",
+        "description_ar": "أُعلن خلال ليلة الذكرى التاسعة لتوكين رانبو أونلاين! تسعة إعلانات كبرى تبدأ في الساعة التاسعة.",
+        "match_confidence": 0.26,
+        "status_verified": false,
+        "trailer_verified": false
+      }
     },
     {
       "id": "fd07f40b1b7a008d588cf2e334e531e1",
@@ -4212,12 +4305,40 @@
       "summary_ar": "أظهر أنمي Good Day to You, How About a Game? صورة معاينة، فيديو ترويجي، وقائمة الممثلين الرئيسيين. يركز على قصة رومانسية كوميدية بين طالبين يلتقيان في لعبة فيديو، مع طابع خفيف ومشاهد مضحكة. تم الإعلان عن الممثلين الأصوات والطاقات الفنية، مع توقعات بإطلاق الموسم الأول في 2024.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Comedy"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": null,
+        "mal_id": 64468,
+        "title_en": "Good Day to You, How About a Game?",
+        "title_romaji": "Gokigen You, Ikkyoku Ikaga?",
+        "title_native": null,
+        "format": null,
+        "episodes": 0,
+        "chapters": null,
+        "status": "not_yet_aired",
+        "score": null,
+        "mal_score": null,
+        "studio_or_author": null,
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1397/162201l.jpg",
+        "genres": [
+          "Comedy",
+          "School",
+          "Strategy Game"
+        ],
+        "is_adult": false,
+        "anilist_url": null,
+        "mal_url": "https://myanimelist.net/anime/64468",
+        "trailer_url": null,
+        "description": "Sae finds it difficult to fit in at a prestigious girls' high school. During lunch break, she secretly plays mahjong on an app by herself. Until one day, Chise, the most charismatic young lady in the school, finds out about it! Will Sae be able to show her through the wonders of mahjong? (Source: Houbunsha)",
+        "match_confidence": 0.85,
+        "status_verified": false,
+        "trailer_verified": false,
+        "description_ar": "تجد ساي صعوبة في الاندماج في مدرسة ثانوية نسائية مرموقة. خلال استراحة الغداء، تلعب الماهجونغ سراً على تطبيق بمفردها. حتى يومٍ ما، اكتشفت تشيز، أكثر فتاة كاريزمية في المدرسة، الأمر! هل ستتمكن ساي من إظهار عوالم الماهجونغ لها؟ (المصدر: هوبونشا)"
+      }
     },
     {
       "id": "bba1f4a624477e673a959fc65a045fc4",
@@ -4482,19 +4603,48 @@
       "category": "anime",
       "published_at": "2026-12-19T07:18:44Z",
       "published_epoch": 1797664724,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "image": "https://cdn.myanimelist.net/images/anime/1915/159776l.jpg",
       "title_original": "Jujutsu Kaisen Rumble: Survivaton Game Reveals Playable Characters Panda, Aoi Todo - Anime News Network",
       "summary_original": "Jujutsu Kaisen Rumble: Survivaton Game Reveals Playable Characters Panda, Aoi Todo Anime News Network",
       "title_ar": "جوجوتسو كايسن رَمبل: لعبة Survivaton تكشف عن شخصيات قابلة للعب باندا وأوي تودو - Anime News Network",
       "summary_ar": "أعلنت لعبة Jujutsu Kaisen Rumble: Survivaton عن ظهور شخصيات قابلة للعب مثل باندا وأوي تودو، مع تفاصيل إضافية حول طريقة اللعب والميزات الجديدة.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Action",
+        "Supernatural"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": null,
+        "mal_id": 63824,
+        "title_en": "Jujutsu Kaisen: The Culling Game Part 2",
+        "title_romaji": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen",
+        "title_native": null,
+        "format": null,
+        "episodes": 0,
+        "chapters": null,
+        "status": "not_yet_aired",
+        "score": null,
+        "mal_score": null,
+        "studio_or_author": null,
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1915/159776l.jpg",
+        "genres": [
+          "Action",
+          "Shounen",
+          "Supernatural"
+        ],
+        "is_adult": false,
+        "anilist_url": null,
+        "mal_url": "https://myanimelist.net/anime/63824",
+        "trailer_url": null,
+        "description": "Part two of Jujutsu Kaisen: Shimetsu Kaiyuu.",
+        "match_confidence": 0.67,
+        "status_verified": false,
+        "trailer_verified": false,
+        "description_ar": "الجزء الثاني من Jujutsu Kaisen: Shimetsu Kaiyuu."
+      }
     },
     {
       "id": "71a119449be0339e927eb3ac72b150e9",
@@ -6693,9 +6843,7 @@
       "summary_ar": "تُعرض رواية 'Though I Am an Inept Villainess: Tale of the Butterfly-Rat Body Swap in the Maiden Court' كحكاية خيالية تتضمن تبديل أجسام بين فراشة وفأر في قصر العذراء، مع طابع كوميدي ودرامي.",
       "youtube_id": null,
       "genres": [
-        "Isekai",
-        "Comedy",
-        "Fantasy"
+        "Isekai"
       ],
       "score": null,
       "isNSFW": false,
@@ -6758,9 +6906,7 @@
       "summary_ar": "يُصدر الجزء الرابع من رواية 'Book Thrice Married to a Salted Fish' من قبل Seven Seas Entertainment، مستمرًا في قصة الزواج الغريبة مع لمسة كوميدية خفيفة.",
       "youtube_id": null,
       "genres": [
-        "Romance",
-        "Comedy",
-        "Slice of Life"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,

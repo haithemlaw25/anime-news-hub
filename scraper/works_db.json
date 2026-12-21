@@ -2143,6 +2143,199 @@
         ],
         "is_adult": true
       }
+    },
+    "anime:58967": {
+      "updated_at": 1797838054,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 58967,
+          "title_en": "Haikyuu!! Movie: vs. Chiisana Kyojin",
+          "title_romaji": "Haikyuu!! Movie: vs. Chiisana Kyojin",
+          "title_native": null,
+          "format": null,
+          "episodes": 1,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "mal_score": null,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1550/162092l.jpg",
+          "genres": [
+            "School",
+            "Shounen",
+            "Sports",
+            "Team Sports"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/58967",
+          "trailer_url": null,
+          "description": "The second Haikyuu!! Final movie."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1550/162092l.jpg",
+        "genres": [
+          "School",
+          "Shounen",
+          "Sports",
+          "Team Sports"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:65351": {
+      "updated_at": 1797838054,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 65351,
+          "title_en": "Spy x Family Movie 2",
+          "title_romaji": "Spy x Family Movie 2",
+          "title_native": null,
+          "format": null,
+          "episodes": 1,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "mal_score": null,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1420/162226l.jpg",
+          "genres": [
+            "Action",
+            "Childcare",
+            "Comedy",
+            "Shounen",
+            "Super Power"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/65351",
+          "trailer_url": null,
+          "description": "Second Spy x Family movie."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1420/162226l.jpg",
+        "genres": [
+          "Action",
+          "Childcare",
+          "Comedy",
+          "Shounen",
+          "Super Power"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:64468": {
+      "updated_at": 1797838055,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 64468,
+          "title_en": "Good Day to You, How About a Game?",
+          "title_romaji": "Gokigen You, Ikkyoku Ikaga?",
+          "title_native": null,
+          "format": null,
+          "episodes": 0,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "mal_score": null,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1397/162201l.jpg",
+          "genres": [
+            "Comedy",
+            "School",
+            "Strategy Game"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/64468",
+          "trailer_url": null,
+          "description": "Sae finds it difficult to fit in at a prestigious girls' high school. During lunch break, she secretly plays mahjong on an app by herself. Until one day, Chise, the most charismatic young lady in the school, finds out about it! Will Sae be able to show her through the wonders of mahjong? (Source: Houbunsha)"
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1397/162201l.jpg",
+        "genres": [
+          "Comedy",
+          "School",
+          "Strategy Game"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:63824": {
+      "updated_at": 1797838056,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 63824,
+          "title_en": "Jujutsu Kaisen: The Culling Game Part 2",
+          "title_romaji": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen",
+          "title_native": null,
+          "format": null,
+          "episodes": 0,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "mal_score": null,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1915/159776l.jpg",
+          "genres": [
+            "Action",
+            "Shounen",
+            "Supernatural"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/63824",
+          "trailer_url": null,
+          "description": "Part two of Jujutsu Kaisen: Shimetsu Kaiyuu."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1915/159776l.jpg",
+        "genres": [
+          "Action",
+          "Shounen",
+          "Supernatural"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:65052": {
+      "updated_at": 1797838056,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 65052,
+          "title_en": "Phantom Busters",
+          "title_romaji": "Phantom Busters",
+          "title_native": null,
+          "format": null,
+          "episodes": 0,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "mal_score": null,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1033/160721l.jpg",
+          "genres": [
+            "Comedy",
+            "School",
+            "Shounen",
+            "Supernatural"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/65052",
+          "trailer_url": null,
+          "description": "In search of a fourth member for the club, Mogari, Eugene, and new recruit Kaoru Kanzaki set their sights on Koutarou Tamon, a classmate who seems to be able to talk to ghosts. Unfortunately, Kotaro's got some major problems communicating with living humans! Will Kotaro be able to overcome his anxiety and join the Phantom Busters? (Source: VIZ Media)"
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1033/160721l.jpg",
+        "genres": [
+          "Comedy",
+          "School",
+          "Shounen",
+          "Supernatural"
+        ],
+        "is_adult": false
+      }
     }
   },
   "aliases": {
@@ -2150,7 +2343,7 @@
     "anime:アオアシ 第 期第 クール": "anime:65766",
     "anime:劇場版 ダンダダン": "anime:65794",
     "anime:劇場版 僕のヒーローアカデミア （仮）": "anime:65786",
-    "anime::": "anime:392",
+    "anime::": "anime:63824",
     "anime:ラスボス少女アカリ ～ワタシより強いやつに会いに現代に行く～": "anime:65785",
     "anime:星旅少年": "anime:65778",
     "anime:窓 ( )": "anime:65775",
@@ -2182,7 +2375,7 @@
     "manga:ダンダダン": "manga:135496",
     "anime:ダンダダン 第 期": "anime:62516",
     "anime:: - -": "anime:58934",
-    "anime:: -": "anime:58934",
+    "anime:: -": "anime:63824",
     "anime:マッシュル- - 三魔対争神覚者最終試験編": "anime:58934",
     "anime:桃源暗鬼": "anime:58811",
     "anime:スーパーの裏でヤニ吸うふたり": "anime:62076",
@@ -2213,7 +2406,9 @@
     "anime:- - ! ☆": "anime:61120",
     "anime:- -み～んなきらめけ！プリズム☆ツアーズ": "anime:61120",
     "anime:ぐらんぶる": "anime:37105",
-    "anime:ジャイアントお嬢様": "anime:61135"
+    "anime:ジャイアントお嬢様": "anime:61135",
+    "anime:!! : .": "anime:58967",
+    "anime:, ?": "anime:64468"
   },
   "misses": {}
 }

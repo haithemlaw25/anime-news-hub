@@ -1046,7 +1046,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "mal:63824": {
@@ -1057,8 +1057,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:174871": {
       "title": "Haikyuu!! Movie: vs. Chiisana Kyojin",
