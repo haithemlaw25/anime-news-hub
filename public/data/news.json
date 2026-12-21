@@ -1,6 +1,359 @@
 {
-  "last_updated": "2026-12-21T19:40:37Z",
+  "last_updated": "2026-12-21T23:08:16Z",
   "articles": [
+    {
+      "id": "1651fc2dcc93cd69a4962eb1f864ffdc",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-20/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065",
+      "source": "Anime News Network",
+      "category": "manga",
+      "published_at": "2026-12-21T23:00:00Z",
+      "published_epoch": 1797894000,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG2/cms/news.10/245065/61y4ptkthbl.sl1200.jpg",
+      "title_original": "Shima Shinya's Hai Kochira Kaiki-bu Desu Manga Ends in January",
+      "summary_original": "Horror manga debuted in November 2025 // The special January 2027 issue of Shueisha's Ultra Jump magazine announced on Friday that Shima Shinya's Hai Kochira...",
+      "title_ar": "مانغا شيمه شينيا \"هاي كوتشيها كاكي-بو ديسو\" ينتهي في يناير",
+      "summary_ar": "أُعلن في العدد الخاص لشهر يناير 2027 من مجلة ألترا جومب التي تصدرها شويشا أن مانغا الرعب \"هاي كوتشيها كاكي-بو ديسو\" للكاتب شيمه شينيا ستنتهي. بدأت هذه السلسلة في نوفمبر 2025، وقد أثار الإعلان عن نهايتها اهتماماً واسعاً بين القراء الذين تابعوا تطورات الأحداث الغامضة والمخيفة على مدار الأشهر الماضية. يمثل هذا الإعلان ختاماً لرحلة درامية مليئة بالتوتر والأجواء المرعبة التي ميزت العمل منذ انطلاقه.",
+      "youtube_id": null,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Supernatural",
+        "Horror"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 202954,
+        "mal_id": 188807,
+        "title_en": "Hai Kochira Kaikibu desu",
+        "title_romaji": "Hai Kochira Kaikibu desu",
+        "title_native": "ハイこちら解奇部です",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": 0,
+        "status": "currently_publishing",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Shima Shinya",
+        "cover_image": "https://cdn.myanimelist.net/images/manga/3/345316l.jpg",
+        "genres": [
+          "Horror",
+          "Mystery",
+          "Seinen",
+          "Supernatural"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/202954",
+        "mal_url": "https://myanimelist.net/manga/188807",
+        "trailer_url": null,
+        "description": "A mysterious \"curse\" has been discovered in a certain region. A duo from the \"Kaikibu\" (Mystery Unraveling Division) is summoned to the gruesome scene—a site of horror that defies human explanation. As they work to unravel the curse—not through exorcism, but by \"explaining the mystery\"—they catch glimpses of the area's forgotten past and the true nature of humanity. What drives this pair to \"solve\" these curses, balancing cold severity with deep human compassion? Online Raw: https://ynjn.jp/title/26785",
+        "match_confidence": 0.85,
+        "status_verified": false,
+        "trailer_verified": false,
+        "description_ar": "تم اكتشاف \"لعنة\" غامضة في منطقة معينة. يُستدعى ثنائي من قسم \"كايكِبو\" (قسم فك الغموض) إلى المشهد القاتم—موقع رعب يتحدى التفسير البشري. بينما يعملان على فك اللعنة—ليس عبر طرد الأرواح، بل عبر \"شرح اللغز\"—يكتشفان لمحات من ماضي المنطقة المنسي وطبيعة الإنسانية الحقيقية. ما الذي يدفع هذا الثنائي إلى \"حل\" هذه اللعنات، معززين الصرامة الباردة بالرحمة الإنسانية العميقة؟"
+      }
+    },
+    {
+      "id": "f994bc83baf1c4646e7adf5944ceeb86",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-21/bookwalker-expands-catalog-with-hero-inc-titles/.245103",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-21T22:00:00Z",
+      "published_epoch": 1797890400,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIJ/cms/news.10/245103/unnamed.png.jpg",
+      "title_original": "BookWalker Expands Catalog with HERO'S INC. Titles",
+      "summary_original": "Idol Liberty , Bitter & Sweet , SWORDGAI , SOUL ReVIVER added",
+      "title_ar": "BookWalker توسع كتالوجها بإضافة عناوين HERO'S INC.",
+      "summary_ar": "أعلنت منصة BookWalker عن توسيع كتالوجها الرقمي بإضافة مجموعة من العناوين الجديدة من ناشر HERO'S INC. تشمل الإضافات عناوين مثل Idol Liberty و Bitter & Sweet و SWORDGAI و SOUL ReVIVER. تهدف هذه الخطوة إلى توفير خيارات متنوعة للقراء والجمهور المهتم بالمحتوى الرقمي، مما يعزز مكانة المنصة كمصدر شامل للمانغا والروايات الخفيفة. وتُعد هذه العناوين إضافة قيمة لمحبي الأنواع المختلفة من القصص.",
+      "youtube_id": null,
+      "genres": [
+        "Drama",
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "741ccfc0b51d7a8379418f64e3dea078",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-21/kadokawa-partners-with-mantra-for-manga-ai-translation-tool/.245101",
+      "source": "Anime News Network",
+      "category": "manga",
+      "published_at": "2026-12-21T21:30:00Z",
+      "published_epoch": 1797888600,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIP/cms/news.10/245101/59295-59-ad7c44ef2310d60bb51c833129f8ee99-1049x679.jpg",
+      "title_original": "Kadokawa Partners with Mantra for Manga AI Translation Tool",
+      "summary_original": "Beta version of service launched on December 9",
+      "title_ar": "Kadokawa تتعاون مع Mantra لأداة ترجمة مانغا بالذكاء الاصطناعي",
+      "summary_ar": "أعلنت شركة Kadokawa عن شراكة استراتيجية مع شركة Mantra لتطوير أداة ترجمة للمانغا تعتمد على تقنيات الذكاء الاصطناعي. تم إطلاق النسخة التجريبية (Beta) من الخدمة في 9 ديسمبر. تهدف هذه المبادرة إلى تسريع عملية ترجمة المحتوى الياباني إلى لغات أخرى، مما يسهل وصول الأعمال الأدبية والفنية إلى جمهور عالمي أوسع. يعكس هذا التعاون التزام الشركات الكبرى بتبني التقنيات الحديثة لتحسين تجربة القراء وتقليل الحواجز اللغوية في صناعة المانغا.",
+      "youtube_id": null,
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "a78afa7ac66fdd2c8cc3f5656dcd0e4c",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZmQxSG5CeVVseGNqamxPM1V4UExGd2RYNjdsTzdnUWhYUDVqSU9ObndxVTFzV0dPcG0taEFpSFlOczBSeVhOc1hDTzV6eDhIcVJQYTBsanRpQmhmZ1BvbWNmYV91MG1idFF5WmhWR0ZIc3BMZmpfa1JnUDN4VmthNERtY0RmZ0NwMDAzOEVxZWcxR1UwREx4WE0zZ19GQVRVYWVZ?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-21T21:30:00Z",
+      "published_epoch": 1797888600,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200927-8YuuHUNauU45.jpg",
+      "title_original": "The Apothecary Diaries Season 3, Episode 12 Recap, “The Imperial Brother and the Princess of La” - Crunchyroll",
+      "summary_original": "The Apothecary Diaries Season 3, Episode 12 Recap, “The Imperial Brother and the Princess of La” Crunchyroll",
+      "title_ar": "ملخص الحلقة 12 من الموسم الثالث من The Apothecary Diaries",
+      "summary_ar": "نقدم ملخصاً للحلقة 12 من الموسم الثالث من أنمي The Apothecary Diaries، والتي تحمل عنوان \"الأخ الإمبراطوري وملكة لا\". تستمر الأحداث في الكشف عن المزيد من الأسرار السياسية والعاطفية التي تحيط بالشخصيات الرئيسية. يركز هذا الموسم على تعميق العلاقات بين الشخصيات واستكشاف التحديات التي تواجهها في القصر الإمبراطوري. يقدم الملخص تفاصيل عن التطورات الأخيرة في القصة والأجواء المشحونة التي تميز هذا الجزء من السلسلة.",
+      "youtube_id": null,
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 200927,
+        "mal_id": 62841,
+        "title_en": "The Apothecary Diaries Season 3 Part 2",
+        "title_romaji": "Kusuriya no Hitorigoto 3rd Season Part 2",
+        "title_native": "薬屋のひとりごと 第3期 第2クール",
+        "format": "TV",
+        "episodes": 12,
+        "chapters": null,
+        "status": "not_yet_aired",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "OLM",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1667/152812l.jpg",
+        "genres": [
+          "Drama",
+          "Historical",
+          "Medical",
+          "Mystery"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/200927",
+        "mal_url": "https://myanimelist.net/anime/62841",
+        "trailer_url": "https://www.youtube.com/watch?v=xz4oxoJD0JQ",
+        "description": "The second cour of the third season of Kusuriya no Hitorigoto .",
+        "match_confidence": 0.44,
+        "status_verified": false,
+        "trailer_verified": false,
+        "description_ar": "الحلقة الثانية من الموسم الثالث من مسلسل \"كوسوريا نو هيتوريغوتو\"."
+      }
+    },
+    {
+      "id": "87ed7063ce90fa96064b121fab9c3632",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-21/risingjoy-sockets-partner-to-create-lsquo-micro-anime-rsquo/.245058",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-21T21:00:00Z",
+      "published_epoch": 1797886800,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g0G/herald/204101/sockets.png.jpg",
+      "title_original": "RisingJoy, Sockets Partner to Create ‘Micro-Anime’",
+      "summary_original": "Companies aim to release 1st titles internationally in 2027",
+      "title_ar": "RisingJoy و Sockets تتعاونان لإنشاء \"مايكرو أنمي\"",
+      "summary_ar": "أعلنت شركتا RisingJoy و Sockets عن شراكة جديدة تهدف إلى تطوير وإنتاج ما يُعرف بـ \"مايكرو أنمي\"، وهو نوع جديد من المحتوى القصير. تهدف الشركات إلى إطلاق أولى هذه العناوين على المستوى الدولي في عام 2027. يركز هذا المشروع على تقديم قصص مركزة وسريعة الاستهلاك، مما يناسب أنماط المشاهدة الحديثة. يمثل هذا التعاون خطوة مبتكرة في صناعة الأنمي، حيث تسعى الشركات لاستكشاف أسواق جديدة وتلبية الطلب المتزايد على المحتوى الرقمي القصير.",
+      "youtube_id": null,
+      "genres": [
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "a9f6ec1a277f3013aa163106e658b28e",
+      "url": "https://www.animenewsnetwork.com/review/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/episode-12/.245097",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-21T20:30:00Z",
+      "published_epoch": 1797885000,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gO8/cms/episode-review.5/245097/hello-witch-12.png.jpg",
+      "title_original": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! ‒ Episode 12",
+      "summary_original": "Hello, I am a Witch is in many ways a testament to making a twelve-episode anime series out of one novel.",
+      "title_ar": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! الحلقة 12",
+      "summary_ar": "تُعد سلسلة Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! شهادة على قدرة تحويل رواية واحدة إلى سلسلة أنمي مكونة من اثنتي عشرة حلقة. تستكشف الحلقة الأخيرة من السلسلة الخاتمة القصصية والعاطفية التي تجمع بين السحر والرومانسية. تقدم السلسلة مزيجاً ممتعاً من الفكاهة والمشاعر، مما يجعلها تجربة مشاهدة ممتعة للجمهور. يسلط الضوء على كيفية تعامل الشخصيات مع تحديات السحر والحب في عالم خيالي مليء بالمفاجآت.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 207191,
+        "mal_id": 63409,
+        "title_en": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+        "title_romaji": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
+        "title_native": "どうも、好きな人に惚れ薬を依頼された魔女です。",
+        "format": "TV",
+        "episodes": 12,
+        "chapters": null,
+        "status": "finished_airing",
+        "score": 77,
+        "anilist_score": 7.7,
+        "studio_or_author": "diomedéa",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1165/160033l.jpg",
+        "genres": [
+          "Fantasy",
+          "Josei",
+          "Romance"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/207191",
+        "mal_url": "https://myanimelist.net/anime/63409",
+        "trailer_url": "https://www.youtube.com/watch?v=hGRtocAh3iw",
+        "description": "“Make me a love potion.” And with that single sentence, the Good Witch of the Lake’s secret crush on the dashing Sir Harij ends in heartbreak. Still, when he promises to help her gather the ingredients, Rose is thrilled at the chance to gaze upon a man she’d normally never get to interact with. She learns to brace her pounding heart for their usual stilted conversations…but what is she to do when he inexplicably shows up at her doorstep with bread and a jar of apple butter? (Source: Yen Press)",
+        "match_confidence": 0.95,
+        "status_verified": false,
+        "trailer_verified": false,
+        "mal_score": 7.9,
+        "imdb_score": 8.5,
+        "imdb_url": "https://www.imdb.com/title/tt43650300/",
+        "description_ar": "\"اصنع لي جرعة حب.\" وبهذه الجملة الوحيدة، ينتهي سحق ساحرة البحيرة الطيبة السري للسير هاريج المحطّم بحزن شديد. ومع ذلك، عندما وعدها بمساعدتها في جمع المكونات، شعرت روز بسعادة غامرة لفرصة النظر إلى رجل لم تكن لتتفاعل معه أبدًا. تتعلم كيف تدعم قلبها النابض لمحادثاتهم المعتادة... ولكن ماذا عليها أن تفعل عندما يظهر على عتبة بابها لسبب غير مفهوم مع الخبز وجرة زبدة التفاح؟ (المصدر: ين برس)"
+      }
+    },
+    {
+      "id": "9c48d5a32392a707df3da20db4f07b74",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmbkstYjlqd0V0eUhxTWVuQjBlOGozSUJWWW50NEFJdFRKaXp6TEFvOGIzSkhHeGIwQzhCT2NWcjYyb09aeTVMTk1sMEVyNkxQWDd4OXpEeEx0VWFqSUJWYVVMc285N2l2WkxyNHVWSkZtMjBIZGJXRQ?oc=5",
+      "source": "VIZ Media News",
+      "category": "manga",
+      "published_at": "2026-12-21T20:06:28Z",
+      "published_epoch": 1797883588,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30013-BeslEMqiPhlk.jpg",
+      "title_original": "Blog / Celebrate One Piece’s 30th Anniversary - VIZ",
+      "summary_original": "Blog / Celebrate One Piece’s 30th Anniversary VIZ",
+      "title_ar": "مدونة / احتفال بالذكرى الثلاثين لـ One Piece - VIZ",
+      "summary_ar": "تحتفل شركة VIZ بالذكرى الثلاثين لانطلاق سلسلة One Piece الأسطورية. تتضمن المدونة معلومات حول الفعاليات الخاصة والمنتجات التذكارية التي تم إصدارها تكريماً لهذا الإنجاز الكبير. تعتبر One Piece واحدة من أكثر سلاسل المانغا والأنيمة مبيعاً وتأثيراً في التاريخ، وقد حظيت بشعبية واسعة على مستوى العالم. يسلط هذا الاحتفال الضوء على الإرث الثقافي والفني للسلسلة ومساهمتها في صناعة الترفيه الياباني.",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 30013,
+        "mal_id": 13,
+        "title_en": "One Piece",
+        "title_romaji": "One Piece",
+        "title_native": "ONE PIECE",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": 0,
+        "status": "currently_publishing",
+        "score": 91,
+        "anilist_score": 9.1,
+        "studio_or_author": "Eiichirou Oda",
+        "cover_image": "https://cdn.myanimelist.net/images/manga/2/253146l.jpg",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy",
+          "Shounen"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/30013",
+        "mal_url": "https://myanimelist.net/manga/13",
+        "trailer_url": "https://www.youtube.com/watch?v=q1hfLa75hRs",
+        "description": "As a child, Monkey D. Luffy was inspired to become a pirate by listening to the tales of the buccaneer \"Red-Haired\" Shanks. But his life changed when Luffy accidentally ate the Gum-Gum Devil Fruit and gained the power to stretch like rubber...at the cost of never being able to swim again! Years later, still vowing to become the king of the pirates, Luffy sets out on his adventure...one guy alone in a rowboat, in search of the legendary \"One Piece,\" said to be the greatest treasure in the world... (Source: VIZ Media)",
+        "match_confidence": 0.85,
+        "status_verified": false,
+        "trailer_verified": false,
+        "mal_score": 9.2,
+        "imdb_score": 9.0,
+        "imdb_url": "https://www.imdb.com/title/tt0388629/",
+        "description_ar": "في طفولته، ألهمه الاستماع إلى حكايات القراصنة \"الشرشف الأحمر\" شينكس ليصبح قرصانًا، فكان مونكي دي. لويفي. لكن حياته تغيرت عندما أكل لويفي بطريق الخطأ فاكهة الشيطان \"جيم-جيم\" واكتسب قوة التمدد كالخماص... على حساب عدم قدرته على السباحة مرة أخرى! بعد سنوات، ومع وعده المستمر بأن يصبح ملك القراصنة، ينطلق لويفي في مغامرته... رجل وحيد في قارب، يبحث عن \"القطعة الواحدة\" الأسطورية، التي يُقال إنها أعظم كنز في العالم..."
+      }
+    },
+    {
+      "id": "33a3544692bd543a2a03635366110bca",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQklrZnZEU1Nwb094N21rQmdzQjN6bFdzLUhaOHdMaGFLREJpVC1jd1VVVzFfcVQtVjF1aElIdDhuRFBLcWRkX2daRExIbnBwX0JQVV90bUJ5Tjh3QUprTm84dFQ1LTdkSHZSWWtmQ3ZDNzlTSXVJWVJpNy1DSEdBYmNiTEd4ZUQt?oc=5",
+      "source": "VIZ Media News",
+      "category": "manga",
+      "published_at": "2026-12-21T20:06:28Z",
+      "published_epoch": 1797883588,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b31631-nygEtfnhGNYD.jpg",
+      "title_original": "Blog / Where to Watch YAIBA: Samurai Legend, the Kaguya Arc - VIZ",
+      "summary_original": "Blog / Where to Watch YAIBA: Samurai Legend, the Kaguya Arc VIZ",
+      "title_ar": "مدونة / أين تشاهد YAIBA: Samurai Legend، قوس كاغويا - VIZ",
+      "summary_ar": "توفر مدونة VIZ إرشادات حول كيفية مشاهدة قوس كاغويا من سلسلة YAIBA: Samurai Legend. توفر المدونة معلومات مفصلة عن المنصات المتاحة لمشاهدة هذا الجزء من الأنمي، مما يسهل على المعجبين متابعة الأحداث. يركز قوس كاغويا على جوانب مهمة من قصة يايبا وتطورات علاقاته مع الشخصيات المحورية. يمثل هذا القوس محطة مهمة في السلسلة، حيث يكشف عن المزيد من الأسرار والتحديات التي يواجهها البطل.",
+      "youtube_id": null,
+      "genres": [
+        "Adventure",
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 31631,
+        "mal_id": 1631,
+        "title_en": "Yaiba: Samurai Legend",
+        "title_romaji": "Yaiba",
+        "title_native": "YAIBA",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": 255,
+        "status": "FINISHED",
+        "score": 72,
+        "anilist_score": 7.2,
+        "studio_or_author": "Goushou Aoyama",
+        "cover_image": "https://cdn.myanimelist.net/images/manga/1/315259l.jpg",
+        "genres": [
+          "Adventure",
+          "Award Winning",
+          "Samurai",
+          "Shounen"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/31631",
+        "mal_url": "https://myanimelist.net/manga/1631",
+        "trailer_url": "https://www.youtube.com/watch?v=yAO-SadvQic",
+        "description": "Upon enrolling in school, Yaiba quickly crosses swords with his soon-to-be rival, Onimaru. When Onimaru is transformed into a demon by the cursed power of Fujinken, the Wind God’s Sword, Yaiba embarks on a quest to Mount Tengu to find his own enchanted sword. But Yaiba lacks the skill and knowledge to use such a powerful weapon. If he can’t control himself, it will control him! (Source: VIZ Media)",
+        "match_confidence": 0.85,
+        "status_verified": true,
+        "trailer_verified": true,
+        "mal_score": 7.5,
+        "imdb_score": 6.8,
+        "imdb_url": "https://www.imdb.com/title/tt33332400/",
+        "description_ar": "عند تسجيله في المدرسة، يتقاطع يايا بسرعة مع خصمه المستقبلي، أونيمارو. عندما يتحول أونيمارو إلى شيطان بواسطة القوة الملعونة لفوجينكن، سيف إله الريح، ينطلق يايا في رحلة إلى جبل تنغو للعثور على سيفه السحري الخاص. لكن يايا يفتقر إلى المهارة والمعرفة لاستخدام سلاح بهذه القوة. إذا لم يتمكن من التحكم في نفسه، سيسيطر عليه!"
+      }
+    },
+    {
+      "id": "52ab1f819b7099daf61e4a41523fc84f",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-21/parrot-analytics-anime-contributed-usd5.04-billion-in-global-streaming-revenue-to-netflix-in-2025/.245096",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-21T20:00:00Z",
+      "published_epoch": 1797883200,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEA/cms/news.9/230464/animejapan-2025-.jpg",
+      "title_original": "Parrot Analytics: Anime Contributed US$5.04 Billion in Global Streaming Revenue to Netflix in 2025",
+      "summary_original": "Netflix accounted for 62.1% of US$8.1 billion in anime streaming revenue across 10 services analyzed worldwide",
+      "title_ar": "باروت أناليتيكس: أسهم الأنمي 5.04 مليار دولار في إيرادات البث العالمية لشركة نتفليكس في عام 2025",
+      "summary_ar": "حصلت نتفليكس على 62.1٪ من إجمالي 8.1 مليار دولار أمريكي في إيرادات بث الأنمي عبر 10 خدمات تم تحليلها على مستوى العالم.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
     {
       "id": "6fd99a755d4a290955454b3375282f16",
       "url": "https://anilist.co/manga/221394",
@@ -64,9 +417,6 @@
       "summary_ar": "بدلاً من تحرير الشيطان، فإن الاستيقاظ يحرر الشخص.",
       "youtube_id": null,
       "genres": [
-        "Adventure",
-        "Fantasy",
-        "Romance",
         "Supernatural"
       ],
       "score": null,
@@ -121,8 +471,6 @@
       "summary_ar": "لماذا يبدو أن الجميع يستهينون بـ Mugino؟",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Sci-Fi",
         "Psychological"
       ],
       "score": null,
@@ -175,9 +523,7 @@
       "summary_ar": "تُطلق Ryo! في صيف 2027 // أعلنت مجلة Big Comic Superior التابعة لشركة Shogakukan في 11 ديسمبر أن Ryōichi Ikegami سيطلق مانغا جديدة.",
       "youtube_id": null,
       "genres": [
-        "Adventure",
-        "Drama",
-        "Romance"
+        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
@@ -229,8 +575,6 @@
       "summary_ar": "إعادة Shampoo إلى المخلوط تضاعف الجنون عشر مرات.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Romance",
         "Psychological"
       ],
       "score": null,
@@ -287,10 +631,8 @@
       "summary_ar": "لا أستطيع التفكير في أي سلسلة خيال Isekai أخرى تقضي ثلاثة مجلدات كاملة من الرواية في استكشاف عواقب الأعضاء التناسلية غير العاملة.",
       "youtube_id": null,
       "genres": [
-        "Adventure",
-        "Drama",
-        "Fantasy",
-        "Isekai"
+        "Isekai",
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": true,
@@ -342,9 +684,7 @@
       "summary_ar": "منذ اللحظة التي عجز فيها أبطالنا عن تسجيل الخروج، كان ما يحدث واضحاً إلى حد كبير.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -396,7 +736,7 @@
       "summary_ar": "توفي Noda في 4 ديسمبر بسبب تمزق الأبهر.",
       "youtube_id": null,
       "genres": [
-        "Drama"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -417,8 +757,7 @@
       "summary_ar": "يحقق حلقة خاصة من أنمي The Apothecary Diaries بعنوان Itsuwari no Hime to Saigo no Butai نسبة 7.3٪، ويحتل المرتبة الثانية في تصنيف الأنمي الياباني على التلفزيون للفترة من 7 إلى 13 ديسمبر.",
       "youtube_id": null,
       "genres": [
-        "Drama",
-        "Mystery"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -469,9 +808,7 @@
       "summary_ar": "يُكشف عن فيديو ترويجي للجزء الثاني من أنمي Magic Knight Rayearth، مع تقديم فريق التمثيل وأغاني الموضوع التي يؤديها FictionJunction YUUKA وPolkadot Stingray. يُعد هذا أول أغنية جديدة للأنمي منذ ما يقرب من عشرين عاماً.",
       "youtube_id": null,
       "genres": [
-        "Adventure",
-        "Fantasy",
-        "Sci-Fi"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -522,13 +859,45 @@
       "summary_ar": "تواجه هينا ما يحدث بين تايكي وتشيناتسو في الحلقة الحادية عشرة من الموسم الثاني من Blue Box، مما يبرر ظهور هينا في الأنمي.",
       "youtube_id": null,
       "genres": [
-        "Drama",
-        "Romance"
+        "Romance",
+        "Slice of Life",
+        "Sports"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 189123,
+        "mal_id": 61323,
+        "title_en": "Blue Box Season 2",
+        "title_romaji": "Ao no Hako Season 2",
+        "title_native": "アオのハコ Season２",
+        "format": "TV",
+        "episodes": 12,
+        "chapters": null,
+        "status": "RELEASING",
+        "score": 83,
+        "anilist_score": 8.3,
+        "studio_or_author": "Electric Circus",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1990/160267l.jpg",
+        "genres": [
+          "Romance",
+          "School",
+          "Shounen",
+          "Sports",
+          "Team Sports"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/189123",
+        "mal_url": "https://myanimelist.net/anime/61323",
+        "trailer_url": "https://www.youtube.com/watch?v=hJ6Y8PAOUk8",
+        "description": "The second season of Ao no Hako . As Taiki and Chinatsu navigate their evolving feelings, a fractured friendship from the past and fierce competition cloud the road to nationals. (Source: Netflix, edited)",
+        "match_confidence": 0.85,
+        "status_verified": true,
+        "trailer_verified": true,
+        "mal_score": 8.3,
+        "description_ar": "الموسم الثاني من \"أو نو هكو\". بينما يتنقل تايكِي وتشيناتسو عبر مشاعرهم المتطورة، يظل صداقة مكسورة من الماضي ومنافسة شرسة في طريقهم إلى البطولة الوطنية."
+      }
     },
     {
       "id": "30ea00ebf1dbe0d3a38077cd1ecf5fdb",
@@ -586,8 +955,7 @@
       "summary_ar": "تستمر المعركة الضخمة والملحمية ضد Lucifero في الموسم الثاني من Black Clover، وتؤكد على ما تتوقعه المشاهدون.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Fantasy"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -637,9 +1005,8 @@
       "summary_ar": "زاد مبيعات ويب تون Gifted بمقدار 27 مرة بعد ظهور النسخة الواقعية، حيث يتتبع القصة مدرباً للبيسبول يكتسب قدرة على رؤية مواهب اللاعبين الطبيعية وتحديد حدود إمكاناتهم بعد حادث.",
       "youtube_id": null,
       "genres": [
-        "Drama",
-        "Sports",
-        "Action"
+        "Action",
+        "Sports"
       ],
       "score": null,
       "isNSFW": false,
@@ -863,8 +1230,6 @@
       "summary_ar": "أطلق محرر المانجا شيهاي لين، المعروف بعمله على السلاسل الشهيرة 'Chainsaw Man' و'DAN DA DAN' و'SPY x FAMILY'، رسمياً منصته الجديدة للمانجا تحت اسم '6B'. تتضمن المنصة 11 عنواناً أصلياً جديداً، مما يفتح آفاقاً جديدة لعشاق المانجا لاستكشاف أعمال متنوعة خارج المنصات التقليدية.",
       "youtube_id": null,
       "genres": [
-        "Slice of Life",
-        "Romance",
         "Action",
         "Drama"
       ],
@@ -914,10 +1279,7 @@
       "summary_ar": "بدأت أشعر ببعض العاطفة مع مدى ارتباطي بصراعات ميناتو وكويكي الداخلية.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Drama",
-        "Romance",
-        "Slice of Life"
+        "Drama"
       ],
       "score": null,
       "isNSFW": false,
@@ -1142,10 +1504,8 @@
       "summary_ar": "لا نفهم حتى تمامًا من هي إليزابيث أو ما تمر به، لكن من الصعب ألا نشعر برفقٍ ما حين نشاهدها تمشي ببطء في ممر الزفاف بفساتينها.",
       "youtube_id": null,
       "genres": [
-        "Adventure",
-        "Drama",
-        "Fantasy",
-        "Action"
+        "Action",
+        "Romance"
       ],
       "score": null,
       "isNSFW": false,
@@ -1351,10 +1711,7 @@
       "summary_ar": "تنتقل السلسلة إلى ناشر كودانشا بعد “انهيار العلاقة” مع سكوير إنكس.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Comedy",
-        "Fantasy"
+        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
@@ -1406,8 +1763,7 @@
       "summary_ar": "",
       "youtube_id": null,
       "genres": [
-        "Fantasy",
-        "Isekai"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -2682,7 +3038,6 @@
       "summary_ar": "مع توسع شبكة زيج من الأقران وتراجع المغامرين الضعفاء، يواجه فريق الساحرة والمرتزقة مسارًا طويلًا قبل أن يعيشوا حياة سهلة.",
       "youtube_id": null,
       "genres": [
-        "Action",
         "Fantasy"
       ],
       "score": null,
@@ -6000,19 +6355,50 @@
       "category": "manhwa",
       "published_at": "2026-12-19T17:56:52Z",
       "published_epoch": 1797703012,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
+      "image": "https://cdn.myanimelist.net/images/manga/1/315259l.jpg",
       "title_original": "Topic: manhwa - The Korea Times",
       "summary_original": "Topic: manhwa The Korea Times",
       "title_ar": "موضوع: مانهوا - كوريا تايمز",
       "summary_ar": "يغطي هذا الخبر من صحيفة Korea Times موضوع المانهوا (القصص المصورة الكورية). نظراً لأن النص الأصلي مقتضب ولا يحتوي على تفاصيل محددة حول سلسلة معينة أو حدث صناعي محدد، فإن هذا الخبر يُصنف كخبر عام يتعلق بصناعة المانها في كوريا الجنوبية.",
       "youtube_id": null,
       "genres": [
-        "Action"
+        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": null,
+        "mal_id": 1631,
+        "title_en": "Yaiba: Samurai Legend",
+        "title_romaji": "Yaiba",
+        "title_native": null,
+        "format": null,
+        "episodes": null,
+        "chapters": 255,
+        "status": "FINISHED",
+        "score": 75,
+        "mal_score": 7.5,
+        "studio_or_author": null,
+        "cover_image": "https://cdn.myanimelist.net/images/manga/1/315259l.jpg",
+        "genres": [
+          "Adventure",
+          "Award Winning",
+          "Samurai",
+          "Shounen"
+        ],
+        "is_adult": false,
+        "anilist_url": null,
+        "mal_url": "https://myanimelist.net/manga/1631",
+        "trailer_url": null,
+        "description": "The light-hearted manga is about an adventuring samurai named Kurogane Yaiba who knows how to be a samurai, and little else. Yaiba lives with his father, Kenjurou, in the forest. One day, while Yaiba was eating, a troop of gorillas came to attack. Yaiba and his father escaped and hid inside a box, but they didn't know that the box was full of pineapples and was going to be transported into the city. In the city, Yaiba finds out that he is a legendary warrior and has to fight the evil of a demonic looking high-school student named Takeshi. The people that Yaiba meets along his journey to become a true samurai encourage him, train him, or inspire him to greatness, though at heart he is...",
+        "imdb_score": 6.8,
+        "imdb_url": "https://www.imdb.com/title/tt33332400/",
+        "match_confidence": 0.31,
+        "status_verified": false,
+        "trailer_verified": false,
+        "description_ar": "الرواية الخفيفة تتناول ساموراي مغامر يُدعى كوروغان يايبا، يعرف كيف يكون ساموراي، وليس أكثر. يعيش يايا مع والده كينجورو في الغابة. يومًا ما، أثناء تناول يايا طعامًا، هاجمتهم فرقة من الغوريلا. هرب يايا ووالده واختبئوا داخل صندوق، لكنهما لم يعرفوا أن الصندوق كان مليئًا بالأناناس وأنه سيُحمل إلى المدينة. في المدينة، يكتشف يايا أنه محارب أسطوري ويجب عليه محاربة شر طالب ثانوية ذو مظهر شيطاني يُدعى تاكشي. الناس الذين يلتقي بهم يايا في رحلته ليصبح ساموراي حقيقيًا يشجعه، يدربه، أو يلهمه للتميز، رغم أنه في قلبه..."
+      }
     },
     {
       "id": "e1a04439cc86f421ce454b847a7932aa",
@@ -6134,8 +6520,6 @@
       "youtube_id": null,
       "genres": [
         "Action",
-        "Adventure",
-        "Fantasy",
         "Supernatural"
       ],
       "score": null,
@@ -7191,8 +7575,6 @@
       "summary_ar": "قبل الإصدار، يجلس جورج مع أحد مطوري لعبة MyriaSands الجديدة لبناء بطاقات لتجربة RPG، ليكتشف ما يمكن أن يتوقعه اللاعبون.",
       "youtube_id": null,
       "genres": [
-        "Adventure",
-        "Fantasy",
         "Action"
       ],
       "score": null,
@@ -7236,48 +7618,6 @@
       "youtube_id": null,
       "genres": [
         "Romance"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "5dcd1e367c464ba33395274941f5dd6b",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYW9KbzRhd0dPWXZHWHU0UHJMMjBNaTJlbE5hTnFrUk1HRzBWdzhsTk5fQURhdHkwWVNrelJVX1JHR3dsMl9aQlhXOVIxM05RZUNRZmVJOWFWazlmNWpLRmhBYWpEQ2xvUTk5b0JvclZmV24tTERTdWxDVjlzcnFGMFZLNjRyYlMzX0xDd1FhRnVRdUIwaGY2dXZKU0V2RFltMk1GUk90RTRyMEk?oc=5",
-      "source": "ANN Manga",
-      "category": "manga",
-      "published_at": "2026-12-18T22:00:00Z",
-      "published_epoch": 1797631200,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gTR/herald/203792/hero-without-a-class.jpg",
-      "title_original": "North American Anime, Manga Releases, December 13-19 - Anime News Network",
-      "summary_original": "North American Anime, Manga Releases, December 13-19 Anime News Network",
-      "title_ar": "إصدارات الأنيمي والمانغا في أمريكا الشمالية، 13-19 ديسمبر - شبكة أخبار الأنيمي",
-      "summary_ar": "إصدارات الأنيمي والمانغا في أمريكا الشمالية، 13-19 ديسمبر - شبكة أخبار الأنيمي",
-      "youtube_id": null,
-      "genres": [
-        "Adventure"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "408963474c4d5b01d67512904e9ae441",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5takFrU2hHNUxtaGtRVUFOcE83dEJPQkZ2Z2ZJWDNYQWpZbVlaQkUzMVV4MnUtVmw3cWtvaGZ6WGdrV3NUYUZWZXNod3JpaXkyS2duLVJadExsVkZyTVViY09SR1BYU0RvN3RkajkwVWl5SHVVTUUySV9jUDl1RUE?oc=5",
-      "source": "Seven Seas Entertainment",
-      "category": "novel",
-      "published_at": "2026-12-18T21:21:32Z",
-      "published_epoch": 1797628892,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5MjQwMGUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNmNTllMGIiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZjU5ZTBiIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2Y1OWUwYiIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5OT1ZFTDwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Book Silent Reading: Mo Du (Novel) Vol. 5 - Seven Seas Entertainment",
-      "summary_original": "Book Silent Reading: Mo Du (Novel) Vol. 5 Seven Seas Entertainment",
-      "title_ar": "كتاب Silent Reading: Mo Du (رواية) المجلد 5 – Seven Seas Entertainment",
-      "summary_ar": "يُصدر Seven Seas Entertainment المجلد الخامس من سلسلة رواية Mo Du، التي تُعرف بأسلوبها الخيالي المغامر. تتضمن القصة مغامرات فانتازيا مع عناصر إيسكايا، وتستهدف جمهورًا واسعًا من القراء.",
-      "youtube_id": null,
-      "genres": [
-        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,

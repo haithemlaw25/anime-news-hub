@@ -3130,6 +3130,245 @@
         ],
         "is_adult": false
       }
+    },
+    "manga:188807": {
+      "updated_at": 1797894456,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 188807,
+          "title_en": "Hai Kochira Kaikibu desu",
+          "title_romaji": "Hai Kochira Kaikibu desu",
+          "title_native": null,
+          "format": null,
+          "episodes": null,
+          "chapters": 0,
+          "status": "currently_publishing",
+          "score": null,
+          "mal_score": null,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/manga/3/345316l.jpg",
+          "genres": [
+            "Horror",
+            "Mystery",
+            "Seinen",
+            "Supernatural"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/manga/188807",
+          "trailer_url": null,
+          "description": null
+        },
+        "image": "https://cdn.myanimelist.net/images/manga/3/345316l.jpg",
+        "genres": [
+          "Horror",
+          "Mystery",
+          "Seinen",
+          "Supernatural"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:62841": {
+      "updated_at": 1797894457,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 62841,
+          "title_en": "The Apothecary Diaries Season 3 Part 2",
+          "title_romaji": "Kusuriya no Hitorigoto 3rd Season Part 2",
+          "title_native": null,
+          "format": null,
+          "episodes": 12,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "mal_score": null,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1667/152812l.jpg",
+          "genres": [
+            "Drama",
+            "Historical",
+            "Medical",
+            "Mystery"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/62841",
+          "trailer_url": null,
+          "description": "Second part of Kusuriya no Hitorigoto 3rd Season."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1667/152812l.jpg",
+        "genres": [
+          "Drama",
+          "Historical",
+          "Medical",
+          "Mystery"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:63409": {
+      "updated_at": 1797894458,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 63409,
+          "title_en": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+          "title_romaji": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
+          "title_native": null,
+          "format": null,
+          "episodes": 12,
+          "chapters": null,
+          "status": "finished_airing",
+          "score": 79,
+          "mal_score": 7.9,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1165/160033l.jpg",
+          "genres": [
+            "Fantasy",
+            "Josei",
+            "Romance"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/63409",
+          "trailer_url": null,
+          "description": "Deep within the forest, a cozy and rather cluttered cottage sits on the lakeshore, housing a mysterious, feared witch. In truth, she is a lovely young woman named Rose, who has learned the art of potion-making from her wise grandmother. Rose cherishes her tucked-away life, yet there is a longing in her heart—for a handsome knight she once saw, Sir Harij Azm. For four years, Rose's feelings for Harij have lingered, but she can never act on them; witches live outside of human affairs and belong to no country or man. So, when Harij suddenly appears on her doorstep looking for a love potion, Rose is both surprised and heartbroken. Although another woman has captured the noble knight's..."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1165/160033l.jpg",
+        "genres": [
+          "Fantasy",
+          "Josei",
+          "Romance"
+        ],
+        "is_adult": false
+      }
+    },
+    "manga:13": {
+      "updated_at": 1797894459,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 13,
+          "title_en": "One Piece",
+          "title_romaji": "One Piece",
+          "title_native": null,
+          "format": null,
+          "episodes": null,
+          "chapters": 0,
+          "status": "currently_publishing",
+          "score": 92,
+          "mal_score": 9.2,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/manga/2/253146l.jpg",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy",
+            "Shounen"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/manga/13",
+          "trailer_url": null,
+          "description": "Gol D. Roger, a man referred to as the King of the Pirates, is set to be executed by the World Government. But just before his demise, he confirms the existence of a great treasure, One Piece, located somewhere within the vast ocean known as the Grand Line. Announcing that One Piece can be claimed by anyone worthy enough to reach it, the King of the Pirates is executed and the Great Age of Pirates begins. Twenty-two years later, a young man by the name of Monkey D. Luffy is ready to embark on his own adventure, searching for One Piece and striving to become the new King of the Pirates. Armed with just a straw hat, a small boat, and an elastic body, he sets out on a fantastic journey to..."
+        },
+        "image": "https://cdn.myanimelist.net/images/manga/2/253146l.jpg",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy",
+          "Shounen"
+        ],
+        "is_adult": false
+      }
+    },
+    "manga:1631": {
+      "updated_at": 1797894460,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 1631,
+          "title_en": "Yaiba: Samurai Legend",
+          "title_romaji": "Yaiba",
+          "title_native": null,
+          "format": null,
+          "episodes": null,
+          "chapters": 255,
+          "status": "FINISHED",
+          "score": 75,
+          "mal_score": 7.5,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/manga/1/315259l.jpg",
+          "genres": [
+            "Adventure",
+            "Award Winning",
+            "Samurai",
+            "Shounen"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/manga/1631",
+          "trailer_url": null,
+          "description": "The light-hearted manga is about an adventuring samurai named Kurogane Yaiba who knows how to be a samurai, and little else. Yaiba lives with his father, Kenjurou, in the forest. One day, while Yaiba was eating, a troop of gorillas came to attack. Yaiba and his father escaped and hid inside a box, but they didn't know that the box was full of pineapples and was going to be transported into the city. In the city, Yaiba finds out that he is a legendary warrior and has to fight the evil of a demonic looking high-school student named Takeshi. The people that Yaiba meets along his journey to become a true samurai encourage him, train him, or inspire him to greatness, though at heart he is...",
+          "imdb_score": 6.8,
+          "imdb_url": "https://www.imdb.com/title/tt33332400/",
+          "match_confidence": 0.31,
+          "status_verified": false,
+          "trailer_verified": false
+        },
+        "image": "https://cdn.myanimelist.net/images/manga/1/315259l.jpg",
+        "genres": [
+          "Adventure",
+          "Award Winning",
+          "Samurai",
+          "Shounen"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:61323": {
+      "updated_at": 1797894471,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 61323,
+          "title_en": "Blue Box Season 2",
+          "title_romaji": "Ao no Hako Season 2",
+          "title_native": null,
+          "format": null,
+          "episodes": 12,
+          "chapters": null,
+          "status": "currently_airing",
+          "score": 83,
+          "mal_score": 8.3,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1990/160267l.jpg",
+          "genres": [
+            "Romance",
+            "School",
+            "Shounen",
+            "Sports",
+            "Team Sports"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/61323",
+          "trailer_url": null,
+          "description": "Second season of Ao no Hako."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1990/160267l.jpg",
+        "genres": [
+          "Romance",
+          "School",
+          "Shounen",
+          "Sports",
+          "Team Sports"
+        ],
+        "is_adult": false
+      }
     }
   },
   "aliases": {
@@ -3209,7 +3448,9 @@
     "anime:! !!!!! //": "anime:61324",
     "manga:'": "manga:140890",
     "anime:½": "anime:1007",
-    "manga::": "manga:70261"
+    "manga::": "manga:1631",
+    "anime:, !": "anime:63409",
+    "anime:, .": "anime:63409"
   },
   "misses": {
     "manga:’": 1797865313,
@@ -3224,6 +3465,9 @@
     "manga:. ( ) .": 1797865327,
     "anime:!!:": 1797865328,
     "anime:ū!! '": 1797865328,
-    "manga:' !": 1797865329
+    "manga:' !": 1797865329,
+    "manga:. %": 1797894472,
+    "anime:, & -": 1797894473,
+    "anime:!!": 1797894484
   }
 }

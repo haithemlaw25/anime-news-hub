@@ -1156,8 +1156,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:209661": {
       "title": "Magical Buffs: The Support Caster Is Stronger Than He Realized!",
@@ -1178,8 +1178,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:185260": {
       "title": "Pui Pui Molcar (Zoku-hen)",
@@ -1189,14 +1189,36 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "mal:63763": {
       "title": "Magical Buffs: The Support Caster Is Stronger Than He Realized!",
       "category": "anime",
       "anilist_id": null,
       "mal_id": 63763,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "al:202954": {
+      "title": "Hai Kochira Kaikibu desu",
+      "category": "manga",
+      "anilist_id": 202954,
+      "mal_id": 188807,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "al:200927": {
+      "title": "The Apothecary Diaries Season 3 Part 2",
+      "category": "anime",
+      "anilist_id": 200927,
+      "mal_id": 62841,
       "missing": [
         "mal_score"
       ],
