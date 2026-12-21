@@ -48,7 +48,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           CHANGED=$(git status --porcelain public/data/ | wc -l)
           if [ "$CHANGED" -gt 0 ]; then
-            git add public/data/
+            git add public/data/ scraper/works_db.json
             git commit -m "chore: update news feed"
             git pull --rebase
             git push

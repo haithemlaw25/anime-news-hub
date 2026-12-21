@@ -1344,6 +1344,15 @@ def _fetch_mal_v2_search(search_title: str, endpoint: str) -> dict[str, Any] | N
     return None
 
 
+try:
+    import works_db as _works_db
+except ImportError:
+    try:
+        from scraper import works_db as _works_db
+    except ImportError:
+        _works_db = None
+
+
 def fetch_jikan_metadata(
     title: str,
     category: str = "anime",
@@ -1359,15 +1368,23 @@ def fetch_jikan_metadata(
     )
     try:
         if mal_id:
+            if _works_db is not None:
+                cached_w = _works_db.get_by_id(endpoint, mal_id)
+                if cached_w is not None:
+                    print(f"[WORKS_DB] HIT id {endpoint}:{mal_id}", flush=True)
+                    return cached_w
             mal_item = _fetch_mal_v2_item(mal_id, endpoint)
             if isinstance(mal_item, dict):
                 work_info = _build_work_info_from_jikan(mal_item, endpoint)
-                return {
+                res_w = {
                     "work_info": work_info,
                     "image": work_info["cover_image"],
                     "genres": work_info["genres"],
                     "is_adult": work_info["is_adult"],
                 }
+                if _works_db is not None:
+                    _works_db.put_work(endpoint, res_w)
+                return res_w
             resp = _request_with_retry(f"https://api.jikan.moe/v4/{endpoint}/{mal_id}")
             if resp is None or resp.status_code == 404:
                 return None
@@ -1392,15 +1409,25 @@ def fetch_jikan_metadata(
         if not search_title or len(search_title) < 3:
             return None
 
+        if _works_db is not None:
+            st_w, cached_w = _works_db.get_by_title(endpoint, search_title)
+            if st_w == "hit" and cached_w is not None:
+                print(f"[WORKS_DB] HIT title {endpoint}:{search_title}", flush=True)
+                return cached_w
+            if st_w == "miss":
+                return None
         mal_item = _fetch_mal_v2_search(search_title, endpoint)
         if isinstance(mal_item, dict):
             work_info = _build_work_info_from_jikan(mal_item, endpoint)
-            return {
+            res_w = {
                 "work_info": work_info,
                 "image": work_info["cover_image"],
                 "genres": work_info["genres"],
                 "is_adult": work_info["is_adult"],
             }
+            if _works_db is not None:
+                _works_db.put_work(endpoint, res_w, search_title=search_title)
+            return res_w
         resp = _request_with_retry(
             f"https://api.jikan.moe/v4/{endpoint}",
             params={"q": search_title, "limit": 1},
@@ -1724,6 +1751,8 @@ def resolve_official_metadata(cached_posters: dict[str, str], items: list[dict[s
         if meta_dirty:
             save_metadata_cache(metadata_cache)
             meta_dirty = False
+        if _works_db is not None:
+            _works_db.save_db()
 
     # Retry queued items from previous runs first
     pending_retry = metadata_cache.get("pending_retry") or {}
@@ -2410,6 +2439,16 @@ def main() -> None:
             article_id = item["id"]
             image_url = item.pop("image_candidate", None)
 
+            if _works_db is not None and (not image_url or not item.get("work_info")):
+                _ep = "manga" if item.get("category") in ("manga", "manhwa", "novel") else "anime"
+                _hw = _works_db.match_title_in_text(_ep, item.get("title_original", ""))
+                if _hw:
+                    if not image_url and _hw.get("image"):
+                        image_url = _hw["image"]
+                    if not item.get("work_info") and _hw.get("work_info"):
+                        item["work_info"] = _hw["work_info"]
+            if _is_generic_or_missing_summary(item.get("summary_original"), item.get("title_original", "")):
+                item["summary_original"] = ""
             if not image_url:
                 series_key = normalize_title_for_cache(
                     extract_series_title(item.get("title_original", "")) or item.get("title_original", "")

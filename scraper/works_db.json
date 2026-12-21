@@ -1,0 +1,2219 @@
+{
+  "version": 1,
+  "works": {
+    "anime:65799": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 221356,
+          "mal_id": 65799,
+          "title_en": "Tank Chair Season 2",
+          "title_romaji": "Tank Chair Season 2",
+          "title_native": "TANK CHAIR-戦車椅子- Season 2",
+          "format": "TV",
+          "episodes": 0,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "Manabu Yashiro",
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1013/162240l.jpg",
+          "genres": [
+            "Action",
+            "Gore",
+            "Super Power"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/221356",
+          "mal_url": "https://myanimelist.net/anime/65799",
+          "trailer_url": "https://www.youtube.com/watch?v=jMP6f4lvekI",
+          "description": "Second season of TANK CHAIR: Sensha Isu .",
+          "match_confidence": 1.0,
+          "status_verified": false,
+          "trailer_verified": false,
+          "description_ar": "الموسم الثاني من TANK CHAIR: Sensha Isu."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1013/162240l.jpg",
+        "genres": [
+          "Action",
+          "Gore",
+          "Super Power"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:65766": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 221350,
+          "mal_id": 65766,
+          "title_en": null,
+          "title_romaji": "Aoashi 2nd Season Part 2",
+          "title_native": "アオアシ 第2期第2クール",
+          "format": "TV",
+          "episodes": 12,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "TMS Entertainment",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221350-hmQWMqWWKQdH.jpg",
+          "genres": [
+            "Sports"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/221350",
+          "mal_url": "https://myanimelist.net/anime/65766",
+          "trailer_url": "https://www.youtube.com/watch?v=2jdS8F4WujI",
+          "description": "The second cour of the second season of Aoashi .",
+          "match_confidence": 0.85,
+          "status_verified": true,
+          "trailer_verified": true,
+          "description_ar": "الجزء الثاني من الموسم الثاني لمسلسل \"أواسشي\"."
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221350-hmQWMqWWKQdH.jpg",
+        "genres": [
+          "Sports"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:65794": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 221347,
+          "mal_id": 65794,
+          "title_en": "Dandadan Movie",
+          "title_romaji": "Dandadan Movie",
+          "title_native": "劇場版 ダンダダン",
+          "format": "MOVIE",
+          "episodes": 1,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "Science SARU",
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1085/162225l.jpg",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Shounen",
+            "Supernatural"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/221347",
+          "mal_url": "https://myanimelist.net/anime/65794",
+          "trailer_url": null,
+          "description": "A standalone movie for Dandadan , adapting the \"Zuma\" Arc. Note: Title is provisional and subject to change.",
+          "match_confidence": 1.0,
+          "status_verified": false,
+          "trailer_verified": false,
+          "description_ar": "فيلم مستقل لمسلسل \"دان دان\"، يتناول قوس \"زوما\". ملاحظة: العنوان مؤقت وقابل للتغيير."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1085/162225l.jpg",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Shounen",
+          "Supernatural"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:65786": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 221311,
+          "mal_id": 65786,
+          "title_en": "Boku no Hero Academia the Movie 5",
+          "title_romaji": "Boku no Hero Academia the Movie 5",
+          "title_native": "劇場版 僕のヒーローアカデミア （仮）",
+          "format": "MOVIE",
+          "episodes": 1,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "bones film",
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1998/162199l.jpg",
+          "genres": [
+            "Action",
+            "School",
+            "Shounen",
+            "Super Power"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/221311",
+          "mal_url": "https://myanimelist.net/anime/65786",
+          "trailer_url": "https://www.youtube.com/watch?v=CLBcMyp377c",
+          "description": "A new movie for Boku no Hero Academia . Kouhei Horikoshi: \"The exact moment when One For All—its last remaining embers—completely faded from within Deku. I hope we can show that to you.\" (Source: TOHO animation, edited) Note: Title and relations are provisional and subject to change.",
+          "match_confidence": 1.0,
+          "status_verified": false,
+          "trailer_verified": false,
+          "description_ar": "فيلم جديد لمسلسل \"أكاديميتي هيرو\". كوهيهي هوريكوشي: \"اللحظة الدقيقة التي اختفت فيها آخر جمرات \"وان فور أول\" تمامًا من داخل ديكو. آمل أن نتمكن من إظهار ذلك لكم.\" (المصدر: توهو أنيميشن، معدّل). ملاحظة: العنوان والعلاقات مؤقتة وقابلة للتغيير."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1998/162199l.jpg",
+        "genres": [
+          "Action",
+          "School",
+          "Shounen",
+          "Super Power"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:65785": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 221308,
+          "mal_id": 65785,
+          "title_en": "Akari The Final Boss Girl",
+          "title_romaji": "Last Boss Shoujo Akari: Watashi yori Tsuyoi Yatsu ni Ai ni Gendai ni Iku",
+          "title_native": "ラスボス少女アカリ ～ワタシより強いやつに会いに現代に行く～",
+          "format": "TV",
+          "episodes": 0,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "LIDENFILMS",
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1992/162191l.jpg",
+          "genres": [
+            "Action",
+            "Fantasy",
+            "Isekai",
+            "Reincarnation"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/221308",
+          "mal_url": "https://myanimelist.net/anime/65785",
+          "trailer_url": "https://www.youtube.com/watch?v=XpkyhK845M8",
+          "description": "After 10,000 years in the final dungeon of another world, the demon king Avalon is weary of being unbeatable and waits for an opponent worthy of him. He reincarnates to find someone strong enough to defeat him, but he wakes in the body of Akari, a high school girl whose life was cut short by bullying. In this world, humans wage war against monsters that emerge from gates. Akari attends a school where future hunters train relentlessly to battle monsters. But her classmates are still determined to bully her, just as they always have. Little do they know that the ultimate final boss now resides within her… In search of someone stronger than herself, an unstoppable, overpowered school...",
+          "match_confidence": 1.0,
+          "status_verified": false,
+          "trailer_verified": false,
+          "description_ar": "بعد 10,000 عام في الزنزانة الأخيرة في عالم آخر، تعب ملك الشياطين أفالون من كونه لا يُهزم، وينتظر خصمًا يستحقه. يعيد تجسيده ليبحث عن شخص قوي بما يكفي ليهزمه، لكنه يستيقظ في جسد أكاري، طالبة ثانوية كانت حياتها قصيرة بسبب التنمر. في هذا العالم، تخوض البشرية حربًا ضد الوحوش التي تظهر من البوابات. تحضر أكاري مدرسة يتدرب فيها الصيادون المستقبليون بلا هوادة لمحاربة الوحوش. لكن زملاءها في الفصل لا يزالون مصممين على التنمر عليها، تمامًا كما كانوا دائمًا. لا يعلمون أن الزعيم النهائي الأقوى يسكن الآن داخلها... في بحثها عن شخص أقوى منها، مدرسة لا يمكن إيقافها..."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1992/162191l.jpg",
+        "genres": [
+          "Action",
+          "Fantasy",
+          "Isekai",
+          "Reincarnation"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:65778": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 221229,
+          "mal_id": 65778,
+          "title_en": "Star Tripper",
+          "title_romaji": "Hoshi Tabi Shounen",
+          "title_native": "星旅少年",
+          "format": "TV",
+          "episodes": 0,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "Ajiado",
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1335/162156l.jpg",
+          "genres": [
+            "Fantasy",
+            "Sci-Fi",
+            "Slice of Life"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/221229",
+          "mal_url": "https://myanimelist.net/anime/65778",
+          "trailer_url": "https://www.youtube.com/watch?v=KlWt-uUQgzo",
+          "description": "A planet of slumber where most of the inhabitants have fallen asleep due to the poison of the \"Tobias Tree.\" This is the story of a star traveler, registration number 303, who travels to the planet on behalf of the Planetarium Ghost Travel company (a.k.a. PGT, Inc.) to record and preserve its culture. The story is about the people and things 303 meets, his encounters and partings, the mysteries of the \"Tobias Tree,\" PGT Inc., and himself...... (Source: PIE International, translated)",
+          "match_confidence": 1.0,
+          "status_verified": false,
+          "trailer_verified": false,
+          "description_ar": "كوكب سبات حيث نام معظم سكانه بسبب سم \"شجرة توبياس\". هذه قصة مسافر نجم، رقم التسجيل 303، الذي يسافر إلى الكوكب نيابة عن شركة Planetarium Ghost Travel (المعروفة أيضًا باسم PGT, Inc.) لتسجيل ثقافتها والحفاظ عليها. تدور القصة حول الأشخاص والأشياء التي يلتقي بها 303، ولقاءاته وفراقه، وأسرار \"شجرة توبياس\"، وشركة PGT، ونفسه...... (المصدر: PIE International، مترجم)"
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1335/162156l.jpg",
+        "genres": [
+          "Fantasy",
+          "Sci-Fi",
+          "Slice of Life"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:65775": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 221222,
+          "mal_id": 65775,
+          "title_en": "Window Between Us",
+          "title_romaji": "Mado",
+          "title_native": "窓 (2027)",
+          "format": "MOVIE",
+          "episodes": 1,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "CoMix Wave",
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1949/162150l.jpg",
+          "genres": [
+            "Adventure"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/221222",
+          "mal_url": "https://myanimelist.net/anime/65775",
+          "trailer_url": null,
+          "description": "“The Window is about to open. Take a good look at the world.” A place called Asia, 200 million kilometers from home. Here, there is something resembling seasons. Land and sea stretch endlessly across the sky. Inaho lives alone with her father, having lost her mother as a child. Things long forgotten. Dreams of what could have been. Music from an old radio awakens something deep within Inaho and her friends. Children who have yet to discover the truth. When their “Window” finally opens, the young girl will change the world. (Source: Press Release)",
+          "match_confidence": 1.0,
+          "status_verified": false,
+          "trailer_verified": false,
+          "description_ar": "\"النافذة على وشك أن تُفتح. ألقِ نظرة فاحصة على العالم.\" مكان اسمه آسيا، على بعد 200 مليون كيلومتر من الوطن. هنا، هناك شيء يشبه الفصول. تمتد الأرض والبحر إلى ما لا نهاية عبر السماء. تعيش Inaho بمفردها مع والدها، بعد أن فقدت والدتها عندما كانت طفلة. الأشياء المنسية منذ فترة طويلة. أحلام ما كان يمكن أن يكون. توقظ الموسيقى الصادرة من الراديو القديم شيئًا عميقًا داخل Inaho وأصدقائها. الأطفال الذين لم يكتشفوا الحقيقة بعد. عندما تفتح \"نافذتهم\" أخيرًا، ستغير الفتاة العالم. (المصدر: بيان صحفي)"
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1949/162150l.jpg",
+        "genres": [
+          "Adventure"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:65758": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 221027,
+          "mal_id": 65758,
+          "title_en": "Spring Storm and Monster",
+          "title_romaji": "Haru no Arashi to Monster",
+          "title_native": "春の嵐とモンスター",
+          "format": "TV",
+          "episodes": 0,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "Seven Arcs",
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1365/162074l.jpg",
+          "genres": [
+            "Romance",
+            "School",
+            "Shoujo"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/221027",
+          "mal_url": "https://myanimelist.net/anime/65758",
+          "trailer_url": "https://www.youtube.com/watch?v=-j59bOzNeuU",
+          "description": "High school freshman Ranko Haruno's sole desire in life is to keep her head down and get by with as little human interaction as possible. It's working well until a random guy is literally hurled into her path (and knocked out when his head hits the wall). The one responsible? A guy she later finds out is her new stepbrother, Kaya Amamine…How exactly is she supposed to live with such a creepy jerk who seemingly has a penchant for violence?! (Source: Yen Press)",
+          "match_confidence": 1.0,
+          "status_verified": false,
+          "trailer_verified": false,
+          "description_ar": "الرغبة الوحيدة لطالبة المدرسة الثانوية رانكو هارونو في الحياة هي إبقاء رأسها منخفضًا والتعامل مع أقل قدر ممكن من التفاعل البشري. إنها تعمل بشكل جيد حتى يتم إلقاء رجل عشوائي في طريقها (ويُطرد عندما يضرب رأسه بالحائط). المسؤول ؟ الرجل الذي اكتشفته لاحقًا هو أخيها غير الشقيق الجديد، كايا أماني... كيف من المفترض أن تعيش مع مثل هذا الأحمق المخيف الذي يبدو أن لديه ميلًا للعنف؟! (المصدر: ين برس)"
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1365/162074l.jpg",
+        "genres": [
+          "Romance",
+          "School",
+          "Shoujo"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:65739": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 220974,
+          "mal_id": 65739,
+          "title_en": "Suieibu Kanojo wa Kashidashi-chuu.",
+          "title_romaji": "Suieibu Kanojo wa Kashidashi-chuu.",
+          "title_native": "水泳部カノジョは貸出中",
+          "format": "OVA",
+          "episodes": 0,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "8000",
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1843/162063l.jpg",
+          "genres": [
+            "Hentai"
+          ],
+          "is_adult": true,
+          "anilist_url": "https://anilist.co/anime/220974",
+          "mal_url": "https://myanimelist.net/anime/65739",
+          "trailer_url": null,
+          "description": "Rental Suieibu Kanojo Kiyotaka Kawai confessed his feelings to his childhood friend Junna Miyashiki—who is two years his senior—on the day he passed his entrance exam, and the two transitioned from a sibling-like relationship to that of a couple. After he began attending school, Kiyotaka caught the attention of an upperclassman named Ryo Henmi, who proceeded to harass him almost every single day. Upon witnessing the scene, Junna—seeking to protect Kiyotaka—challenged Henmi to a swimming contest, with the condition that if she lost, she would become his girlfriend until Friday; however, she ended up losing. Junna had assumed it would only be a one-week charade, but she found herself...",
+          "match_confidence": 1.0,
+          "status_verified": false,
+          "trailer_verified": false,
+          "description_ar": "اعترف Rental Suieibu Kanojo Kiyotaka Kawai بمشاعره لصديق طفولته Junna Miyashiki - الذي يكبره بعامين - في اليوم الذي اجتاز فيه امتحان القبول، وانتقل الاثنان من علاقة تشبه الأخوة إلى علاقة زوجين. بعد أن بدأ في الذهاب إلى المدرسة، لفت كيوتاكا انتباه أحد كبار الطلاب يُدعى ريو هنمي، الذي شرع في مضايقته كل يوم تقريبًا. عند مشاهدة المشهد، تحدى جونا - الذي كان يسعى لحماية كيوتاكا - هينمي في مسابقة للسباحة، بشرط أنها إذا خسرت، ستصبح صديقته حتى يوم الجمعة؛ ومع ذلك، انتهى بها الأمر بالخسارة. لقد افترضت جونا أنها ستكون تمثيلية لمدة أسبوع واحد فقط، لكنها وجدت نفسها..."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1843/162063l.jpg",
+        "genres": [
+          "Hentai"
+        ],
+        "is_adult": true
+      }
+    },
+    "anime:64536": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 221333,
+          "mal_id": 64536,
+          "title_en": null,
+          "title_romaji": "Qu Ni de Dao",
+          "title_native": "去你的岛",
+          "format": "MOVIE",
+          "episodes": 1,
+          "chapters": null,
+          "status": "FINISHED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "Enlight Animation",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221333-swDZVImNUqMA.jpg",
+          "genres": [
+            "Adventure",
+            "Fantasy",
+            "Romance"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/221333",
+          "mal_url": "https://myanimelist.net/anime/64536",
+          "trailer_url": null,
+          "description": "An origami crane from an ex-boyfriend, a fantastical island built from his memories, a rabbit that has lost its memories, and traces—partially obscured—of a love that once was and the separation that followed. (Source: bilibili, translated)",
+          "match_confidence": 1.0,
+          "status_verified": true,
+          "trailer_verified": false,
+          "description_ar": "طائر من الورق (أوريغامي) من صديق سابق، جزيرة خيالية مبنية من ذكرياته، أرنب فقد ذاكرته، وآثارٌ — بعضها محجوب — لحبٍّ كان في الماضي والفراق الذي أعقبه."
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221333-swDZVImNUqMA.jpg",
+        "genres": [
+          "Adventure",
+          "Fantasy",
+          "Romance"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:65516": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 220426,
+          "mal_id": 65516,
+          "title_en": null,
+          "title_romaji": "Shiguang Dailiren III Part Two",
+          "title_native": "时光代理人 第三季 Part Two",
+          "format": "ONA",
+          "episodes": null,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "CMC Media",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220426-P3wXCS5g8WXR.jpg",
+          "genres": [
+            "Mystery",
+            "Supernatural",
+            "Thriller"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/220426",
+          "mal_url": "https://myanimelist.net/anime/65516",
+          "trailer_url": null,
+          "description": "Part two of the third season of Shiguang Dailiren .",
+          "match_confidence": 1.0,
+          "status_verified": true,
+          "trailer_verified": false,
+          "description_ar": "الجزء الثاني من الموسم الثالث من Shiguang Dailiren."
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220426-P3wXCS5g8WXR.jpg",
+        "genres": [
+          "Mystery",
+          "Supernatural",
+          "Thriller"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:65524": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 220268,
+          "mal_id": 65524,
+          "title_en": "The Platinum Tower",
+          "title_romaji": "Baijin Gaota",
+          "title_native": "白金高塔",
+          "format": "ONA",
+          "episodes": null,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "L² Studio",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220268-5OAhFdJvgBrD.jpg",
+          "genres": [
+            "Fantasy",
+            "Sports"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/220268",
+          "mal_url": "https://myanimelist.net/anime/65524",
+          "trailer_url": "https://www.youtube.com/watch?v=lQuY8Qq9TVQ",
+          "description": "Driven by their passionate love of swordsmanship, a group of social elites pool their money to bring the year’s biggest and most prestigious competition aboard the enormous cruise ship Platinum Tower. “At the top of the tower, every wish comes true”… Competitors yearning to change their fate and driven by their desires flock to the ship, battling their way up in a deadly race for the championship. As blades clash time and again, who will earn the favor of the goddesses of fate? (Source. Bilibili TV)",
+          "match_confidence": 1.0,
+          "status_verified": true,
+          "trailer_verified": true,
+          "description_ar": "مدفوعًا بحبهم الشديد لمهارة المبارزة، تقوم مجموعة من النخب الاجتماعية بتجميع أموالهم لجلب أكبر وأعرق منافسة لهذا العام على متن سفينة الرحلات البحرية الضخمة Platinum Tower. \"في قمة البرج، كل أمنية تتحقق\"... يتدفق المتنافسون الذين يتوقون إلى تغيير مصيرهم، ومدفوعين برغباتهم، إلى السفينة، ويقاتلون في طريقهم إلى أعلى في سباق مميت على البطولة. عندما تتصادم الشفرات مرارًا وتكرارًا، من سيكسب رضا آلهة القدر؟ (المصدر: تلفزيون بيليبيلي)"
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220268-5OAhFdJvgBrD.jpg",
+        "genres": [
+          "Fantasy",
+          "Sports"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:65518": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 220224,
+          "mal_id": 65518,
+          "title_en": "One Way or Another 2",
+          "title_romaji": "Da Dao Chao Tian 2",
+          "title_native": "大道朝天 第二季",
+          "format": "ONA",
+          "episodes": null,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "CG Year",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220224-6Kc2cLftkq7Z.jpg",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/220224",
+          "mal_url": "https://myanimelist.net/anime/65518",
+          "trailer_url": "https://www.youtube.com/watch?v=LoTu9s8xJ5M",
+          "description": "The green mountains remain, as the sun sets again and again. After three years of wandering, Jing Jiu and Zhao Layue return to Shenmo. A new disciple bows before them, and their lineage begins to take shape. Yet Liu Shisui, once their young attendant, is caught in a web of suspicion and cast out of the sect. At the Plum Assembly, a game of chess shocks the world; beneath the snowy plains, undercurrents begin to stir. Wherever the sword points, the green mountains still stand. No drums of war sound in the human world—only peace remains. (Source: Bilibili TV)",
+          "match_confidence": 1.0,
+          "status_verified": true,
+          "trailer_verified": true,
+          "description_ar": "الجبال الخضراء باقية، مع غروب الشمس مرارًا وتكرارًا. بعد ثلاث سنوات من التجوال، يعود جينغ جيو وتشاو لايوي إلى شينمو. ينحني أمامهم تلميذ جديد، ويبدأ نسبهم في التبلور. ومع ذلك، وقع ليو شيسوي، الذي كان مرافقًا صغيرًا لهم، في شبكة من الشك وتم طرده من الطائفة. في \"بلوم أسيمبلي\"، صدمت لعبة الشطرنج العالم؛ تحت السهول الثلجية، تبدأ التيارات السفلية بالتحرك. أينما أشار السيف، فإن الجبال الخضراء لا تزال قائمة. لا تدق طبول الحرب في عالم البشر، بل يبقى السلام فقط. (المصدر: تلفزيون بيليبيلي)"
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220224-6Kc2cLftkq7Z.jpg",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:65531": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 220212,
+          "mal_id": 65531,
+          "title_en": "Hidden Love",
+          "title_romaji": "Toutou Cang Bu Zhu",
+          "title_native": "偷偷藏不住",
+          "format": "ONA",
+          "episodes": null,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "Studio LAN",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220212-EcoZOvKkqo0q.jpg",
+          "genres": [
+            "Romance",
+            "Slice of Life"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/220212",
+          "mal_url": "https://myanimelist.net/anime/65531",
+          "trailer_url": "https://www.youtube.com/watch?v=Qz2NHkYdDZk",
+          "description": "In her first year of junior high, the naïve young Sang Zhi is deeply touched by the kindness of Duan Jiaxu, her brother Sang Yan’s close friend. From then on, admiration and affection take root in her heart. This innocent crush becomes a warm source of faith and strength throughout her long years of growing up. As time passes, Sang Zhi holds on to that cherished hope and gradually comes into her own. At last, she gets into Yihe University and begins a new chapter in her life. Not long after arriving on campus, she reunites with the person she once admired. The once-shy girl has blossomed into a radiant young woman, while Duan Jiaxu remains as warm and considerate as ever. Through their...",
+          "match_confidence": 1.0,
+          "status_verified": true,
+          "trailer_verified": true,
+          "description_ar": "في عامها الأول في المدرسة الإعدادية، تأثرت الشابة الساذجة سانغ تشي بشدة بلطف دوان جياكسو، الصديق المقرب لأخيها سانغ يان. ومنذ ذلك الحين، يتجذر الإعجاب والمودة في قلبها. يصبح هذا الإعجاب البريء مصدرًا دافئًا للإيمان والقوة طوال سنوات نموها الطويلة. مع مرور الوقت، تتمسك \"سانغ تشي\" بهذا الأمل العزيز وتعود تدريجيًا إلى عالمها الخاص. أخيرًا، دخلت جامعة Yihe وبدأت فصلًا جديدًا في حياتها. بعد وقت قصير من وصولها إلى الحرم الجامعي، تجتمع مجددًا مع الشخص الذي كانت معجبة به ذات يوم. لقد ازدهرت الفتاة التي كانت خجولة ذات يوم لتصبح امرأة شابة متألقة، بينما ظل Duan Jiaxu دافئًا ومراعيًا كما كان دائمًا. من خلالهم..."
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220212-EcoZOvKkqo0q.jpg",
+        "genres": [
+          "Romance",
+          "Slice of Life"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:65529": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 220211,
+          "mal_id": 65529,
+          "title_en": "Three-Body Animated Anthology: Parallel Realms",
+          "title_romaji": "San Ti Duan Pian Ji: Ping Xing Zhi Jing",
+          "title_native": "三体短篇集: 平行之境",
+          "format": "ONA",
+          "episodes": 6,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "Wonder Cat Animation",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220211-LMByqn1SPygb.png",
+          "genres": [
+            "Drama",
+            "Mystery",
+            "Sci-Fi",
+            "Thriller"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/220211",
+          "mal_url": "https://myanimelist.net/anime/65529",
+          "trailer_url": "https://www.youtube.com/watch?v=5-p1sW3yeN8",
+          "description": "Based on the vast science-fiction universe created by Liu Cixin, Three-Body Animated Anthology: Parallel Realms brings together six animated short films, each with its own distinct style and self-contained story. Drawing on the original work’s philosophical fables, gaps in history, and visions of the future, the anthology creates new narratives that explore the choices people make under extreme conditions and expand the visual possibilities of Chinese-style science fiction. Some stories ask what it takes to rebuild faith in science; others explore the future of civilization through the eyes of ordinary people living in extraordinary times. Together, they push the boundaries of original...",
+          "match_confidence": 1.0,
+          "status_verified": true,
+          "trailer_verified": true,
+          "description_ar": "استنادًا إلى عالم الخيال العلمي الواسع الذي ابتكره ليو سيكسين، تجمع مختارات الرسوم المتحركة ثلاثية الأجسام: العوالم الموازية ستة أفلام رسوم متحركة قصيرة، لكل منها أسلوبه المميز وقصته المستقلة. بالاعتماد على الخرافات الفلسفية للعمل الأصلي، والفجوات في التاريخ، ورؤى المستقبل، تخلق المختارات روايات جديدة تستكشف الاختيارات التي يتخذها الناس في ظل الظروف القاسية وتوسع الإمكانيات البصرية للخيال العلمي على النمط الصيني. تتساءل بعض القصص عما يلزم لإعادة بناء الإيمان بالعلم؛ ويستكشف آخرون مستقبل الحضارة من خلال عيون الناس العاديين الذين يعيشون في أوقات غير عادية. معًا، يدفعون حدود الأصل..."
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220211-LMByqn1SPygb.png",
+        "genres": [
+          "Drama",
+          "Mystery",
+          "Sci-Fi",
+          "Thriller"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:65527": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 220210,
+          "mal_id": 65527,
+          "title_en": null,
+          "title_romaji": "Fei Ren Zai 3 Part 3",
+          "title_native": "非人哉 第三季 第三部分",
+          "format": "ONA",
+          "episodes": null,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "FENZ",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220210-vr8Ph1XL4rfG.png",
+          "genres": [
+            "Comedy",
+            "Slice of Life",
+            "Supernatural"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/220210",
+          "mal_url": "https://myanimelist.net/anime/65527",
+          "trailer_url": "https://www.youtube.com/watch?v=HQGY8DW6rjc",
+          "description": "The third season part three of Fei Ren Zai.",
+          "match_confidence": 1.0,
+          "status_verified": true,
+          "trailer_verified": true,
+          "description_ar": "الموسم الثالث الجزء الثالث من Fei Ren Zai."
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220210-vr8Ph1XL4rfG.png",
+        "genres": [
+          "Comedy",
+          "Slice of Life",
+          "Supernatural"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:65521": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 220182,
+          "mal_id": 65521,
+          "title_en": null,
+          "title_romaji": "Ling Long: Luozi Wu Hui",
+          "title_native": "灵笼:落子无悔",
+          "format": "ONA",
+          "episodes": null,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "YHKT Entertainment",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220182-EXPj1CkabmLi.jpg",
+          "genres": [
+            "Action",
+            "Sci-Fi"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/220182",
+          "mal_url": "https://myanimelist.net/anime/65521",
+          "trailer_url": "https://www.youtube.com/watch?v=kSrLqvXfB3Y",
+          "description": "The disaster has not brought humanity’s story to an end. Instead, it has pushed humankind further into the unknown. The game of fate is already underway—but what choice will Mark make? As the hope of bringing a loved one back to life collides with the threat to humanity’s survival, the struggle between the individual and the collective, between love and survival, once again brings everyone to the brink. Faced with a catastrophe capable of devouring everything, can humanity break free of its constraints and make a choice it will never regret? (Source: Bilibili TV)",
+          "match_confidence": 1.0,
+          "status_verified": true,
+          "trailer_verified": true,
+          "description_ar": "ولم تضع الكارثة نهاية لقصة الإنسانية. وبدلا من ذلك، فقد دفعت البشرية إلى مزيد من المجهول. إن لعبة القدر جارية بالفعل، ولكن ما هو الاختيار الذي سيتخذه مارك؟ وبينما يصطدم الأمل في إعادة أحد أفراد أسرته إلى الحياة بالتهديد الذي يهدد بقاء البشرية، فإن الصراع بين الفرد والجماعة، بين الحب والبقاء، يدفع الجميع مرة أخرى إلى حافة الهاوية. في مواجهة كارثة قادرة على التهام كل شيء، هل تستطيع البشرية أن تتحرر من قيودها وتتخذ خيارًا لن تندم عليه أبدًا؟ (المصدر: تلفزيون بيليبيلي)"
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220182-EXPj1CkabmLi.jpg",
+        "genres": [
+          "Action",
+          "Sci-Fi"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:65523": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 220181,
+          "mal_id": 65523,
+          "title_en": "Ever Night 2",
+          "title_romaji": "Jiang Ye 2",
+          "title_native": "将夜 第二季",
+          "format": "ONA",
+          "episodes": null,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "Wonder Cat Animation",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220181-SuevpXltpTWS.jpg",
+          "genres": [
+            "Action",
+            "Drama",
+            "Fantasy"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/220181",
+          "mal_url": "https://myanimelist.net/anime/65523",
+          "trailer_url": "https://www.youtube.com/watch?v=kk5T6K_MCaw",
+          "description": "Second season of Jiang Ye . This is an inspiring, moving, funny, and heartwarming tale of an ordinary man’s rise to greatness: the story of a young traveler from another world who refuses to bow to fate in the realm of cultivation. (Source: Bilibili TV)",
+          "match_confidence": 1.0,
+          "status_verified": true,
+          "trailer_verified": true,
+          "description_ar": "الموسم الثاني من مسلسل جيانغ يي. هذه قصة ملهمة ومؤثرة ومضحكة ودافئة عن صعود رجل عادي إلى العظمة: قصة مسافر شاب من عالم آخر يرفض الخضوع للقدر في عالم الزراعة. (المصدر: تلفزيون بيليبيلي)"
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220181-SuevpXltpTWS.jpg",
+        "genres": [
+          "Action",
+          "Drama",
+          "Fantasy"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:65032": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 217070,
+          "mal_id": 65032,
+          "title_en": "Though I Am an Inept Villainess Cour 2",
+          "title_romaji": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
+          "title_native": "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～ 第二幕",
+          "format": "TV",
+          "episodes": null,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "Doga Kobo",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217070-Muh7Kjw4RQsi.jpg",
+          "genres": [
+            "Drama",
+            "Fantasy",
+            "Romance"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/217070",
+          "mal_url": "https://myanimelist.net/anime/65032",
+          "trailer_url": "https://www.youtube.com/watch?v=XSNbpXDBms0",
+          "description": "The second cour of Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den . Through the actions of Reirin and Keigetsu, the series of disturbances caused by a curse in the inner court have settled down. Through their swap, Reirin and Keigetsu learned of each other’s character, and a friendship was budding between the two of them. Seasons pass, and we are now at early autumn. The location of the ritual where the Crown Prince and the Maidens wish for a bountiful harvest (the Harvest Festival) has been set within the southern lands ruled by the Shu clan. With no consort as guardian, Keigetsu arduously continues with preparations despite feeling the pressure as the host of the...",
+          "match_confidence": 0.85,
+          "status_verified": true,
+          "trailer_verified": true,
+          "description_ar": "الجزء الثاني من الموسم الأول لمسلسل \"فوتسوتسوكا نا أكوجو ديفا غوزايماسو غا: سوغو تشوسو توريكايدن\". بفضل أفعال رايرين وكيجيتسو، هدأت سلسلة الاضطرابات التي سببها لعنة في البلاط الداخلي. من خلال تبادل الأدوار، تعرّف كلٌّ من رايرين وكيجيتسو على شخصية الآخر، وبدأت صداقة تنمو بينهما. مع مرور الفصول، وصلنا الآن إلى أوائل الخريف. تم تحديد مكان الطقوس التي يتمنى فيها ولي العهد والفتيات حصادًا وفيرًا (مهرجان الحصاد) في الأراضي الجنوبية التي يحكمها عشيرة شو. وبدون زوجة كحارسة، تستمر كيجيتسو بشق الأنفس في التحضيرات رغم شعورها بالضغط كضيفة شرف على..."
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217070-Muh7Kjw4RQsi.jpg",
+        "genres": [
+          "Drama",
+          "Fantasy",
+          "Romance"
+        ],
+        "is_adult": false
+      }
+    },
+    "manga:171195": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 178509,
+          "mal_id": 171195,
+          "title_en": "Ultimate Exorcist Kiyoshi",
+          "title_romaji": "Exorcist no Kiyoshi-kun",
+          "title_native": "悪祓士のキヨシくん",
+          "format": "MANGA",
+          "episodes": null,
+          "chapters": null,
+          "status": "RELEASING",
+          "score": 69,
+          "anilist_score": 6.9,
+          "studio_or_author": "Shouichi Usui",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx178509-Iyc0m68gQv8U.png",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Supernatural"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/manga/178509",
+          "mal_url": "https://myanimelist.net/manga/171195",
+          "trailer_url": "https://www.youtube.com/watch?v=XOx1mRXgWjU",
+          "description": "The most powerful exorcist in history--Kiyoshi! In order to protect that which is precious to him, Kiyoshi has attained ultimate strength. But he has a secret he can't tell anyone... Become a sword that slays evil! Become a shield that protects the weak! It all comes together in this new dramatic exorcist battle comedy series! (Source: MANGA Plus)",
+          "match_confidence": 0.95,
+          "status_verified": true,
+          "trailer_verified": true,
+          "mal_score": 7.2,
+          "description_ar": "أقوى طارد الأرواح الشريرة في التاريخ - كيوشي! من أجل حماية ما هو ثمين بالنسبة له، وصل كيوشي إلى القوة المطلقة. لكن لديه سرًا لا يستطيع أن يخبر به أحدًا... كن سيفًا يقتل الشر! كن درعًا يحمي الضعفاء! كل ذلك يأتي معًا في هذا المسلسل الكوميدي الدرامي الجديد لطارد الأرواح الشريرة! (المصدر: مانغا بلس)"
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx178509-Iyc0m68gQv8U.png",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Supernatural"
+        ],
+        "is_adult": false
+      }
+    },
+    "manga:123086": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 110826,
+          "mal_id": 123086,
+          "title_en": null,
+          "title_romaji": "Egao no Taenai Shokuba Desu.",
+          "title_native": "笑顔のたえない職場です。",
+          "format": "MANGA",
+          "episodes": null,
+          "chapters": null,
+          "status": "RELEASING",
+          "score": 64,
+          "anilist_score": 6.4,
+          "studio_or_author": "Kuzushiro",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx110826-VgsDQWVyUWUS.jpg",
+          "genres": [
+            "Comedy",
+            "Slice of Life"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/manga/110826",
+          "mal_url": "https://myanimelist.net/manga/123086",
+          "trailer_url": null,
+          "description": "New shoujo manga artist Nana Futami works hard every day while being supported by Kaede Satou, her female editor who is older than her, and Mizuki Hazama, her assistant. According to the girl herself, she sometimes drums up intense daydream delusions of occupational illness! A working girls comedy set in the entertainment industry, brought to you by an author who always draws various girls.",
+          "match_confidence": 0.95,
+          "status_verified": true,
+          "trailer_verified": false,
+          "mal_score": 7.0,
+          "description_ar": "نانا فُتامي، رسّامة مانغا شوجو مبتدئة، تبذل قصارى جهدها كل يوم، مدعومةً من قِبَل كايدي ساتو، محرّرتها الأنثى الأكبر منها سنًّا، وميزوكي هازاما، مساعدتها. وفقًا للفتاة نفسها، فإنها أحيانًا تُصاب بحالات هوس خيالية شديدة بسبب مرض مهني! كوميديا عن الفتيات العاملات في صناعة الترفيه، تقدّمها مؤلِّفة ترسم دائمًا فتيات متنوعات."
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx110826-VgsDQWVyUWUS.jpg",
+        "genres": [
+          "Comedy",
+          "Slice of Life"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:62865": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 201388,
+          "mal_id": 62865,
+          "title_en": null,
+          "title_romaji": "Dark Gathering 2nd Season",
+          "title_native": "ダークギャザリング 第2期",
+          "format": "TV",
+          "episodes": null,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "OLM",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx201388-YCEfdfCgY3Yi.png",
+          "genres": [
+            "Adventure",
+            "Horror",
+            "Supernatural"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/201388",
+          "mal_url": "https://myanimelist.net/anime/62865",
+          "trailer_url": "https://www.youtube.com/watch?v=tbMEC689ZVI",
+          "description": "The second season of Dark Gathering .",
+          "match_confidence": 0.85,
+          "status_verified": true,
+          "trailer_verified": true,
+          "description_ar": "الموسم الثاني من Dark Gathering."
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx201388-YCEfdfCgY3Yi.png",
+        "genres": [
+          "Adventure",
+          "Horror",
+          "Supernatural"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:64439": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 213360,
+          "mal_id": 64439,
+          "title_en": "Akane-banashi Season 2",
+          "title_romaji": "Akane-banashi 2nd Season",
+          "title_native": "あかね噺 第2期",
+          "format": "TV",
+          "episodes": null,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "ZEXCS",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213360-xNEWCLeQkXkI.jpg",
+          "genres": [
+            "Drama"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/213360",
+          "mal_url": "https://myanimelist.net/anime/64439",
+          "trailer_url": "https://www.youtube.com/watch?v=xTfYOaa6gck",
+          "description": "“What you’re about to experience is nothing less than the living history of Rakugo.” Inspired by her Rakugoka father, Akane Ousaki aims to become a Shin'uchi. After graduating high school, she formally joins Shiguma's school. Now known as Akane Arakawa, she takes her first steps as a Rakugoka. She arrives at Yasaka-tei, a traditional, bustling Rakugo theater. Surrounded by Shin'uchi, Akane finally begins her training at the heart of Rakugo performers. A full-fledged story of Rakugo, where master storytellers compete. The Zenza Arc begins! (Source: Akane-banashi Global, edited)",
+          "match_confidence": 0.85,
+          "status_verified": true,
+          "trailer_verified": true,
+          "description_ar": "«ما ستختبرينه ليس سوى التاريخ الحيّ للراغوكو.» مستوحاةً من والدها الراغوكوكا، تسعى أكاني أوساكي إلى أن تصبح شينوتشي. بعد تخرّجها من المدرسة الثانوية، تنضم رسمياً إلى مدرسة شيغوما. ومعروفة الآن باسم أكاني أراكاوا، تخطو أولى خطواتها كراغوكوكا. تصل إلى ياساكا-تي، مسرح راغوكو تقليدي ومزدحم. محاطةً بشينوتشي، تبدأ أكاني أخيراً تدريبها في قلب فناني الراغوكو. قصة كاملة عن الراغوكو، حيث يتنافس الساردون المحترفون. تبدأ قوس الزِنزا!"
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213360-xNEWCLeQkXkI.jpg",
+        "genres": [
+          "Drama"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:64858": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 215855,
+          "mal_id": 64858,
+          "title_en": null,
+          "title_romaji": "ONE PIECE FILM: GOD VALLEY",
+          "title_native": "ONE PIECE FILM GOD VALLEY",
+          "format": "MOVIE",
+          "episodes": 1,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "Eiichirou Oda",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215855-7eNLZc0JZZZb.jpg",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/215855",
+          "mal_url": "https://myanimelist.net/anime/64858",
+          "trailer_url": "https://www.youtube.com/watch?v=cywJXkBtHMY",
+          "description": null,
+          "match_confidence": 0.95,
+          "status_verified": true,
+          "trailer_verified": true
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215855-7eNLZc0JZZZb.jpg",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:3545": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 3545,
+          "mal_id": 3545,
+          "title_en": "KochiKame",
+          "title_romaji": "Kochira Katsushikaku Kameari Kouenmae Hashutsujo",
+          "title_native": "こちら葛飾区亀有公園前派出所 (1996)",
+          "format": "TV",
+          "episodes": 373,
+          "chapters": null,
+          "status": "finished_airing",
+          "score": 75,
+          "anilist_score": 7.5,
+          "studio_or_author": "Studio Gallop",
+          "cover_image": "https://cdn.myanimelist.net/images/anime/5/21196l.webp",
+          "genres": [
+            "Adult Cast",
+            "Comedy",
+            "Gag Humor",
+            "Shounen"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/3545",
+          "mal_url": "https://myanimelist.net/anime/3545",
+          "trailer_url": "https://www.youtube.com/watch?v=PpKUfuVLod8",
+          "description": "Ryoutsu, being an underpayed policeman, is always coming up with ways to make some quick money. But in the end, his plans which are ridiculous from the beginning always go wrong and land him in big trouble with the Buchou.",
+          "match_confidence": 0.0,
+          "status_verified": false,
+          "trailer_verified": false,
+          "mal_score": 7.8,
+          "imdb_score": 6.5,
+          "imdb_url": "https://www.imdb.com/title/tt1705877/",
+          "description_ar": "كونه ضابط شرطة يُدفع له راتب زهيد، يُفكّر ريووتسو دائماً في طرق لكسب المال بسرعة. لكن في النهاية، تخرج خططه، التي تكون سخيفة من البداية، عن السيطرة وتُورّطه في مشاكل كبيرة مع رئيسه (بوتشو)."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/5/21196l.webp",
+        "genres": [
+          "Adult Cast",
+          "Comedy",
+          "Gag Humor",
+          "Shounen"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:64726": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 214650,
+          "mal_id": 64726,
+          "title_en": null,
+          "title_romaji": "Mato Seihei no Slave 3",
+          "title_native": "魔都精兵のスレイブ",
+          "format": "TV",
+          "episodes": null,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "Takahiro",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214650-yjbJc0iQkJIW.jpg",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama",
+            "Ecchi",
+            "Fantasy",
+            "Romance"
+          ],
+          "is_adult": true,
+          "anilist_url": "https://anilist.co/anime/214650",
+          "mal_url": "https://myanimelist.net/anime/64726",
+          "trailer_url": "https://www.youtube.com/watch?v=m-gn28edpIc",
+          "description": "The third season of Mato Seihei no Slave .",
+          "match_confidence": 0.24,
+          "status_verified": false,
+          "trailer_verified": false,
+          "description_ar": "الموسم الثالث من أنمي ماتو سيهاي نو سلايف."
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214650-yjbJc0iQkJIW.jpg",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Drama",
+          "Ecchi",
+          "Fantasy",
+          "Romance"
+        ],
+        "is_adult": true
+      }
+    },
+    "anime:62650": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 199793,
+          "mal_id": 62650,
+          "title_en": "Witch Watch Season 2",
+          "title_romaji": "Witch Watch 2nd Season",
+          "title_native": "ウィッチウォッチ(第2期)",
+          "format": "TV",
+          "episodes": 0,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "Bibury Animation Studios",
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1602/161184l.jpg",
+          "genres": [
+            "Comedy",
+            "Fantasy",
+            "Shounen",
+            "Urban Fantasy"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/199793",
+          "mal_url": "https://myanimelist.net/anime/62650",
+          "trailer_url": "https://www.youtube.com/watch?v=7ZjS3dmaE0M",
+          "description": "The second season of Witch Watch .",
+          "match_confidence": 0.85,
+          "status_verified": true,
+          "trailer_verified": true,
+          "description_ar": "الموسم الثاني من Witch Watch."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1602/161184l.jpg",
+        "genres": [
+          "Comedy",
+          "Fantasy",
+          "Shounen",
+          "Urban Fantasy"
+        ],
+        "is_adult": false
+      }
+    },
+    "manga:26125": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 56125,
+          "mal_id": 26125,
+          "title_en": "Midori no Makibao",
+          "title_romaji": "Midori no Makibao",
+          "title_native": "みどりのマキバオー",
+          "format": "MANGA",
+          "episodes": null,
+          "chapters": 150,
+          "status": "FINISHED",
+          "score": 74,
+          "anilist_score": null,
+          "studio_or_author": "Tsunomaru",
+          "cover_image": "https://cdn.myanimelist.net/images/manga/1/172672l.jpg",
+          "genres": [
+            "Award Winning",
+            "Comedy",
+            "Drama",
+            "Shounen",
+            "Sports"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/manga/56125",
+          "mal_url": "https://myanimelist.net/manga/26125",
+          "trailer_url": null,
+          "description": "Midori Makibao is a small white racehorse. Compared to other thoroughbred horses, he looks more like a donkey with wide nostrils. However, with his guts and speed as his weapon, Makibao wins in every big race. In the beginning of his career, Makibao had a trouble making his debut as a racehorse, because of his appearance and various disadvantages he had. But Makibao had reasons to overcome his difficulties; there was a lifelong rival horse called Superhorse Cascade, that Makibao needed to defeat. Plus, he was determined to win back his mother, a horse that had been taken away for pay back the debt on the farm. There are many hardships that Makibao has to overcome, but he thrives in the...",
+          "match_confidence": 0.7,
+          "status_verified": true,
+          "trailer_verified": false,
+          "mal_score": 7.4,
+          "description_ar": "ميدوري ماكيباو هو حصان سباق أبيض صغير. بالمقارنة مع الخيول الأصيلة الأخرى، فهو يشبه الحمار ذو الخياشيم الواسعة. ومع ذلك، بفضل شجاعته وسرعته كسلاح له، يفوز ماكيباو في كل سباق كبير. في بداية حياته المهنية، واجه ماكيباو مشكلة في الظهور لأول مرة كحصان سباق، بسبب مظهره والعيوب المختلفة التي كان يعاني منها. لكن ماكيباو كان لديه أسباب للتغلب على الصعوبات التي يواجهها؛ كان هناك حصان منافس مدى الحياة يُدعى Superhorse Cascade، والذي احتاج ماكيباو إلى هزيمته. بالإضافة إلى ذلك، كان مصممًا على استعادة والدته، الحصان الذي تم أخذه لسداد ديون المزرعة. هناك العديد من الصعوبات التي يتعين على ماكيباو التغلب عليها، لكنه يزدهر في..."
+        },
+        "image": "https://cdn.myanimelist.net/images/manga/1/172672l.jpg",
+        "genres": [
+          "Award Winning",
+          "Comedy",
+          "Drama",
+          "Shounen",
+          "Sports"
+        ],
+        "is_adult": false
+      }
+    },
+    "manga:135496": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 132029,
+          "mal_id": 135496,
+          "title_en": "Dandadan",
+          "title_romaji": "Dandadan",
+          "title_native": "ダンダダン",
+          "format": "MANGA",
+          "episodes": null,
+          "chapters": 0,
+          "status": "currently_publishing",
+          "score": 82,
+          "anilist_score": 8.2,
+          "studio_or_author": "Yukinobu Tatsu",
+          "cover_image": "https://cdn.myanimelist.net/images/manga/2/248746l.jpg",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Shounen",
+            "Supernatural"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/manga/132029",
+          "mal_url": "https://myanimelist.net/manga/135496",
+          "trailer_url": "https://www.youtube.com/watch?v=v7XFmPo4NcU",
+          "description": "Momo Ayase strikes up an unusual friendship with her school’s UFO fanatic, whom she nicknames “Okarun” because he has a name that is not to be said aloud. While Momo believes in spirits, she thinks aliens are nothing but nonsense. Her new friend, meanwhile, thinks the exact opposite. To settle matters, the two set out to prove each other wrong—Momo to a UFO hotspot and Okarun to a haunted tunnel! What unfolds next is a beautiful story of young love…and oddly horny aliens and spirits? (Source: VIZ Media) Note: Nominated for the 15th Manga Taisho Award in 2022.",
+          "match_confidence": 0.45,
+          "status_verified": false,
+          "trailer_verified": false,
+          "mal_score": 8.4,
+          "imdb_score": 8.3,
+          "imdb_url": "https://www.imdb.com/title/tt30217403/",
+          "description_ar": "تُقيم مومو آياسه صداقة غير عادية مع مهووس الأقراص الطائرة غير المعروفة (UFO) في مدرستها، والذي تُلَقِّبه بـ«أوكارون» لأن له اسماً لا يُنطق بصوت عالٍ. بينما تؤمن مومو بالأرواح، فإنها تعتبر الكائنات الفضائية مجرد هراء. في المقابل، يعتقد صديقها الجديد العكس تماماً. لحسم الأمر، تخرج الاثنتان لإثبات خطأ بعضهما البعض — مومو إلى نقطة ساخنة للأقراص الطائرة غير المعروفة، وأوكارون إلى نفق مسكون! ما يتبع ذلك هو قصة جميلة عن الحبّ الشبابي... وكائنات فضائية وأرواح غريبة الأطوار؟ (ملاحظة: مرشّحة لجائزة مانغا تايشو في دورتها الخامسة عشرة عام 2022.)"
+        },
+        "image": "https://cdn.myanimelist.net/images/manga/2/248746l.jpg",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Shounen",
+          "Supernatural"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:62516": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 198966,
+          "mal_id": 62516,
+          "title_en": "Dan Da Dan Season 3",
+          "title_romaji": "Dandadan 3rd Season",
+          "title_native": "ダンダダン 第3期",
+          "format": "TV",
+          "episodes": 0,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "Science SARU",
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1152/162224l.jpg",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Shounen",
+            "Supernatural"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/198966",
+          "mal_url": "https://myanimelist.net/anime/62516",
+          "trailer_url": null,
+          "description": "The third season of Dandadan .",
+          "match_confidence": 0.85,
+          "status_verified": true,
+          "trailer_verified": false,
+          "description_ar": "الموسم الثالث من أنمي دان دان دان."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1152/162224l.jpg",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Shounen",
+          "Supernatural"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:58934": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 177704,
+          "mal_id": 58934,
+          "title_en": "Mashle: Magic and Muscles - The Tri-Magicathlon Divine Visionary Final Exam Arc",
+          "title_romaji": "Mashle: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+          "title_native": "マッシュル-MASHLE- 三魔対争神覚者最終試験編",
+          "format": "TV",
+          "episodes": 0,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "A-1 Pictures",
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1442/162165l.jpg",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Fantasy",
+            "Gag Humor",
+            "Parody",
+            "School",
+            "Shounen"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/177704",
+          "mal_url": "https://myanimelist.net/anime/58934",
+          "trailer_url": "https://www.youtube.com/watch?v=R67NmkIwhco",
+          "description": "The third season of MASHLE . This is a world of magic. A world where everyone wields magic, and where magic determines a person's worth. In this world lives Mash Burnedead, a boy who cannot use magic.To reclaim the peaceful life he shares with his family, he sets his sights on becoming a Divine Visionary—the highest honor in the magical world! After overcoming the Divine Visionary Candidate Exam despite an attack by Innocent Zero, Mash and his friends finally face the ultimate challenge: the Tri-Magicathlon Divine Visionary Final Exam. But as the finest students from the elite magic schools gather for the exam, new assassins begin to move in the shadows. This unusual magical fantasy...",
+          "match_confidence": 0.85,
+          "status_verified": true,
+          "trailer_verified": true,
+          "description_ar": "الموسم الثالث من MASHLE. هذا عالمٌ سحري، حيث يمارس الجميع السحر، ويُحدَّد قيمة الإنسان بقدرته السحرية. في هذا العالم يعيش مَاش برنديد، فتى لا يستطيع استخدام السحر. لاستعادة الحياة الهادئة التي يعيشها مع عائلته، يضع عينيه على أن يصبح \"رؤية إلهية\"، وهو أعلى شرف في العالم السحري! بعد تجاوزه لامتحان المرشحين للرؤية الإلهية رغم هجوم إنوسنت زيرو، يواجه مَاش وأصدقاؤه أخيرًا التحدي الأسمى: الامتحان النهائي للرؤية الإلهية في مسابقة الثلاثي السحري. لكن بينما يجتمع أفضل الطلاب من المدارس السحرية النخبوية للامتحان، تبدأ اغتيالات جديدة بالتحرّك في الظلال. هذه الفانتازيا السحرية غير العادية..."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1442/162165l.jpg",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Fantasy",
+          "Gag Humor",
+          "Parody",
+          "School",
+          "Shounen"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:58811": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 177474,
+          "mal_id": 58811,
+          "title_en": "TOUGEN ANKI",
+          "title_romaji": "Tougen Anki",
+          "title_native": "桃源暗鬼",
+          "format": "TV",
+          "episodes": 24,
+          "chapters": null,
+          "status": "FINISHED",
+          "score": 69,
+          "anilist_score": 6.9,
+          "studio_or_author": "Studio Hibari",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx177474-oHil1yLWldfl.jpg",
+          "genres": [
+            "Action",
+            "Mystery",
+            "Supernatural"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/177474",
+          "mal_url": "https://myanimelist.net/anime/58811",
+          "trailer_url": "https://www.youtube.com/watch?v=2AddvIbCrr8",
+          "description": "The bloodlines of “Oni” and “Momotarou” have been passed down among certain humans for generations. Long ago, the Oni, aware of their own ferocity, lived in seclusion. However, their peace was shattered by an invasion led by Momotarou. Over thousands of years, these two factions formed the “Momotarou Agency” and the “Oni Agency,” respectively, and have been locked in conflict ever since. The protagonist, Shiki Ichinose, suddenly learns of his Oni lineage following an unexpected attack by Momotarou. This revelation sets Shiki on a path to discover the destiny that lies within his blood — a meeting with the Oni dwelling within him. —A new generation of dark heroics begins here in this...",
+          "mal_score": 6.9,
+          "imdb_score": 6.5,
+          "imdb_url": "https://www.imdb.com/title/tt32344704/",
+          "description_ar": "توارثت سلالات \"أوني\" و\"موموتارو\" بين بعض البشر عبر الأجيال. في العصور القديمة، عاش الأوني في عزلة تامة إدراكًا منهم لشراسة طبعهم. لكن سكينتهم تحطمت على يد غزو قادته موموتارو. وبعد آلاف السنين، شكّلت هذه الفصائل المتناحرة \"وكالة موموتارو\" و\"وكالة أوني\" على التوالي، وتجددت بينهما الصراعات منذ ذلك الحين. البطل، شики إيتشينوسه، يتعرّف فجأةً إلى نسبه الأوني بعد هجوم غير متوقع شنّه موموتارو. تدفعه هذه الحقيقة إلى خوض رحلة لاكتشاف القدر الكامن في دمه — وهو لقاء الأوني الساكن في أعماقه. — هنا تبدأ حقبة جديدة من بطولات الظلام في هذا العمل..."
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx177474-oHil1yLWldfl.jpg",
+        "genres": [
+          "Action",
+          "Mystery",
+          "Supernatural"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:62076": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 196187,
+          "mal_id": 62076,
+          "title_en": "Smoking Behind the Supermarket with You",
+          "title_romaji": "Super no Ura de Yani Suu Futari",
+          "title_native": "スーパーの裏でヤニ吸うふたり",
+          "format": "TV",
+          "episodes": 12,
+          "chapters": null,
+          "status": "FINISHED",
+          "score": 81,
+          "anilist_score": 8.1,
+          "studio_or_author": "Asahi Production",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx196187-0dgFi2CPp3xn.jpg",
+          "genres": [
+            "Comedy",
+            "Romance",
+            "Slice of Life"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/196187",
+          "mal_url": "https://myanimelist.net/anime/62076",
+          "trailer_url": "https://www.youtube.com/watch?v=aOOwNK6Ul6E",
+          "description": "Sasaki is an overworked salaryman drifting through the corporate grind, sustained by cigarettes and the cheerful service and smile of Yamada, the clerk at his favorite supermarket. But one night after a grueling shift, he arrives late to find Yamada nowhere to be seen. With nowhere left to smoke, his spirits sink—until a pierced young woman calls out to him: “You can smoke here.” (Source: Crunchyroll) Note: Episodes 1-6 had an early release by ABEMA and Crunchyroll on June 3rd, 2026 in a mini-episode batch format that splits 6 episodes into 12, ahead of the TV broadcast which started on July 10th, 2026.",
+          "mal_score": 8.2,
+          "description_ar": "ساكاسكي موظف مكتبي مُرهق، ينجرف في دوامة العمل الشاق، ويعتمد على السجائر والخدمة الودودة والابتسامة المشرقة ليامادا، الموظفة في متجره المفضل. لكن في إحدى الليالي بعد وردية عمل قاسية، وصل متأخرًا ليكتشف أن يامادا غير موجودة. ومع عدم وجود مكان يدخن فيه، انخفض معنوياته—حتى صاحت به شابة ذات ثقب في أذنها: \"يمكنك التدخين هنا.\" (المصدر: كرنش رول) ملاحظة: تم إصدار الحلقات 1-6 مبكرًا بواسطة ABEMA وكرنش رول في 3 يونيو 2026، في صيغة حلقات مصغرة تقسم 6 حلقات إلى 12، قبل البث التلفزيوني الذي بدأ في 10 يوليو 2026."
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx196187-0dgFi2CPp3xn.jpg",
+        "genres": [
+          "Comedy",
+          "Romance",
+          "Slice of Life"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:140739": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 117545,
+          "mal_id": 140739,
+          "title_en": null,
+          "title_romaji": "Swingin' Dragon & Tiger Boogie",
+          "title_native": "スインギンドラゴンタイガーブギ",
+          "format": "MANGA",
+          "episodes": null,
+          "chapters": 47,
+          "status": "FINISHED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "Koukou Haida",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx117545-QVR0LIGGLwaG.png",
+          "genres": [
+            "Drama",
+            "Music",
+            "Romance",
+            "Slice of Life"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/manga/117545",
+          "mal_url": "https://myanimelist.net/manga/140739",
+          "trailer_url": null,
+          "description": "One night in Fukui during an air raid in WW2, young Suwa Oto sees her jazz-loving older sister, Ineko, dance to bassist Odajima Tatsuji's music. Ineko later attempts suicide by drowning, and though rescued, is by war's end a shell of the sister who taught Oto to sing, and Odajima disappears. To reunite the two, Oto, now a student, carries her sister's bass across her back to Tokyo. When Oto's singing catches the attention of a troupe, she plays on a US military base and learns the troupe's bassist is Odajima himself, but without his memories. (Source: Japan Media Arts Festival) Note: Won the New Face Award at the 24th Japan Media Arts Festival Awards in 2021.",
+          "description_ar": "في إحدى ليالي فوكوي أثناء الغارات الجوية في الحرب العالمية الثانية، تشاهد الفتاة الصغيرة سووا أوتو أختها الكبرى إينيكو، المعروفة بحبها لموسيقى الجاز، وهي ترقص على أنغام موسيقى عازف الباص أوداجيما تاتسوجي. لاحقًا، تحاول إينيكو إنهاء حياتها بالغرق، ورغم إنقاذها، فإنها تصبح عند نهاية الحرب مجرد ظلّ للأخت التي علّمت أوتو الغناء، بينما يختفي أوداجيما. ولإعادة توحيد الاثنين، تحمل أوتو، التي أصبحت طالبةً الآن، باص أختها على ظهرها إلى طوكيو. عندما تلفت أغاني أوتو انتباه فرقة فنية، تؤدي عروضها في قاعدة عسكرية أمريكية، لتكتشف أن عازف الباص في الفرقة هو أوداجيما نفسه، لكنه فقد ذاكرته. (المصدر: مهرجان الفنون الإعلامية الياباني) ملاحظة: فاز بجائزة الوجه الجديد في الدورة الرابعة والعشرين من جوائز مهرجان الفنون الإعلامية الياباني عام 2021."
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx117545-QVR0LIGGLwaG.png",
+        "genres": [
+          "Drama",
+          "Music",
+          "Romance",
+          "Slice of Life"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:54492": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 161645,
+          "mal_id": 54492,
+          "title_en": "The Apothecary Diaries",
+          "title_romaji": "Kusuriya no Hitorigoto",
+          "title_native": "薬屋のひとりごと",
+          "format": "TV",
+          "episodes": 24,
+          "chapters": null,
+          "status": "FINISHED",
+          "score": 87,
+          "anilist_score": 8.7,
+          "studio_or_author": "OLM",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx161645-QLbzHXiYRgV2.jpg",
+          "genres": [
+            "Drama",
+            "Mystery"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/161645",
+          "mal_url": "https://myanimelist.net/anime/54492",
+          "trailer_url": "https://www.youtube.com/watch?v=oyHqh8ue4zw",
+          "description": "Maomao lived a peaceful life with her apothecary father. Until one day, she’s sold as a lowly servant to the emperor’s palace. But she wasn’t meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she’s making a name for herself solving medical mysteries! (Source: Crunchyroll)",
+          "mal_score": 8.8,
+          "imdb_score": 8.6,
+          "imdb_url": "https://www.imdb.com/title/tt26743760/",
+          "description_ar": "عاشت ماوماو حياة سلمية مع والدها الصيدلي. حتى يوم واحد، تم بيعها كخادمة متواضعة في قصر الإمبراطور. لكنها لم تكن مخصصة لحياة متوافقة بين الملوك. لذلك عندما يمرض ورثة الإمبراطورية، تقرر التدخل وإيجاد علاج! هذا يلفت انتباه جينشي، مسؤول القصر الوسيم الذي يروج لها. وهي الآن تصنع اسمًا لنفسها في حل الألغاز الطبية! (المصدر: كرانشي رول)"
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx161645-QLbzHXiYRgV2.jpg",
+        "genres": [
+          "Drama",
+          "Mystery"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:54959": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 163571,
+          "mal_id": 54959,
+          "title_en": "BanG Dream! It's MyGO!!!!!",
+          "title_romaji": "BanG Dream! It's MyGO!!!!!",
+          "title_native": "BanG Dream! It's MyGO!!!!!",
+          "format": "TV",
+          "episodes": 13,
+          "chapters": null,
+          "status": "FINISHED",
+          "score": 82,
+          "anilist_score": 8.2,
+          "studio_or_author": "SANZIGEN",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx163571-Atkvuzh1A1Ip.png",
+          "genres": [
+            "Drama",
+            "Music",
+            "Slice of Life"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/163571",
+          "mal_url": "https://myanimelist.net/anime/54959",
+          "trailer_url": "https://www.youtube.com/watch?v=Wo1urbVf2Ro",
+          "description": "The best way to fit in at a new school? Start a band! Anon has just transferred to Haneoka Girls’ Academy where girl bands are all the rage. But she started school late, so there aren’t many girls left to recruit. Then she meets her first friend and Haneoka’s misfit, Tomori, who’s hesitant to join. Still, Anon is determined to persuade Tomori and experience the true power of friendship and music. (Source: Crunchyroll)",
+          "mal_score": 8.2,
+          "imdb_score": 7.6,
+          "imdb_url": "https://www.imdb.com/title/tt27479417/",
+          "description_ar": "أفضل طريقة للتأقلم مع المدرسة الجديدة؟ بدء الفرقة! انتقلت Anon للتو إلى أكاديمية Haneoka Girls حيث أصبحت فرق الفتيات رائجة. لكنها بدأت المدرسة في وقت متأخر، لذلك لم يتبق الكثير من الفتيات للتجنيد. ثم تلتقي بصديقها الأول وغير المناسب لهانيوكا، توموري، الذي يتردد في الانضمام. ومع ذلك، فإن أنون مصمم على إقناع توموري وتجربة القوة الحقيقية للصداقة والموسيقى. (المصدر: كرانشي رول)"
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx163571-Atkvuzh1A1Ip.png",
+        "genres": [
+          "Drama",
+          "Music",
+          "Slice of Life"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:65705": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 85281,
+          "mal_id": 65705,
+          "title_en": "MURCIÉLAGO",
+          "title_romaji": "MURCIÉLAGO",
+          "title_native": "MURCIÉLAGO-ムルシエラゴ-",
+          "format": "MANGA",
+          "episodes": null,
+          "chapters": null,
+          "status": "RELEASING",
+          "score": 72,
+          "anilist_score": 7.2,
+          "studio_or_author": "Kana Yoshimura",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85281-nQMiUnSqg0F0.png",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Ecchi",
+            "Horror",
+            "Mystery",
+            "Psychological",
+            "Supernatural"
+          ],
+          "is_adult": true,
+          "anilist_url": "https://anilist.co/manga/85281",
+          "mal_url": "https://myanimelist.net/manga/65705",
+          "trailer_url": "https://www.youtube.com/watch?v=ijweP5MWhDQ",
+          "description": "Mass murderers may not have much by way of career skills, but Kuroko Koumori seems to have landed her dream job as a hitwoman for the Tokyo police! A license to kill other killers? That's some serious job satisfaction, right there! (Source: Yen Press) Included one-shot: Volume 1: Pilot film of Murciélago",
+          "description_ar": "قد لا يمتلك القاتلون المتسلسلون مهارات مهنية كبيرة، لكن كوروكو كومايري يبدو أنها حصلت على وظيفتها المثالية كقاتلة مأجورة لصالح شرطة طوكيو! ترخيصٌ بقتل القتلة الآخرين؟ هذا مستوى راقٍ من الرضا الوظيفي! (المصدر: Yen Press) يتضمن قصة قصيرة: المجلد الأول: فيلم تجريبي لـ Murciélago"
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85281-nQMiUnSqg0F0.png",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Ecchi",
+          "Horror",
+          "Mystery",
+          "Psychological",
+          "Supernatural"
+        ],
+        "is_adult": true
+      }
+    },
+    "manga:172287": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 178230,
+          "mal_id": 172287,
+          "title_en": null,
+          "title_romaji": "Kimi ga Hoeru Tame no Uta wo,",
+          "title_native": "キミが吠えるための歌を、",
+          "format": "MANGA",
+          "episodes": null,
+          "chapters": null,
+          "status": "RELEASING",
+          "score": 75,
+          "anilist_score": 7.5,
+          "studio_or_author": "Kashikaze",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b178230-gTULb9wRDQq9.jpg",
+          "genres": [
+            "Music",
+            "Romance"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/manga/178230",
+          "mal_url": "https://myanimelist.net/manga/172287",
+          "trailer_url": null,
+          "description": "A girl who is troubled by her voice that doesn't match her appearance, and a girl who feels she has reached her limits in songwriting. The story of two young musicians. (Source: Ichijinsha, translated)",
+          "description_ar": "فتاة تُعاني من عدم تطابق صوتها مع مظهرها الخارجي، وأخرى تشعر بأنها وصلت إلى حدودها القصوى في كتابة الأغاني. قصة موسيقيتين شابتين. (المصدر: إيتشي جينشا، مترجم)"
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b178230-gTULb9wRDQq9.jpg",
+        "genres": [
+          "Music",
+          "Romance"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:60535": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 185584,
+          "mal_id": 60535,
+          "title_en": null,
+          "title_romaji": "Everyday Host",
+          "title_native": "えぶりでいホスト",
+          "format": "TV_SHORT",
+          "episodes": 24,
+          "chapters": null,
+          "status": "FINISHED",
+          "score": 67,
+          "anilist_score": 6.7,
+          "studio_or_author": "Fanworks",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185584-a5oABU1uknYX.jpg",
+          "genres": [
+            "Comedy"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/185584",
+          "mal_url": "https://myanimelist.net/anime/60535",
+          "trailer_url": "https://www.youtube.com/watch?v=tdYgnXhHxH8",
+          "description": "This series of shorts is set in a cozy host club called \"Club One\" a short distance from Shinjuku and follows the outlandish lives of people in the industry. (Source: Crunchyroll News, edited)",
+          "mal_score": 7.0,
+          "description_ar": "تدور أحداث هذه السلسلة القصيرة في نادي استضافة مريح يُدعى \"نادي ون\"، يقع على بُعد مسافة قصيرة من شينجوكو، وتتابع حياة الأشخاص الغريبة في هذه الصناعة."
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185584-a5oABU1uknYX.jpg",
+        "genres": [
+          "Comedy"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:44511": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 127230,
+          "mal_id": 44511,
+          "title_en": "Chainsaw Man",
+          "title_romaji": "Chainsaw Man",
+          "title_native": "チェンソーマン",
+          "format": "TV",
+          "episodes": 12,
+          "chapters": null,
+          "status": "FINISHED",
+          "score": 83,
+          "anilist_score": 8.3,
+          "studio_or_author": "MAPPA",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx127230-DdP4vAdssLoz.png",
+          "genres": [
+            "Action",
+            "Drama",
+            "Horror",
+            "Supernatural"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/127230",
+          "mal_url": "https://myanimelist.net/anime/44511",
+          "trailer_url": "https://www.youtube.com/watch?v=v4yLeNt-kCU",
+          "description": "Denji is a teenage boy living with a Chainsaw Devil named Pochita. Due to the debt his father left behind, he has been living a rock-bottom life while repaying his debt by harvesting devil corpses with Pochita. One day, Denji is betrayed and killed. As his consciousness fades, he makes a contract with Pochita and gets revived as \"Chainsaw Man\" — a man with a devil's heart. (Source: Crunchyroll)",
+          "mal_score": 8.4,
+          "imdb_score": 8.3,
+          "imdb_url": "https://www.imdb.com/title/tt13616990/",
+          "description_ar": "دينجي هو شاب مراهق يعيش مع شيطان المنشار الآلي الملقب بـ\"بوتشيا\". بسبب الديون التي تركها والده، عاش حياةً على حافة الفقر، حيث كان يسدد ديونه من خلال جمع جثث الشياطين مع بوتشيا. في يومٍ ما، خُذل دينجي وقُتل. ومع تلاشي وعيه، أبرم عقدًا مع بوتشيا، فقام بإحيائه ليصبح \"تشينسو مان\" — رجلٌ يحمل قلب شيطان."
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx127230-DdP4vAdssLoz.png",
+        "genres": [
+          "Action",
+          "Drama",
+          "Horror",
+          "Supernatural"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:63419": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 207251,
+          "mal_id": 63419,
+          "title_en": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+          "title_romaji": "Mairimashita! Iruma-kun: if Episode of Mafia",
+          "title_native": "魔入りました！入間くん if Episode of 魔フィア",
+          "format": "TV",
+          "episodes": 12,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "Tatsunoko Production",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207251-1opGPW7xVHQ8.jpg",
+          "genres": [
+            "Action",
+            "Comedy"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/207251",
+          "mal_url": "https://myanimelist.net/anime/63419",
+          "trailer_url": null,
+          "description": "In this brand-new spinoff of the runaway hit series, Iruma is a dirt-poor but kind young boy who grows up in a ruthless city slum. One day, Iruma gives a severely injured old man his last loaf of bread and nurses the stranger back to health—only to find out that the elder gent is none other than Don Sullivan, leader of the Babel Mafia! Soon after, Don Sullivan comes back, whisks Iruma away, and begs the boy to become his grandson. And just like that, the curtains rise on Iruma’s chaotic new life as the next in line to a gigantic gang of—dare we say demonic mafiosos! (Source: Kodansha USA)",
+          "description_ar": "في هذا السبين-أوف الجديد كليًا للسلسلة الناجحة للغاية، يُعد إيروما فتى فقيرًا جدًا لكنه طيب القلب، ينشأ في حي شعبي قاسٍ في المدينة. ذات يوم، يمنح إيروما عجينة خبزه الأخيرة لرجل مسن مصاب بجروح بالغة، ويرعاه حتى يتعافى تمامًا، ليكتشف لاحقًا أن هذا الشيخ ليس سوى دون سوليفان، زعيم عصابة بابل للماfia! وبعد فترة قصيرة، يعود دون سوليفان، ويأخذ إيروما معه، ويطلب من الفتى أن يصبح حفيده. وهكذا، تنعكس الستائر على حياة إيروما الجديدة الفوضوية بوصفه التالي في خط الخلافة لعصابة ضخمة من—هل تجرؤ على القول؟—المافيا الشيطانية! (المصدر: كودانشا أمريكا)"
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207251-1opGPW7xVHQ8.jpg",
+        "genres": [
+          "Action",
+          "Comedy"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:62613": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 199597,
+          "mal_id": 62613,
+          "title_en": null,
+          "title_romaji": "Youchien WARS",
+          "title_native": "幼稚園WARS",
+          "format": "TV",
+          "episodes": null,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "Sunrise",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199597-meLNcHRyqMR6.jpg",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Drama",
+            "Romance"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/199597",
+          "mal_url": "https://myanimelist.net/anime/62613",
+          "trailer_url": "https://www.youtube.com/watch?v=o5Ua73kZCUU",
+          "description": "Welcome to Kindergarten Noir, an exclusive school catering to children of the global elite. Rita, one of the teachers, has been on the hunt for a boyfriend but has had absolutely zero luck so far. One day, an assassin comes after one of the children...and he’s totally dreamy?! Dive into this action-packed rom-com as it unfolds inside the world’s “safest” kindergarten! (Source: MANGA PLUS)",
+          "description_ar": "أهلاً بكم في رياض الأطفال نوار، مدرسة حصرية تُعنى بأبناء النخبة العالمية. ريتا، إحدى المعلمات، كانت تبحث عن صديق لها لكنها لم تحظَ بأي حظ حتى الآن. في يومٍ ما، يأتي قاتل محترف لاستهداف أحد الأطفال... وهو حالم تماماً؟! انغمسوا في هذا العمل المليء بالإثارة والكوميديا الرومانسية الذي يتكشف داخل \"أكثر\" رياض الأطفال أماناً في العالم!"
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199597-meLNcHRyqMR6.jpg",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Drama",
+          "Romance"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:63035": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 203141,
+          "mal_id": 63035,
+          "title_en": null,
+          "title_romaji": "Everyday Host (Zoku-hen)",
+          "title_native": "えぶりでいホスト (続編)",
+          "format": null,
+          "episodes": null,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "Nimo Gotou",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx203141-O5BLSDhZTAHR.png",
+          "genres": [
+            "Comedy"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/203141",
+          "mal_url": "https://myanimelist.net/anime/63035",
+          "trailer_url": null,
+          "description": "Sequel to Everyday Host .",
+          "description_ar": "الجزء الثاني من سلسلة \"كل يوم في الحانات\"."
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx203141-O5BLSDhZTAHR.png",
+        "genres": [
+          "Comedy"
+        ],
+        "is_adult": false
+      }
+    },
+    "manga:177140": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 185582,
+          "mal_id": 177140,
+          "title_en": null,
+          "title_romaji": "Everyday Host",
+          "title_native": "えぶりでいホスト",
+          "format": "MANGA",
+          "episodes": null,
+          "chapters": 98,
+          "status": "FINISHED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "Nimo Gotou",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx185582-YADdI6maaxYN.jpg",
+          "genres": [
+            "Comedy"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/manga/185582",
+          "mal_url": "https://myanimelist.net/manga/177140",
+          "trailer_url": null,
+          "description": "The series is set in a cozy host club called \"Club One\" a short distance from Shinjuku and follows the outlandish lives of people in the industry. (Source: Crunchyroll News, edited) Notes: Originally published on Pixiv and the mangaka's website and later released by Kadokawa for ebook starting on September 24, 2024.",
+          "description_ar": "تدور أحداث السلسلة في نادي استضافة مريح يُدعى \"نادي ون\"، ويقع على بعد مسافة قصيرة من شينجوكو، وتتبع حياة الأشخاص العاملين في هذه الصناعة بشكل غير عادي. (المصدر: أخبار كرانشي رول، مع تعديل) ملاحظات: نُشرت الأصلية على موقع بيكسيف وموقع المانغاكا، ثم أصدرتها شركة كادوكاوا ككتاب إلكتروني بدءًا من 24 سبتمبر 2024."
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx185582-YADdI6maaxYN.jpg",
+        "genres": [
+          "Comedy"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:62311": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 197619,
+          "mal_id": 62311,
+          "title_en": "Bride of the Barrier Master",
+          "title_romaji": "Kekkaishi no Ichirinka",
+          "title_native": "結界師の一輪華",
+          "format": "TV",
+          "episodes": null,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "TROYCA",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197619-EZYu0cg8NADa.jpg",
+          "genres": [
+            "Drama",
+            "Fantasy",
+            "Romance"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/197619",
+          "mal_url": "https://myanimelist.net/anime/62311",
+          "trailer_url": "https://www.youtube.com/watch?v=X6R__ZiTM2Y",
+          "description": "Hana Ichise is from a branch family to one of five barrier-weaving magical clans who protect and support Japan. But in the eyes of her mother and father, she’s an afterthought compared to her talented older twin sister. When Hana’s true potential awakens at age fifteen, she decides to keep her newfound abilities a secret—including from her parents—so she can have a quiet life. But the powerful new head of the elite Ichinomiya clan, Saku Ichinomiya, is looking for a bride…and he has his eyes on Hana! (Source: Yen Press)",
+          "description_ar": "تنتمي هانا إيتشيسي إلى عائلة فرعية لإحدى العشائر السحرية الخمس الحائكة للحواجز والتي تحمي اليابان وتدعمها. لكن في نظر والديها، هي مجرد شخص منسيّ مقارنةً بأختها التوأم الكبرى الموهوبة. وعندما تستيقظ إمكانات هانا الحقيقية في سن الخامسة عشرة، تقرر إبقاء قدراتها المكتشفة حديثًا سرًا—بما في ذلك عن والديها—كي تتمكن من عيش حياة هادئة. غير أن الرئيس الجديد والقوي لعشيرة إيتشينوميا النخبوية، ساكو إيتشينوميا، يبحث عن عروس... وقد وقعت عيناه على هانا!"
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197619-EZYu0cg8NADa.jpg",
+        "genres": [
+          "Drama",
+          "Fantasy",
+          "Romance"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:50668": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 143103,
+          "mal_id": 50668,
+          "title_en": "Witch on the Holy Night",
+          "title_romaji": "Mahoutsukai no Yoru",
+          "title_native": "魔法使いの夜",
+          "format": "MOVIE",
+          "episodes": 1,
+          "chapters": null,
+          "status": "FINISHED",
+          "score": 78,
+          "anilist_score": 7.8,
+          "studio_or_author": "ufotable",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx143103-hTYstc586JAL.jpg",
+          "genres": [
+            "Action",
+            "Drama",
+            "Fantasy"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/143103",
+          "mal_url": "https://myanimelist.net/anime/50668",
+          "trailer_url": "https://www.youtube.com/watch?v=k1jyM2kSBzA",
+          "description": "Aoko Aozaki, an ordinary high school girl, is actually a Magician who lives in the modern world...though she is still only an apprentice. As she spends her days living alongside her housemate, Alice Kuonji, striving to become a full-fledged Magician... The girl meets a boy. This is the beginning of one young girl’s story — the tale of a Witch. (Source: Crunchyroll)",
+          "mal_score": 7.2,
+          "description_ar": "أوكو أوزاكي، طالبة ثانوية عادية، هي في الواقع ساحرة تعيش في العالم الحديث... على الرغم من أنها لا تزال متدربة فقط. وبينما تقضي أيامها تعيش مع زميلتها في السكن، أليس كيونجي، وتسعى جاهدة لتصبح ساحرة كاملة... تلتقي الفتاة بفتى. هذا هو بداية قصة فتاة شابة — حكاية ساحرة. (المصدر: كرانشي رول)"
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx143103-hTYstc586JAL.jpg",
+        "genres": [
+          "Action",
+          "Drama",
+          "Fantasy"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:57821": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 173334,
+          "mal_id": 57821,
+          "title_en": null,
+          "title_romaji": "Wanpaku! Touken Ranbu",
+          "title_native": "わんぱく！刀剣乱舞",
+          "format": "TV_SHORT",
+          "episodes": null,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "Fanworks",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx173334-rtALPI5XZ0nG.png",
+          "genres": [
+            "Comedy"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/173334",
+          "mal_url": "https://myanimelist.net/anime/57821",
+          "trailer_url": "https://www.youtube.com/watch?v=c_fxfl9-3Ow",
+          "description": "Announced at Touken Ranbu Online Ninth Anniversary's Eve! Nine Big Announcements Starting at Nine .",
+          "description_ar": "أُعلن خلال ليلة الذكرى التاسعة لتوكين رانبو أونلاين! تسعة إعلانات كبرى تبدأ في الساعة التاسعة."
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx173334-rtALPI5XZ0nG.png",
+        "genres": [
+          "Comedy"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:392": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 392,
+          "mal_id": 392,
+          "title_en": "Yu Yu Hakusho: Ghostfiles",
+          "title_romaji": "Yuu☆Yuu☆Hakusho",
+          "title_native": "幽☆遊☆白書",
+          "format": "TV",
+          "episodes": 112,
+          "chapters": null,
+          "status": "FINISHED",
+          "score": 83,
+          "anilist_score": 8.3,
+          "studio_or_author": "Studio Pierrot",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx392-z90299zIvYmx.png",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy",
+            "Supernatural"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/392",
+          "mal_url": "https://myanimelist.net/anime/392",
+          "trailer_url": "https://www.youtube.com/watch?v=UuRNnGmwVc4",
+          "description": "Urameshi Yusuke, 14 years of age, is about as troublesome and violent as teenagers come. He is constantly ditching school, causing trouble, and getting into numerous fights everyday. One day however, he does the unexpected, sacrificing himself to save a young child. Such an action, was never ever expected, especially coming from someone as troublesome as Urameshi Yusuke. The afterlife is not prepared for Yusuke, as they never thought he would make such a sacrifice. Nowhere to go, and dead, Yusuke becomes a ghost and must earn his way back into existence. Yusuke is \"employed\" by Koenma, who is in charge while his father and ruler of the afterlife, King Enma, is away. Under Koenma's...",
+          "mal_score": 8.5,
+          "description_ar": "يوسوكي أورايشي، البالغ من العمر 14 عامًا، شابٌ مشاغب وعنيف إلى حدٍّ كبير. فهو يهجر المدرسة باستمرار، ويسبب الفوضى، ويدخل في عراكات لا تُحصى كل يوم. لكن في يومٍ ما، قام بفعلٍ غير متوقع، حيث ضحّى بنفسه لإنقاذ طفلٍ صغير. لم يكن أحدٌ يتوقع مثل هذا التصرف، خاصةً من شخصٍ مشاغب مثل يوسوكي أورايشي. عالمُ ما بعد الموت لم يكن مستعدًا ليوسوكي، إذ لم يتوقعوا أبدًا أن يقدم على مثل هذا التضحية. وبما أنه لا مكان له يذهب إليه، وقد مات، أصبح يوسوكي شبحًا، وعليه أن يكسب طريقه للعودة إلى الحياة. وظّفه \"كوانما\"، الذي يتولى المسؤولية في غياب والده، ملك إنما، حاكم عالم ما بعد الموت. تحت إشراف كوانما..."
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx392-z90299zIvYmx.png",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy",
+          "Supernatural"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:60852": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 186497,
+          "mal_id": 60852,
+          "title_en": "The Ramparts of Ice",
+          "title_romaji": "Koori no Jouheki",
+          "title_native": "氷の城壁",
+          "format": "TV",
+          "episodes": 14,
+          "chapters": null,
+          "status": "FINISHED",
+          "score": 83,
+          "anilist_score": 8.3,
+          "studio_or_author": "Studio KAI",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186497-uwPrNPphXvjP.jpg",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Romance",
+            "Slice of Life"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/186497",
+          "mal_url": "https://myanimelist.net/anime/60852",
+          "trailer_url": "https://www.youtube.com/watch?v=a7ah5by0Ffw",
+          "description": "Socially inept, Higawa Koyuki maintains a wall between herself and other people. She spends her time in high school alone, until she meets Amamiya Minato, a boy who keeps trying to close the distance between them for some reason?! The loner Koyuki, the popular Miki, the boundary-less Minato, and the kind basketball player Youta. This is the story about four complicated and confused young people and their mixed up lives! (Source: Margaret, translated)",
+          "mal_score": 8.2,
+          "description_ar": "غير كفؤة اجتماعيًا، تحافظ هيغاوا كويوكي على جدار بينها وبين الآخرين. تقضي وقتها في المدرسة الثانوية وحدها، حتى تلتقي أماميا ميناتو، الصبي الذي يستمر في محاولة تقريب المسافة بينهما لسبب ما؟! كويوكي المنعزل، وميكي الشهير، وميناتو بلا حدود، ولاعب كرة السلة اللطيف يوتا. هذه قصة أربعة شباب معقدين ومربكين وحياتهم مختلطة! (المصدر: مارغريت، مترجم)"
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186497-uwPrNPphXvjP.jpg",
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Romance",
+          "Slice of Life"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:16498": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 16498,
+          "mal_id": 16498,
+          "title_en": "Attack on Titan",
+          "title_romaji": "Shingeki no Kyojin",
+          "title_native": "進撃の巨人",
+          "format": "TV",
+          "episodes": 25,
+          "chapters": null,
+          "status": "FINISHED",
+          "score": 85,
+          "anilist_score": 8.5,
+          "studio_or_author": "WIT STUDIO",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx16498-buvcRTBx4NSm.jpg",
+          "genres": [
+            "Action",
+            "Drama",
+            "Fantasy",
+            "Mystery"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/16498",
+          "mal_url": "https://myanimelist.net/anime/16498",
+          "trailer_url": "https://www.youtube.com/watch?v=LHtdKWJdif4",
+          "description": "Several hundred years ago, humans were nearly exterminated by titans. Titans are typically several stories tall, seem to have no intelligence, devour human beings and, worst of all, seem to do it for the pleasure rather than as a food source. A small percentage of humanity survived by walling themselves in a city protected by extremely high walls, even taller than the biggest of titans. Flash forward to the present and the city has not seen a titan in over 100 years. Teenage boy Eren and his foster sister Mikasa witness something horrific as the city walls are destroyed by a colossal titan that appears out of thin air. As the smaller titans flood the city, the two kids watch in horror...",
+          "mal_score": 8.6,
+          "imdb_score": 9.1,
+          "imdb_url": "https://www.imdb.com/title/tt2560140/",
+          "description_ar": "قبل مئات السنين، كان البشر على وشك الإبادة الكاملة على يد العمالقة. العمالقة عادةً ما يبلغون ارتفاع عدة طوابق، ويبدو أنهم يفتقرون إلى الذكاء، يلتهمون البشر، والأسوأ من ذلك أنهم يفعلون ذلك للمتعة وليس كغذاء. نجى نسبة صغيرة من البشرية عن طريق تحصين أنفسهم داخل مدينة محمية بأسوار عالية للغاية، أعلى حتى من أكبر العمالقة. في الوقت الحاضر، لم تشهَد المدينة أي عملاق منذ أكثر من 100 عام. يشهد الفتى المراهق إرين وأخته بالتبني ميكاسا على شيء مرعب عندما تُدمَّر أسوار المدينة بواسطة عملاق ضخم يظهر من العدم. وبينما تغمر العمالقة الأصغر حجمًا المدينة، ينظر الطفلان في رعب..."
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx16498-buvcRTBx4NSm.jpg",
+        "genres": [
+          "Action",
+          "Drama",
+          "Fantasy",
+          "Mystery"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:61120": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 184756,
+          "mal_id": 61120,
+          "title_en": null,
+          "title_romaji": "KING OF PRISM -Your Endless Call- Minna Kirameke! Prism☆Tours",
+          "title_native": "KING OF PRISM-Your Endless Call-み～んなきらめけ！プリズム☆ツアーズ",
+          "format": "MOVIE",
+          "episodes": 1,
+          "chapters": null,
+          "status": "FINISHED",
+          "score": 61,
+          "anilist_score": 6.1,
+          "studio_or_author": "Tatsunoko Production",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx184756-ef85Z2D47G1C.jpg",
+          "genres": [
+            "Music",
+            "Sports"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/184756",
+          "mal_url": "https://myanimelist.net/anime/61120",
+          "trailer_url": "https://www.youtube.com/watch?v=G88M88oSx6c",
+          "description": "This time King of Prism is \"Prism☆Tours\"! Shin Ichijou and the other six members of SePTENTRION will travel across time and worlds in a time machine to the origins of Prism Shows. It will cross the boundaries of the series and intertwine with the worlds of the \"Pretty Rhythm\" series, \"PriPara\" series , \"Kiratto Pri☆Chan\", and \"Waccha PriMagi!\" to deliver a sparkling Prism☆Tours. Fated boy meets boy, our worlds are now connected by the prism's sparkle! (Source: Official Website, translated)",
+          "description_ar": "في هذه المرة، سيكون ملك البريزم \"بريزم☆تورز\"! سينتقل شين إيتشيجو والستة أعضاء الآخرين من فرقة \"سيبتنتريون\" عبر الزمن والعوالم باستخدام آلة الزمن إلى أصول عروض البريزم. سيعبر هذا العرض حدود السلسلة ليتشابك مع عوالم سلسلة \"بريتي ريزم\"، وسلسلة \"بري بارا\"، و\"كيراتو بري☆شان\"، و\"واشا بري ماجي!\" ليقدّم بريزم☆تورز متلألئًا. لقاء مصيري بين فتى وفتى، عوالمنا أصبحت الآن مترابطة ببريق البريزم! (المصدر: الموقع الرسمي، مترجم)"
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx184756-ef85Z2D47G1C.jpg",
+        "genres": [
+          "Music",
+          "Sports"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:37105": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 100922,
+          "mal_id": 37105,
+          "title_en": "Grand Blue Dreaming",
+          "title_romaji": "Grand Blue",
+          "title_native": "ぐらんぶる",
+          "format": "TV",
+          "episodes": 12,
+          "chapters": null,
+          "status": "FINISHED",
+          "score": 82,
+          "studio_or_author": "Zero-G",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx100922-uxEhaCsqMMp3.png",
+          "genres": [
+            "Comedy",
+            "Slice of Life",
+            "Sports"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/100922",
+          "mal_url": "https://myanimelist.net/anime/37105",
+          "trailer_url": "https://www.youtube.com/watch?v=m-nN3SlHwZk",
+          "description": "A new life begins for Kitahara Iori as he begins his college career near the ocean in Izu city, full of excitement for his new life. He will be moving into his Uncle's diving store \"Grand Blue.\" There he finds the beautiful ocean, beautiful women, and men that love diving and alcohol. Will Iori be able to live his dream college life?",
+          "description_ar": "تبدأ حياة جديدة لكيتاهارا إيوري حيث يبدأ مسيرته الجامعية بالقرب من المحيط في مدينة إيزو، مليئة بالإثارة لحياته الجديدة. سوف ينتقل إلى متجر الغوص الخاص بعمه \"جراند بلو\". هناك يجد المحيط الجميل والنساء الجميلات والرجال الذين يحبون الغوص والكحول. هل سيتمكن إيوري من أن يعيش حياته الجامعية التي يحلم بها؟"
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx100922-uxEhaCsqMMp3.png",
+        "genres": [
+          "Comedy",
+          "Slice of Life",
+          "Sports"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:61135": {
+      "updated_at": 1797837552,
+      "result": {
+        "work_info": {
+          "anilist_id": 187303,
+          "mal_id": 61135,
+          "title_en": "Giant Ojosama",
+          "title_romaji": "Giant Ojou-sama",
+          "title_native": "ジャイアントお嬢様",
+          "format": "TV",
+          "episodes": null,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "score": null,
+          "studio_or_author": "Tatsunoko Production",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187303-WjiSJzIFrNff.jpg",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Ecchi",
+            "Fantasy",
+            "Sci-Fi"
+          ],
+          "is_adult": true,
+          "anilist_url": "https://anilist.co/anime/187303",
+          "mal_url": "https://myanimelist.net/anime/61135",
+          "trailer_url": "https://www.youtube.com/watch?v=YxPhhpgovlk",
+          "description": "Oriko Fujido, heiress of Fujido Zaibatsu, the world’s largest beverage and vending machine company, was given a town as a present for her 4th birthday. Ever since, Oriko has worked hard to help the town grow with the help of her butler and researcher, Dr. Sebastian. Now, a little over 10 years later, the town is suddenly invaded by an enormous kaiju and the ever boastful Oriko declares she must protect it! To aid her, Dr Sebastian creates an experimental energy drink. Upon drinking it, Oriko grows almost instantly into a skyscraper-sized giant. However, in her zeal to protect the town and battle the kaiju invader, Oriko also unintentionally creates havoc! (Source: HIDIVE)",
+          "description_ar": "حصلت أوريكو فوجيدو، وريثة فوجيدو زايباتسو، أكبر شركة في العالم لآلات بيع المشروبات وآلات البيع، على مدينة كهدية بمناسبة عيد ميلادها الرابع. منذ ذلك الحين، عملت أوريكو بجد لمساعدة المدينة على النمو بمساعدة كبير خدمها والباحث الدكتور سيباستيان. الآن، بعد ما يزيد قليلاً عن 10 سنوات، تم غزو المدينة فجأة بواسطة كايجو هائل وتعلن أوريكو المتفاخرة دائمًا أنها يجب أن تحميها! ولمساعدتها، ابتكر الدكتور سيباستيان مشروب طاقة تجريبيًا. عند شربه، ينمو أوريكو على الفور تقريبًا ليصبح عملاقًا بحجم ناطحة سحاب. ومع ذلك، في حماستها لحماية المدينة ومحاربة غزاة الكايجو، تسبب أوريكو أيضًا الفوضى عن غير قصد! (المصدر: هيديف)"
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187303-WjiSJzIFrNff.jpg",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Ecchi",
+          "Fantasy",
+          "Sci-Fi"
+        ],
+        "is_adult": true
+      }
+    }
+  },
+  "aliases": {
+    "anime:-戦車椅子-": "anime:65799",
+    "anime:アオアシ 第 期第 クール": "anime:65766",
+    "anime:劇場版 ダンダダン": "anime:65794",
+    "anime:劇場版 僕のヒーローアカデミア （仮）": "anime:65786",
+    "anime::": "anime:392",
+    "anime:ラスボス少女アカリ ～ワタシより強いやつに会いに現代に行く～": "anime:65785",
+    "anime:星旅少年": "anime:65778",
+    "anime:窓 ( )": "anime:65775",
+    "anime:春の嵐とモンスター": "anime:65758",
+    "anime:- .": "anime:65739",
+    "anime:水泳部カノジョは貸出中": "anime:65739",
+    "anime:去你的岛": "anime:64536",
+    "anime:时光代理人 第三季": "anime:65516",
+    "anime:白金高塔": "anime:65524",
+    "anime:大道朝天 第二季": "anime:65518",
+    "anime:偷偷藏不住": "anime:65531",
+    "anime:- :": "anime:65529",
+    "anime:三体短篇集: 平行之境": "anime:65529",
+    "anime:非人哉 第三季 第三部分": "anime:65527",
+    "anime:灵笼:落子无悔": "anime:65521",
+    "anime:将夜 第二季": "anime:65523",
+    "anime:ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～ 第二幕": "anime:65032",
+    "manga:-": "manga:171195",
+    "manga:悪祓士のキヨシくん": "manga:171195",
+    "manga:.": "manga:123086",
+    "manga:笑顔のたえない職場です。": "manga:123086",
+    "anime:ダークギャザリング 第 期": "anime:62865",
+    "anime:-": "anime:61135",
+    "anime:あかね噺 第 期": "anime:64439",
+    "anime:こちら葛飾区亀有公園前派出所 ( )": "anime:3545",
+    "anime:魔都精兵のスレイブ": "anime:64726",
+    "anime:ウィッチウォッチ(第 期)": "anime:62650",
+    "manga:みどりのマキバオー": "manga:26125",
+    "manga:ダンダダン": "manga:135496",
+    "anime:ダンダダン 第 期": "anime:62516",
+    "anime:: - -": "anime:58934",
+    "anime:: -": "anime:58934",
+    "anime:マッシュル- - 三魔対争神覚者最終試験編": "anime:58934",
+    "anime:桃源暗鬼": "anime:58811",
+    "anime:スーパーの裏でヤニ吸うふたり": "anime:62076",
+    "anime:' &": "anime:140739",
+    "anime:スインギンドラゴンタイガーブギ": "anime:140739",
+    "anime:薬屋のひとりごと": "anime:54492",
+    "anime:! ' !!!!!": "anime:54959",
+    "anime:é": "anime:65705",
+    "anime:é -ムルシエラゴ-": "anime:65705",
+    "manga:,": "manga:172287",
+    "manga:キミが吠えるための歌を、": "manga:172287",
+    "anime:えぶりでいホスト": "anime:60535",
+    "anime:チェンソーマン": "anime:44511",
+    "anime:! - :": "anime:63419",
+    "anime:魔入りました！入間くん 魔フィア": "anime:63419",
+    "anime:幼稚園": "anime:62613",
+    "anime:( - )": "anime:63035",
+    "anime:えぶりでいホスト (続編)": "anime:63035",
+    "manga:えぶりでいホスト": "manga:177140",
+    "anime:結界師の一輪華": "anime:62311",
+    "anime:魔法使いの夜": "anime:50668",
+    "anime:!": "anime:57821",
+    "anime:わんぱく！刀剣乱舞": "anime:57821",
+    "anime:☆ ☆": "anime:392",
+    "anime:幽☆遊☆白書": "anime:392",
+    "anime:氷の城壁": "anime:60852",
+    "anime:進撃の巨人": "anime:16498",
+    "anime:- - ! ☆": "anime:61120",
+    "anime:- -み～んなきらめけ！プリズム☆ツアーズ": "anime:61120",
+    "anime:ぐらんぶる": "anime:37105",
+    "anime:ジャイアントお嬢様": "anime:61135"
+  },
+  "misses": {}
+}

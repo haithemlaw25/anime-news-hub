@@ -704,8 +704,8 @@
   }
 
   function getArticleSummary(article) {
-    if (state.lang === 'ar') return article.summary_ar || article.summary || '';
-    return article.summary || article.summary_ar || '';
+    if (state.lang === 'ar') return article.summary_ar || article.summary_original || article.summary || '';
+    return article.summary_original || article.summary || article.summary_ar || '';
   }
 
   function getCategoryLabel(category) {
