@@ -1458,6 +1458,63 @@ def fetch_jikan_metadata(
     return None
 
 
+def _fetch_kitsu_synopsis(search_title: str, endpoint: str = "anime") -> str | None:
+    """Fallback synopsis lookup from Kitsu API."""
+    if not search_title:
+        return None
+    ep = "manga" if endpoint in ("manga", "manhwa", "novel") else "anime"
+    try:
+        r = requests.get(
+            f"https://kitsu.io/api/edge/{ep}",
+            params={"filter[text]": search_title, "page[limit]": 1},
+            timeout=8,
+        )
+        if r.status_code != 200:
+            return None
+        items = r.json().get("data") or []
+        if not items:
+            return None
+        attrs = items[0].get("attributes") or {}
+        titles = attrs.get("titles") or {}
+        if not _is_plausible_title_match(
+            search_title,
+            titles.get("en") or titles.get("en_jp"),
+            attrs.get("canonicalTitle"),
+        ):
+            return None
+        syn = (attrs.get("synopsis") or "").strip()
+        return syn or None
+    except Exception as exc:
+        logger.debug("Kitsu synopsis lookup failed for %s: %s", search_title, exc)
+    return None
+
+
+def _fetch_mangaupdates_synopsis(search_title: str) -> str | None:
+    """Fallback synopsis lookup from MangaUpdates API for manga/manhwa/novels."""
+    if not search_title:
+        return None
+    try:
+        r = requests.post(
+            "https://api.mangaupdates.com/v1/series/search",
+            json={"search": search_title, "perpage": 1},
+            timeout=8,
+        )
+        if r.status_code != 200:
+            return None
+        res = r.json().get("results") or []
+        if not res:
+            return None
+        rec = res[0].get("record") or {}
+        if not _is_plausible_title_match(search_title, rec.get("title"), None):
+            return None
+        desc = re.sub(r"<[^>]+>", " ", str(rec.get("description") or ""))
+        desc = re.sub(r"\s+", " ", desc).strip()
+        return desc or None
+    except Exception as exc:
+        logger.debug("MangaUpdates synopsis lookup failed for %s: %s", search_title, exc)
+    return None
+
+
 def fetch_shikimori_score(mal_id: int, media_kind: str = "anime") -> dict[str, Any] | None:
     """Fallback to Shikimori API when Jikan times out or has no mal_score."""
     if not mal_id:
@@ -1878,6 +1935,17 @@ def resolve_official_metadata(cached_posters: dict[str, str], items: list[dict[s
                         meta["is_adult"] = meta.get("is_adult", False) or jikan_meta.get("is_adult", False)
                         if meta.get("work_info") and jikan_meta.get("work_info"):
                             _merge_work_info_non_destructive(meta["work_info"], jikan_meta["work_info"])
+            if meta and meta.get("work_info") and not (meta["work_info"].get("description") or "").strip():
+                _fb_title = (search_key or title).strip()
+                _fb_desc = _fetch_kitsu_synopsis(
+                    _fb_title,
+                    endpoint="manga" if category in ("manga", "manhwa", "novel") else "anime",
+                )
+                if not _fb_desc and category in ("manga", "manhwa", "novel"):
+                    _fb_desc = _fetch_mangaupdates_synopsis(_fb_title)
+                if _fb_desc:
+                    meta["work_info"]["description"] = _fb_desc
+                    logger.info("Fallback synopsis hit for %s", _fb_title)
             if meta and meta.get("work_info"):
                 wi = meta["work_info"]
                 enrich_omdb_dirty, jk_status = _enrich_all_ratings(wi, category, omdb_cache, media_type=media_type, anilist_tried=True, jikan_tried=jikan_tried)
