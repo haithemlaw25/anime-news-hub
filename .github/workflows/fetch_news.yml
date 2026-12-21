@@ -2,7 +2,7 @@ name: Fetch Anime, Manga & Manhwa News
 
 on:
   schedule:
-    - cron: '0 */2 * * *'
+    - cron: '23 */2 * * *'
   workflow_dispatch:
 
 concurrency:
