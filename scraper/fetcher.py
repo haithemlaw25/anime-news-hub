@@ -1433,6 +1433,8 @@ def fetch_jikan_metadata(
             params={"q": search_title, "limit": 1},
         )
         if resp is None or resp.status_code == 404:
+            if _works_db is not None:
+                _works_db.put_miss(endpoint, search_title)
             return None
         resp.raise_for_status()
         data = resp.json()
@@ -1440,12 +1442,17 @@ def fetch_jikan_metadata(
             item = data["data"][0]
             if _is_plausible_title_match(search_title, item.get("title_english"), item.get("title")):
                 work_info = _build_work_info_from_jikan(item, endpoint)
-                return {
+                res_w = {
                     "work_info": work_info,
                     "image": work_info["cover_image"],
                     "genres": work_info["genres"],
                     "is_adult": work_info["is_adult"],
                 }
+                if _works_db is not None:
+                    _works_db.put_work(endpoint, res_w, search_title=search_title)
+                return res_w
+        if _works_db is not None:
+            _works_db.put_miss(endpoint, search_title)
     except Exception as exc:
         logger.debug("Jikan lookup failed for '%s': %s", title, exc)
     return None
