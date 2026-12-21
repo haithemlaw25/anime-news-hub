@@ -37,6 +37,7 @@
       </a>
 
       <div class="header-actions">
+  <button type="button" class="oz-theme-toggle" id="oz-theme-toggle" role="switch" aria-checked="false" aria-label="Theme" data-theme-state="auto"><span class="oz-theme-track" aria-hidden="true"><span class="oz-theme-thumb"><svg class="oz-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg><svg class="oz-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span></span></button>
         <div class="oz-search-container" id="oz-search-box">
           <input checked class="oz-search-checkbox" id="oz-search-toggle" type="checkbox" aria-label="Search">
           <div class="oz-search-mainbox">
@@ -258,26 +259,26 @@
 
           <div class="otaku-setting-block">
             <span class="setting-label" data-i18n="setting_language">اللغة</span>
-            <div class="segmented-control" role="group" aria-label="اللغة" data-i18n-aria="setting_language">
-              <button type="button" class="seg-btn is-active" data-setting-lang="ar" aria-pressed="true">العربية</button>
-              <button type="button" class="seg-btn" data-setting-lang="en" aria-pressed="false">English</button>
+            <div class="radio-group oz-radio-2" role="radiogroup" aria-label="اللغة" data-i18n-aria="setting_language">
+              <div class="slider" aria-hidden="true"></div>
+              <div class="radio-option"><input type="radio" name="oz-lang" id="oz-lang-ar" data-setting-lang="ar" checked><label for="oz-lang-ar" class="radio-label">العربية</label></div>
+              <div class="radio-option"><input type="radio" name="oz-lang" id="oz-lang-en" data-setting-lang="en"><label for="oz-lang-en" class="radio-label">English</label></div>
             </div>
           </div>
 
-          <div class="otaku-setting-block">
-            <span class="setting-label" data-i18n="setting_theme">المظهر</span>
-            <div class="segmented-control" role="group" aria-label="المظهر" data-i18n-aria="setting_theme">
-              <button type="button" class="seg-btn" data-setting-theme="dark" aria-pressed="false" data-i18n="theme_dark">داكن</button>
-              <button type="button" class="seg-btn" data-setting-theme="light" aria-pressed="false" data-i18n="theme_light">فاتح</button>
+
+<div class="radio-option"><label for="oz-theme-dark" class="radio-label" data-i18n="theme_dark">داكن</label></div>
+              <div class="radio-option"><label for="oz-theme-light" class="radio-label" data-i18n="theme_light">فاتح</label></div>
             </div>
           </div>
 
           <div class="otaku-setting-block">
             <span class="setting-label" data-i18n="setting_nsfw">محتوى +18</span>
-            <div class="segmented-control segmented-3" role="group" aria-label="محتوى +18" data-i18n-aria="setting_nsfw">
-              <button type="button" class="seg-btn is-active" data-setting-nsfw="hide" aria-pressed="true" data-i18n="nsfw_hide">إخفاء</button>
-              <button type="button" class="seg-btn" data-setting-nsfw="blur" aria-pressed="false" data-i18n="nsfw_blur">تغبيش</button>
-              <button type="button" class="seg-btn" data-setting-nsfw="show" aria-pressed="false" data-i18n="nsfw_show">إظهار</button>
+            <div class="radio-group oz-radio-3" role="radiogroup" aria-label="محتوى +18" data-i18n-aria="setting_nsfw">
+              <div class="slider" aria-hidden="true"></div>
+              <div class="radio-option"><input type="radio" name="oz-nsfw" id="oz-nsfw-hide" data-setting-nsfw="hide" checked><label for="oz-nsfw-hide" class="radio-label" data-i18n="nsfw_hide">إخفاء</label></div>
+              <div class="radio-option"><input type="radio" name="oz-nsfw" id="oz-nsfw-blur" data-setting-nsfw="blur"><label for="oz-nsfw-blur" class="radio-label" data-i18n="nsfw_blur">تغبيش</label></div>
+              <div class="radio-option"><input type="radio" name="oz-nsfw" id="oz-nsfw-show" data-setting-nsfw="show"><label for="oz-nsfw-show" class="radio-label" data-i18n="nsfw_show">إظهار</label></div>
             </div>
           </div>
 

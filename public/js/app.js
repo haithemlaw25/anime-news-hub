@@ -3120,3 +3120,62 @@
     init();
   }
 })();
+/* OZ Theme Toggle Bind */
+(() => {
+  const key = (typeof STORAGE_KEYS !== 'undefined' && STORAGE_KEYS.theme) ? STORAGE_KEYS.theme : 'otaku_pulse_theme';
+  const btn = document.getElementById('oz-theme-toggle');
+  if (!btn) return;
+  const media = window.matchMedia('(prefers-color-scheme: light)');
+  const resolveTheme = () => {
+    const saved = localStorage.getItem(key);
+    if (saved === 'light' || saved === 'dark') return saved;
+    return media.matches ? 'light' : 'dark';
+  };
+  const applyTheme = (theme, persist = false) => {
+    document.documentElement.setAttribute('data-theme', theme);
+    btn.setAttribute('aria-checked', String(theme === 'light'));
+    btn.dataset.themeState = theme;
+    if (persist) localStorage.setItem(key, theme);
+  };
+  applyTheme(resolveTheme(), false);
+  btn.addEventListener('click', () => {
+    const current = document.documentElement.getAttribute('data-theme') || resolveTheme();
+    applyTheme(current === 'dark' ? 'light' : 'dark', true);
+  });
+  media.addEventListener('change', () => {
+    if (!localStorage.getItem(key)) applyTheme(media.matches ? 'light' : 'dark', false);
+  });
+})();
+/* OZ Radio Sync */
+(() => {
+  const syncRadios = () => {
+    const lang = localStorage.getItem('otaku_pulse_lang') || (document.documentElement.lang === 'en' ? 'en' : 'ar');
+    const theme = localStorage.getItem('otaku_pulse_theme') || document.documentElement.getAttribute('data-theme') || 'dark';
+    const nsfw = localStorage.getItem('otaku_pulse_nsfw') || 'hide';
+    document.querySelectorAll('input[data-setting-lang]').forEach(el => { el.checked = el.dataset.settingLang === lang; });
+    document.querySelectorAll('input[data-setting-theme]').forEach(el => { el.checked = el.dataset.settingTheme === theme; });
+    document.querySelectorAll('input[data-setting-nsfw]').forEach(el => { el.checked = el.dataset.settingNsfw === nsfw; });
+  };
+
+  document.addEventListener('change', (e) => {
+    const t = e.target;
+    if (!(t instanceof HTMLInputElement) || t.type !== 'radio') return;
+    if (t.dataset.settingLang) {
+      localStorage.setItem('otaku_pulse_lang', t.dataset.settingLang);
+      document.documentElement.lang = t.dataset.settingLang;
+      document.documentElement.dir = t.dataset.settingLang === 'en' ? 'ltr' : 'rtl';
+    }
+    if (t.dataset.settingTheme) {
+      localStorage.setItem('otaku_pulse_theme', t.dataset.settingTheme);
+      document.documentElement.setAttribute('data-theme', t.dataset.settingTheme);
+      const btn = document.getElementById('oz-theme-toggle');
+      if (btn) btn.setAttribute('aria-checked', String(t.dataset.settingTheme === 'light'));
+    }
+    if (t.dataset.settingNsfw) {
+      localStorage.setItem('otaku_pulse_nsfw', t.dataset.settingNsfw);
+      document.body.setAttribute('data-nsfw', t.dataset.settingNsfw);
+    }
+  });
+
+  syncRadios();
+})();

@@ -2920,3 +2920,209 @@ html[data-theme="light"] .news-card .card-category,html[data-theme="light"] .new
 html[data-theme=light] #article-modal :is(.modal-close, button[aria-label*=share i], button[aria-label*=مشارك i], button[aria-label*=bookmark i], button[aria-label*=حفظ i]){background:linear-gradient(180deg,rgba(255,255,255,.97),rgba(241,245,249,.86))!important;border:1px solid rgba(15,23,42,.22)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,1),0 3px 10px rgba(15,23,42,.11)!important}
 html[data-theme=light] #article-modal a[href*=anilist.co]{background:rgba(255,255,255,.92)!important;color:#be123c!important;border:1px solid rgba(190,18,60,.45)!important}
 @media (prefers-color-scheme: light){html:not([data-theme=dark]) #article-modal :is(.modal-close, button[aria-label*=share i], button[aria-label*=مشارك i], button[aria-label*=bookmark i], button[aria-label*=حفظ i]){background:linear-gradient(180deg,rgba(255,255,255,.97),rgba(241,245,249,.86))!important;border:1px solid rgba(15,23,42,.22)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,1),0 3px 10px rgba(15,23,42,.11)!important}html:not([data-theme=dark]) #article-modal a[href*=anilist.co]{background:rgba(255,255,255,.92)!important;color:#be123c!important;border:1px solid rgba(190,18,60,.45)!important}}
+/* Otaku Zone - Glass Sun/Moon Theme Switch */
+.oz-theme-toggle{--toggle-w:66px;--toggle-h:34px;--pad:3px;position:relative;display:inline-flex;align-items:center;justify-content:center;padding:0;border:0;background:transparent;cursor:pointer;border-radius:999px;-webkit-tap-highlight-color:transparent}
+.oz-theme-track{position:relative;display:flex;align-items:center;width:var(--toggle-w);height:var(--toggle-h);padding:var(--pad);border-radius:999px;background:linear-gradient(155deg,rgba(255,255,255,.14),rgba(16,19,28,.76));border:1px solid rgba(255,255,255,.24);backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 8px 22px rgba(0,0,0,.32);transition:background .35s ease,border-color .35s ease,box-shadow .35s ease}
+.oz-theme-thumb{position:relative;display:grid;place-items:center;width:calc(var(--toggle-h) - (var(--pad)*2));height:calc(var(--toggle-h) - (var(--pad)*2));border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,.96),rgba(226,232,240,.9));color:#0f172a;box-shadow:0 4px 12px rgba(0,0,0,.28),inset 0 1px 0 #fff;transform:translateX(0);transition:transform .45s cubic-bezier(.34,1.56,.64,1),background .35s ease,color .35s ease,box-shadow .35s ease}
+.oz-theme-thumb svg{position:absolute;width:15px;height:15px;transition:transform .4s cubic-bezier(.22,1,.36,1),opacity .25s ease}
+.oz-icon-sun{opacity:0;transform:rotate(-90deg) scale(.5)}
+.oz-icon-moon{opacity:1;transform:rotate(0) scale(1)}
+html[data-theme="light"] .oz-theme-track{background:linear-gradient(155deg,rgba(255,255,255,.88),rgba(226,232,240,.78));border-color:rgba(15,23,42,.16);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 8px 20px rgba(15,23,42,.1)}
+html[data-theme="light"] .oz-theme-thumb{transform:translateX(calc(var(--toggle-w) - var(--toggle-h)));background:linear-gradient(180deg,#ff4d67,#e11d48);color:#fff;box-shadow:0 4px 14px rgba(225,29,72,.35)}
+html[dir="rtl"] html[data-theme="light"] .oz-theme-thumb,html[lang="ar"] html[data-theme="light"] .oz-theme-thumb{transform:translateX(calc(-1*(var(--toggle-w) - var(--toggle-h))))}
+html[data-theme="light"] .oz-icon-moon{opacity:0;transform:rotate(90deg) scale(.5)}
+html[data-theme="light"] .oz-icon-sun{opacity:1;transform:rotate(0) scale(1)}
+@media (prefers-color-scheme: light){html:not([data-theme="dark"]) .oz-theme-track{background:linear-gradient(155deg,rgba(255,255,255,.88),rgba(226,232,240,.78));border-color:rgba(15,23,42,.16)}html:not([data-theme="dark"]) .oz-theme-thumb{transform:translateX(calc(var(--toggle-w) - var(--toggle-h)));background:linear-gradient(180deg,#ff4d67,#e11d48);color:#fff}html[dir="rtl"]:not([data-theme="dark"]) .oz-theme-thumb,html[lang="ar"]:not([data-theme="dark"]) .oz-theme-thumb{transform:translateX(calc(-1*(var(--toggle-w) - var(--toggle-h))))}html:not([data-theme="dark"]) .oz-icon-moon{opacity:0;transform:rotate(90deg) scale(.5)}html:not([data-theme="dark"]) .oz-icon-sun{opacity:1;transform:rotate(0) scale(1)}}
+.oz-theme-toggle:focus-visible .oz-theme-track{box-shadow:0 0 0 3px rgba(255,46,76,.35)}
+/* OZ Radio Groups & Theme Toggle Fix */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.oz-theme-toggle {
+  --toggle-w: 60px;
+  --toggle-h: 32px;
+  --pad: 3px;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  overflow: hidden;
+  border-radius: 999px;
+}
+
+.oz-theme-track {
+  position: relative;
+  width: var(--toggle-w);
+  height: var(--toggle-h);
+  padding: var(--pad);
+  overflow: hidden;
+  border-radius: 999px;
+}
+
+.oz-theme-thumb {
+  width: calc(var(--toggle-h) - (var(--pad) * 2));
+  height: calc(var(--toggle-h) - (var(--pad) * 2));
+  flex: 0 0 auto;
+  transform: translateX(0) !important;
+}
+
+html[data-theme="light"] .oz-theme-thumb {
+  transform: translateX(calc(-1 * (var(--toggle-w) - var(--toggle-h)))) !important;
+}
+
+html[dir="ltr"][data-theme="light"] .oz-theme-thumb,
+html[lang="en"][data-theme="light"] .oz-theme-thumb {
+  transform: translateX(calc(var(--toggle-w) - var(--toggle-h))) !important;
+}
+
+.radio-group {
+  --pad: 4px;
+  --count: 3;
+  display: grid;
+  grid-template-columns: repeat(var(--count), minmax(0, 1fr));
+  align-items: center;
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(20px) saturate(150%);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  padding: var(--pad);
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  position: relative;
+  width: 100%;
+  height: 38px;
+  isolation: isolate;
+}
+
+.radio-group.oz-radio-2 { --count: 2; }
+.radio-group.oz-radio-3 { --count: 3; }
+
+.radio-group .slider {
+  position: absolute;
+  top: var(--pad);
+  bottom: var(--pad);
+  inset-inline-start: var(--pad);
+  width: calc((100% - (var(--pad) * 2)) / var(--count));
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 999px;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.18);
+  z-index: 0;
+}
+
+.radio-option {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+}
+
+.radio-option input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 0 8px;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+  border-radius: 999px;
+  white-space: nowrap;
+  transition: color 0.25s ease;
+}
+
+.radio-option input[type="radio"]:checked + .radio-label {
+  color: #0f172a;
+}
+
+.radio-group .radio-option:nth-child(2):has(input:checked) ~ .slider { transform: translateX(0); }
+.radio-group .radio-option:nth-child(3):has(input:checked) ~ .slider { transform: translateX(100%); }
+.radio-group .radio-option:nth-child(4):has(input:checked) ~ .slider { transform: translateX(200%); }
+
+html[dir="rtl"] .radio-group .radio-option:nth-child(3):has(input:checked) ~ .slider,
+html[lang="ar"] .radio-group .radio-option:nth-child(3):has(input:checked) ~ .slider {
+  transform: translateX(-100%);
+}
+
+html[dir="rtl"] .radio-group .radio-option:nth-child(4):has(input:checked) ~ .slider,
+html[lang="ar"] .radio-group .radio-option:nth-child(4):has(input:checked) ~ .slider {
+  transform: translateX(-200%);
+}
+
+html[data-theme="light"] .radio-group {
+  background: rgba(15, 23, 42, 0.08);
+  border-color: rgba(15, 23, 42, 0.15);
+}
+
+html[data-theme="light"] .radio-label {
+  color: rgba(15, 23, 42, 0.75);
+}
+
+html[data-theme="light"] .radio-option input[type="radio"]:checked + .radio-label {
+  color: #be123c;
+}
+
+/* OZ Radio Group Smooth Slide */
+.radio-group {
+  --pad: 4px;
+  --count: 3;
+  --index: 0;
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(var(--count), minmax(0, 1fr));
+  align-items: center;
+  width: 100%;
+  height: 38px;
+  padding: var(--pad);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  backdrop-filter: blur(18px);
+  box-sizing: border-box;
+  isolation: isolate;
+}
+.radio-group.oz-radio-2 { --count: 2; }
+.radio-group.oz-radio-3 { --count: 3; }
+.radio-group .slider {
+  position: absolute;
+  top: var(--pad);
+  bottom: var(--pad);
+  inset-inline-start: var(--pad);
+  width: calc((100% - (var(--pad) * 2)) / var(--count));
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.2);
+  transform: translateX(calc(var(--index) * 100%));
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: 0;
+}
+html[dir="rtl"] .radio-group .slider,
+html[lang="ar"] .radio-group .slider {
+  transform: translateX(calc(var(--index) * -100%));
+}
+.radio-group:has(.radio-option:nth-of-type(2) input:checked) { --index: 0; }
+.radio-group:has(.radio-option:nth-of-type(3) input:checked) { --index: 1; }
+.radio-group:has(.radio-option:nth-of-type(4) input:checked) { --index: 2; }
+.radio-option { position: relative; z-index: 1; height: 100%; }
+.radio-option input[type="radio"] { position: absolute; opacity: 0; pointer-events: none; }
+.radio-label {
+  display: flex; align-items: center; justify-content: center;
+  width: 100%; height: 100%; font-size: 12.5px; font-weight: 600;
+  color: rgba(255, 255, 255, 0.82); cursor: pointer; user-select: none; border-radius: 999px;
+}
+.radio-option input[type="radio"]:checked + .radio-label { color: #0f172a; }
+html[data-theme="light"] .radio-group { background: rgba(15, 23, 42, 0.08); border-color: rgba(15, 23, 42, 0.16); }
+html[data-theme="light"] .radio-label { color: rgba(15, 23, 42, 0.78); }
+html[data-theme="light"] .radio-option input[type="radio"]:checked + .radio-label { color: #be123c; }
