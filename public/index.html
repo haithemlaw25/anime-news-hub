@@ -5,10 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="description" content="نبض الأوتاكو | Otaku Pulse — تغطية تحريرية سريعة لآخر أخبار الأنمي والمانغا والمانهوا والدونغهوا والروايات الخفيفة.">
   <meta name="theme-color" content="#0B0D12">
-  <title>نبض الأوتاكو | Otaku Pulse</title>
+  <title>Otaku Zone</title>
 
-  <link rel="icon" type="image/svg+xml" href="icon.svg">
-  <link rel="icon" type="image/png" href="icon.png">
   <link rel="manifest" href="manifest.json">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,6 +14,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/style.css">
+  <link rel="apple-touch-icon" href="favicon.png?v=2">
+  <link rel="icon" type="image/png" href="assets/favicon.png?v=5">
+  <link rel="apple-touch-icon" href="assets/favicon.png?v=5">
 </head>
 <body data-nsfw-blur="on">
   <a class="skip-link" href="#main-content" data-i18n="skip_to_content">تخطي إلى المحتوى</a>
@@ -52,16 +53,15 @@
         </button>
 
         <button
-          id="settings-toggle"
-          class="header-icon-btn"
+          id="otakuSidebarToggle"
+          class="header-icon-btn otaku-sidebar-toggle"
           type="button"
-          aria-label="Settings"
-          aria-haspopup="dialog"
-          aria-controls="settingsModal"
+          aria-label="فتح القائمة الجانبية"
+          aria-expanded="false"
+          aria-controls="otakuSidebar"
         >
           <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/>
-            <circle cx="12" cy="12" r="3"/>
+            <path d="M4 7h16M4 12h16M4 17h12"/>
           </svg>
         </button>
       </div>
@@ -117,6 +117,188 @@
       </div>
     </div>
   </header>
+
+  <!-- Sidebar Overlay (Mobile) -->
+  <div id="otakuSidebarOverlay" class="otaku-sidebar-overlay" hidden></div>
+
+  <!-- RTL/LTR Sidebar Drawer -->
+  <aside id="otakuSidebar" class="otaku-sidebar" aria-label="القائمة الجانبية">
+    <div class="otaku-sidebar-inner">
+      <div class="otaku-sidebar-header">
+        <a href="#top" class="otaku-sidebar-brand">
+          <span class="otaku-logo-wrap" aria-hidden="true">
+            <img src="assets/logo-dark.png" alt="" class="otaku-brand-img otaku-logo-dark">
+            <img src="assets/logo-light.png" alt="" class="otaku-brand-img otaku-logo-light">
+          </span>
+          <span data-lang-only="ar">Otaku Zone</span>
+          <span data-lang-only="en">Otaku Zone</span>
+        </a>
+        <button type="button" id="otakuSidebarClose" class="otaku-sidebar-close" aria-label="إغلاق القائمة">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M6 6l12 12M18 6L6 18"/>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="otaku-sidebar-nav">
+        <ul class="otaku-menu">
+          <li>
+            <button type="button" class="otaku-menu-link is-active" data-sb-category="all">
+              <svg class="otaku-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 6.025A7.5 7.5 0 1 0 17.975 14H10V6.025Z"/>
+                <path d="M13.5 3c-.169 0-.334.014-.5.025V11h7.975c.011-.166.025-.331.025-.5A7.5 7.5 0 0 0 13.5 3Z"/>
+              </svg>
+              <span class="otaku-menu-text" data-ar="كل الأخبار" data-en="All News">كل الأخبار</span>
+              <span class="otaku-badge otaku-badge-muted" id="otaku-cat-count-all">0</span>
+            </button>
+          </li>
+
+          <li class="otaku-has-sub">
+            <button type="button" class="otaku-menu-link otaku-sub-toggle" aria-expanded="false" aria-controls="otakuSubCategories">
+              <svg class="otaku-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 6h7v5H4zM13 6h7v5h-7zM4 13h7v5H4zM13 13h7v5h-7z"/>
+              </svg>
+              <span class="otaku-menu-text" data-ar="التصنيفات" data-en="Categories">التصنيفات</span>
+              <svg class="otaku-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m19 9-7 7-7-7"/>
+              </svg>
+            </button>
+            <ul id="otakuSubCategories" class="otaku-submenu">
+              <li><button type="button" class="otaku-sub-link" data-sb-category="anime"><span data-ar="أنمي" data-en="Anime">أنمي</span><span class="otaku-sub-count" id="otaku-cat-count-anime">0</span></button></li>
+              <li><button type="button" class="otaku-sub-link" data-sb-category="manga"><span data-ar="مانغا" data-en="Manga">مانغا</span><span class="otaku-sub-count" id="otaku-cat-count-manga">0</span></button></li>
+              <li><button type="button" class="otaku-sub-link" data-sb-category="manhwa"><span data-ar="مانهوا" data-en="Manhwa">مانهوا</span><span class="otaku-sub-count" id="otaku-cat-count-manhwa">0</span></button></li>
+              <li><button type="button" class="otaku-sub-link" data-sb-category="donghua"><span data-ar="دونغهوا" data-en="Donghua">دونغهوا</span><span class="otaku-sub-count" id="otaku-cat-count-donghua">0</span></button></li>
+              <li><button type="button" class="otaku-sub-link" data-sb-category="novel"><span data-ar="روايات" data-en="Novels">روايات</span><span class="otaku-sub-count" id="otaku-cat-count-novel">0</span></button></li>
+            </ul>
+          </li>
+
+
+          <li class="otaku-has-sub">
+            <button type="button" class="otaku-menu-link otaku-sub-toggle" aria-expanded="false" aria-controls="otakuSubGenres">
+              <svg class="otaku-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/>
+                <line x1="7" y1="7" x2="7.01" y2="7"/>
+              </svg>
+              <span class="otaku-menu-text" data-ar="الأنواع" data-en="Genres">الأنواع</span>
+              <svg class="otaku-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m19 9-7 7-7-7"/>
+              </svg>
+            </button>
+            <ul id="otakuSubGenres" class="otaku-submenu"></ul>
+          </li>
+          <li class="otaku-has-sub">
+            <button type="button" class="otaku-menu-link otaku-sub-toggle" aria-expanded="false" aria-controls="otakuSubSources">
+              <svg class="otaku-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M3.6 9h16.8M3.6 15h16.8M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/>
+              </svg>
+              <span class="otaku-menu-text" data-ar="المصادر" data-en="Sources">المصادر</span>
+              <svg class="otaku-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m19 9-7 7-7-7"/>
+              </svg>
+            </button>
+            <ul id="otakuSubSources" class="otaku-submenu" dir="auto">
+              <li><button type="button" class="otaku-sub-link is-active" data-sb-source="all"><span>كل المصادر</span></button></li>
+            </ul>
+          </li>
+
+          <li>
+            <button type="button" class="otaku-menu-link" id="open-saved-page-btn">
+              <svg class="otaku-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/>
+              </svg>
+              <span class="otaku-menu-text" data-i18n="saved_articles_nav">الأخبار المحفوظة</span>
+              <span class="otaku-badge" id="settings-saved-count">0</span>
+            </button>
+          </li>
+        </ul>
+
+        <div class="otaku-divider"></div>
+
+        <div class="otaku-settings-section">
+          <button type="button" class="otaku-menu-link otaku-sub-toggle" aria-expanded="false" aria-controls="otakuSubSettings">
+            <svg class="otaku-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/>
+              <circle cx="12" cy="12" r="3"/>
+            </svg>
+            <span class="otaku-menu-text" data-i18n="settings_title">الإعدادات</span>
+            <svg class="otaku-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m19 9-7 7-7-7"/>
+            </svg>
+          </button>
+          <div id="otakuSubSettings" class="otaku-submenu otaku-settings-sub">
+
+          <div class="otaku-setting-block">
+            <span class="setting-label" data-i18n="setting_account">الحساب والمزامنة</span>
+            <div class="account-card" id="account-card">
+              <div class="auth-signed-out" id="auth-signed-out">
+                <button type="button" class="google-signin-btn" id="google-signin-btn">
+                  <svg class="google-g-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+                    <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z"/>
+                    <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z"/>
+                    <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z"/>
+                  </svg>
+                  <span data-i18n="google_sign_in">تسجيل الدخول بحساب Google</span>
+                </button>
+              </div>
+
+              <div class="auth-signed-in" id="auth-signed-in" hidden>
+                <div class="auth-user-row">
+                  <div class="auth-avatar-wrap">
+                    <img id="auth-avatar" src="" alt="" hidden>
+                    <span class="auth-avatar-fallback" id="auth-avatar-fallback" aria-hidden="true">U</span>
+                  </div>
+                  <div class="auth-user-meta">
+                    <strong class="auth-user-name" id="auth-name"></strong>
+                    <span class="auth-user-email" id="auth-email"></span>
+                  </div>
+                </div>
+                <button type="button" class="auth-signout-btn" id="google-signout-btn" data-i18n="sign_out">تسجيل الخروج</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="otaku-setting-block">
+            <span class="setting-label" data-i18n="setting_language">اللغة</span>
+            <div class="segmented-control" role="group" aria-label="اللغة" data-i18n-aria="setting_language">
+              <button type="button" class="seg-btn is-active" data-setting-lang="ar" aria-pressed="true">العربية</button>
+              <button type="button" class="seg-btn" data-setting-lang="en" aria-pressed="false">English</button>
+            </div>
+          </div>
+
+          <div class="otaku-setting-block">
+            <span class="setting-label" data-i18n="setting_theme">المظهر</span>
+            <div class="segmented-control" role="group" aria-label="المظهر" data-i18n-aria="setting_theme">
+              <button type="button" class="seg-btn" data-setting-theme="dark" aria-pressed="false" data-i18n="theme_dark">داكن</button>
+              <button type="button" class="seg-btn" data-setting-theme="light" aria-pressed="false" data-i18n="theme_light">فاتح</button>
+            </div>
+          </div>
+
+          <div class="otaku-setting-block">
+            <span class="setting-label" data-i18n="setting_nsfw">محتوى +18</span>
+            <div class="segmented-control segmented-3" role="group" aria-label="محتوى +18" data-i18n-aria="setting_nsfw">
+              <button type="button" class="seg-btn is-active" data-setting-nsfw="hide" aria-pressed="true" data-i18n="nsfw_hide">إخفاء</button>
+              <button type="button" class="seg-btn" data-setting-nsfw="blur" aria-pressed="false" data-i18n="nsfw_blur">تغبيش</button>
+              <button type="button" class="seg-btn" data-setting-nsfw="show" aria-pressed="false" data-i18n="nsfw_show">إظهار</button>
+            </div>
+          </div>
+
+          <button type="button" class="refresh-feed-btn" id="refresh-feed-btn">
+            <svg class="icon refresh-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/>
+              <path d="M21 3v5h-5"/>
+              <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/>
+              <path d="M8 16H3v5"/>
+            </svg>
+            <span data-i18n="refresh_feed">تحديث الأخبار الآن</span>
+          </button>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </aside>
+
 
   <!-- Unified 3-Dropdown Filter Bar -->
   <section class="filter-bar" id="filter-bar" aria-label="تصفية الأخبار" data-i18n-aria="filters_aria">
@@ -328,134 +510,6 @@
       </section>
     </div>
   </main>
-
-  <!-- Settings Bottom Sheet / Modal -->
-  <dialog class="bottom-sheet-modal settings-modal" id="settingsModal" aria-labelledby="settings-title">
-    <div class="modal-surface">
-      <div class="sheet-handle" aria-hidden="true"></div>
-      <div class="modal-header">
-        <h2 class="settings-modal-title" id="settings-title" data-i18n="settings_title">الإعدادات</h2>
-        <button class="modal-close" id="settings-close" type="button" aria-label="إغلاق الإعدادات" data-i18n-aria="close_settings">
-          <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M18 6 6 18"/>
-            <path d="m6 6 12 12"/>
-          </svg>
-        </button>
-      </div>
-
-      <div class="settings-body">
-        <!-- Google Account Card -->
-        <div class="setting-group">
-          <span class="setting-label" data-i18n="setting_account">الحساب والمزامنة</span>
-          <div class="account-card" id="account-card">
-            <div class="auth-signed-out" id="auth-signed-out">
-              <div class="auth-hint-row">
-                <span class="auth-hint-text" data-i18n="auth_sync_hint">سجّل الدخول لمزامنة محفوظاتك سحابياً عبر أجهزتك.</span>
-              </div>
-              <button type="button" class="google-signin-btn" id="google-signin-btn">
-                <svg class="google-g-icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
-                  <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
-                  <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z"/>
-                  <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z"/>
-                  <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z"/>
-                </svg>
-                <span data-i18n="google_sign_in">تسجيل الدخول بحساب Google</span>
-              </button>
-            </div>
-
-            <div class="auth-signed-in" id="auth-signed-in" hidden>
-              <div class="auth-user-row">
-                <div class="auth-avatar-wrap">
-                  <img id="auth-avatar" src="" alt="" hidden>
-                  <span class="auth-avatar-fallback" id="auth-avatar-fallback" aria-hidden="true">U</span>
-                </div>
-                <div class="auth-user-meta">
-                  <strong class="auth-user-name" id="auth-name"></strong>
-                  <span class="auth-user-email" id="auth-email"></span>
-                </div>
-              </div>
-              <button type="button" class="auth-signout-btn" id="google-signout-btn" data-i18n="sign_out">تسجيل الخروج</button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Navigation Action Card to Saved Page -->
-        <div class="setting-group">
-          <button type="button" class="saved-nav-card" id="open-saved-page-btn">
-            <span class="saved-nav-leading">
-              <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/>
-              </svg>
-              <span class="saved-nav-label" data-i18n="saved_articles_nav">الأخبار المحفوظة</span>
-            </span>
-            <span class="saved-nav-trailing">
-              <span class="saved-nav-count" id="settings-saved-count">0</span>
-              <svg class="icon saved-nav-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="m9 18 6-6-6-6"/>
-              </svg>
-            </span>
-          </button>
-        </div>
-
-        <!-- Language Switch -->
-        <div class="setting-group">
-          <span class="setting-label" data-i18n="setting_language">اللغة</span>
-          <div class="segmented-control" role="group" aria-label="اللغة" data-i18n-aria="setting_language">
-            <button type="button" class="seg-btn is-active" data-setting-lang="ar" aria-pressed="true">العربية (AR)</button>
-            <button type="button" class="seg-btn" data-setting-lang="en" aria-pressed="false">English (EN)</button>
-          </div>
-        </div>
-
-        <!-- 3-Way Theme Mode -->
-        <div class="setting-group">
-          <span class="setting-label" data-i18n="setting_theme">المظهر</span>
-          <div class="segmented-control segmented-3" role="group" aria-label="المظهر" data-i18n-aria="setting_theme">
-            <button type="button" class="seg-btn is-active" data-setting-theme="auto" aria-pressed="true" data-i18n="theme_auto">تلقائي</button>
-            <button type="button" class="seg-btn" data-setting-theme="dark" aria-pressed="false" data-i18n="theme_dark">داكن</button>
-            <button type="button" class="seg-btn" data-setting-theme="light" aria-pressed="false" data-i18n="theme_light">فاتح</button>
-          </div>
-        </div>
-
-        <!-- 18+ Content Filter -->
-        <div class="setting-group">
-          <span class="setting-label" data-i18n="setting_nsfw">محتوى +18</span>
-          <div class="segmented-control segmented-3" role="group" aria-label="محتوى +18" data-i18n-aria="setting_nsfw">
-            <button type="button" class="seg-btn is-active" data-setting-nsfw="hide" aria-pressed="true" data-i18n="nsfw_hide">إخفاء تام (Hide 18+)</button>
-            <button type="button" class="seg-btn" data-setting-nsfw="blur" aria-pressed="false" data-i18n="nsfw_blur">تغبيش مع زر كشف (Blur 18+)</button>
-            <button type="button" class="seg-btn" data-setting-nsfw="show" aria-pressed="false" data-i18n="nsfw_show">إظهار الكل (Show All)</button>
-          </div>
-        </div>
-
-        <!-- Live Stats -->
-        <div class="setting-group">
-          <span class="setting-label" data-i18n="setting_stats">إحصائيات التغذية المباشرة</span>
-          <dl class="stats-grid">
-            <div class="stat-item">
-              <dt data-i18n="stat_loaded">الأخبار المحملة</dt>
-              <dd id="stat-loaded-count">0</dd>
-            </div>
-            <div class="stat-item">
-              <dt data-i18n="stat_months">أشهر الأرشيف</dt>
-              <dd id="stat-archive-months">--</dd>
-            </div>
-            <div class="stat-item stat-item-wide">
-              <dt data-i18n="stat_sync">آخر مزامنة</dt>
-              <dd id="stat-last-sync">--</dd>
-            </div>
-          </dl>
-          <button type="button" class="refresh-feed-btn" id="refresh-feed-btn">
-            <svg class="icon refresh-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/>
-              <path d="M21 3v5h-5"/>
-              <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/>
-              <path d="M8 16H3v5"/>
-            </svg>
-            <span data-i18n="refresh_feed">تحديث الأخبار الآن</span>
-          </button>
-        </div>
-      </div>
-    </div>
-  </dialog>
 
   <!-- Article Reader Bottom Sheet / Modal -->
   <dialog class="bottom-sheet-modal article-modal" id="article-modal" aria-labelledby="modal-title">
