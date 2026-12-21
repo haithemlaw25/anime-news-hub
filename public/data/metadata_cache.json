@@ -1147,6 +1147,61 @@
       ],
       "attempts": 3,
       "exhausted": true
+    },
+    "al:213497": {
+      "title": "The Fledgling Demon Lord's Starter Shop",
+      "category": "anime",
+      "anilist_id": 213497,
+      "mal_id": 64467,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "al:209661": {
+      "title": "Magical Buffs: The Support Caster Is Stronger Than He Realized!",
+      "category": "anime",
+      "anilist_id": 209661,
+      "mal_id": 63763,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 2,
+      "exhausted": false
+    },
+    "al:189121": {
+      "title": "BanG Dream! MyGO!!!!! // Ave Mujica",
+      "category": "anime",
+      "anilist_id": 189121,
+      "mal_id": 61324,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "al:185260": {
+      "title": "Pui Pui Molcar (Zoku-hen)",
+      "category": "anime",
+      "anilist_id": 185260,
+      "mal_id": 60411,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "mal:63763": {
+      "title": "Magical Buffs: The Support Caster Is Stronger Than He Realized!",
+      "category": "anime",
+      "anilist_id": null,
+      "mal_id": 63763,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
     }
   }
 }

@@ -2336,6 +2336,405 @@
         ],
         "is_adult": false
       }
+    },
+    "anime:64467": {
+      "updated_at": 1797865293,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 64467,
+          "title_en": "The Fledgling Demon Lord's Starter Shop",
+          "title_romaji": "Sudachi no Maoujou",
+          "title_native": null,
+          "format": null,
+          "episodes": 0,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "mal_score": null,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1970/160423l.jpg",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy",
+            "Fantasy",
+            "Shounen"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/64467",
+          "trailer_url": null,
+          "description": "After the hero defeated the demon lord, the world is finally at peace... leaving the young Villager of Beginnerville in a bind! Without a demon lord to defeat, people have no need for potions and items...leaving Villager's item shop, The Nest, empty and lifeless. At this rate, Villager might have to close The Nest...! But then suddenly a mysterious girl appears and everything changes... (Source: Kodansha)"
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1970/160423l.jpg",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy",
+          "Fantasy",
+          "Shounen"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:59204": {
+      "updated_at": 1797865294,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 59204,
+          "title_en": "Magic Knight Rayearth (2026)",
+          "title_romaji": "Magic Knight Rayearth (2026)",
+          "title_native": null,
+          "format": null,
+          "episodes": 0,
+          "chapters": null,
+          "status": "currently_airing",
+          "score": 71,
+          "mal_score": 7.1,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1432/161622l.jpg",
+          "genres": [
+            "Adventure",
+            "Fantasy",
+            "Isekai",
+            "Shoujo"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/59204",
+          "trailer_url": null,
+          "description": "Three high school girls—hot-blooded Hikaru Shidou, haughty Umi Ryuuzaki, and gentle Fuu Hououji—have just met at Tokyo Tower when they hear a call for help that pulls them into another world. They are soon greeted by Guru Clef, a youthful-looking man who informs them that they are the legendary Magic Knights summoned by Princess Emeraude to save this magical land known as Cephiro. While Hikaru finds the prospect exciting, Umi and Fuu simply want to return to their own world. Unfortunately for them, Clef explains that they cannot go home until they have saved Cephiro and banished the monsters plaguing it. In order to do so, they have to rescue Princess Emeraude from the clutches of the...",
+          "match_confidence": 0.24,
+          "status_verified": false,
+          "trailer_verified": false
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1432/161622l.jpg",
+        "genres": [
+          "Adventure",
+          "Fantasy",
+          "Isekai",
+          "Shoujo"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:63763": {
+      "updated_at": 1797865295,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 63763,
+          "title_en": "Magical Buffs: The Support Caster Is Stronger Than He Realized!",
+          "title_romaji": "Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made",
+          "title_native": null,
+          "format": null,
+          "episodes": 0,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "mal_score": null,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1376/160462l.jpg",
+          "genres": [
+            "Action",
+            "Fantasy"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/63763",
+          "trailer_url": null,
+          "description": "Wim Strauss is a \"granting caster\"—a support mage who can increase the strength of his allies through the power of his spells. It's a useful talent, but since it can't be used directly in battle, it gets zero respect from the other members of his party. As far as they're concerned, support magic is dead weight. It isn't long before they toss him out on his ear, leaving Wim to wonder if his career as an adventurer is over. Lucky for Wim, he has one big chance: his childhood friend Heidemarie is able to get him an audition with her elite A-rank party, Nachtlibelle. The two of them know his magic is good for more than just menial backup, but now he'll have to prove it. It's time to show...",
+          "match_confidence": 0.39,
+          "status_verified": false,
+          "trailer_verified": false
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1376/160462l.jpg",
+        "genres": [
+          "Action",
+          "Fantasy"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:62844": {
+      "updated_at": 1797865296,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 62844,
+          "title_en": "The Apothecary Diaries Movie",
+          "title_romaji": "Kusuriya no Hitorigoto Movie: Bouhi no Hihou",
+          "title_native": null,
+          "format": null,
+          "episodes": 1,
+          "chapters": null,
+          "status": "finished_airing",
+          "score": 76,
+          "mal_score": 7.6,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1751/160650l.jpg",
+          "genres": [
+            "Drama",
+            "Historical",
+            "Medical",
+            "Mystery"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/62844",
+          "trailer_url": null,
+          "description": "Original Kusuriya no Hitorigoto movie."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1751/160650l.jpg",
+        "genres": [
+          "Drama",
+          "Historical",
+          "Medical",
+          "Mystery"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:55809": {
+      "updated_at": 1797865308,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 55809,
+          "title_en": "Renegade Immortal",
+          "title_romaji": "Xian Ni",
+          "title_native": null,
+          "format": null,
+          "episodes": 180,
+          "chapters": null,
+          "status": "currently_airing",
+          "score": 85,
+          "mal_score": 8.5,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1289/149708l.jpg",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy",
+            "Historical",
+            "Martial Arts"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/55809",
+          "trailer_url": null,
+          "description": "Wang Lin is a very smart boy with loving parents. Although he and his parents are shunned by the rest of their relatives, his parents have always held high hopes that he will one day achieve greatness. One day, Wang Lin suddenly gained the chance to walk the path of an immortal but found that he only had mediocre talent at best. Watch Wang Lin as he breaks through his lack of talent and walks the path towards becoming a real immortal! (Source: Xian Ni Wiki)"
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1289/149708l.jpg",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy",
+          "Historical",
+          "Martial Arts"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:63753": {
+      "updated_at": 1797865309,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 63753,
+          "title_en": "From Far Away",
+          "title_romaji": "Kanata kara",
+          "title_native": null,
+          "format": null,
+          "episodes": 0,
+          "chapters": null,
+          "status": "currently_airing",
+          "score": 64,
+          "mal_score": 6.4,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1238/159816l.jpg",
+          "genres": [
+            "Adventure",
+            "Fantasy",
+            "Isekai",
+            "Romance",
+            "Shoujo"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/63753",
+          "trailer_url": null,
+          "description": "Noriko Tachiki has dreamt of a beautiful fantasy land for some time, though her friends think it is only her imagination. One day, on her way home, Noriko stumbles upon a bomb disguised as a paper bag that explodes right in front of her. However, instead of dying, she is transported to a mysterious forest full of strange plants and creatures. As she begins navigating through the woods, Noriko is suddenly attacked by a giant, worm-like monster. Fortunately, she is saved by Izark Kia Tarj, a swordsman who does not speak her language. Lacking the strength to survive on her own, Noriko decides to follow her stoic savior, taking the opportunity to learn the foreign land's language and be..."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1238/159816l.jpg",
+        "genres": [
+          "Adventure",
+          "Fantasy",
+          "Isekai",
+          "Romance",
+          "Shoujo"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:61324": {
+      "updated_at": 1797865311,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 61324,
+          "title_en": "BanG Dream! MyGO!!!!! // Ave Mujica",
+          "title_romaji": "BanG Dream! MyGO!!!!! // Ave Mujica",
+          "title_native": null,
+          "format": null,
+          "episodes": 0,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "mal_score": null,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1034/162157l.jpg",
+          "genres": [
+            "Drama",
+            "Music"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/61324",
+          "trailer_url": null,
+          "description": "Sequel to BanG Dream! Ave Mujica and BanG Dream! It's MyGO!!!!!."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1034/162157l.jpg",
+        "genres": [
+          "Drama",
+          "Music"
+        ],
+        "is_adult": false
+      }
+    },
+    "manga:140890": {
+      "updated_at": 1797865312,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 140890,
+          "title_en": "The Fledgling Demon Lord's Starter Shop",
+          "title_romaji": "Sudachi no Maoujou",
+          "title_native": null,
+          "format": null,
+          "episodes": null,
+          "chapters": 0,
+          "status": "currently_publishing",
+          "score": 72,
+          "mal_score": 7.2,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/manga/3/259584l.jpg",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy",
+            "Eligible Titles for You Should Read This",
+            "Fantasy",
+            "Shounen"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/manga/140890",
+          "trailer_url": null,
+          "description": "After the hero defeated the demon lord, the world is finally at peace... leaving the young Villager of Beginnerville in a bind! Without a demon lord to defeat, people have no need for potions and items...leaving Villager's item shop, The Nest, empty and lifeless. At this rate, Villager might have to close The Nest...! But then suddenly a mysterious girl appears and everything changes... (Source: Kodansha)",
+          "match_confidence": 0.17,
+          "status_verified": false,
+          "trailer_verified": false
+        },
+        "image": "https://cdn.myanimelist.net/images/manga/3/259584l.jpg",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy",
+          "Eligible Titles for You Should Read This",
+          "Fantasy",
+          "Shounen"
+        ],
+        "is_adult": false
+      }
+    },
+    "manga:153168": {
+      "updated_at": 1797865314,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 153168,
+          "title_en": "Tank Chair",
+          "title_romaji": "Tank Chair",
+          "title_native": null,
+          "format": null,
+          "episodes": null,
+          "chapters": 0,
+          "status": "currently_publishing",
+          "score": 73,
+          "mal_score": 7.3,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/manga/3/274673l.webp",
+          "genres": [
+            "Action",
+            "Eligible Titles for You Should Read This",
+            "Gore",
+            "Super Power"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/manga/153168",
+          "trailer_url": null,
+          "description": "Shizuka takes on the most dangerous of assassin jobs, but she's not the one doing the killing. Rather, it's her brother, Nagi, a strong assassin who took a bullet to protect his sister, leaving him in a comatose state and having to use a wheelchair. However, Shizuka has figured out the key to waking her brother up: he must be faced with killing intent! Thus begins a violent journey of recovery, battling the most dangerous foes! (Source: Kodansha USA)"
+        },
+        "image": "https://cdn.myanimelist.net/images/manga/3/274673l.webp",
+        "genres": [
+          "Action",
+          "Eligible Titles for You Should Read This",
+          "Gore",
+          "Super Power"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:60411": {
+      "updated_at": 1797865315,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 60411,
+          "title_en": "Pui Pui Molcar (Zoku-hen)",
+          "title_romaji": "Pui Pui Molcar (Zoku-hen)",
+          "title_native": null,
+          "format": null,
+          "episodes": 0,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "mal_score": null,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1449/146727l.jpg",
+          "genres": [
+            "Anthropomorphic",
+            "Comedy",
+            "Kids"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/60411",
+          "trailer_url": null,
+          "description": "Sequel to Pui Pui Molcar the Movie: MOLMAX."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1449/146727l.jpg",
+        "genres": [
+          "Anthropomorphic",
+          "Comedy",
+          "Kids"
+        ],
+        "is_adult": false
+      }
     }
   },
   "aliases": {
@@ -2343,7 +2742,7 @@
     "anime:アオアシ 第 期第 クール": "anime:65766",
     "anime:劇場版 ダンダダン": "anime:65794",
     "anime:劇場版 僕のヒーローアカデミア （仮）": "anime:65786",
-    "anime::": "anime:63824",
+    "anime::": "anime:62844",
     "anime:ラスボス少女アカリ ～ワタシより強いやつに会いに現代に行く～": "anime:65785",
     "anime:星旅少年": "anime:65778",
     "anime:窓 ( )": "anime:65775",
@@ -2392,7 +2791,7 @@
     "anime:! - :": "anime:63419",
     "anime:魔入りました！入間くん 魔フィア": "anime:63419",
     "anime:幼稚園": "anime:62613",
-    "anime:( - )": "anime:63035",
+    "anime:( - )": "anime:60411",
     "anime:えぶりでいホスト (続編)": "anime:63035",
     "manga:えぶりでいホスト": "manga:177140",
     "anime:結界師の一輪華": "anime:62311",
@@ -2408,7 +2807,26 @@
     "anime:ぐらんぶる": "anime:37105",
     "anime:ジャイアントお嬢様": "anime:61135",
     "anime:!! : .": "anime:58967",
-    "anime:, ?": "anime:64468"
+    "anime:, ?": "anime:64468",
+    "anime:'": "anime:64467",
+    "anime:( )": "anime:59204",
+    "anime:: !": "anime:63763",
+    "anime:! !!!!! //": "anime:61324",
+    "manga:'": "manga:140890"
   },
-  "misses": {}
+  "misses": {
+    "manga:’": 1797865313,
+    "manga:: ,": 1797865318,
+    "manga:' :": 1797865321,
+    "manga:. % ;": 1797865322,
+    "manga:' :: ( ) |": 1797865323,
+    "anime:- - | !": 1797865324,
+    "manga:. ,": 1797865325,
+    "manga:- '": 1797865325,
+    "anime:×": 1797865326,
+    "manga:. ( ) .": 1797865327,
+    "anime:!!:": 1797865328,
+    "anime:ū!! '": 1797865328,
+    "manga:' !": 1797865329
+  }
 }
