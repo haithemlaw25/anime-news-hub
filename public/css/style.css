@@ -2698,3 +2698,217 @@ html[data-theme="light"] .otaku-logo-light {
   display: block;
   mix-blend-mode: multiply;
 }
+
+
+/* === Otaku Zone UI Upgrade (RTL/LTR Header + Search + Glassmorphism) === */
+
+/* 1) الهيدر: عكس زر القائمة والشعار حسب اللغة (RTL / LTR) */
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* العربية (RTL): زر القائمة على اليمين، الشعار على اليسار */
+html[dir="rtl"] .header-inner,
+html[lang="ar"] .header-inner {
+  flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .header-actions,
+html[lang="ar"] .header-actions {
+  flex-direction: row-reverse;
+}
+
+/* الإنجليزية (LTR): زر القائمة على اليسار، الشعار على اليمين */
+html[dir="ltr"] .header-inner,
+html[lang="en"] .header-inner {
+  flex-direction: row;
+}
+
+/* 2) شريط البحث القابل للطي (مبني على Uiverse vnuny) */
+.oz-search-container {
+  position: relative;
+  box-sizing: border-box;
+  width: fit-content;
+  display: flex;
+  align-items: center;
+}
+
+.oz-search-mainbox {
+  box-sizing: border-box;
+  position: relative;
+  width: 210px;
+  height: 40px;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: rgba(15, 17, 23, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: width 0.3s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  overflow: hidden;
+}
+
+.oz-search-mainbox:focus-within {
+  border-color: rgba(255, 46, 76, 0.55);
+  box-shadow: 0 0 0 3px rgba(255, 46, 76, 0.15);
+}
+
+html[data-theme="light"] .oz-search-mainbox {
+  background: rgba(255, 255, 255, 0.78);
+  border-color: rgba(15, 23, 42, 0.12);
+}
+
+.oz-search-checkbox {
+  box-sizing: border-box;
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  inset-inline-end: 0;
+  top: 0;
+  z-index: 9;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  margin: 0;
+  background: transparent;
+}
+
+.oz-search-checkbox:focus {
+  outline: none;
+}
+
+.oz-search-checkbox:checked ~ .oz-search-mainbox {
+  width: 40px;
+}
+
+.oz-search-checkbox:checked ~ .oz-search-mainbox .oz-search-input {
+  width: 0;
+  padding: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.oz-search-icon-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 38px;
+  height: 38px;
+  pointer-events: none;
+}
+
+.oz-search-icon {
+  fill: #f1f5f9;
+  width: 16px;
+  height: 16px;
+}
+
+html[data-theme="light"] .oz-search-icon {
+  fill: #334155;
+}
+
+.oz-search-input {
+  box-sizing: border-box;
+  height: 100%;
+  width: 165px;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  padding-inline: 12px 4px;
+  font-size: 0.9rem;
+  color: #f8fafc;
+  opacity: 1;
+  transition: width 0.3s ease, opacity 0.25s ease;
+}
+
+html[data-theme="light"] .oz-search-input {
+  color: #0f172a;
+}
+
+.oz-search-input::placeholder {
+  color: rgba(241, 245, 249, 0.55);
+}
+
+html[data-theme="light"] .oz-search-input::placeholder {
+  color: rgba(15, 23, 42, 0.45);
+}
+
+@media (max-width: 520px) {
+  .oz-search-mainbox {
+    width: 165px;
+  }
+  .oz-search-input {
+    width: 120px;
+    font-size: 0.85rem;
+  }
+}
+
+/* 3) اللمسة الزجاجية (Glassmorphism) على البطاقات والقائمة الجانبية */
+.news-card,
+.article-card,
+article.card {
+  background: rgba(22, 26, 36, 0.62) !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.28);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.news-card:hover,
+.article-card:hover,
+article.card:hover {
+  border-color: rgba(255, 46, 76, 0.32) !important;
+  box-shadow: 0 12px 32px rgba(255, 46, 76, 0.12);
+}
+
+html[data-theme="light"] .news-card,
+html[data-theme="light"] .article-card,
+html[data-theme="light"] article.card {
+  background: rgba(255, 255, 255, 0.72) !important;
+  border: 1px solid rgba(15, 23, 42, 0.08) !important;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+html[data-theme="light"] .news-card:hover,
+html[data-theme="light"] .article-card:hover,
+html[data-theme="light"] article.card:hover {
+  border-color: rgba(51, 65, 85, 0.24) !important;
+}
+
+/* القائمة الجانبية الزجاجية */
+#otakuSidebar,
+.otaku-sidebar {
+  background: rgba(15, 18, 26, 0.80) !important;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-inline-start: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+html[data-theme="light"] #otakuSidebar,
+html[data-theme="light"] .otaku-sidebar {
+  background: rgba(238, 241, 246, 0.84) !important;
+  border-inline-start: 1px solid rgba(15, 23, 42, 0.08);
+}
+/* Otaku Zone Final Glass Scope */
+.news-card,article.news-card,.article-card,.card{position:relative;background:linear-gradient(155deg,rgba(255,255,255,.09),rgba(16,19,28,.70))!important;backdrop-filter:blur(16px) saturate(145%)!important;-webkit-backdrop-filter:blur(16px) saturate(145%)!important;border:1px solid rgba(255,255,255,.18)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 14px 34px rgba(0,0,0,.38)!important}
+.news-card:hover,article.news-card:hover,.article-card:hover,.card:hover{border-color:rgba(255,46,76,.42)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.24),0 18px 40px rgba(255,46,76,.16)!important}
+#otakuSidebar,.otaku-sidebar{background:linear-gradient(180deg,rgba(20,24,35,.86),rgba(11,13,20,.92))!important;backdrop-filter:blur(20px) saturate(145%)!important;-webkit-backdrop-filter:blur(20px) saturate(145%)!important;border-inline-start:1px solid rgba(255,255,255,.15)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.12)!important}
+html[data-theme="light"] .news-card,html[data-theme="light"] article.news-card,html[data-theme="light"] .article-card,html[data-theme="light"] .card{background:linear-gradient(155deg,rgba(255,255,255,.86),rgba(238,241,246,.70))!important;border:1px solid rgba(15,23,42,.15)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.94),0 10px 26px rgba(15,23,42,.09)!important}
+html[data-theme="light"] #otakuSidebar,html[data-theme="light"] .otaku-sidebar{background:linear-gradient(180deg,rgba(244,246,250,.92),rgba(226,232,240,.88))!important;border-inline-start:1px solid rgba(15,23,42,.15)!important}
+.news-card .card-footer,.news-card .card-footer-actions,.news-card .card-title,.news-card .card-source,.news-card .card-time,.news-card .card-meta,.news-card .card-body{background:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;box-shadow:none!important;border:none!important;border-color:transparent!important}
+.news-card .card-category,.news-card .card-action-btn,.news-card .card-bookmark-btn,.news-card .card-read-btn,.news-card .card-expand-btn,.news-card a.card-action-btn{background:linear-gradient(180deg,rgba(255,255,255,.18),rgba(255,255,255,.07))!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border:1px solid rgba(255,255,255,.30)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.26),0 4px 12px rgba(0,0,0,.34)!important}
+.news-card .card-category:hover,.news-card .card-action-btn:hover,.news-card .card-bookmark-btn:hover,.news-card .card-read-btn:hover,.news-card .card-expand-btn:hover,.news-card a.card-action-btn:hover{background:linear-gradient(180deg,rgba(255,46,76,.28),rgba(255,46,76,.15))!important;border-color:rgba(255,46,76,.55)!important}
+html[data-theme="light"] .news-card .card-category,html[data-theme="light"] .news-card .card-action-btn,html[data-theme="light"] .news-card .card-bookmark-btn,html[data-theme="light"] .news-card .card-read-btn,html[data-theme="light"] .news-card .card-expand-btn,html[data-theme="light"] .news-card a.card-action-btn{background:linear-gradient(180deg,rgba(255,255,255,.97),rgba(241,245,249,.86))!important;border:1px solid rgba(15,23,42,.22)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,1),0 3px 10px rgba(15,23,42,.11)!important}

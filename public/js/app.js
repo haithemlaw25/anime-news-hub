@@ -2719,17 +2719,40 @@
 
   function bindEvents() {
     // Expandable Search Bar
-    dom.searchToggle.addEventListener('click', () => {
-      if (dom.searchPanel.hidden) {
-        openSearchPanel();
-      } else {
-        closeSearchPanel();
+    if (dom.searchToggle && dom.searchPanel) {
+      dom.searchToggle.addEventListener('click', () => {
+        if (dom.searchPanel.hidden) {
+          openSearchPanel();
+        } else {
+          closeSearchPanel();
+        }
+      });
+    }
+
+    dom.searchClose?.addEventListener('click', closeSearchPanel);
+
+
+  const ozInput = document.getElementById('oz-search-input');
+  const ozToggle = document.getElementById('oz-search-toggle');
+  if (ozInput) {
+    ozInput.addEventListener('input', () => {
+      state.query = ozInput.value.trim();
+      if (dom.searchInput) dom.searchInput.value = ozInput.value;
+      if (typeof renderFeed === 'function') renderFeed();
+      else if (typeof applyFilters === 'function') applyFilters();
+    });
+  }
+  if (ozToggle && ozInput) {
+    ozToggle.addEventListener('change', () => {
+      if (ozToggle.checked && ozInput.value) {
+        ozInput.value = '';
+        state.query = '';
+        if (typeof renderFeed === 'function') renderFeed();
+        else if (typeof applyFilters === 'function') applyFilters();
       }
     });
-
-    dom.searchClose.addEventListener('click', closeSearchPanel);
-
-    dom.searchClear.addEventListener('click', () => {
+  }
+    dom.searchClear?.addEventListener('click', () => {
       dom.searchInput.value = '';
       dom.searchClear.hidden = true;
       state.query = '';
