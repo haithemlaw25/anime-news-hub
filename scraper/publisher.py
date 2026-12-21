@@ -399,21 +399,21 @@ def _fit_latest_under_budget(
     if encoded_len <= max_bytes:
         return payload
 
-    # First pass: trim summaries to 140 chars if needed
+    # First pass: drop inline base64 SVG placeholders from latest.json before touching summaries
     for item in items:
-        for field in ("summary", "summary_ar"):
-            val = item.get(field) or ""
-            if len(val) > 140:
-                item[field] = val[:137].rstrip() + "..."
+        img = item.get("image") or ""
+        if img.startswith("data:image"):
+            item["image"] = ""
     payload = {"last_updated": last_updated, "count": len(items), "articles": items}
     encoded_len = len(json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
 
-    # Second pass: drop inline base64 SVG placeholders from latest.json if still over budget
+    # Second pass: trim summaries to 140 chars only if still over budget
     if encoded_len > max_bytes:
         for item in items:
-            img = item.get("image") or ""
-            if img.startswith("data:image"):
-                item["image"] = ""
+            for field in ("summary", "summary_ar"):
+                val = item.get(field) or ""
+                if len(val) > 140:
+                    item[field] = val[:137].rstrip() + "..."
         payload = {"last_updated": last_updated, "count": len(items), "articles": items}
 
     return payload

@@ -2033,13 +2033,13 @@
       && isDuplicateSummary(rawSummary, article.work_info)
     );
 
-    if (hideDuplicateSummary) {
+    if (!rawSummary || hideDuplicateSummary) {
       dom.modalSummary.hidden = true;
       dom.modalSummary.replaceChildren();
     } else {
       dom.modalSummary.hidden = false;
       dom.modalSummary.dir = 'auto';
-      const summaryText = rawSummary || t('no_summary');
+      const summaryText = rawSummary;
       const summaryParagraphs = summaryText.split(/\n+/).filter(Boolean);
       const pFrag = document.createDocumentFragment();
       for (const para of summaryParagraphs) {
