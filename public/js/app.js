@@ -107,9 +107,9 @@
       theme_dark: 'داكن',
       theme_light: 'فاتح',
       setting_nsfw: 'محتوى +18',
-      nsfw_hide: 'إخفاء تام (Hide 18+)',
-      nsfw_blur: 'تغبيش مع زر كشف (Blur 18+)',
-      nsfw_show: 'إظهار الكل (Show All)',
+      nsfw_hide: 'إخفاء',
+      nsfw_blur: 'تغبيش',
+      nsfw_show: 'إظهار',
       nsfw_reveal_btn: 'إظهار المحتوى / Reveal',
       setting_stats: 'إحصائيات التغذية المباشرة',
       stat_loaded: 'الأخبار المحملة',
@@ -630,6 +630,10 @@
     }
     dom.filterCategory.replaceChildren(frag);
     dom.filterCategory.value = CATEGORIES.includes(state.category) ? state.category : 'all';
+    for (const cat of CATEGORIES) {
+      const badge = document.getElementById(`otaku-cat-count-${cat}`);
+      if (badge) badge.textContent = String(counts[cat]);
+    }
   }
 
   function populateGenreOptions() {
@@ -649,6 +653,39 @@
     }
 
     dom.filterGenre.replaceChildren(frag);
+
+    const sbGenres = document.getElementById('otakuSubGenres');
+    if (sbGenres) {
+      const sbFrag = document.createDocumentFragment();
+      const makeGenreBtn = (val, label) => {
+        const li = document.createElement('li');
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'otaku-sub-link' + (state.genre === val ? ' is-active' : '');
+        btn.dataset.sbGenre = val;
+        const nameSpan = document.createElement('span');
+        nameSpan.textContent = label;
+        btn.appendChild(nameSpan);
+        btn.addEventListener('click', () => {
+          state.genre = val;
+          state.visibleCount = PAGE_SIZE;
+          if (dom.filterGenre) dom.filterGenre.value = val;
+          if (state.viewMode === 'saved') closeSavedView();
+          else render();
+          sbGenres.querySelectorAll('[data-sb-genre]').forEach((el) => {
+            el.classList.toggle('is-active', el.dataset.sbGenre === val);
+          });
+          if (window.innerWidth < 1024) document.getElementById('otakuSidebarClose')?.click();
+        });
+        li.appendChild(btn);
+        return li;
+      };
+      sbFrag.appendChild(makeGenreBtn('all', t('all_genres')));
+      for (const genre of Object.keys(GENRE_LABELS)) {
+        sbFrag.appendChild(makeGenreBtn(genre, getGenreLabel(genre)));
+      }
+      sbGenres.replaceChildren(sbFrag);
+    }
     dom.filterGenre.value = state.genre === 'all' || Object.prototype.hasOwnProperty.call(GENRE_LABELS, state.genre)
       ? state.genre
       : 'all';
@@ -696,6 +733,44 @@
 
     dom.filterSource.replaceChildren(frag);
     dom.filterSource.value = state.source === 'all' || sourceCounts.has(state.source) ? state.source : 'all';
+    const sbSources = document.getElementById('otakuSubSources');
+    if (sbSources) {
+      const sbFrag = document.createDocumentFragment();
+      const makeSrcBtn = (val, label, count) => {
+        const li = document.createElement('li');
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'otaku-sub-link' + (state.source === val ? ' is-active' : '');
+        btn.dataset.sbSource = val;
+        const nameSpan = document.createElement('span');
+        nameSpan.textContent = label;
+        btn.appendChild(nameSpan);
+        if (typeof count === 'number') {
+          const cSpan = document.createElement('span');
+          cSpan.className = 'otaku-sub-count';
+          cSpan.textContent = String(count);
+          btn.appendChild(cSpan);
+        }
+        btn.addEventListener('click', () => {
+          state.source = val;
+          state.visibleCount = PAGE_SIZE;
+          if (dom.filterSource) dom.filterSource.value = val;
+          if (state.viewMode === 'saved') closeSavedView();
+          else render();
+          sbSources.querySelectorAll('[data-sb-source]').forEach((el) => {
+            el.classList.toggle('is-active', el.dataset.sbSource === val);
+          });
+          if (window.innerWidth < 1024) document.getElementById('otakuSidebarClose')?.click();
+        });
+        li.appendChild(btn);
+        return li;
+      };
+      sbFrag.appendChild(makeSrcBtn('all', t('all_sources')));
+      for (const [src, count] of sortedSources) {
+        sbFrag.appendChild(makeSrcBtn(src, src, count));
+      }
+      sbSources.replaceChildren(sbFrag);
+    }
   }
 
   function getArticleTitle(article) {
@@ -2677,23 +2752,10 @@
         searchArchiveOnDemand(value);
       }, 250);
     });
-
-    // Settings Modal
-    dom.settingsToggle.addEventListener('click', () => {
-      ensureArchiveIndex();
-      updateStatsUI();
-      if (typeof dom.settingsModal.showModal === 'function') {
-        dom.settingsModal.showModal();
-      } else {
-        dom.settingsModal.setAttribute('open', '');
-      }
-    });
-
-    dom.settingsClose.addEventListener('click', () => closeModal(dom.settingsModal));
     dom.modalClose.addEventListener('click', () => closeModal(dom.articleModal));
 
     // Backdrop tap-to-close for both <dialog> modals
-    [dom.settingsModal, dom.articleModal].forEach((dialog) => {
+    [dom.articleModal].filter(Boolean).forEach((dialog) => {
       dialog.addEventListener('click', (e) => {
         if (e.target === dialog) {
           closeModal(dialog);
@@ -2805,7 +2867,7 @@
     // Settings: Saved Articles Navigation, Auth & Manual Refresh
     if (dom.openSavedPageBtn) {
       dom.openSavedPageBtn.addEventListener('click', () => {
-        closeModal(dom.settingsModal);
+        if (window.innerWidth < 1024) document.getElementById('otakuSidebarClose')?.click();
         openSavedView();
       });
     }
@@ -2855,6 +2917,67 @@
 
     window.addEventListener('hashchange', handleHashRouting);
     window.addEventListener('popstate', handleHashRouting);
+    // ========== Otaku Sidebar (RTL/LTR Drawer + Dropdowns) ==========
+    const otakuSidebar = document.getElementById('otakuSidebar');
+    const otakuSbToggle = document.getElementById('otakuSidebarToggle');
+    const otakuSbClose = document.getElementById('otakuSidebarClose');
+    const otakuSbOverlay = document.getElementById('otakuSidebarOverlay');
+
+    function openOtakuSidebar() {
+      if (!otakuSidebar) return;
+      otakuSidebar.classList.add('is-open');
+      otakuSbToggle?.setAttribute('aria-expanded', 'true');
+      if (otakuSbOverlay) {
+        otakuSbOverlay.hidden = false;
+        requestAnimationFrame(() => otakuSbOverlay.classList.add('is-visible'));
+      }
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeOtakuSidebar() {
+      if (!otakuSidebar) return;
+      otakuSidebar.classList.remove('is-open');
+      otakuSbToggle?.setAttribute('aria-expanded', 'false');
+      if (otakuSbOverlay) {
+        otakuSbOverlay.classList.remove('is-visible');
+        setTimeout(() => { otakuSbOverlay.hidden = true; }, 200);
+      }
+      document.body.style.overflow = '';
+    }
+
+    otakuSbToggle?.addEventListener('click', () => {
+      otakuSidebar?.classList.contains('is-open') ? closeOtakuSidebar() : openOtakuSidebar();
+    });
+    otakuSbClose?.addEventListener('click', closeOtakuSidebar);
+    otakuSbOverlay?.addEventListener('click', closeOtakuSidebar);
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && otakuSidebar?.classList.contains('is-open')) closeOtakuSidebar();
+    });
+
+    otakuSidebar?.querySelectorAll('.otaku-sub-toggle').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const sub = document.getElementById(btn.getAttribute('aria-controls'));
+        if (!sub) return;
+        const next = btn.getAttribute('aria-expanded') !== 'true';
+        btn.setAttribute('aria-expanded', String(next));
+        sub.classList.toggle('is-open', next);
+      });
+    });
+
+    otakuSidebar?.querySelectorAll('[data-sb-category]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const cat = btn.dataset.sbCategory || 'all';
+        state.category = cat;
+        state.visibleCount = PAGE_SIZE;
+        if (dom.filterCategory) dom.filterCategory.value = cat;
+        if (state.viewMode === 'saved') closeSavedView();
+        else render();
+        otakuSidebar.querySelectorAll('[data-sb-category]').forEach((el) => {
+          el.classList.toggle('is-active', el.dataset.sbCategory === cat);
+        });
+        if (window.innerWidth < 1024) closeOtakuSidebar();
+      });
+    });
   }
 
   async function resolveDeepLinkFromArchive(articleId) {

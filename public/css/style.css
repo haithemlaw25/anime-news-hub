@@ -2251,3 +2251,450 @@ html[dir="rtl"] .saved-back-icon {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* ==========================================================================
+   Otaku Sidebar (Vanilla CSS - RTL/LTR + Dark/Light Compatible)
+   ========================================================================== */
+:root {
+  --otaku-sb-width: 280px;
+}
+
+.otaku-sidebar-overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--backdrop-scrim);
+  z-index: 990;
+  opacity: 0;
+  transition: opacity 0.2s var(--ease-ui);
+}
+
+.otaku-sidebar-overlay.is-visible {
+  opacity: 1;
+}
+
+.otaku-sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 1000;
+  width: var(--otaku-sb-width);
+  max-width: 86vw;
+  height: 100dvh;
+  background-color: var(--bg-modal);
+  border-left: 1px solid var(--border-hairline);
+  color: var(--text-primary);
+  transform: translateX(100%);
+  transition: transform 0.25s var(--ease-ui);
+}
+
+html[dir="ltr"] .otaku-sidebar {
+  right: auto;
+  left: 0;
+  border-left: none;
+  border-right: 1px solid var(--border-hairline);
+  transform: translateX(-100%);
+}
+
+.otaku-sidebar.is-open {
+  transform: translateX(0) !important;
+}
+
+.otaku-sidebar-inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1rem 0.75rem calc(1.5rem + env(safe-area-inset-bottom, 0px));
+  overflow-y: auto;
+}
+
+.otaku-sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.25rem 0.5rem 0.9rem;
+}
+
+.otaku-sidebar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-primary);
+  font-weight: 800;
+  font-size: 0.98rem;
+}
+
+.otaku-brand-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.otaku-sidebar-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: var(--radius-sm);
+  color: var(--text-muted);
+}
+
+.otaku-sidebar-close:hover {
+  background: var(--bg-elevated-hover);
+  color: var(--text-primary);
+}
+
+.otaku-menu,
+.otaku-submenu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.otaku-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.otaku-menu-link {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  width: 100%;
+  padding: 0.625rem 0.75rem;
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: start;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.otaku-menu-link:hover {
+  background: var(--bg-elevated-hover);
+}
+
+.otaku-menu-link.is-active {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.otaku-menu-text {
+  flex: 1;
+  white-space: nowrap;
+}
+
+.otaku-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: var(--text-muted);
+}
+
+.otaku-menu-link.is-active .otaku-icon,
+.otaku-menu-link:hover .otaku-icon {
+  color: inherit;
+}
+
+.otaku-chevron {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  color: var(--text-muted);
+  transition: transform 0.2s var(--ease-ui);
+}
+
+.otaku-sub-toggle[aria-expanded="true"] .otaku-chevron {
+  transform: rotate(180deg);
+}
+
+.otaku-submenu {
+  display: none;
+  flex-direction: column;
+  gap: 0.15rem;
+  margin-top: 0.25rem;
+  padding-inline-start: 1.75rem;
+}
+
+.otaku-submenu.is-open {
+  display: flex;
+}
+
+.otaku-sub-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.48rem 0.65rem;
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-align: start;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.otaku-sub-link:hover,
+.otaku-sub-link.is-active {
+  background: var(--bg-elevated-hover);
+  color: var(--text-primary);
+}
+
+.otaku-sub-count {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.otaku-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.4rem;
+  height: 1.35rem;
+  padding-inline: 0.4rem;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.74rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.otaku-badge-muted {
+  background: var(--bg-pill);
+  color: var(--text-secondary);
+}
+
+.otaku-divider {
+  height: 1px;
+  margin: 0.9rem 0.25rem;
+  background: var(--border-hairline);
+}
+
+.otaku-section-title {
+  margin: 0 0 0.7rem;
+  padding-inline: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.otaku-setting-block {
+  margin-bottom: 0.9rem;
+}
+
+.otaku-setting-block .setting-label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: 0.78rem;
+}
+
+.otaku-sidebar .seg-btn {
+  min-height: 38px;
+  padding: 0.35rem 0.45rem;
+  font-size: 0.76rem;
+}
+
+@media (min-width: 1024px) {
+  .otaku-sidebar {
+    transform: translateX(0) !important;
+  }
+
+  .otaku-sidebar-toggle,
+  .otaku-sidebar-close,
+  .otaku-sidebar-overlay {
+    display: none !important;
+  }
+
+  html[dir="rtl"] .site-header,
+  html[dir="rtl"] .filter-bar,
+  html[dir="rtl"] .main-content,
+  html[dir="rtl"] .site-footer {
+    margin-right: var(--otaku-sb-width);
+  }
+
+  html[dir="ltr"] .site-header,
+  html[dir="ltr"] .filter-bar,
+  html[dir="ltr"] .main-content,
+  html[dir="ltr"] .site-footer {
+    margin-left: var(--otaku-sb-width);
+  }
+}
+
+
+/* ==========================================================================
+   Otaku Sidebar Polish Fixes (Logo, Duplicate Brand, Redundant Filter Bar)
+   ========================================================================== */
+.otaku-brand-logo {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  color: var(--text-primary);
+}
+
+.otaku-sidebar-brand {
+  gap: 0.6rem;
+}
+
+/* إخفاء شريط الفلاتر العلوي المكرر (التصنيفات والأنواع والمصادر صارت في السايدبار) */
+.filter-bar {
+  display: none !important;
+}
+
+/* ترتيب أزرار الإعدادات داخل السايدبار بدون التفاف مزعج */
+.otaku-sidebar .seg-btn {
+  white-space: nowrap;
+  padding-inline: 0.35rem;
+  font-size: 0.78rem;
+}
+
+@media (min-width: 1024px) {
+  /* إخفاء الشعار المكرر في الهيدر على الكمبيوتر لأن السايدبار يعرضه بالفعل */
+  .site-header .brand {
+    display: none !important;
+  }
+
+  .site-header .header-inner {
+    justify-content: flex-end;
+  }
+}
+
+
+/* Hide Otaku Sidebar Scrollbar */
+.otaku-sidebar-inner {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.otaku-sidebar-inner::-webkit-scrollbar {
+  display: none;
+}
+
+
+/* Collapsible Settings Dropdown */
+.otaku-settings-sub {
+  padding-inline-start: 0.2rem;
+  padding-inline-end: 0.2rem;
+  margin-top: 0.65rem;
+  gap: 0.15rem;
+}
+
+
+/* Otaku Zone Brand & Soft Light Mode */
+.otaku-ssj-logo {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  color: var(--text-primary);
+}
+
+/* تليين الوضع الفاتح: خلفية رمادية مزرّقة هادئة (#EEF1F6) مع بقاء الكروت بيضاء نقية */
+:root[data-theme="light"],
+html[data-theme="light"] {
+  --bg-body: #eef1f6;
+  --bg-page: #eef1f6;
+  --bg-surface: #ffffff;
+  --bg-card: #ffffff;
+  --bg-modal: #f6f8fb;
+  --bg-header: rgba(238, 241, 246, 0.88);
+  --border-hairline: rgba(15, 23, 42, 0.09);
+  --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.03);
+}
+
+html[data-theme="light"] body {
+  background-color: #eef1f6 !important;
+}
+
+html[data-theme="light"] .otaku-sidebar {
+  background-color: #f7f9fc;
+  border-color: rgba(15, 23, 42, 0.09);
+}
+
+html[data-theme="light"] .news-card,
+html[data-theme="light"] .article-card,
+html[data-theme="light"] .card {
+  background-color: #ffffff;
+  border-color: rgba(15, 23, 42, 0.08);
+}
+
+
+/* Otaku Zone Cloud Logo (Dark & Light Theme Colors) */
+.otaku-cloud-logo {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+}
+
+/* الوضع الداكن: خطوط حمراء متوهجة */
+.otaku-cloud-logo .cloud-box {
+  fill: rgba(225, 29, 72, 0.10);
+  stroke: rgba(225, 29, 72, 0.45);
+}
+
+.otaku-cloud-logo .cloud-shape {
+  fill: rgba(225, 29, 72, 0.18);
+  stroke: #fb7185;
+}
+
+.otaku-cloud-logo .cloud-swirl {
+  stroke: #e11d48;
+}
+
+/* الوضع الفاتح: أزرق نيلي/سماوي جذاب يلفت النظر ويكسر البياض */
+html[data-theme="light"] .otaku-cloud-logo .cloud-box {
+  fill: rgba(79, 70, 229, 0.08);
+  stroke: rgba(79, 70, 229, 0.40);
+}
+
+html[data-theme="light"] .otaku-cloud-logo .cloud-shape {
+  fill: rgba(79, 70, 229, 0.12);
+  stroke: #4f46e5;
+}
+
+html[data-theme="light"] .otaku-cloud-logo .cloud-swirl {
+  stroke: #0284c7;
+}
+
+
+/* Otaku Zone Image Logos (Red=Dark, Gray=Light) */
+.otaku-logo-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.otaku-brand-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* الافتراضي (الداكن): إظهار الحمراء فقط */
+.otaku-logo-dark {
+  display: block;
+}
+
+.otaku-logo-light {
+  display: none;
+}
+
+/* الفاتح: إظهار الرمادية فقط */
+html[data-theme="light"] .otaku-logo-dark {
+  display: none;
+}
+
+html[data-theme="light"] .otaku-logo-light {
+  display: block;
+  mix-blend-mode: multiply;
+}
