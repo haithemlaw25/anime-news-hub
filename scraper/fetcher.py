@@ -1839,14 +1839,24 @@ def resolve_official_metadata(cached_posters: dict[str, str], items: list[dict[s
                 item.setdefault("work_info", None)
                 continue
 
-            meta = fetch_anilist_metadata(
-                title,
-                category=category,
-                anilist_id=anilist_id,
-                mal_id=mal_id,
-                media_type=media_type,
-                canonical_title=canonical_title if isinstance(canonical_title, str) else None,
-            )
+            meta = None
+            if _works_db is not None:
+                _ep = media_type.lower() if media_type and media_type.lower() in ("anime", "manga") else ("manga" if category in ("manga", "manhwa", "novel") else "anime")
+                if mal_id:
+                    meta = _works_db.get_by_id(_ep, mal_id)
+                if meta is None and not anilist_id and not mal_id:
+                    meta = _works_db.match_title_in_text(_ep, search_key or title)
+                if meta is not None:
+                    print(f"[WORKS_DB] EARLY HIT {_ep}:{search_key or mal_id}", flush=True)
+            if meta is None:
+                meta = fetch_anilist_metadata(
+                    title,
+                    category=category,
+                    anilist_id=anilist_id,
+                    mal_id=mal_id,
+                    media_type=media_type,
+                    canonical_title=canonical_title if isinstance(canonical_title, str) else None,
+                )
             jikan_tried = False
             if not meta or not meta.get("image"):
                 jikan_tried = True
