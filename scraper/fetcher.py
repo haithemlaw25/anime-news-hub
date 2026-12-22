@@ -360,7 +360,7 @@ def _is_public_http_url(url: str) -> bool:
     # Fail closed if DNS fails, returns no records, or ANY answer is non-public.
     try:
         infos = socket.getaddrinfo(hostname, port, type=socket.SOCK_STREAM)
-    except (OSError, socket.gaierror, UnicodeError):
+    except (OSError, socket.gaierror, UnicodeError, ValueError):
         return False
     if not infos:
         return False
@@ -430,11 +430,11 @@ def _read_limited_response(response: requests.Response, max_bytes: int) -> bytes
     declared = response.headers.get("Content-Length")
     if declared:
         try:
-            if int(declared) > max_bytes:
-                raise ValueError(f"Response exceeds {max_bytes} byte limit")
-        except (TypeError, ValueError) as exc:
-            if isinstance(exc, ValueError) and "exceeds" in str(exc):
-                raise
+            declared_length = int(declared)
+        except (TypeError, ValueError):
+            declared_length = None
+        if declared_length is not None and declared_length > max_bytes:
+            raise ValueError(f"Response exceeds {max_bytes} byte limit")
     chunks: list[bytes] = []
     total = 0
     for chunk in response.iter_content(chunk_size=64 * 1024):
