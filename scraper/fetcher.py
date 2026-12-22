@@ -1310,6 +1310,9 @@ def fetch_anilist_metadata_batch(
 
 _JIKAN_FAILS = 0
 _JIKAN_TRIPPED = False
+_JIKAN_OPEN_UNTIL = 0.0
+_JIKAN_HALF_OPEN = False
+_JIKAN_COOLDOWN_SECONDS = 60.0
 
 
 def _request_with_retry(
@@ -1319,11 +1322,14 @@ def _request_with_retry(
     timeout: int = 4,
     max_retries: int = 1,
 ) -> requests.Response | None:
-    """Perform a GET request with 4s timeout, retry once, and trip Jikan after 2 consecutive failures."""
-    global _JIKAN_FAILS, _JIKAN_TRIPPED
+    """Perform a GET request with timeout, retry, and Jikan circuit breaker with HALF-OPEN recovery."""
+    global _JIKAN_FAILS, _JIKAN_TRIPPED, _JIKAN_OPEN_UNTIL, _JIKAN_HALF_OPEN
     is_jikan = "api.jikan.moe" in url
     if is_jikan and _JIKAN_TRIPPED:
-        return None
+        if time.monotonic() < _JIKAN_OPEN_UNTIL:
+            return None
+        _JIKAN_HALF_OPEN = True
+        logger.info("Jikan circuit breaker HALF-OPEN: allowing probe request")
     for attempt in range(max_retries + 1):
         try:
             resp = requests.get(
@@ -1335,9 +1341,16 @@ def _request_with_retry(
             if resp.status_code == 429 or 500 <= resp.status_code < 600:
                 if is_jikan:
                     _JIKAN_FAILS += 1
-                    if _JIKAN_FAILS >= 2:
+                    if _JIKAN_HALF_OPEN or _JIKAN_FAILS >= 2:
                         _JIKAN_TRIPPED = True
-                        logger.warning("Jikan circuit breaker OPEN after %d failures (HTTP %d)", _JIKAN_FAILS, resp.status_code)
+                        _JIKAN_HALF_OPEN = False
+                        _JIKAN_OPEN_UNTIL = time.monotonic() + _JIKAN_COOLDOWN_SECONDS
+                        logger.warning(
+                            "Jikan circuit breaker OPEN for %.0fs after %d failures (HTTP %d)",
+                            _JIKAN_COOLDOWN_SECONDS,
+                            _JIKAN_FAILS,
+                            resp.status_code,
+                        )
                         return None
                 if attempt < max_retries:
                     delay = 2 ** (attempt + 1)
@@ -1346,14 +1359,26 @@ def _request_with_retry(
                     continue
                 return None
             if is_jikan:
+                if _JIKAN_TRIPPED or _JIKAN_HALF_OPEN:
+                    logger.info("Jikan circuit breaker CLOSED: recovered successfully")
                 _JIKAN_FAILS = 0
+                _JIKAN_TRIPPED = False
+                _JIKAN_HALF_OPEN = False
+                _JIKAN_OPEN_UNTIL = 0.0
             return resp
         except (requests.Timeout, requests.ConnectionError, requests.RequestException) as exc:
             if is_jikan:
                 _JIKAN_FAILS += 1
-                if _JIKAN_FAILS >= 2:
+                if _JIKAN_HALF_OPEN or _JIKAN_FAILS >= 2:
                     _JIKAN_TRIPPED = True
-                    logger.warning("Jikan circuit breaker OPEN after %d failures (%s)", _JIKAN_FAILS, exc)
+                    _JIKAN_HALF_OPEN = False
+                    _JIKAN_OPEN_UNTIL = time.monotonic() + _JIKAN_COOLDOWN_SECONDS
+                    logger.warning(
+                        "Jikan circuit breaker OPEN for %.0fs after %d failures (%s)",
+                        _JIKAN_COOLDOWN_SECONDS,
+                        _JIKAN_FAILS,
+                        exc,
+                    )
                     return None
             if attempt < max_retries:
                 delay = 2 ** (attempt + 1)
@@ -2353,6 +2378,9 @@ def fetch_anilist_announcements() -> list[dict[str, Any]]:
 def fetch_all_feeds_concurrently() -> list[dict[str, Any]]:
     raw_candidates: list[dict[str, Any]] = []
     source_counts: dict[str, int] = {}
+    ok_sources: list[str] = []
+    empty_sources: list[str] = []
+    failed_sources: list[str] = []
 
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
         futures = {}
@@ -2368,18 +2396,35 @@ def fetch_all_feeds_concurrently() -> list[dict[str, Any]]:
             try:
                 result = future.result(timeout=REQUEST_TIMEOUT * 3)
                 raw_candidates.extend(result)
+                if result:
+                    ok_sources.append(f"{source_name}({len(result)})")
+                else:
+                    empty_sources.append(source_name)
                 for item in result:
                     src = item.get("source") or source_name
                     source_counts[src] = source_counts.get(src, 0) + 1
             except Exception as exc:
+                failed_sources.append(f"{source_name}({type(exc).__name__})")
                 logger.warning("Worker error/timeout for %s: %s (skipping gracefully)", source_name, exc)
 
+    total_sources = len(futures)
     logger.info(
         "Per-source fetched summary (%d total items across %d active sources): %s",
         len(raw_candidates),
         len(source_counts),
         ", ".join(f"{k}={v}" for k, v in sorted(source_counts.items())),
     )
+    logger.info(
+        "Source reliability report: total=%d | ok=%d | empty=%d | failed=%d",
+        total_sources,
+        len(ok_sources),
+        len(empty_sources),
+        len(failed_sources),
+    )
+    if empty_sources:
+        logger.warning("Empty sources (%d): %s", len(empty_sources), ", ".join(sorted(empty_sources)))
+    if failed_sources:
+        logger.warning("Failed sources (%d): %s", len(failed_sources), ", ".join(sorted(failed_sources)))
     return raw_candidates
 
 
