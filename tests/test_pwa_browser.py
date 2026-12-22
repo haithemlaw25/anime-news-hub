@@ -264,3 +264,45 @@ def test_manual_refresh_fetches_latest_without_timestamp_query():
 
         context.close()
         browser.close()
+
+
+
+def test_generated_news_page_opens_directly_with_service_worker():
+    public_dir = Path(__file__).resolve().parents[1] / "public"
+    generated_pages = sorted((public_dir / "news").glob("*/index.html"))
+    assert generated_pages, "SEO generator must create at least one news page"
+    slug = generated_pages[0].parent.name
+    route = f"/news/{slug}/"
+
+    with sync_playwright() as playwright:
+        browser = playwright.chromium.launch()
+        context = browser.new_context(service_workers="allow")
+        page = context.new_page()
+
+        home_response = page.goto(BASE_URL, wait_until="domcontentloaded")
+        assert home_response is not None and home_response.ok
+        page.wait_for_function(
+            "() => navigator.serviceWorker.controller !== null",
+            timeout=20_000,
+        )
+
+        response = page.goto(f"{BASE_URL}{route}", wait_until="domcontentloaded")
+        assert response is not None and response.ok
+        assert page.locator("h1").is_visible()
+        assert page.locator("a.home-link").get_attribute("href") == "/"
+
+        canonical = page.locator('link[rel="canonical"]').get_attribute("href")
+        assert canonical is not None and canonical.endswith(route)
+
+        structured_data = page.locator('script[type="application/ld+json"]').evaluate(
+            "(node) => JSON.parse(node.textContent)"
+        )
+        assert structured_data["@type"] == "NewsArticle"
+        assert structured_data["mainEntityOfPage"]["@id"] == canonical
+
+        page.locator("a.home-link").click()
+        page.wait_for_url(f"{BASE_URL}/")
+        assert page.locator("#main-content").count() == 1
+
+        context.close()
+        browser.close()
