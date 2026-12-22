@@ -1,6 +1,335 @@
 {
-  "last_updated": "2026-12-22T15:59:46Z",
+  "last_updated": "2026-12-22T18:23:58Z",
   "articles": [
+    {
+      "id": "7e074db613870fe3cf43f6fed92c3ea9",
+      "url": "https://anilist.co/anime/221444",
+      "source": "AniList Anime Releases",
+      "category": "anime",
+      "published_at": "2026-12-22T18:22:59Z",
+      "published_epoch": 1797963779,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221444-em65TZNnEBlp.jpg",
+      "title_original": "New Anime Announcement: Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai",
+      "summary_original": "New Anime Announcement: Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai has been added to AniList. Check the official work card below for details and synopsis.",
+      "title_ar": "إعلان أنمي جديد: أوشي نو إيتشي زو سوغيري شوتشوكو و، واتاشي وادا شيراناي",
+      "summary_ar": "تمت إضافة الأنمي الجديد \"أوشي نو إيتشي زو سوغيري شوتشوكو و، واتاشي وادا شيراناي\" إلى قائمة أني ليست. تحقق من بطاقة العمل الرسمية أدناه للحصول على التفاصيل والملخص الكامل.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221444,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai",
+        "title_native": "推しの一途すぎる執着を、私はまだ知らない",
+        "format": "TV",
+        "episodes": null,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Azusa Izumi",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221444-em65TZNnEBlp.jpg",
+        "genres": [
+          "Fantasy",
+          "Romance"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/221444",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": "Seha lives for Alexandrite, her favorite character in a dating sim game. When she learns he dies in other routes, the shock sends her into the game itself as Lady Arianell, a minor side character. Determined to save him, she decides to play the villain and force his romance with the heroine. Her plan seems simple until Alexandrite falls for her instead, his flirtatious brother also takes an interest, and the story veers wildly off-script. Can she save her fave without becoming his downfall? (Source: WEBTOON)",
+        "match_confidence": 1.0,
+        "status_verified": true,
+        "trailer_verified": false,
+        "description_ar": "تعيش شيا من أجل ألكسندرِيت، الشخصية المفضلة لديها في لعبة محاكاة المواعدة. عندما تتعلم أنه يُقتل في مسارات أخرى، يرسل الصدمة شيا إلى داخل اللعبة نفسها، حيث تصبح ليدي أريانيل، شخصية جانبية ثانوية. مصممة على إنقاذه، تقرر أن تلعب دور الشرير وتفرض عليه أن يواعد البطلة. يبدو خطتها بسيطة حتى يقع ألكسندرِيت في حبها بدلاً من ذلك، ويأخذ أخوه المغازل اهتمامًا أيضًا، وتتجه القصة بعيدًا عن المسار المخطط له. هل تستطيع إنقاذ شخصيتها المفضلة دون أن تصبح سببًا في سقوطه؟ (المصدر: WEBTOON)"
+      }
+    },
+    {
+      "id": "cef0bd4ce160aea0998b66fc99395dbd",
+      "url": "https://www.animenewsnetwork.com/review/a-livid-lady-guide-to-getting-even/anime-series/.243962",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-22T17:00:00Z",
+      "published_epoch": 1797958800,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG4/cms/review.2/243962/livid-lady.jfif.jpeg",
+      "title_original": "A Livid Lady's Guide to Getting Even Anime Series Review",
+      "summary_original": "Elizabeth's revenge goes far beyond what was done to her, and she doesn't seem to realize this.",
+      "title_ar": "مراجعة سلسلة أنمي: دليل السيدة الغاضبة للانتقام",
+      "summary_ar": "انتقام إليزابيث يمتد إلى أبعد مما فُعل بها، ولا يبدو أنها تدرك هذا الأمر.",
+      "youtube_id": null,
+      "genres": [
+        "Drama",
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 199408,
+        "mal_id": 62289,
+        "title_en": "A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires",
+        "title_romaji": "Buchigire Reijou wa Houfuku wo Chikaimashita. Madousho no Chikara de Sokoku wo Tatakitsubushimasu",
+        "title_native": "ブチ切れ令嬢は報復を誓いました。　～魔導書の力で祖国を叩き潰します～",
+        "format": "TV",
+        "episodes": 12,
+        "chapters": null,
+        "status": "FINISHED",
+        "score": 69,
+        "anilist_score": 6.9,
+        "studio_or_author": "Studio Comet",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1551/157170l.webp",
+        "genres": [
+          "Drama",
+          "Fantasy"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/199408",
+        "mal_url": "https://myanimelist.net/anime/62289",
+        "trailer_url": "https://www.youtube.com/watch?v=yC4TghEG8q8",
+        "description": "Elizabeth Leiston, daughter of the influential prime minister, is a picture-perfect lady on the path to becoming the future queen of the Kingdom of Haldoria. But her life takes a sudden turn for the worst when her fiancé makes a show of publicly calling off their engagement. Soon after, he throws her in jail and starts spreading nasty rumors about her. The encouragement Elizabeth receives from her loyal waiting maid, Mireille, and her inner fury are all she needs to reconsider her goals. Why should she continue devoting herself to a country that doesn’t respect her when she can trample over it instead? She will get even with those who wronged her and bring down the damned kingdom, even...",
+        "match_confidence": 0.85,
+        "status_verified": true,
+        "trailer_verified": true,
+        "mal_score": 6.9,
+        "description_ar": "إليزابيث لايستون، ابنة رئيس الوزراء المؤثر، هي سيدة مثالية على طريقها لتصبح الملكة المستقبلية لمملكة هالدوريا. لكن حياتها تتجه فجأة نحو الأسوأ عندما يعلن خطيبها علنًا عن فسخ خطوبتهما. بعد ذلك بفترة قصيرة، يضعها في السجن ويبدأ في نشر شائعات كريهة عنها. تشجيع إليزابيث الذي تتلقاه من خادمتها المخلصة ميرييل وغضبها الداخلي هو كل ما تحتاجه لإعادة النظر في أهدافها. لماذا يجب أن تستمر في تكريس نفسها لبلد لا يحترمها عندما يمكنها أن تهزّه بدلاً من ذلك؟ ستنتقم من أولئك الذين ظلموها وتسقط المملكة الملعونة، حتى…"
+      }
+    },
+    {
+      "id": "d3b561fe773b70889362b6c20820ea27",
+      "url": "https://myanimelist.net/news/75081533?_location=rss",
+      "source": "MyAnimeList",
+      "category": "anime",
+      "published_at": "2026-12-22T16:38:06Z",
+      "published_epoch": 1797957486,
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797957401-54896d092faed39a646ee3ed37c03294.jpeg",
+      "title_original": "'Gensou Suikoden' Reveals Additional Cast Pair",
+      "summary_original": "The official website of Gensou Suikoden (Suikoden: The Anime) revealed an additional cast pair on Tuesday. The anime series adapting Konami's fantasy role-playing game premiered on October 3 and is currently airing on Tokyo MX, Kansai TV, BS Asahi, and 32 other stations. Voice actors Yuuki Kaji (Boku no Hero Academia) and Yui Ogura (Black Clover) are joining the casts as Young Master and Viki, respectively. Yuuzou Satou (Exception) is helming the anime at Konami animation. Michihiro Tsuchiy...",
+      "title_ar": "جنسو سويكودن يكشف عن ثنائي تمثيل إضافي",
+      "summary_ar": "كشفت الموقع الرسمي لأنمي جنسو سويكودن (سويكودن: الأنمي) عن ثنائي تمثيل إضافي يوم الثلاثاء. بدأ عرض الأنمي الذي يكيّف لعبة الأدوار الخيالية من كونامي في 3 أكتوبر، وهو يُعرض حاليًا على طوكيو MX، كانساي TV، BS Asahi، و32 محطة أخرى. ينضم ممثلو الأصوات يوكي كاجي (بوكو نو هيرو أكاديميا) ويوي أوغورا (بلاك كلوفر) إلى طاقم التمثيل بدور السيد الشاب وفيكي على التوالي. يدير ساتو يوزو (إكسبشن) الأنمي في كونامي أنيميشن.",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 187316,
+        "mal_id": 61140,
+        "title_en": "Suikoden: The Anime",
+        "title_romaji": "Gensou Suikoden",
+        "title_native": "幻想水滸伝",
+        "format": "TV",
+        "episodes": 23,
+        "chapters": null,
+        "status": "RELEASING",
+        "score": 57,
+        "anilist_score": 5.7,
+        "studio_or_author": "KONAMI animation",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1579/160352l.jpg",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/187316",
+        "mal_url": "https://myanimelist.net/anime/61140",
+        "trailer_url": "https://www.youtube.com/watch?v=m4T9VcBD0vo",
+        "description": "Riliu and Jowy have always fought side by side, dreaming of a future beyond the battlefield. But when war engulfs the Highland Kingdom, the childhood friends are swept into a struggle far greater than themselves. As the 108 Stars of Destiny begin to gather, the boys must face a conflict that will challenge their beliefs and put their friendship to the test. (Source: Crunchyroll) Note: The first episode aired with a runtime of ~50 minutes as opposed to the standard 24 minute long episode.",
+        "match_confidence": 0.95,
+        "status_verified": true,
+        "trailer_verified": true,
+        "mal_score": 6.2,
+        "description_ar": "ريليو وجوي لطالما حاربا جنبًا إلى جنب، يحلمان بمستقبل يتجاوز ساحة المعركة. لكن عندما يغمر الحرب مملكة هيلاند، يُجتاح الأصدقاء الطفولة في صراع أكبر من أنفسهم. مع بداية تجميع 108 نجوم القدر، يجب على الصبيان مواجهة صراع سيختبر معتقداتهم ويضع صداقتهما تحت الاختبار. (المصدر: Crunchyroll) ملاحظة: الحلقة الأولى بثت بمدة تقريبية 50 دقيقة بدلاً من الحلقة القياسية التي تدوم 24 دقيقة."
+      }
+    },
+    {
+      "id": "d49bd74e0286b42940c28299b14bebc4",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT1JPSzZYbi1OSm5TYWI4NUhKYm1YclBlb2xIRmkzeXRSQ3NtVUhWcFNyZW5BR2pVV0xPRTRzYnEtbjVVSWtWT0hwSk5JOXBpM2tod3hPdFBISFdNbjgxczMzRkFKS21hdDYweGJ0S3BOQTN2Y2hmVzRlVGU2eERDTDhmOXZ4N0pURFBhaUZsSGJmZkRYb3hROUhpS1FVa2VmZjZORHVKS2NKaDhWV0Z0bEZB?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-22T16:24:00Z",
+      "published_epoch": 1797956640,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180082-IZAlf06G2VVm.png",
+      "title_original": "Chitose Is in the Ramune Bottle Anime Shares New \"Kiseki\" Cover Song Video - Crunchyroll",
+      "summary_original": "Chitose Is in the Ramune Bottle Anime Shares New \"Kiseki\" Cover Song Video Crunchyroll",
+      "title_ar": "أنمي تشيتوسيه في زجاجة رامون يشارك فيديو أغنية غلاف جديدة لـ \"كيسكي\" - كرانشي رول",
+      "summary_ar": "شارك أنمي \"تشيتوسيه في زجاجة رامون\" فيديو جديد لأغنية الغلاف \"كيسكي\" عبر منصة كرانشي رول.",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 180082,
+        "mal_id": 59517,
+        "title_en": "Chitose Is in the Ramune Bottle",
+        "title_romaji": "Chitose-kun wa Ramune Bin no Naka",
+        "title_native": "千歳くんはラムネ瓶のなか",
+        "format": "TV",
+        "episodes": 13,
+        "chapters": null,
+        "status": "FINISHED",
+        "score": 73,
+        "anilist_score": 7.3,
+        "studio_or_author": "feel.",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1015/151233l.jpg",
+        "genres": [
+          "Comedy",
+          "Harem",
+          "Romance",
+          "School"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/180082",
+        "mal_url": "https://myanimelist.net/anime/59517",
+        "trailer_url": "https://www.youtube.com/watch?v=wC7FYPFHLeQ",
+        "description": "Being popular isn’t easy. It’s hard to beat Saku Chitose. The most popular kid in his high school? Check. An ironclad reputation that can weather even vicious online attacks? Check. A group of friends as attractive on the outside as they are inside? Check. But when a teacher asks for his help bringing back a student who has been shut away in his room for months, Saku’s perfect world will never be the same. What is this, some kind of normie harem story...? (Source: Yen Press) Note: The first episode has an extended runtime of ~34 minutes.",
+        "match_confidence": 0.26,
+        "status_verified": false,
+        "trailer_verified": false,
+        "mal_score": 7.4,
+        "imdb_score": 7.2,
+        "imdb_url": "https://www.imdb.com/title/tt35769369/",
+        "description_ar": "أن تكون شائعًا ليس بالأمر السهل. من الصعب التفوق على ساكو تشيتوسو. هل هو أكثر الأطفال شعبية في مدرسته الثانوية؟ نعم. هل لديه سمعة صلبة يمكنها تحمل هجمات الإنترنت القاسية؟ نعم. هل لديه مجموعة أصدقاء جذابة من الخارج كما هي من الداخل؟ نعم. لكن عندما يطلب معلم من مساعدته في إحضار طالب كان محظورًا في غرفته لعدة أشهر، لن يكون عالم ساكو المثالي كما هو. ما هذا، هل هو قصة هارم عادية؟ (المصدر: Yen Press) ملاحظة: الحلقة الأولى لها مدة ممتدة تقريبًا 34 دقيقة."
+      }
+    },
+    {
+      "id": "e0975ac0c08b344e32a920a904c1cc1f",
+      "url": "https://animecorner.me/my-bias-is-obsessed-with-me-webtoon-gets-tv-anime-in-april-2027-reveals-first-visual/",
+      "source": "Anime Corner",
+      "category": "manhwa",
+      "published_at": "2026-12-22T16:18:37Z",
+      "published_epoch": 1797956317,
+      "image": "https://static.animecorner.me/2026/12/1797956238-8d9fa4d28e831169d8db4e92a0131b5e-1024x576.png",
+      "title_original": "My Bias is Obsessed with Me Webtoon Gets TV Anime in April 2027, Reveals First Visual",
+      "summary_original": "My Bias is Obsessed with Me webtoon is officially getting a TV anime adaptation, set to premiere in April 2027.",
+      "title_ar": "ويبتون \"ميلاتي مهووس بي\" يحصل على أنمي تلفزيوني في أبريل 2027، ويكشف عن أول صورة",
+      "summary_ar": "حصل ويبتون \"ميلاتي مهووس بي\" رسميًا على تكييف أنمي تلفزيوني، من المقرر عرضه في أبريل 2027، وكُشف عن أول صورة ترويجية للعمل.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 187255,
+        "mal_id": null,
+        "title_en": "My Bias is Obsessed with Me",
+        "title_romaji": "Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai",
+        "title_native": "推しの一途すぎる執着を、私はまだ知らない",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": null,
+        "status": "RELEASING",
+        "score": 64,
+        "anilist_score": 6.4,
+        "studio_or_author": "Azusa Izumi",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx187255-n71ft2yK6Lxd.jpg",
+        "genres": [
+          "Fantasy",
+          "Romance"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/187255",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": "Seha lives for Alexandrite, her favorite character in a dating sim game. When she learns he dies in other routes, the shock sends her into the game itself as Lady Arianell, a minor side character. Determined to save him, she decides to play the villain and force his romance with the heroine. Her plan seems simple until Alexandrite falls for her instead, his flirtatious brother also takes an interest, and the story veers wildly off-script. Can she save her fave without becoming his downfall? (Source: WEBTOON)",
+        "match_confidence": 0.85,
+        "status_verified": true,
+        "trailer_verified": false,
+        "description_ar": "تعيش شيا من أجل ألكسندرِيت، الشخصية المفضلة لديها في لعبة محاكاة المواعدة. عندما تتعلم أنه يُقتل في مسارات أخرى، يرسل الصدمة شيا إلى داخل اللعبة نفسها، حيث تصبح ليدي أريانيل، شخصية جانبية ثانوية. مصممة على إنقاذه، تقرر أن تلعب دور الشرير وتفرض عليه أن يواعد البطلة. يبدو خطتها بسيطة حتى يقع ألكسندرِيت في حبها بدلاً من ذلك، ويأخذ أخوه المغازل اهتمامًا أيضًا، وتتجه القصة بعيدًا عن المسار المخطط له. هل تستطيع إنقاذ شخصيتها المفضلة دون أن تصبح سببًا في سقوطه؟ (المصدر: WEBTOON)"
+      }
+    },
+    {
+      "id": "c7a1d57bd7663fc9891dcf26b55fb9e8",
+      "url": "https://animecorner.me/the-exiled-heavy-knight-knows-how-to-game-the-system-episode-26-finale-preview-revealed/",
+      "source": "Anime Corner",
+      "category": "anime",
+      "published_at": "2026-12-22T16:06:27Z",
+      "published_epoch": 1797955587,
+      "image": "https://static.animecorner.me/2026/12/1797955414-9f867e93ba83494f6617aa7dc89ac5d3-1024x576.png",
+      "title_original": "The Exiled Heavy Knight Knows How to Game the System Episode 26 (Finale) Preview Revealed",
+      "summary_original": "The Exiled Heavy Knight Knows How to Game the System revealed the preview images and synopsis for Episode 26, the final episode of the anime.",
+      "title_ar": "الكnight الثقيل المنفي يعرف كيفية خداع النظام: كشف معاينة الحلقة 26 (الختامية)",
+      "summary_ar": "كشفت سلسلة \"الكnight الثقيل المنفي يعرف كيفية خداع النظام\" عن صور المعاينة والملخص للحلقة 26، وهي الحلقة الأخيرة من الأنمي.",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 180136,
+        "mal_id": 59741,
+        "title_en": "The Exiled Heavy Knight Knows How to Game the System",
+        "title_romaji": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
+        "title_native": "追放された転生重騎士はゲーム知識で無双する",
+        "format": "TV",
+        "episodes": 26,
+        "chapters": null,
+        "status": "RELEASING",
+        "score": 68,
+        "anilist_score": 6.8,
+        "studio_or_author": "GoHands",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1322/158711l.webp",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy",
+          "Isekai",
+          "Reincarnation"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/180136",
+        "mal_url": "https://myanimelist.net/anime/59741",
+        "trailer_url": "https://www.youtube.com/watch?v=uC13b3_8riU",
+        "description": "Born into a prestigious family of master swordsmen, Elymas Edvaughn’s future shatters when he awakens the so-called “defective” Heavy Knight class. Disowned and cast out, he regains memories of another life—and realizes this world mirrors a VR game he once mastered. Armed with knowledge no one else possesses, he sets out to rewrite his fate and prove the strength of the “weakest” class. (Source: Crunchyroll)",
+        "match_confidence": 0.95,
+        "status_verified": true,
+        "trailer_verified": true,
+        "mal_score": 6.8,
+        "description_ar": "وُلد إيليماس إدفون في عائلة مرموقة من أساتذة السيوف، لكن مستقبله ينهار عندما يستيقظ على صفقة “الفرسان الثقيل” المعيبة. يُرفض ويُطرد، لكنه يستعيد ذكريات حياة أخرى — ويكتشف أن هذا العالم يشبه لعبة VR التي أتقنها سابقًا. مسلحًا بمعرفة لا يملكها أحد، يشرع في إعادة كتابة مصيره وإثبات قوة الفئة “الأضعف”. (المصدر: Crunchyroll)"
+      }
+    },
+    {
+      "id": "19609facdfdfe57e57c953076f79a4b4",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTEZ5SVhCZFdyeGZLTktxdlQ0aXpVZGNvQlNTa2pJbjJJcy1BaUdSYmVNYU1CSHBrTElBYkdVWEd1SDBNN3NRRFdhQnpzYTJvUm12NXZIcTRBWVMtVnZzdW0wLUlMUW56MG5GZFBnLTlKRG11ODRISWpxYUlYeTYycA?oc=5",
+      "source": "Crunchyroll News",
+      "category": "anime",
+      "published_at": "2026-12-22T16:00:00Z",
+      "published_epoch": 1797955200,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Which Recent Anime Episodes Are Perfect for the Holidays? - Crunchyroll",
+      "summary_original": "Which Recent Anime Episodes Are Perfect for the Holidays? Crunchyroll",
+      "title_ar": "أي حلقات الأنمي الأخيرة مثالية للعطلات؟ - كرانشي رول",
+      "summary_ar": "مقال من كرانشي رول يستعرض حلقات الأنمي الأخيرة التي تُعد مثالية للمشاهدة خلال فترة العطلات.",
+      "youtube_id": null,
+      "genres": [
+        "Slice of Life"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
     {
       "id": "3d88e128475651220aa4db5ec46ce7d1",
       "url": "https://anilist.co/anime/221430",
@@ -164,10 +493,7 @@
       "summary_ar": "تم إضافة إصدار جديد للروائي الخفيف: Sword Art Online Alternative: Gourmet Seekers إلى AniList. راجع بطاقة العمل الرسمية أدناه للحصول على التفاصيل والملخص.",
       "youtube_id": null,
       "genres": [
-        "Fantasy",
-        "Slice of Life",
-        "Adventure",
-        "Comedy"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -207,6 +533,59 @@
       }
     },
     {
+      "id": "d20a79d23f8bf2b367d13e7f11676d63",
+      "url": "https://myanimelist.net/news/75081350?_location=rss",
+      "source": "MyAnimeList",
+      "category": "anime",
+      "published_at": "2026-12-22T15:56:48Z",
+      "published_epoch": 1797955008,
+      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1797954904-45d1e68e793ec6919c96af430b6987f1.jpeg",
+      "title_original": "'Cheat Fuyo' Sequel Anime in Production",
+      "summary_original": "The 12th and final episode of Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? (The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life) ended with an announcement on Wednesday that a sequel anime adapting the Hangure Arc is in production. The official website also revealed a commemorative visual (...",
+      "title_ar": "أنمي سلسلتي \"تشيت فويو\" قيد الإنتاج",
+      "summary_ar": "انتهت الحلقة 12 والأخيرة من أنمي \"المسحور الذي طُرد من وظيفته يستمتع بحياة ثانية\" بإعلان يوم الأربعاء عن إنتاج أنمي سلسلتي يكيّف قوس \"هانغوريه\". كما كشف الموقع الرسمي عن صورة تذكارية.",
+      "youtube_id": null,
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221443,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? - Hangure-hen",
+        "title_native": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。　～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～ 半グレ編",
+        "format": null,
+        "episodes": null,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "P.A.WORKS",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221443-xIRCWnfAhKsQ.jpg",
+        "genres": [
+          "Adventure",
+          "Comedy",
+          "Fantasy",
+          "Slice of Life"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/221443",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": "Sequel to Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+        "match_confidence": 0.85,
+        "status_verified": true,
+        "trailer_verified": false,
+        "description_ar": "\"Sequel to Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.\" \"أنا لا أصرخ فقط مع الأسلحة، أستطيع استخدام \\\"نقطة كيوكا\\\" على كل شيء، وأستطيع دائمًا تفعيل التأثيرات بحجري، لكن هل من المتعثرين بخير؟\""
+      }
+    },
+    {
       "id": "92a916892b0f6295b17afcfc059143cf",
       "url": "https://animecorner.me/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-announces-sequel-anime-adapting-hangure-arc/",
       "source": "Anime Corner",
@@ -220,10 +599,7 @@
       "summary_ar": "أعلن الماج الذي يقدّم هدايا السحر بعد تسريحه (Chi-Fuyo) رسميًا عن أنمي لاحق يقتبس حلقة Hangure من المانغا.",
       "youtube_id": null,
       "genres": [
-        "Adventure",
-        "Comedy",
-        "Fantasy",
-        "Slice of Life"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -277,9 +653,6 @@
       "summary_ar": "المشهد الذي يبدو غير مريح في الحركة ويشعر أكثر بالمرح من الحزن هو بيان جريء حول مجموعة من الأيتام يتعرضون للوحشية.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Sci-Fi",
         "Drama"
       ],
       "score": null,
@@ -335,10 +708,7 @@
       "summary_ar": "فيلم Studio Lico و Studio N المتحرك Your Letter يفوز بجائزة رئيس القسم في فئة الرسوم المتحركة.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Sci-Fi"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -411,10 +781,7 @@
       "summary_ar": "تحتوي هذه الحلقة على أحد أكثر التحولات الدرامية في الحبكة التي رأيتها منذ فترة طويلة.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Comedy",
-        "Horror",
-        "Mystery"
+        "Horror"
       ],
       "score": null,
       "isNSFW": false,
@@ -464,7 +831,6 @@
       "summary_ar": "عرض الفيديو الترويجي لـ Before the Wind Rises يُعرض في 14 فبراير 2027 على Reddit.",
       "youtube_id": null,
       "genres": [
-        "Drama",
         "Fantasy"
       ],
       "score": null,
@@ -507,10 +873,8 @@
       "summary_ar": "مفاجآت جديدة تنتظر ريكو، ريج، ناناشي، فابوتا وباقي الطاقم في هذه المغامرة الأخيرة في فيلم Made in Abyss: Awakening Mystery.",
       "youtube_id": null,
       "genres": [
-        "Adventure",
-        "Drama",
-        "Fantasy",
-        "Horror"
+        "Mystery",
+        "Adventure"
       ],
       "score": null,
       "isNSFW": false,
@@ -565,10 +929,7 @@
       "summary_ar": "تدرك سنو وايت الحقيقة: أنها ليست مختلفة عن أي ناجٍ آخر في لعبة الموت. ستفعل أي شيء لتحقيق أهدافها.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Fantasy",
-        "Horror",
-        "Psychological"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -623,8 +984,7 @@
       "summary_ar": "كشف Nia Liston: The Merciless Maiden Cour 2 عن صورة رئيسية جديدة و…",
       "youtube_id": null,
       "genres": [
-        "Drama",
-        "Mystery"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -675,7 +1035,6 @@
       "youtube_id": null,
       "genres": [
         "Action",
-        "Fantasy",
         "Sci-Fi"
       ],
       "score": null,
@@ -726,12 +1085,42 @@
       "summary_ar": "الطبعة السادسة والخمسين من أكثر حدث ثقافة شعبية شهرة في إيطاليا، Lucca Comics…",
       "youtube_id": null,
       "genres": [
+        "Action",
+        "Adventure",
         "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": null,
+        "mal_id": 61140,
+        "title_en": "Suikoden: The Anime",
+        "title_romaji": "Gensou Suikoden",
+        "title_native": null,
+        "format": null,
+        "episodes": 23,
+        "chapters": null,
+        "status": "currently_airing",
+        "score": 62,
+        "mal_score": 6.2,
+        "studio_or_author": null,
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1579/160352l.jpg",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy"
+        ],
+        "is_adult": false,
+        "anilist_url": null,
+        "mal_url": "https://myanimelist.net/anime/61140",
+        "trailer_url": null,
+        "description": "Our story's hero and his friend Jowy are members of the Unicorn Youth Brigade, which participated in a drawn-out border dispute between the Highland Kingdom and the City- States of Jowstown. A few months earlier, a truth agreement was signed between the two forces, both of which were happy to see an end to the fighting. However, hidden under the momentary peace the fires of a new war continued to smolder... (Source: ANN)",
+        "match_confidence": 0.3,
+        "status_verified": false,
+        "trailer_verified": false,
+        "description_ar": "قصة بطلتنا وصديقها جوي، أعضاء فرقة شبيبة وحيد القرن، شاركوا في نزاع حدودي طويل بين مملكة هيلاند ودول المدينة-الولايات في جويستاون. قبل بضعة أشهر، تم توقيع اتفاق صراحة بين الجانبين، وكلاهما كان سعيدًا بنهاية القتال. ومع ذلك، تحت السلام المؤقت، استمر حريق حرب جديدة في التوهج… (المصدر: ANN)"
+      }
     },
     {
       "id": "fabc641fce4b235fdf28dd61a3d1ff33",
@@ -747,10 +1136,10 @@
       "summary_ar": "بقلم إينوري وكوميزوكي. تم إصدارها في اليابان بعنوان “Tsuki ni Doku, Yoru ni Kusuri: Shinitai Ansatsusha to, Shi wo Nozomareru Kyūketsuki”. صدرت عالمياً بواسطة Dokico. صدرت في أمريكا الشمالية بواسطة Airship. مترجمة بواسطة Ilya T. هذه السلسلة الجديدة من مبدع “أنا في حب الشريرة”، وقد حصلت على إصدار عالمي عبر ناشر ألماني. كنت أتوقع، على ما يرام، نفس نوع الرومانسية يوري التي رأيناها في جميع سلسلة إينوري الأخرى، أي بين كرة شمسية مشرقة وكرة سحابية صعبة. لكننا نغير الأمور هذه المرة، ربما بسبب إعداد هذا العالم الخيالي. نعم، ليس واحدة، بل اثنتان من الفتيات الباردات غير العاطفيتين مقابل واحدة! حسنًا، نيكو…",
       "youtube_id": null,
       "genres": [
-        "Slice of Life",
         "Romance",
         "Fantasy",
-        "Adventure"
+        "Adventure",
+        "Isekai"
       ],
       "score": null,
       "isNSFW": false,
@@ -798,7 +1187,6 @@
       "summary_ar": "يعلن الدونغوا \"ذا كرو\" عن إصدار دبلجة يابانية متزامن للربيع 2027 على كرانشي رول.",
       "youtube_id": null,
       "genres": [
-        "Action",
         "Fantasy"
       ],
       "score": null,
@@ -850,7 +1238,6 @@
       "summary_ar": "أعلنت السلسلة الرسوم المتحركة الصينية القادمة \"ذا كرو\" (تشو وو) عن معاينة جديدة…",
       "youtube_id": null,
       "genres": [
-        "Action",
         "Fantasy"
       ],
       "score": null,
@@ -889,6 +1276,57 @@
       }
     },
     {
+      "id": "cf3092a414a3cf121c920a899e245105",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LNC1Qbi1Lb2huWTZVT1VjRWdJVlRmOXpTUk1IMlNFUkdhdFdKZjBFdVE2Vy0tRm9HVHpfWi02X2N4Rlkxa3B1Q2owWUFDUQ?oc=5",
+      "source": "MAL Manga",
+      "category": "anime",
+      "published_at": "2026-12-22T10:44:20Z",
+      "published_epoch": 1797936260,
+      "image": "https://cdn.myanimelist.net/images/anime/1915/159776l.jpg",
+      "title_original": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen Reveals Main Staff, Cast Pair, First Promo, Fall 2027 Premiere - MyAnimeList.net",
+      "summary_original": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen Reveals Main Staff, Cast Pair, First Promo, Fall 2027 Premiere MyAnimeList.net",
+      "title_ar": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen يكشف عن الطاقم الرئيسي، وتشكيل القوائم، أول ترويج، عرض في خريف 2027",
+      "summary_ar": "كشف Kouhen عن الطاقم الرئيسي، وتشكيل القوائم، أول ترويج، ومواعيد العرض في خريف 2027 لمسلسل Jujutsu Kaisen: Shimetsu Kaiyuu.",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Drama",
+        "Supernatural"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 209895,
+        "mal_id": 63824,
+        "title_en": "Jujutsu Kaisen: The Culling Game Part 2",
+        "title_romaji": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen",
+        "title_native": "呪術廻戦 死滅回游 後編",
+        "format": "TV",
+        "episodes": 0,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "MAPPA",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1915/159776l.jpg",
+        "genres": [
+          "Action",
+          "Shounen",
+          "Supernatural"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/209895",
+        "mal_url": "https://myanimelist.net/anime/63824",
+        "trailer_url": "https://www.youtube.com/watch?v=p8uEJBTwXoc",
+        "description": "The fourth season of Jujutsu Kaisen .",
+        "match_confidence": 0.95,
+        "status_verified": true,
+        "trailer_verified": true,
+        "description_ar": "الموسم الرابع من جوجوتسو كايزن."
+      }
+    },
+    {
       "id": "1ce36a4f010a8e766449dab298b56708",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOblV1ZHc3eXdZNW51ZkZVVUw4bHEtWnNDakpWMXFTczF0aTJsMVd4aG1QaE1YXy05ZVpPZEJxLVZzYUU5b2lrRnFISlowOFZlMDZtVVRteDAtN3JvcjZYeGV1M0paTk9zdnVMRFpUTER3MXh4ZGp2Ujc0SVlidEotM0dxQ1M5THVILWFsYmJOZm5yZlJKc3hSMjFQZm45a3VROTVtSFJ6dTdqTkl2QWhNUU1uVGV1NGZzZmtLTDFVdTJ1akFkZUE?oc=5",
       "source": "Korean Webtoon News",
@@ -923,8 +1361,6 @@
       "summary_ar": "قائد أنمي الموسم الثاني من Angel Next Door Spoils Me Rotten، شيهيرو كومانو، في 100studio × NAMU Animation.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Romance",
         "Supernatural",
         "Isekai"
       ],
@@ -947,8 +1383,7 @@
       "summary_ar": "كشف الموسم الثاني من بلاك كلور عن صورة قتالية جديدة ليامي وناخت، إلى جانب مقطع دعائي خاص يبرز معارك الموسم.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Fantasy"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -998,9 +1433,7 @@
       "summary_ar": "أعلنت شركة Seven Seas Entertainment عن ترخيص النسخة الإنجليزية من مانغا \"NIPPON SANGOKU\" للمؤلف إيككا ماتسكي، معتمدة لإطلاقها في أكتوبر 2027.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Drama",
-        "Sci-Fi"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -1037,6 +1470,29 @@
         "imdb_url": "https://www.imdb.com/title/tt40548519/",
         "description_ar": "في مستقبل ديستوبي، يابان مجزأ ومجروح من الحروب، وهناك شاب واحد فقط يمتلك عقل العبقرية ليخطو خطوة ويجلب التغيير. في المستقبل القريب، انهارت الحضارة، وتجد اليابان مجددًا مقسمة ومجروحة في زمن عدم اليقين. لكن شابًا واحدًا، آوتيرو ميسومي، مستعد للوقوف وتوحيد اليابان. هذه قصة المبدع العسكري العبقري وصعود اليابان الموحدة حديثًا! (مصدر: Seven Seas Entertainment)"
       }
+    },
+    {
+      "id": "63227a10c15591a53bf92169536bf6da",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VbmxaTkJLVk8zekxUekIzZGpKX2FrSW5RUHJaY0dzQ2hmV29jTDRwY1NzOTJTNU5ZNVllX1ktejNjUXYzMHpvZWo3a2dpSTFqcW5kcGlicFdTMnBNTUxsSWFsTGpYTVRQM3VQLXRFZ2dIM09XRVNz?oc=5",
+      "source": "WEBTOON News",
+      "category": "manhwa",
+      "published_at": "2026-12-22T07:14:02Z",
+      "published_epoch": 1797923642,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
+      "title_original": "GREY CHAINS - Webtoon",
+      "summary_original": "",
+      "title_ar": "GREY CHAINS - ويب تون",
+      "summary_ar": "",
+      "youtube_id": null,
+      "genres": [
+        "Horror",
+        "Supernatural",
+        "Psychological"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
     },
     {
       "id": "277e567e255c360385d9dfd1dbc05a49",
@@ -1352,9 +1808,7 @@
       "summary_ar": "تبرع أكيهيكو كوندو بمبلغ 5,000,039 ين (حوالي 31,000 دولار أمريكي) لصالح ساكورا.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Romance",
-        "Slice of Life"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -6417,7 +6871,6 @@
       "summary_ar": "يبدأ عرض الأنمي المكوّن من 7 حلقات في 10 يناير // الموقع الرسمي للأنمي التلفزيوني لمشروع Love Live! Hasu no Sora Jogakuin School Idol Club.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
         "Romance",
         "Drama",
         "Slice of Life"
@@ -8051,154 +8504,6 @@
       "summary_original": "Haruka Kaki, Sakura Endo, Ayame Tsutsui, Aruno Nakanishi, Nagi Inoue star in April 23 film",
       "title_ar": "فيلم «شيروباكو» الحي يضم نجمات فرقة «نوجيزاكا 46»",
       "summary_ar": "يشارك كل من هاروكا كاكي، وساكورا إندو، وآيامي تسوتسوي، وأرونو ناكانيشي، وناجي إينو في فيلم «23 أبريل»",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "20277a1f6a7c0653e75686852f0987d7",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oVm9sYTY0dl9hcUdZYUZsbExtU3ZKaklQVW5TcEViVldCU002QVNTM0R0TWZqWFJ2LWk1OGt3NHZoNjJsOHZYbVV1azBzOUhfVkg0?oc=5",
-      "source": "Korean Webtoon News",
-      "category": "manhwa",
-      "published_at": "2026-12-19T17:56:52Z",
-      "published_epoch": 1797703012,
-      "image": "https://cdn.myanimelist.net/images/manga/1/315259l.jpg",
-      "title_original": "Topic: manhwa - The Korea Times",
-      "summary_original": "Topic: manhwa The Korea Times",
-      "title_ar": "موضوع: مانهوا - كوريا تايمز",
-      "summary_ar": "يغطي هذا الخبر من صحيفة Korea Times موضوع المانهوا (القصص المصورة الكورية). نظراً لأن النص الأصلي مقتضب ولا يحتوي على تفاصيل محددة حول سلسلة معينة أو حدث صناعي محدد، فإن هذا الخبر يُصنف كخبر عام يتعلق بصناعة المانها في كوريا الجنوبية.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": {
-        "anilist_id": null,
-        "mal_id": 1631,
-        "title_en": "Yaiba: Samurai Legend",
-        "title_romaji": "Yaiba",
-        "title_native": null,
-        "format": null,
-        "episodes": null,
-        "chapters": 255,
-        "status": "FINISHED",
-        "score": 75,
-        "mal_score": 7.5,
-        "studio_or_author": null,
-        "cover_image": "https://cdn.myanimelist.net/images/manga/1/315259l.jpg",
-        "genres": [
-          "Adventure",
-          "Award Winning",
-          "Samurai",
-          "Shounen"
-        ],
-        "is_adult": false,
-        "anilist_url": null,
-        "mal_url": "https://myanimelist.net/manga/1631",
-        "trailer_url": null,
-        "description": "The light-hearted manga is about an adventuring samurai named Kurogane Yaiba who knows how to be a samurai, and little else. Yaiba lives with his father, Kenjurou, in the forest. One day, while Yaiba was eating, a troop of gorillas came to attack. Yaiba and his father escaped and hid inside a box, but they didn't know that the box was full of pineapples and was going to be transported into the city. In the city, Yaiba finds out that he is a legendary warrior and has to fight the evil of a demonic looking high-school student named Takeshi. The people that Yaiba meets along his journey to become a true samurai encourage him, train him, or inspire him to greatness, though at heart he is...",
-        "imdb_score": 6.8,
-        "imdb_url": "https://www.imdb.com/title/tt33332400/",
-        "match_confidence": 0.31,
-        "status_verified": false,
-        "trailer_verified": false,
-        "description_ar": "الرواية الخفيفة تتناول ساموراي مغامر يُدعى كوروغان يايبا، يعرف كيف يكون ساموراي، وليس أكثر. يعيش يايا مع والده كينجورو في الغابة. يومًا ما، أثناء تناول يايا طعامًا، هاجمتهم فرقة من الغوريلا. هرب يايا ووالده واختبئوا داخل صندوق، لكنهما لم يعرفوا أن الصندوق كان مليئًا بالأناناس وأنه سيُحمل إلى المدينة. في المدينة، يكتشف يايا أنه محارب أسطوري ويجب عليه محاربة شر طالب ثانوية ذو مظهر شيطاني يُدعى تاكشي. الناس الذين يلتقي بهم يايا في رحلته ليصبح ساموراي حقيقيًا يشجعه، يدربه، أو يلهمه للتميز، رغم أنه في قلبه..."
-      }
-    },
-    {
-      "id": "cb2843a8380cddb69b066d609301f6a0",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBERTRDanJ5SU1kTUlyWjBDRjl3dnBTcG1mSnY1cWdaaWRKX0RhOURRbjBlQ1hqTHhkTkRvQl96Ukp2T081bXYxTXJDajNNdw?oc=5",
-      "source": "MAL Manga",
-      "category": "manga",
-      "published_at": "2026-12-19T17:03:01Z",
-      "published_epoch": 1797699781,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNjRlM2IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMxMGI5ODEiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMTBiOTgxIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzEwYjk4MSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5HQTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "New 'Naruto' Manga 'Shadow Rising' Announced - MyAnimeList.net",
-      "summary_original": "New 'Naruto' Manga 'Shadow Rising' Announced MyAnimeList.net",
-      "title_ar": "الإعلان عن مانغا جديدة من سلسلة «ناروتو» بعنوان «Shadow Rising» - MyAnimeList.net",
-      "summary_ar": "الإعلان عن مانغا جديدة من سلسلة «ناروتو» بعنوان «Shadow Rising» على موقع MyAnimeList.net",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "e1a04439cc86f421ce454b847a7932aa",
-      "url": "https://animecorner.me/demon-slayer-gets-new-galaxy-edition-trading-card-collection-featuring-holographic-and-one-of-a-kind-cards-by-epoch/",
-      "source": "Anime Corner",
-      "category": "anime",
-      "published_at": "2026-12-19T16:55:00Z",
-      "published_epoch": 1797699300,
-      "image": "https://static.animecorner.me/2026/12/1797130196-0dd0d720928a6b9cc2b5eb8058a9098e-1024x576.png",
-      "title_original": "Demon Slayer Gets New Galaxy Edition Trading Card Collection Featuring Holographic and One-of-a-Kind Cards by EPOCH",
-      "summary_original": "EPOCH is expanding its Demon Slayer: Kimetsu no Yaiba collectible trading card lineup with…",
-      "title_ar": "Demon Slayer يحصل على مجموعة بطاقات تجريبية جديدة بنسخة المجرة من EPOCH",
-      "summary_ar": "توسع شركة EPOCH خط بطاقات Demon Slayer: Kimetsu no Yaiba القابلة للتجميع بإصدار جديد يحمل اسم 'نسخة المجرة'. تتضمن هذه المجموعة بطاقات هولوجرافية وبطاقات فريدة من نوعها، مما يجعلها إضافة جذابة لمجمعي البطاقات وعشاق السلسلة. يهدف هذا الإصدار إلى تعزيز شعبية السلسلة من خلال منتجات تفاعلية وجذابة بصرياً.",
-      "youtube_id": null,
-      "genres": [
-        "Action",
-        "Supernatural"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": {
-        "anilist_id": null,
-        "mal_id": 38000,
-        "title_en": "Demon Slayer: Kimetsu no Yaiba",
-        "title_romaji": "Kimetsu no Yaiba",
-        "title_native": null,
-        "format": null,
-        "episodes": 26,
-        "chapters": null,
-        "status": "finished_airing",
-        "score": 84,
-        "mal_score": 8.4,
-        "studio_or_author": null,
-        "cover_image": "https://cdn.myanimelist.net/images/anime/1286/99889l.jpg",
-        "genres": [
-          "Action",
-          "Award Winning",
-          "Historical",
-          "Shounen",
-          "Supernatural"
-        ],
-        "is_adult": false,
-        "anilist_url": null,
-        "mal_url": "https://myanimelist.net/anime/38000",
-        "trailer_url": null,
-        "description": "Ever since the death of his father, the burden of supporting the family has fallen upon Tanjirou Kamado's shoulders. Though living impoverished on a remote mountain, the Kamado family are able to enjoy a relatively peaceful and happy life. One day, Tanjirou decides to go down to the local village to make a little money selling charcoal. On his way back, night falls, forcing Tanjirou to take shelter in the house of a strange man, who warns him of the existence of flesh-eating demons that lurk in the woods at night. When he finally arrives back home the next day, he is met with a horrifying sight—his whole family has been slaughtered. Worse still, the sole survivor is his sister Nezuko...",
-        "imdb_score": 8.5,
-        "imdb_url": "https://www.imdb.com/title/tt9335498/",
-        "match_confidence": 0.85,
-        "status_verified": false,
-        "trailer_verified": false,
-        "description_ar": "منذ وفاة والده، وقع عبء إعالة العائلة على عاتق تانجيرو كامادو. وعلى الرغم من عيشهم في فقر على جبل نائي، كانت عائلة كامادو قادرة على الاستمتاع بحياة هادئة وسعيدة نسبياً. في يوم من الأيام، قرر تانجيرو النزول إلى القرية المحلية لكسب بعض المال من خلال بيع الفحم. في طريق عودته، حلّ الليل، ما أجبر تانجيرو على الاحتماء في منزل رجل غريب، الذي حذّره من وجود شياطين آكلة لحوم البشر تختبئ في الغابات ليلاً. عندما عاد أخيراً إلى المنزل في اليوم التالي، واجه مشهداً مرعباً - قُتل أفراد عائلته جميعاً. والأسوأ من ذلك، الناجي الوحيد هو أخته نيزوكو..."
-      }
-    },
-    {
-      "id": "b8289b294b92fd87f1029dd3d2122cd5",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-19/good-day-to-you-how-about-a-game-anime-teaser-unveils-cast-more-staff-2027-debut/.245020",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-19T16:11:46Z",
-      "published_epoch": 1797696706,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIG/youtube/Px593pvFpzg.jpg",
-      "title_original": "'Good Day to You, How About a Game?' Anime's Teaser Unveils Cast, More Staff, 2027 Debut",
-      "summary_original": "Kana Hanaiwa, Yurie Funato star in mahjong anime",
-      "title_ar": "الإعلان التشويقي لأنمي «Good Day to You, How About a Game?» يكشف عن طاقم الممثلين والمزيد من أعضاء فريق العمل، مع موعد العرض الأول في عام 2027",
-      "summary_ar": "تقوم كانا هانايوا ويوري فوناتو ببطولة أنمي عن لعبة الماجونغ.",
       "youtube_id": null,
       "genres": [
         "Action"
