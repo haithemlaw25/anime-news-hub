@@ -1,5 +1,5 @@
 name: PWA Validation
-# Phase 3 also validates deterministic static SEO pages and direct news navigation.
+# Phase 3 validates deterministic SEO pages and direct news navigation.
 
 on:
   push:
