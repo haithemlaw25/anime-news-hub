@@ -2732,26 +2732,52 @@
     dom.searchClose?.addEventListener('click', closeSearchPanel);
 
 
-  const ozInput = document.getElementById('oz-search-input');
-  const ozToggle = document.getElementById('oz-search-toggle');
-  if (ozInput) {
-    ozInput.addEventListener('input', () => {
-      state.query = ozInput.value.trim();
-      if (dom.searchInput) dom.searchInput.value = ozInput.value;
-      if (typeof renderFeed === 'function') renderFeed();
-      else if (typeof applyFilters === 'function') applyFilters();
-    });
-  }
-  if (ozToggle && ozInput) {
-    ozToggle.addEventListener('change', () => {
-      if (ozToggle.checked && ozInput.value) {
-        ozInput.value = '';
-        state.query = '';
-        if (typeof renderFeed === 'function') renderFeed();
-        else if (typeof applyFilters === 'function') applyFilters();
-      }
-    });
-  }
+    const ozInput = document.getElementById('oz-search-input');
+    const ozToggle = document.getElementById('oz-search-toggle');
+    if (ozInput && ozToggle) {
+      let ozSearchTimer = null;
+      const updateOzPlaceholder = () => {
+        const isRtl = document.documentElement.dir === 'rtl' || document.documentElement.lang === 'ar';
+        ozInput.placeholder = isRtl ? 'ابحث عن خبر...' : 'Search news...';
+      };
+      updateOzPlaceholder();
+      new MutationObserver(updateOzPlaceholder).observe(document.documentElement, {
+        attributes: true,
+        attributeFilter: ['dir', 'lang'],
+      });
+
+      const applyOzSearch = (rawValue, immediate = false) => {
+        const value = rawValue || '';
+        if (dom.searchInput) dom.searchInput.value = value;
+        if (dom.searchClear) dom.searchClear.hidden = value.length === 0;
+        clearTimeout(ozSearchTimer);
+        const run = () => {
+          state.query = value.trim();
+          state.visibleCount = PAGE_SIZE;
+          if (!state.query && dom.archiveBanner) dom.archiveBanner.hidden = true;
+          render();
+          if (typeof searchArchiveOnDemand === 'function') searchArchiveOnDemand(state.query);
+        };
+        if (immediate) run();
+        else ozSearchTimer = setTimeout(run, 250);
+      };
+
+      ozInput.addEventListener('input', () => applyOzSearch(ozInput.value));
+      ozToggle.addEventListener('change', () => {
+        if (!ozToggle.checked) {
+          setTimeout(() => ozInput.focus(), 180);
+        } else if (ozInput.value || state.query) {
+          ozInput.value = '';
+          applyOzSearch('', true);
+        }
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !ozToggle.checked) {
+          ozToggle.checked = true;
+          ozInput.blur();
+        }
+      });
+    }
     dom.searchClear?.addEventListener('click', () => {
       dom.searchInput.value = '';
       dom.searchClear.hidden = true;

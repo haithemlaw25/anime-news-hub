@@ -633,51 +633,5 @@
   <script src="firebase-config.js" defer></script>
   <script src="js/app.js" defer></script>
 
-  <script>
-    (function () {
-      var cb = document.getElementById('oz-search-toggle');
-      var ozInput = document.getElementById('oz-search-input');
-      if (!cb || !ozInput) return;
-
-      function updatePlaceholder() {
-        var isRtl = document.documentElement.dir === 'rtl' || document.documentElement.lang === 'ar';
-        ozInput.placeholder = isRtl ? 'ابحث عن خبر...' : 'Search news...';
-      }
-      updatePlaceholder();
-
-      var obs = new MutationObserver(updatePlaceholder);
-      obs.observe(document.documentElement, { attributes: true, attributeFilter: ['dir', 'lang'] });
-
-      cb.addEventListener('change', function () {
-        if (!cb.checked) {
-          setTimeout(function () { ozInput.focus(); }, 180);
-        } else if (ozInput.value) {
-          ozInput.value = '';
-          triggerOriginalSearch('');
-        }
-      });
-
-      function triggerOriginalSearch(val) {
-        var orig = document.querySelector('#search-input, input[type="search"], .search-input');
-        if (orig && orig !== ozInput) {
-          orig.value = val;
-          orig.dispatchEvent(new Event('input', { bubbles: true }));
-          orig.dispatchEvent(new Event('keyup', { bubbles: true }));
-        }
-      }
-
-      ozInput.addEventListener('input', function () {
-        triggerOriginalSearch(ozInput.value);
-      });
-
-      document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape' && !cb.checked) {
-          cb.checked = true;
-          ozInput.blur();
-        }
-      });
-    })();
-  </script>
-
 </body>
 </html>
