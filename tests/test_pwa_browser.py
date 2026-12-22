@@ -121,6 +121,7 @@ def test_core_feed_search_filters_and_bookmarks():
         )
 
         page.locator("#oz-search-input").fill("")
+        page.locator("#oz-search-toggle").check()
         page.wait_for_function(
             "() => document.querySelectorAll('#news-grid .news-card').length >= 24",
             timeout=10_000,
