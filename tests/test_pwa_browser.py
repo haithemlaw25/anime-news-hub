@@ -127,7 +127,6 @@ def test_core_feed_search_filters_and_bookmarks():
             timeout=10_000,
         )
 
-        page.locator("#otakuSidebarToggle").click()
         page.locator(".otaku-sub-toggle").click()
         page.locator('[data-sb-category="anime"]').click()
         page.wait_for_function(
