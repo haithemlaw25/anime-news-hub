@@ -73,7 +73,7 @@ def test_generator_caps_pages_removes_stale_and_is_deterministic(tmp_path):
     assert first["removed_stale_entries"] == 1
     assert len(pages) == 200
     assert not stale.exists()
-    assert (news_dir / "news-arabic001" / "index.html").is_file()
+    assert (news_dir / "news-arabic00" / "index.html").is_file()
 
     page_text = pages[0].read_text(encoding="utf-8")
     assert 'rel="canonical"' in page_text
