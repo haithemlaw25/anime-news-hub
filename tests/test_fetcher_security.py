@@ -146,9 +146,9 @@ def test_rss_response_has_independent_eight_mb_limit(monkeypatch):
 
 def test_rss_rejects_dtd_and_entity_declarations():
     assert fetcher._is_safe_rss_xml(b"<rss><channel></channel></rss>") is True
-    assert fetcher._is_safe_rss_xml(
-        b'<!DOCTYPE rss [<!ENTITY x "boom">]><rss>&x;</rss>'
-    ) is False
+    payload = b'<!DOCTYPE rss [<!ENTITY x "boom">]><rss>&x;</rss>'
+    assert fetcher._is_safe_rss_xml(payload) is False
+    assert fetcher._is_safe_rss_xml(payload.decode("ascii").encode("utf-16")) is False
 
 
 def test_rss_fetch_passes_normal_feed_and_closes_response(monkeypatch):
