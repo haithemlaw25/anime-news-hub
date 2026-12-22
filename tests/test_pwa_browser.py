@@ -241,9 +241,9 @@ def test_manual_refresh_fetches_latest_without_timestamp_query():
 
         intercepted_urls = []
 
-        async def fulfill_latest(route):
+        def fulfill_latest(route):
             intercepted_urls.append(route.request.url)
-            await route.fulfill(
+            route.fulfill(
                 status=200,
                 content_type="application/json",
                 body=__import__("json").dumps(refreshed_payload, ensure_ascii=False),
