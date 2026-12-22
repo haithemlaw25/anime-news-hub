@@ -4055,6 +4055,200 @@
         ],
         "is_adult": false
       }
+    },
+    "manga:149807": {
+      "updated_at": 1797975260,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 149807,
+          "title_en": "My Noisy Roommate: The Roof Over My Head Comes with Monsters and a Hottie",
+          "title_romaji": "Noisy Roommate: Ienashi ni Natta node Ikemen to Kaii Tsukimono Ken de Doukyo Hajimemashita",
+          "title_native": null,
+          "format": null,
+          "episodes": null,
+          "chapters": 0,
+          "status": "currently_publishing",
+          "score": 74,
+          "mal_score": 7.4,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/manga/2/274095l.jpg",
+          "genres": [
+            "Comedy",
+            "Eligible Titles for You Should Read This",
+            "Supernatural"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/manga/149807",
+          "trailer_url": null,
+          "description": "Osuke's excited about finally getting to live on his own, but on his first day in his new apartment, he finds himself kicked out onto the street! So, when a real estate agent appears out of nowhere offering him a beautiful, new place (with just a couple conditions), he jumps at the chance. But when he opens the door, a drop-dead gorgeous blond guy pops out! It turns out living with him is one of the conditions! His name is Nanami, and he tells Osuke that, not only are ghosts real, but Osuke himself is a magnet for all things supernatural... (Source: Kodansha USA)"
+        },
+        "image": "https://cdn.myanimelist.net/images/manga/2/274095l.jpg",
+        "genres": [
+          "Comedy",
+          "Eligible Titles for You Should Read This",
+          "Supernatural"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:62580": {
+      "updated_at": 1797975272,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 62580,
+          "title_en": "Yaiba: Samurai Legend Season 2",
+          "title_romaji": "Shin Samurai-den Yaiba: Kaguya-hen",
+          "title_native": null,
+          "format": null,
+          "episodes": 0,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "mal_score": null,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1541/160140l.webp",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Samurai",
+            "Shounen"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/62580",
+          "trailer_url": null,
+          "description": "Second season of Shin Samurai-den Yaiba."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1541/160140l.webp",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Samurai",
+          "Shounen"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:31485": {
+      "updated_at": 1797975273,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 31485,
+          "title_en": "Aikatsu Stars! Movie",
+          "title_romaji": "Aikatsu Stars! Movie",
+          "title_native": null,
+          "format": null,
+          "episodes": 1,
+          "chapters": null,
+          "status": "finished_airing",
+          "score": 74,
+          "mal_score": 7.4,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/6/82689l.jpg",
+          "genres": [
+            "Idols (Female)",
+            "Music",
+            "School",
+            "Slice of Life"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/31485",
+          "trailer_url": null,
+          "description": "The film's plot is set in a southern island, where a Legendary Dress Audition is taking place. Nijino Yume and the others must find secret dresses said to be hidden somewhere in the island. (Source: ANN)"
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/6/82689l.jpg",
+        "genres": [
+          "Idols (Female)",
+          "Music",
+          "School",
+          "Slice of Life"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:64906": {
+      "updated_at": 1797975274,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 64906,
+          "title_en": "Aoharu Once More",
+          "title_romaji": "Aoharu Once More",
+          "title_native": null,
+          "format": null,
+          "episodes": 0,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "mal_score": null,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1906/159845l.jpg",
+          "genres": [
+            "Adult Cast",
+            "Boys Love"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/64906",
+          "trailer_url": null,
+          "description": "Hayato Kobayashi has a dream. He remembers a time in high school when he had a special relationship with Ritsu Onishi. After school, he was in a deserted library, and his eyes followed Ritsu, who was standing there with a beautiful air. The day I kissed Ritsu's sun-darkened profile as if I was being sucked into it, vague, wandering days passed. When I realized that, it was already too late, and the two of us went off to different universities, got jobs, and drifted apart.... One day, Ritsu shows up at Hayato's business partner, the Ritsu of his dreams...? I definitely want to go out with Ritsu this time. (Source: MU)"
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1906/159845l.jpg",
+        "genres": [
+          "Adult Cast",
+          "Boys Love"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:57334": {
+      "updated_at": 1797975285,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 57334,
+          "title_en": "Dan Da Dan",
+          "title_romaji": "Dandadan",
+          "title_native": null,
+          "format": null,
+          "episodes": 12,
+          "chapters": null,
+          "status": "finished_airing",
+          "score": 84,
+          "mal_score": 8.4,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1584/143719l.jpg",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Shounen",
+            "Supernatural"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/57334",
+          "trailer_url": null,
+          "description": "Reeling from her recent breakup, Momo Ayase, a popular high schooler, shows kindness to her socially awkward schoolmate, Ken Takakura, by standing up to his bullies. Takakura misunderstands her intentions, believing he has made a new friend who shares his obsession with aliens and UFOs. However, Momo's own eccentric occult beliefs lie in the supernatural realm; she thinks aliens do not exist. A rivalry quickly brews as each becomes determined to prove the other wrong. Despite their initial clash over their opposing beliefs, Momo and Takakura form an unexpected but intimate friendship, a bond forged in a series of supernatural battles and bizarre encounters with urban legends and...",
+          "imdb_score": 8.2,
+          "imdb_url": "https://www.imdb.com/title/tt33343397/",
+          "match_confidence": 0.85,
+          "status_verified": false,
+          "trailer_verified": false
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1584/143719l.jpg",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Shounen",
+          "Supernatural"
+        ],
+        "is_adult": false
+      }
     }
   },
   "aliases": {
@@ -4062,7 +4256,7 @@
     "anime:アオアシ 第 期第 クール": "anime:65766",
     "anime:劇場版 ダンダダン": "anime:65794",
     "anime:劇場版 僕のヒーローアカデミア （仮）": "anime:65786",
-    "anime::": "anime:61140",
+    "anime::": "anime:62580",
     "anime:ラスボス少女アカリ ～ワタシより強いやつに会いに現代に行く～": "anime:65785",
     "anime:星旅少年": "anime:65778",
     "anime:窓 ( )": "anime:65775",
@@ -4116,7 +4310,7 @@
     "manga:えぶりでいホスト": "manga:177140",
     "anime:結界師の一輪華": "anime:62311",
     "anime:魔法使いの夜": "anime:50668",
-    "anime:!": "anime:57821",
+    "anime:!": "anime:31485",
     "anime:わんぱく！刀剣乱舞": "anime:57821",
     "anime:☆ ☆": "anime:392",
     "anime:幽☆遊☆白書": "anime:392",
@@ -4134,7 +4328,7 @@
     "anime:! !!!!! //": "anime:61324",
     "manga:'": "manga:140890",
     "anime:½": "anime:1007",
-    "manga::": "manga:1631",
+    "manga::": "manga:149807",
     "anime:, !": "anime:63409",
     "anime:, .": "anime:63409",
     "manga:- -": "manga:152505",
@@ -4142,7 +4336,8 @@
     "anime:# '": "anime:62524",
     "anime:#": "anime:62524",
     "anime:' :": "anime:62289",
-    "anime:.": "anime:62289"
+    "anime:.": "anime:62289",
+    "anime:- : -": "anime:62580"
   },
   "misses": {
     "manga:’": 1797865313,
@@ -4164,6 +4359,7 @@
     "anime:' .": 1797922362,
     "anime:: $ .": 1797922365,
     "anime:: ?": 1797922365,
-    "anime:.: , \" \" , , ? - -": 1797963813
+    "anime:.: , \" \" , , ? - -": 1797963813,
+    "anime:?": 1797975275
   }
 }
