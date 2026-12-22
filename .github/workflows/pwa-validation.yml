@@ -43,7 +43,6 @@ jobs:
           python tests/validate_pwa.py
           python tests/validate_performance.py
           python scraper/generate_seo_pages.py
-          python tests/test_seo_pages.py
           node --check public/sw.js
           node --check public/js/app.js
           python -m json.tool public/manifest.json > /dev/null
@@ -53,6 +52,9 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install playwright pytest pytest-timeout
           python -m playwright install --with-deps chromium
+
+      - name: Run SEO generator unit tests
+        run: pytest -vv tests/test_seo_pages.py
 
       - name: Start local preview server
         run: |
