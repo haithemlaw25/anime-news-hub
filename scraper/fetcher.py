@@ -303,22 +303,46 @@ def _is_generic_or_missing_summary(summary: str | None, title: str = "") -> bool
     return False
 
 
-def _is_public_http_url(url: str) -> bool:
-    # Validate that URL uses http/https and resolves only to public IP addresses (SSRF guard).
+MAX_HTTP_REDIRECTS = 5
+MAX_RSS_RESPONSE_BYTES = 8 * 1024 * 1024
+MAX_OG_RESPONSE_BYTES = 64 * 1024
+_REDIRECT_STATUSES = frozenset({301, 302, 303, 307, 308})
+
+
+def _is_global_ip(value: str) -> bool:
+    """Return True only for globally routable IPv4/IPv6 addresses."""
     import ipaddress
-    import socket
-    from urllib.parse import urlparse
 
     try:
-        parsed = urlparse(url)
-    except Exception:
+        address = ipaddress.ip_address(value)
+    except ValueError:
         return False
+    # Treat IPv4-mapped IPv6 exactly like the embedded IPv4 address.
+    if isinstance(address, ipaddress.IPv6Address) and address.ipv4_mapped is not None:
+        address = address.ipv4_mapped
+    return bool(address.is_global)
 
-    if parsed.scheme.lower() not in ("http", "https") or not parsed.hostname:
-        return False
 
-    hostname = parsed.hostname.strip().lower().rstrip(".")
-    if not hostname:
+def _is_public_http_url(url: str) -> bool:
+    """Validate HTTP(S) URL, permitted port, and every resolved DNS address."""
+    import ipaddress
+    import socket
+    from urllib.parse import urlsplit
+
+    try:
+        parsed = urlsplit(str(url))
+        scheme = parsed.scheme.lower()
+        if scheme not in ("http", "https") or not parsed.hostname:
+            return False
+        if parsed.username is not None or parsed.password is not None:
+            return False
+        hostname = parsed.hostname.strip().lower().rstrip(".")
+        if not hostname or "%" in hostname:
+            return False
+        port = parsed.port or (443 if scheme == "https" else 80)
+        if port not in (80, 443):
+            return False
+    except (TypeError, ValueError):
         return False
 
     blocked_exact = {"localhost", "ip6-localhost", "ip6-loopback"}
@@ -326,46 +350,107 @@ def _is_public_http_url(url: str) -> bool:
     if hostname in blocked_exact or hostname.endswith(blocked_suffixes):
         return False
 
-    def _is_safe_ip(ip_obj) -> bool:
-        return not (
-            ip_obj.is_private
-            or ip_obj.is_loopback
-            or ip_obj.is_link_local
-            or ip_obj.is_multicast
-            or ip_obj.is_reserved
-            or ip_obj.is_unspecified
-        )
-
-    # Direct IP literal check
     try:
-        ip_obj = ipaddress.ip_address(hostname)
-        return _is_safe_ip(ip_obj)
+        literal = ipaddress.ip_address(hostname)
     except ValueError:
-        pass
+        literal = None
+    if literal is not None:
+        return _is_global_ip(str(literal))
 
-    # DNS resolution check for all returned records
+    # Fail closed if DNS fails, returns no records, or ANY answer is non-public.
     try:
-        port = parsed.port or (443 if parsed.scheme.lower() == "https" else 80)
         infos = socket.getaddrinfo(hostname, port, type=socket.SOCK_STREAM)
-    except Exception:
+    except (OSError, socket.gaierror, UnicodeError):
         return False
-
     if not infos:
         return False
 
+    seen = set()
     for info in infos:
-        sockaddr = info[4]
-        if not sockaddr:
-            return False
-        ip_str = sockaddr[0]
         try:
-            ip_obj = ipaddress.ip_address(ip_str)
-        except ValueError:
+            sockaddr = info[4]
+            if not sockaddr or not _is_global_ip(sockaddr[0]):
+                return False
+            address = ipaddress.ip_address(sockaddr[0])
+            if isinstance(address, ipaddress.IPv6Address) and address.ipv4_mapped is not None:
+                address = address.ipv4_mapped
+            seen.add(str(address))
+        except (IndexError, TypeError, ValueError):
             return False
-        if not _is_safe_ip(ip_obj):
-            return False
+    return bool(seen)
 
-    return True
+
+def _request_with_safe_redirects(
+    session: requests.Session,
+    url: str,
+    *,
+    headers: dict[str, str] | None = None,
+    timeout: int | tuple[float, float] = REQUEST_TIMEOUT,
+    max_redirects: int = MAX_HTTP_REDIRECTS,
+) -> tuple[requests.Response | None, str]:
+    """GET a public HTTP(S) URL, validating every hop and closing redirect responses."""
+    current_url = url
+    redirects = 0
+    while True:
+        if not _is_public_http_url(current_url):
+            return None, current_url
+        response = None
+        try:
+            response = session.get(
+                current_url,
+                headers=headers,
+                timeout=timeout,
+                stream=True,
+                allow_redirects=False,
+            )
+            if response.status_code not in _REDIRECT_STATUSES:
+                return response, current_url
+            location = (response.headers.get("Location") or "").strip()
+            if not location or redirects >= max_redirects:
+                return None, current_url
+            next_url = urljoin(current_url, location)
+        except requests.RequestException:
+            if response is not None:
+                response.close()
+            raise
+        except Exception:
+            if response is not None:
+                response.close()
+            raise
+        finally:
+            # Redirect responses are never handed to the caller.
+            if response is not None and response.status_code in _REDIRECT_STATUSES:
+                response.close()
+        current_url = next_url
+        redirects += 1
+
+
+def _read_limited_response(response: requests.Response, max_bytes: int) -> bytes:
+    """Read a streamed response with a hard cap on decoded bytes."""
+    declared = response.headers.get("Content-Length")
+    if declared:
+        try:
+            if int(declared) > max_bytes:
+                raise ValueError(f"Response exceeds {max_bytes} byte limit")
+        except (TypeError, ValueError) as exc:
+            if isinstance(exc, ValueError) and "exceeds" in str(exc):
+                raise
+    chunks: list[bytes] = []
+    total = 0
+    for chunk in response.iter_content(chunk_size=64 * 1024):
+        if not chunk:
+            continue
+        total += len(chunk)
+        if total > max_bytes:
+            raise ValueError(f"Response exceeds {max_bytes} byte limit")
+        chunks.append(chunk)
+    return b"".join(chunks)
+
+
+def _is_safe_rss_xml(content: bytes) -> bool:
+    """Reject DTD/entity declarations before feedparser sees untrusted XML."""
+    upper = content.upper()
+    return b"<!DOCTYPE" not in upper and b"<!ENTITY" not in upper
 
 
 def _build_og_session() -> requests.Session:
@@ -385,68 +470,33 @@ def fetch_og_metadata(
     need_image: bool = True,
     need_description: bool = False,
 ) -> tuple[str | None, str | None]:
-    """Fetch og:image and/or og:description with timeout<=4s, no retry, max 64KB read, and 403/429 host blocking."""
+    """Fetch OG metadata with SSRF-safe redirects, bounded reads, and guaranteed close."""
     if not need_image and not need_description:
         return None, None
-    host = urlparse(article_url).netloc.lower()
+    try:
+        host = urlparse(article_url).netloc.lower()
+    except ValueError:
+        return None, None
     if host:
         with _BLOCKED_OG_LOCK:
             if host in _BLOCKED_OG_HOSTS:
                 return None, None
-    from urllib.parse import urljoin
 
-    current_url = article_url
-    max_redirects = 5
     response = None
     try:
-        for _ in range(max_redirects + 1):
-            if not _is_public_http_url(current_url):
-                return None, None
-            current_host = urlparse(current_url).netloc.lower()
-            if current_host:
-                with _BLOCKED_OG_LOCK:
-                    if current_host in _BLOCKED_OG_HOSTS:
-                        return None, None
-            response = session.get(
-                current_url,
-                headers=HEADERS,
-                timeout=(3.0, 4.0),
-                stream=True,
-                allow_redirects=False,
-            )
-            if response.status_code in (403, 429):
-                if current_host:
-                    with _BLOCKED_OG_LOCK:
-                        _BLOCKED_OG_HOSTS.add(current_host)
-                response.close()
-                return None, None
-            if response.status_code in (301, 302, 303, 307, 308):
-                location = (response.headers.get("Location") or "").strip()
-                response.close()
-                response = None
-                if not location:
-                    return None, None
-                current_url = urljoin(current_url, location)
-                continue
-            break
-        else:
-            if response is not None:
-                response.close()
-            return None, None
-
+        response, final_url = _request_with_safe_redirects(
+            session, article_url, headers=HEADERS, timeout=(3.0, 4.0)
+        )
         if response is None:
             return None, None
+        current_host = urlparse(final_url).netloc.lower()
+        if response.status_code in (403, 429):
+            if current_host:
+                with _BLOCKED_OG_LOCK:
+                    _BLOCKED_OG_HOSTS.add(current_host)
+            return None, None
         response.raise_for_status()
-        content = b""
-        for chunk in response.iter_content(chunk_size=8192):
-            if not chunk:
-                continue
-            remaining = 65536 - len(content)
-            if remaining <= 0:
-                break
-            content += chunk[:remaining]
-            if len(content) >= 65536:
-                break
+        content = _read_limited_response(response, MAX_OG_RESPONSE_BYTES)
         soup = BeautifulSoup(content, "html.parser")
         img_out: str | None = None
         desc_out: str | None = None
@@ -459,7 +509,7 @@ def fetch_og_metadata(
             ):
                 meta = soup.find("meta", attrs={attr_key: re.compile(rf"^{re.escape(attr_val)}$", re.I)})
                 if meta and meta.get("content"):
-                    resolved = urljoin(article_url, str(meta["content"]).strip())
+                    resolved = urljoin(final_url, str(meta["content"]).strip())
                     if is_valid_image_url(resolved):
                         img_out = resolved
                         break
@@ -480,7 +530,10 @@ def fetch_og_metadata(
         return img_out, desc_out
     except Exception as exc:
         logger.debug("Could not extract OG metadata from %s: %s", article_url, exc)
-    return None, None
+        return None, None
+    finally:
+        if response is not None:
+            response.close()
 
 
 def fetch_og_image(session: requests.Session, article_url: str) -> str | None:
@@ -2219,19 +2272,37 @@ def fetch_rss_with_timeout(
     category: str = "anime",
     timeout: int = REQUEST_TIMEOUT,
 ) -> list[dict[str, Any]]:
+    response = None
     try:
         req_headers = dict(HEADERS)
-        if "reddit.com" in feed_url:
+        if "reddit.com" in feed_url.lower():
             req_headers["User-Agent"] = "anime-news-hub/2.0 (by /u/otakunews_aggregator)"
-        response = session.get(feed_url, headers=req_headers, timeout=timeout)
+        response, final_url = _request_with_safe_redirects(
+            session,
+            feed_url,
+            headers=req_headers,
+            timeout=timeout,
+            max_redirects=MAX_HTTP_REDIRECTS,
+        )
+        if response is None:
+            logger.warning("Rejected unsafe URL or redirect chain for %s", source_name)
+            return []
         response.raise_for_status()
-        return parse_rss_content(response.content, source_name, category=category)
+        content = _read_limited_response(response, MAX_RSS_RESPONSE_BYTES)
+        if not _is_safe_rss_xml(content):
+            logger.warning("Rejected RSS XML containing DTD/entity declarations from %s", source_name)
+            return []
+        return parse_rss_content(content, source_name, category=category)
     except requests.Timeout:
         logger.warning("Timeout fetching %s from %s after %ds", source_name, feed_url, timeout)
         return []
-    except requests.RequestException as exc:
+    except (requests.RequestException, ValueError) as exc:
         logger.warning("Request error for %s (%s): %s", source_name, feed_url, exc)
         return []
+    finally:
+        if response is not None:
+            response.close()
+
 
 
 def _parse_rss_url(
