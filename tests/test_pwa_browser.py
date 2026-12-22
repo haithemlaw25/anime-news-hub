@@ -127,7 +127,7 @@ def test_core_feed_search_filters_and_bookmarks():
             timeout=10_000,
         )
 
-        page.locator(".otaku-sub-toggle").click()
+        page.locator('button[aria-controls="otakuSubCategories"]').click()
         page.locator('[data-sb-category="anime"]').click()
         page.wait_for_function(
             "() => document.querySelectorAll('#news-grid .news-card').length > 0",
@@ -151,11 +151,116 @@ def test_core_feed_search_filters_and_bookmarks():
             "() => JSON.parse(localStorage.getItem('otaku_bookmarks_v1') || '[]').length"
         )
         assert saved_count == 1, saved_count
-        bookmark.click()
+
+        page.locator("#open-saved-page-btn").click()
+        assert page.locator("#saved-view").is_visible()
+        page.wait_for_function(
+            "() => document.querySelectorAll('#saved-grid .news-card').length === 1",
+            timeout=10_000,
+        )
+        assert page.locator("#saved-grid .card-title").first.inner_text() == first_title
+
+        page.locator("#saved-back-btn").click()
+        assert page.locator("#feed-view").is_visible()
+        page.locator("#news-grid .card-bookmark-btn").first.click()
         saved_count = page.evaluate(
             "() => JSON.parse(localStorage.getItem('otaku_bookmarks_v1') || '[]').length"
         )
         assert saved_count == 0, saved_count
+
+        context.close()
+        browser.close()
+
+
+
+def test_monthly_archive_search_loads_older_articles():
+    with sync_playwright() as playwright:
+        browser = playwright.chromium.launch()
+        context = browser.new_context(service_workers="block")
+        page = context.new_page()
+        page.goto(BASE_URL, wait_until="domcontentloaded")
+
+        page.wait_for_function(
+            "() => document.querySelectorAll('#news-grid .news-card').length >= 24",
+            timeout=20_000,
+        )
+        page.locator("#oz-search-toggle").uncheck()
+        page.locator("#oz-search-input").fill("Umineko When They Cry")
+
+        page.wait_for_function(
+            """() => {
+              const banner = document.getElementById('archive-banner');
+              const text = document.getElementById('archive-banner-text')?.textContent || '';
+              const cards = [...document.querySelectorAll('#news-grid .card-title')];
+              return banner && !banner.hidden &&
+                text.includes('تم تحميل نتائج إضافية') &&
+                cards.some(card => card.textContent.includes('Umineko'));
+            }""",
+            timeout=20_000,
+        )
+        assert page.locator("#news-grid .card-title").filter(
+            has_text="Umineko"
+        ).count() > 0
+
+        context.close()
+        browser.close()
+
+
+def test_manual_refresh_fetches_latest_without_timestamp_query():
+    with sync_playwright() as playwright:
+        browser = playwright.chromium.launch()
+        context = browser.new_context(service_workers="block")
+        page = context.new_page()
+        page.goto(BASE_URL, wait_until="domcontentloaded")
+
+        page.wait_for_function(
+            """() => {
+              const status = document.getElementById('feed-sync-state');
+              return status && (status.textContent.includes('محدث') ||
+                status.textContent.toLowerCase().includes('synced'));
+            }""",
+            timeout=20_000,
+        )
+
+        latest = page.evaluate(
+            "() => fetch('/data/latest.json').then(response => response.json())"
+        )
+        fresh_article = dict(latest["articles"][0])
+        fresh_article.update({
+            "id": "manual-refresh-regression-20261222",
+            "title": "Manual Refresh Regression Article",
+            "title_ar": "اختبار وصول خبر جديد عبر التحديث اليدوي",
+            "summary": "Synthetic browser-test article used only to verify manual refresh.",
+            "summary_ar": "خبر تجريبي للتحقق من زر التحديث اليدوي.",
+            "published_at": "2026-12-22T23:59:00Z",
+        })
+        refreshed_payload = dict(latest)
+        refreshed_payload["last_updated"] = "2026-12-22T23:59:59Z"
+        refreshed_payload["articles"] = [fresh_article] + latest["articles"]
+        refreshed_payload["count"] = len(refreshed_payload["articles"])
+
+        intercepted_urls = []
+
+        async def fulfill_latest(route):
+            intercepted_urls.append(route.request.url)
+            await route.fulfill(
+                status=200,
+                content_type="application/json",
+                body=__import__("json").dumps(refreshed_payload, ensure_ascii=False),
+            )
+
+        page.route("**/data/latest.json", fulfill_latest)
+        page.locator('button[aria-controls="otakuSubSettings"]').click()
+        page.locator("#refresh-feed-btn").click()
+
+        page.wait_for_function(
+            """() => [...document.querySelectorAll('#news-grid .card-title')]
+              .some(card => card.textContent.includes('اختبار وصول خبر جديد'))""",
+            timeout=15_000,
+        )
+        assert len(intercepted_urls) == 1, intercepted_urls
+        assert all("?" not in url for url in intercepted_urls), intercepted_urls
+        assert page.locator("#refresh-feed-btn").is_enabled()
 
         context.close()
         browser.close()
