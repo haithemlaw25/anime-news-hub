@@ -41,7 +41,7 @@ except ImportError:
 logger = logging.getLogger("anime_news_fetcher")
 
 _MONTH_PATTERN = re.compile(r"^\d{4}-\d{2}$")
-_LATEST_MAX_BYTES = 30 * 1024
+_LATEST_MAX_BYTES = 90 * 1024
 _SUMMARY_MAX_LEN = 800
 _SOURCE_SUFFIX_RE = re.compile(r"\s+[-|–—]\s+[^-|–—]{2,45}$")
 _BOILERPLATE_RE = re.compile(
@@ -422,25 +422,6 @@ def _fit_latest_under_budget(
     payload = {"last_updated": last_updated, "count": len(items), "articles": items}
     encoded_len = len(json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
 
-    # Second pass: trim summaries to 140 chars only if still over budget
-    if encoded_len > max_bytes:
-        for item in items:
-            for field in ("summary", "summary_ar"):
-                val = item.get(field) or ""
-                if len(val) > 140:
-                    item[field] = val[:137].rstrip() + "..."
-        payload = {"last_updated": last_updated, "count": len(items), "articles": items}
-        encoded_len = len(json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
-
-    # Third pass: trim summaries further to 90 chars if still over budget
-    if encoded_len > max_bytes:
-        for item in items:
-            for field in ("summary", "summary_ar"):
-                val = item.get(field) or ""
-                if len(val) > 90:
-                    item[field] = val[:87].rstrip() + "..."
-        payload = {"last_updated": last_updated, "count": len(items), "articles": items}
-        encoded_len = len(json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
 
     # Final pass: drop oldest trailing items from latest.json until under max_bytes (feed.json keeps all)
     while encoded_len > max_bytes and len(items) > 1:
