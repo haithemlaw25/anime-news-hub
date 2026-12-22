@@ -22,10 +22,14 @@ def main() -> None:
     check("'/firebase-config.js'" in SW, "Firebase configuration is included in the app shell")
     check("Promise.allSettled(" in SW and "cache.add(url)" in SW,
           "optional shell assets do not make installation fail as a group")
-    check("await cache.put(request, response.clone())" in SW,
-          "cache writes are awaited")
+    check("await cache.put(cacheKey, response.clone())" in SW,
+          "network-first cache writes use a normalized key and are awaited")
+    check("url.searchParams.delete('t')" in SW,
+          "feed timestamp parameters do not create duplicate cache entries")
     check("event.waitUntil(networkPromise.then" in SW,
           "stale-while-revalidate refresh is kept alive")
+    check("const networkPromise = fetch(request)" in SW,
+          "network fetch is independent of Cache Storage availability")
     check("return offlineResponse();" in SW and "status: 503" in SW,
           "offline misses return a valid HTTP response")
     check("navigator.serviceWorker.register('/sw.js').catch((error)" in APP,
