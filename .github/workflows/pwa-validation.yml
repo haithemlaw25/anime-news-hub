@@ -1,10 +1,12 @@
 name: PWA Validation
+# Phase 3 validates generated SEO output, CSP-safe markup, and direct news navigation.
 
 on:
   push:
     branches:
       - maintenance/phase-1-pwa-validation
       - maintenance/phase-2-performance
+      - maintenance/phase-3-seo
     paths:
       - "public/**"
       - "tests/**"
@@ -41,6 +43,8 @@ jobs:
         run: |
           python tests/validate_pwa.py
           python tests/validate_performance.py
+          python scraper/generate_seo_pages.py
+          test -z "$(git status --porcelain -- public/news/ public/sitemap.xml)"
           node --check public/sw.js
           node --check public/js/app.js
           python -m json.tool public/manifest.json > /dev/null
@@ -50,6 +54,9 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install playwright pytest pytest-timeout
           python -m playwright install --with-deps chromium
+
+      - name: Run SEO generator unit tests
+        run: pytest -vv tests/test_seo_pages.py
 
       - name: Start local preview server
         run: |
