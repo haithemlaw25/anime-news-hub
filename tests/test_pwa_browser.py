@@ -129,7 +129,7 @@ def test_core_feed_search_filters_and_bookmarks():
         category = page.locator("#filter-category").evaluate(
             """select => Array.from(select.options).find(option => {
               if (!option.value || option.value === 'all') return false;
-              const match = option.textContent.match(/\\((\\d+)\\)/);
+              const match = option.textContent.match(/\((\d+)\)/);
               return match && Number(match[1]) > 0;
             })?.value || ''"""
         )
