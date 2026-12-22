@@ -1245,7 +1245,29 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
+      "attempts": 3,
+      "exhausted": true
+    },
+    "al:199337": {
+      "title": "Yaiba: Samurai Legend Season 2",
+      "category": "anime",
+      "anilist_id": 199337,
+      "mal_id": 62580,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "al:216404": {
+      "title": "Aoharu Once More",
+      "category": "anime",
+      "anilist_id": 216404,
+      "mal_id": 64906,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
       "exhausted": false
     }
   }
