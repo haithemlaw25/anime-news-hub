@@ -2134,7 +2134,10 @@
           "mal_url": "https://myanimelist.net/anime/61135",
           "trailer_url": "https://www.youtube.com/watch?v=YxPhhpgovlk",
           "description": "Oriko Fujido, heiress of Fujido Zaibatsu, the world’s largest beverage and vending machine company, was given a town as a present for her 4th birthday. Ever since, Oriko has worked hard to help the town grow with the help of her butler and researcher, Dr. Sebastian. Now, a little over 10 years later, the town is suddenly invaded by an enormous kaiju and the ever boastful Oriko declares she must protect it! To aid her, Dr Sebastian creates an experimental energy drink. Upon drinking it, Oriko grows almost instantly into a skyscraper-sized giant. However, in her zeal to protect the town and battle the kaiju invader, Oriko also unintentionally creates havoc! (Source: HIDIVE)",
-          "description_ar": "حصلت أوريكو فوجيدو، وريثة فوجيدو زايباتسو، أكبر شركة في العالم لآلات بيع المشروبات وآلات البيع، على مدينة كهدية بمناسبة عيد ميلادها الرابع. منذ ذلك الحين، عملت أوريكو بجد لمساعدة المدينة على النمو بمساعدة كبير خدمها والباحث الدكتور سيباستيان. الآن، بعد ما يزيد قليلاً عن 10 سنوات، تم غزو المدينة فجأة بواسطة كايجو هائل وتعلن أوريكو المتفاخرة دائمًا أنها يجب أن تحميها! ولمساعدتها، ابتكر الدكتور سيباستيان مشروب طاقة تجريبيًا. عند شربه، ينمو أوريكو على الفور تقريبًا ليصبح عملاقًا بحجم ناطحة سحاب. ومع ذلك، في حماستها لحماية المدينة ومحاربة غزاة الكايجو، تسبب أوريكو أيضًا الفوضى عن غير قصد! (المصدر: هيديف)"
+          "description_ar": "حصلت أوريكو فوجيدو، وريثة فوجيدو زايباتسو، أكبر شركة في العالم لآلات بيع المشروبات وآلات البيع، على مدينة كهدية بمناسبة عيد ميلادها الرابع. منذ ذلك الحين، عملت أوريكو بجد لمساعدة المدينة على النمو بمساعدة كبير خدمها والباحث الدكتور سيباستيان. الآن، بعد ما يزيد قليلاً عن 10 سنوات، تم غزو المدينة فجأة بواسطة كايجو هائل وتعلن أوريكو المتفاخرة دائمًا أنها يجب أن تحميها! ولمساعدتها، ابتكر الدكتور سيباستيان مشروب طاقة تجريبيًا. عند شربه، ينمو أوريكو على الفور تقريبًا ليصبح عملاقًا بحجم ناطحة سحاب. ومع ذلك، في حماستها لحماية المدينة ومحاربة غزاة الكايجو، تسبب أوريكو أيضًا الفوضى عن غير قصد! (المصدر: هيديف)",
+          "match_confidence": 0.35,
+          "status_verified": false,
+          "trailer_verified": false
         },
         "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187303-WjiSJzIFrNff.jpg",
         "genres": [
@@ -3369,6 +3372,131 @@
         ],
         "is_adult": false
       }
+    },
+    "manga:107562": {
+      "updated_at": 1797922349,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 107562,
+          "title_en": "The Apothecary Diaries",
+          "title_romaji": "Kusuriya no Hitorigoto",
+          "title_native": null,
+          "format": null,
+          "episodes": null,
+          "chapters": 0,
+          "status": "currently_publishing",
+          "score": 87,
+          "mal_score": 8.7,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/manga/3/201154l.jpg",
+          "genres": [
+            "Drama",
+            "Historical",
+            "Medical",
+            "Mystery",
+            "Seinen"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/manga/107562",
+          "trailer_url": null,
+          "description": "In a certain imperial court, it has been a few months since a 17-year-old girl known as Maomao was kidnapped and forced to work as a low-level servant at the emperor's palace. Still, she manages to retain her curious and pragmatic spirit, planning to work until her years of servitude are over. One day, however, she catches wind of the fact that the emperor's two infants have fallen gravely ill. She decides to secretly take action, drawing on her experience as a pharmacist raised in the poor red-light district. Despite Maomao's attempts to remain anonymous, she soon catches the eye of Jinshi, an influential eunuch who recognizes her talents. Maomao soon finds herself in the emperor's..."
+        },
+        "image": "https://cdn.myanimelist.net/images/manga/3/201154l.jpg",
+        "genres": [
+          "Drama",
+          "Historical",
+          "Medical",
+          "Mystery",
+          "Seinen"
+        ],
+        "is_adult": false
+      }
+    },
+    "manga:179026": {
+      "updated_at": 1797922350,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 179026,
+          "title_en": "Monthly Trilemma",
+          "title_romaji": "Gekkan Trilemma",
+          "title_native": null,
+          "format": null,
+          "episodes": null,
+          "chapters": 0,
+          "status": "currently_publishing",
+          "score": null,
+          "mal_score": null,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/manga/4/330411l.jpg",
+          "genres": [
+            "Comedy",
+            "Drama",
+            "Otaku Culture",
+            "Seinen",
+            "Workplace"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/manga/179026",
+          "trailer_url": null,
+          "description": "Yamanoi is a rookie manga editor who works hard every day with his dream in mind, along with his best friend. One day, he learns that the magazine he is assigned to, Monthly Trilemma, is in danger of being discontinued. To help turn it around, he is headhunted by a talented editor whose works have sold over 50 million copies!? A manga about an editor who puts everything on the line to create a manga that sells! (Source: MU)"
+        },
+        "image": "https://cdn.myanimelist.net/images/manga/4/330411l.jpg",
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Otaku Culture",
+          "Seinen",
+          "Workplace"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:40730": {
+      "updated_at": 1797922367,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 40730,
+          "title_en": "Heaven Official's Blessing",
+          "title_romaji": "Tian Guan Cifu",
+          "title_native": null,
+          "format": null,
+          "episodes": 11,
+          "chapters": null,
+          "status": "finished_airing",
+          "score": 84,
+          "mal_score": 8.4,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1319/109301l.jpg",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Drama",
+            "Fantasy",
+            "Historical",
+            "Mythology"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/40730",
+          "trailer_url": null,
+          "description": "The heavens shake, the thunder rumbles, and Xie Lian appears with an apologetic smile—again! Eight hundred years prior, he was a beloved martial god, known as the Crown Prince of Xianle. Now, he ascends to the heavenly realm for the third time, but simply as a pitiful scrap-collecting god with no followers behind him. On his first mission, Xie Lian finds himself alone in the dark moonlit night. There, a gentle man dressed in red guides him through the forest. However, as abruptly as he appeared, the man suddenly dissipates into a swarm of silver butterflies. Xie Lian later learns that this mysterious stranger was none other than Hua Cheng, the Crimson Rain Sought Flower, a Ghost King..."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1319/109301l.jpg",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Drama",
+          "Fantasy",
+          "Historical",
+          "Mythology"
+        ],
+        "is_adult": false
+      }
     }
   },
   "aliases": {
@@ -3442,7 +3570,7 @@
     "anime:ジャイアントお嬢様": "anime:61135",
     "anime:!! : .": "anime:58967",
     "anime:, ?": "anime:64468",
-    "anime:'": "anime:63045",
+    "anime:'": "anime:40730",
     "anime:( )": "anime:59204",
     "anime:: !": "anime:63763",
     "anime:! !!!!! //": "anime:61324",
@@ -3468,6 +3596,9 @@
     "manga:' !": 1797865329,
     "manga:. %": 1797894472,
     "anime:, & -": 1797894473,
-    "anime:!!": 1797894484
+    "anime:!!": 1797894484,
+    "anime:' .": 1797922362,
+    "anime:: $ .": 1797922365,
+    "anime:: ?": 1797922365
   }
 }

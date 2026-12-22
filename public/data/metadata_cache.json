@@ -1209,9 +1209,10 @@
       "anilist_id": 202954,
       "mal_id": 188807,
       "missing": [
+        "description",
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:200927": {
@@ -1219,6 +1220,17 @@
       "category": "anime",
       "anilist_id": 200927,
       "mal_id": 62841,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 2,
+      "exhausted": false
+    },
+    "al:196257": {
+      "title": "Monthly Trilemma",
+      "category": "manga",
+      "anilist_id": 196257,
+      "mal_id": 179026,
       "missing": [
         "mal_score"
       ],
