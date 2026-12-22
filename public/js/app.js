@@ -789,26 +789,45 @@
     return state.lang === 'ar' ? entry.ar : entry.en;
   }
 
+  function normalizeSearchText(value) {
+    if (!value) return '';
+    return String(value)
+      .toLowerCase()
+      .replace(/[\u064B-\u065F\u0670\u0640]/g, '')
+      .replace(/[أإآٱ]/g, 'ا')
+      .replace(/ة/g, 'ه')
+      .replace(/ى/g, 'ي')
+      .replace(/ؤ/g, 'و')
+      .replace(/ئ/g, 'ي')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
   function matchesQuery(article, q) {
-    if (!q) return true;
-    const haystack = [
+    const normQ = normalizeSearchText(q);
+    if (!normQ) return true;
+    const wi = article.work_info && typeof article.work_info === 'object' ? article.work_info : null;
+    const haystack = normalizeSearchText([
       article.title,
       article.title_ar,
       article.summary,
+      article.summary_original,
       article.summary_ar,
       article.source,
       article.category,
       Array.isArray(article.genres) ? article.genres.join(' ') : '',
+      wi ? wi.title_en : '',
+      wi ? wi.title_romaji : '',
+      wi ? wi.title_native : '',
     ]
       .filter(Boolean)
-      .join(' ')
-      .toLowerCase();
+      .join(' '));
 
-    return haystack.includes(q);
+    return haystack.includes(normQ);
   }
 
   function getFilteredArticles() {
-    const q = state.query.trim().toLowerCase();
+    const q = normalizeSearchText(state.query);
     return state.articles.filter((article) => {
       if (state.nsfwMode === 'hide' && isAdultArticle(article)) {
         return false;
