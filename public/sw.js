@@ -23,6 +23,16 @@ function offlineResponse() {
   });
 }
 
+// The feed uses a timestamp query parameter only to bypass intermediary HTTP
+// caches. It is not part of the identity of the underlying JSON resource.
+function cacheKeyForRequest(request) {
+  const url = new URL(request.url);
+  if (url.pathname.startsWith('/data/') && url.pathname.endsWith('.json')) {
+    url.searchParams.delete('t');
+  }
+  return url.href;
+}
+
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE_NAME);
@@ -54,12 +64,13 @@ self.addEventListener('activate', (event) => {
 });
 
 async function networkFirst(request) {
+  const cacheKey = cacheKeyForRequest(request);
   try {
     const response = await fetch(request);
     if (response && response.ok && response.type === 'basic') {
       try {
         const cache = await caches.open(CACHE_NAME);
-        await cache.put(request, response.clone());
+        await cache.put(cacheKey, response.clone());
       } catch {
         // A cache write failure must not discard a successful network response.
       }
@@ -68,7 +79,7 @@ async function networkFirst(request) {
   } catch {
     try {
       const cache = await caches.open(CACHE_NAME);
-      const cached = await cache.match(request);
+      const cached = await cache.match(cacheKey);
       if (cached) return cached;
       if (request.mode === 'navigate') {
         const shell = await cache.match('/index.html');
@@ -82,12 +93,15 @@ async function networkFirst(request) {
 }
 
 function staleWhileRevalidate(request, event) {
-  const cachePromise = caches.open(CACHE_NAME);
-  const cachedPromise = cachePromise.then((cache) => cache.match(request));
-  const networkPromise = cachePromise.then(async (cache) => {
-    const response = await fetch(request);
+  const cachedPromise = caches.open(CACHE_NAME)
+    .then((cache) => cache.match(request));
+
+  // Fetch independently of Cache Storage: a cache-open failure must not block
+  // a perfectly good online response.
+  const networkPromise = fetch(request).then(async (response) => {
     if (response && response.ok && response.type === 'basic') {
       try {
+        const cache = await caches.open(CACHE_NAME);
         await cache.put(request, response.clone());
       } catch {
         // Keep the network response even if storage is unavailable.
