@@ -1,7 +1,7 @@
 """Security regression tests for scraper URL validation and bounded HTTP fetching."""
 
-import ipaddress
 import socket
+from urllib.parse import urlsplit
 from unittest.mock import MagicMock
 
 import pytest
@@ -190,3 +190,33 @@ def test_rss_rejects_streamed_body_over_limit(monkeypatch):
     ) == []
     assert response.close.call_count == 1
     parse.assert_not_called()
+
+
+
+def test_five_redirects_are_allowed_and_sixth_hop_is_requested(monkeypatch):
+    monkeypatch.setattr(fetcher, "_is_public_http_url", lambda url: True)
+    session = MagicMock()
+    redirects = [
+        _redirect(f"https://cdn{i}.example/feed.xml") for i in range(5)
+    ]
+    final = MagicMock()
+    final.status_code = 200
+    final.headers = {}
+    session.get.side_effect = [*redirects, final]
+
+    response, final_url = fetcher._request_with_safe_redirects(
+        session, "https://origin.example/feed.xml", max_redirects=5
+    )
+
+    assert response is final
+    assert final_url == "https://cdn4.example/feed.xml"
+    assert session.get.call_count == 6
+    assert all(item.close.call_count == 1 for item in redirects)
+
+
+def test_configured_rss_sources_use_only_http_s_and_standard_ports():
+    for feed_url, *_ in fetcher.RSS_SOURCES:
+        parsed = urlsplit(feed_url)
+        assert parsed.scheme in {"http", "https"}
+        assert parsed.hostname
+        assert parsed.port in {None, 80, 443}
