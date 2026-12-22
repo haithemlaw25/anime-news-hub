@@ -64,7 +64,7 @@ def make_slug(title: object, article_id: object) -> str:
     base = re.sub(r"[^a-z0-9]+", "-", str(title or "").lower()).strip("-")
     base = re.sub(r"-{2,}", "-", base)[:64].strip("-")
     if not base:
-        base = f"news-{short}"
+        return f"news-{short}"
     return f"{base}-{short}"
 
 
