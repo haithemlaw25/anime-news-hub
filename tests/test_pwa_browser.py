@@ -87,3 +87,81 @@ def test_pwa_install_cache_scope_and_offline_fallback():
 
         context.close()
         browser.close()
+
+
+
+def test_core_feed_search_filters_and_bookmarks():
+    with sync_playwright() as playwright:
+        browser = playwright.chromium.launch()
+        context = browser.new_context(service_workers="allow")
+        page = context.new_page()
+        page.goto(BASE_URL, wait_until="domcontentloaded")
+
+        page.wait_for_function(
+            "() => document.querySelectorAll('#news-grid .news-card').length >= 24",
+            timeout=20_000,
+        )
+        page.wait_for_function(
+            """() => {
+              const status = document.getElementById('feed-sync-state');
+              return status && (status.textContent.includes('محدث') ||
+                status.textContent.toLowerCase().includes('synced'));
+            }""",
+            timeout=20_000,
+        )
+
+        first_title = page.locator("#news-grid .card-title").first.inner_text()
+        query = first_title[:12].strip()
+        assert query
+        page.locator("#oz-search-toggle").uncheck()
+        page.locator("#oz-search-input").fill(query)
+        page.wait_for_function(
+            "() => document.querySelectorAll('#news-grid .news-card').length > 0",
+            timeout=10_000,
+        )
+
+        page.locator("#oz-search-input").fill("")
+        page.wait_for_function(
+            "() => document.querySelectorAll('#news-grid .news-card').length >= 24",
+            timeout=10_000,
+        )
+
+        category = page.locator("#filter-category").evaluate(
+            """select => Array.from(select.options).find(option => {
+              if (!option.value || option.value === 'all') return false;
+              const match = option.textContent.match(/\\((\\d+)\\)/);
+              return match && Number(match[1]) > 0;
+            })?.value || ''"""
+        )
+        assert category, "Expected at least one populated category"
+        page.locator("#filter-category").select_option(category)
+        page.wait_for_function(
+            "() => document.querySelectorAll('#news-grid .news-card').length > 0",
+            timeout=10_000,
+        )
+        page.locator("#filter-category").select_option("all")
+        page.wait_for_function(
+            "() => document.querySelectorAll('#news-grid .news-card').length >= 24",
+            timeout=10_000,
+        )
+
+        page.locator("#load-more-btn").click()
+        page.wait_for_function(
+            "() => document.querySelectorAll('#news-grid .news-card').length > 24",
+            timeout=10_000,
+        )
+
+        bookmark = page.locator("#news-grid .card-bookmark-btn").first
+        bookmark.click()
+        saved_count = page.evaluate(
+            "() => JSON.parse(localStorage.getItem('otaku_bookmarks_v1') || '[]').length"
+        )
+        assert saved_count == 1, saved_count
+        bookmark.click()
+        saved_count = page.evaluate(
+            "() => JSON.parse(localStorage.getItem('otaku_bookmarks_v1') || '[]').length"
+        )
+        assert saved_count == 0, saved_count
+
+        context.close()
+        browser.close()
