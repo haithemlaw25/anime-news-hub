@@ -449,7 +449,8 @@ def _read_limited_response(response: requests.Response, max_bytes: int) -> bytes
 
 def _is_safe_rss_xml(content: bytes) -> bool:
     """Reject DTD/entity declarations before feedparser sees untrusted XML."""
-    upper = content.upper()
+    # Strip interleaved NUL bytes so UTF-16/UTF-32 XML cannot bypass the check.
+    upper = content.replace(b"\\x00", b"").upper()
     return b"<!DOCTYPE" not in upper and b"<!ENTITY" not in upper
 
 
