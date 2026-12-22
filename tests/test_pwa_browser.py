@@ -127,20 +127,14 @@ def test_core_feed_search_filters_and_bookmarks():
             timeout=10_000,
         )
 
-        category = page.locator("#filter-category").evaluate(
-            """select => Array.from(select.options).find(option => {
-              if (!option.value || option.value === 'all') return false;
-              const match = option.textContent.match(/\((\d+)\)/);
-              return match && Number(match[1]) > 0;
-            })?.value || ''"""
-        )
-        assert category, "Expected at least one populated category"
-        page.locator("#filter-category").select_option(category)
+        page.locator("#otakuSidebarToggle").click()
+        page.locator(".otaku-sub-toggle").click()
+        page.locator('[data-sb-category="anime"]').click()
         page.wait_for_function(
             "() => document.querySelectorAll('#news-grid .news-card').length > 0",
             timeout=10_000,
         )
-        page.locator("#filter-category").select_option("all")
+        page.locator('[data-sb-category="all"]').click()
         page.wait_for_function(
             "() => document.querySelectorAll('#news-grid .news-card').length >= 24",
             timeout=10_000,
