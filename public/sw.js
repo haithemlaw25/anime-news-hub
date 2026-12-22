@@ -1,9 +1,11 @@
-const CACHE_NAME = 'otaku-zone-v1';
+const CACHE_PREFIX = 'otaku-zone-';
+const CACHE_NAME = 'otaku-zone-v2';
 
 const APP_SHELL = [
   '/',
   '/index.html',
   '/manifest.json',
+  '/firebase-config.js',
   '/css/style.css',
   '/js/app.js',
   '/assets/favicon-64.png',
@@ -13,58 +15,94 @@ const APP_SHELL = [
   '/assets/logo-light.webp',
 ];
 
+function offlineResponse() {
+  return new Response('Offline and not cached', {
+    status: 503,
+    statusText: 'Service Unavailable',
+    headers: { 'Content-Type': 'text/plain; charset=utf-8' },
+  });
+}
+
 self.addEventListener('install', (event) => {
-  event.waitUntil(
-    caches.open(CACHE_NAME)
-      .then((cache) => cache.addAll(APP_SHELL))
-      .then(() => self.skipWaiting())
-  );
+  event.waitUntil((async () => {
+    const cache = await caches.open(CACHE_NAME);
+    const results = await Promise.allSettled(
+      APP_SHELL.map((url) => cache.add(url))
+    );
+
+    // The HTML shell is essential; optional assets can be fetched later.
+    const shell = await cache.match('/index.html');
+    if (!shell) {
+      const failed = results.findIndex((result) => result.status === 'rejected');
+      throw new Error(`App shell install failed (asset index: ${failed})`);
+    }
+
+    await self.skipWaiting();
+  })());
 });
 
 self.addEventListener('activate', (event) => {
-  event.waitUntil(
-    caches.keys()
-      .then((keys) => Promise.all(
-        keys
-          .filter((key) => key !== CACHE_NAME)
-          .map((key) => caches.delete(key))
-      ))
-      .then(() => self.clients.claim())
-  );
+  event.waitUntil((async () => {
+    const keys = await caches.keys();
+    await Promise.all(
+      keys
+        .filter((key) => key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME)
+        .map((key) => caches.delete(key))
+    );
+    await self.clients.claim();
+  })());
 });
 
 async function networkFirst(request) {
-  const cache = await caches.open(CACHE_NAME);
   try {
     const response = await fetch(request);
     if (response && response.ok && response.type === 'basic') {
-      cache.put(request, response.clone());
+      try {
+        const cache = await caches.open(CACHE_NAME);
+        await cache.put(request, response.clone());
+      } catch {
+        // A cache write failure must not discard a successful network response.
+      }
     }
     return response;
   } catch {
-    const cached = await cache.match(request);
-    if (cached) return cached;
-    if (request.mode === 'navigate') {
-      return cache.match('/index.html');
+    try {
+      const cache = await caches.open(CACHE_NAME);
+      const cached = await cache.match(request);
+      if (cached) return cached;
+      if (request.mode === 'navigate') {
+        const shell = await cache.match('/index.html');
+        if (shell) return shell;
+      }
+    } catch {
+      // Fall through to a clear offline response.
     }
-    throw new Error('Offline and not cached');
+    return offlineResponse();
   }
 }
 
-async function staleWhileRevalidate(request) {
-  const cache = await caches.open(CACHE_NAME);
-  const cached = await cache.match(request);
-
-  const networkPromise = fetch(request)
-    .then((response) => {
-      if (response && response.ok && response.type === 'basic') {
-        cache.put(request, response.clone());
+function staleWhileRevalidate(request, event) {
+  const cachePromise = caches.open(CACHE_NAME);
+  const cachedPromise = cachePromise.then((cache) => cache.match(request));
+  const networkPromise = cachePromise.then(async (cache) => {
+    const response = await fetch(request);
+    if (response && response.ok && response.type === 'basic') {
+      try {
+        await cache.put(request, response.clone());
+      } catch {
+        // Keep the network response even if storage is unavailable.
       }
-      return response;
-    })
-    .catch(() => null);
+    }
+    return response;
+  });
 
-  return cached || (await networkPromise);
+  // Keep the refresh alive even when a cached response is returned immediately.
+  event.waitUntil(networkPromise.then(() => undefined, () => undefined));
+
+  return cachedPromise
+    .then((cached) => cached || networkPromise)
+    .catch(() => networkPromise)
+    .catch(() => offlineResponse());
 }
 
 self.addEventListener('fetch', (event) => {
@@ -80,6 +118,6 @@ self.addEventListener('fetch', (event) => {
   if (isHtml || isData) {
     event.respondWith(networkFirst(request));
   } else {
-    event.respondWith(staleWhileRevalidate(request));
+    event.respondWith(staleWhileRevalidate(request, event));
   }
 });
