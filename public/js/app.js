@@ -2802,6 +2802,13 @@
           ozInput.blur();
         }
       });
+      const ozSearchBox = document.getElementById('oz-search-box');
+      document.addEventListener('click', (e) => {
+        if (!ozToggle.checked && ozSearchBox && !ozSearchBox.contains(e.target)) {
+          ozToggle.checked = true;
+          ozInput.blur();
+        }
+      });
     }
     dom.searchClear?.addEventListener('click', () => {
       dom.searchInput.value = '';
@@ -2991,6 +2998,21 @@
 
     window.addEventListener('hashchange', handleHashRouting);
     window.addEventListener('popstate', handleHashRouting);
+
+    try {
+      if ('scrollRestoration' in window.history) {
+        window.history.scrollRestoration = 'manual';
+      }
+      if (window.location.hash === '#saved') {
+        window.history.replaceState(null, '', `${window.location.pathname}${window.location.search}`);
+      }
+      if (typeof state !== 'undefined' && state.viewMode === 'saved' && typeof closeSavedView === 'function') {
+        closeSavedView({ updateHash: false });
+      }
+      window.scrollTo(0, 0);
+    } catch {
+      // Ignore history API errors in restricted contexts
+    }
     // ========== Otaku Sidebar (RTL/LTR Drawer + Dropdowns) ==========
     const otakuSidebar = document.getElementById('otakuSidebar');
     const otakuSbToggle = document.getElementById('otakuSidebarToggle');
