@@ -2001,6 +2001,16 @@ def resolve_official_metadata(cached_posters: dict[str, str], items: list[dict[s
     return new_assignments
 
 
+def _is_safe_http_url(url: str) -> bool:
+    """Allow only absolute http/https URLs with a non-empty host."""
+    from urllib.parse import urlparse
+    try:
+        parsed = urlparse(url)
+    except Exception:
+        return False
+    return parsed.scheme.lower() in ("http", "https") and bool(parsed.netloc)
+
+
 def parse_rss_content(
     content: bytes,
     source_name: str,
@@ -2014,7 +2024,7 @@ def parse_rss_content(
     for entry in parsed.entries:
         url = (entry.get("link") or "").strip()
         title_original = clean_text(entry.get("title") or "")
-        if not url or not title_original:
+        if not url or not title_original or not _is_safe_http_url(url):
             continue
 
         raw_summary = entry.get("summary") or ""

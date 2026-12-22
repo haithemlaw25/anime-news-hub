@@ -2126,10 +2126,22 @@
       dom.modalSummary.replaceChildren(pFrag);
     }
 
+    let safeExternalUrl = '';
     if (article.url) {
-      dom.modalExternalLink.href = article.url;
+      try {
+        const parsedUrl = new URL(article.url);
+        if (parsedUrl.protocol === 'http:' || parsedUrl.protocol === 'https:') {
+          safeExternalUrl = parsedUrl.href;
+        }
+      } catch (_) {
+        safeExternalUrl = '';
+      }
+    }
+    if (safeExternalUrl) {
+      dom.modalExternalLink.href = safeExternalUrl;
       dom.modalExternalLink.hidden = false;
     } else {
+      dom.modalExternalLink.removeAttribute('href');
       dom.modalExternalLink.hidden = true;
     }
 
