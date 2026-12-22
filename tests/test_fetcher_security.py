@@ -115,7 +115,8 @@ def test_redirect_to_private_destination_is_rejected_before_request(monkeypatch)
         lambda url: "127.0.0.1" not in url,
     )
     session = MagicMock()
-    session.get.side_effect = [_redirect("http://127.0.0.1/admin")]
+    redirect = _redirect("http://127.0.0.1/admin")
+    session.get.side_effect = [redirect]
 
     response, _ = fetcher._request_with_safe_redirects(
         session, "https://origin.example/feed.xml"
@@ -123,7 +124,7 @@ def test_redirect_to_private_destination_is_rejected_before_request(monkeypatch)
 
     assert response is None
     assert session.get.call_count == 1
-    assert session.get.return_value.close.call_count == 0
+    assert redirect.close.call_count == 1
 
 
 def test_rss_response_has_independent_eight_mb_limit(monkeypatch):
@@ -169,3 +170,23 @@ def test_rss_fetch_passes_normal_feed_and_closes_response(monkeypatch):
     assert result == expected
     parse.assert_called_once()
     assert response.close.call_count == 1
+
+ 
+def test_rss_rejects_streamed_body_over_limit(monkeypatch):
+    response = MagicMock()
+    response.status_code = 200
+    response.headers = {}
+    response.iter_content.return_value = [
+        b"x" * (fetcher.MAX_RSS_RESPONSE_BYTES + 1)
+    ]
+    monkeypatch.setattr(
+        fetcher, "_request_with_safe_redirects", lambda *a, **k: (response, "https://feed.example/rss")
+    )
+    parse = MagicMock()
+    monkeypatch.setattr(fetcher, "parse_rss_content", parse)
+
+    assert fetcher.fetch_rss_with_timeout(
+        MagicMock(), "https://feed.example/rss", "Example"
+    ) == []
+    assert response.close.call_count == 1
+    parse.assert_not_called()
