@@ -2196,7 +2196,7 @@
     if (state.archiveIndex) return state.archiveIndex;
     if (state.archiveIndexPromise) return state.archiveIndexPromise;
 
-    state.archiveIndexPromise = fetch('data/archive-index.json', { cache: 'no-store' })
+    state.archiveIndexPromise = fetch('data/archive-index.json', { cache: 'no-cache' })
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         return res.json();
@@ -2696,13 +2696,12 @@
     if (labelSpan) labelSpan.textContent = t('refreshing_feed');
     dom.feedSyncState.textContent = t('syncing_bg');
 
-    const ts = Date.now();
     let anySuccess = false;
 
     try {
       const [latestRes, feedRes] = await Promise.allSettled([
-        fetch(`data/latest.json?t=${ts}`, { cache: 'no-store' }),
-        fetch(`data/feed.json?t=${ts}`, { cache: 'no-store' }),
+        fetch('data/latest.json', { cache: 'no-cache' }),
+        fetch('data/feed.json', { cache: 'no-cache' }),
       ]);
 
       for (const res of [latestRes, feedRes]) {
@@ -3114,7 +3113,7 @@
 
     // Stage 1: Immediate latest.json render
     try {
-      const latestRes = await fetch('data/latest.json', { cache: 'no-store' });
+      const latestRes = await fetch('data/latest.json', { cache: 'no-cache' });
       if (latestRes.ok) {
         const latestData = await latestRes.json();
         if (latestData.last_updated) {
@@ -3135,7 +3134,7 @@
     // Stage 2: Silent background fetch of feed.json
     dom.feedSyncState.textContent = t('syncing_bg');
     try {
-      const feedRes = await fetch('data/feed.json', { cache: 'no-store' });
+      const feedRes = await fetch('data/feed.json', { cache: 'no-cache' });
       if (!feedRes.ok) throw new Error(`HTTP ${feedRes.status}`);
       const feedData = await feedRes.json();
 
@@ -3255,6 +3254,9 @@
 
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/sw.js').catch(() => {});
+    navigator.serviceWorker.register('/sw.js').catch((error) => {
+      const reason = error && error.name ? error.name : 'UnknownError';
+      console.warn('[PWA] Service worker registration failed:', reason);
+    });
   });
 }

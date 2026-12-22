@@ -1,0 +1,70 @@
+name: PWA Validation
+
+on:
+  push:
+    branches:
+      - maintenance/phase-1-pwa-validation
+      - maintenance/phase-2-performance
+    paths:
+      - "public/**"
+      - "tests/**"
+      - ".github/workflows/pwa-validation.yml"
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "public/**"
+      - "tests/**"
+      - ".github/workflows/pwa-validation.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pwa-validation-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  pwa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      - name: Validate source and performance rules
+        run: |
+          python tests/validate_pwa.py
+          python tests/validate_performance.py
+          node --check public/sw.js
+          node --check public/js/app.js
+          python -m json.tool public/manifest.json > /dev/null
+
+      - name: Install browser test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install playwright pytest pytest-timeout
+          python -m playwright install --with-deps chromium
+
+      - name: Start local preview server
+        run: |
+          python -m http.server 4173 --directory public > /tmp/otaku-pwa-server.log 2>&1 &
+          for attempt in $(seq 1 20); do
+            if curl --fail http://127.0.0.1:4173/ > /dev/null; then
+              exit 0
+            fi
+            sleep 1
+          done
+          cat /tmp/otaku-pwa-server.log
+          exit 1
+
+      - name: Test install, cache scope, and offline behavior
+        env:
+          PWA_BASE_URL: http://127.0.0.1:4173
+        timeout-minutes: 8
+        run: pytest -vv -s --timeout=90 --timeout-method=thread tests/test_pwa_browser.py
