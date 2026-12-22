@@ -79,7 +79,7 @@ def test_generator_caps_pages_removes_stale_and_is_deterministic(tmp_path):
     assert 'rel="canonical"' in page_text
     assert 'type="application/ld+json"' in page_text
     assert 'rel="noopener noreferrer"' in page_text
-    assert 'href="/" class="home-link"' in page_text
+    assert 'class="home-link" href="/"' in page_text
     assert "onclick=" not in page_text.lower()
     assert "<script>" not in page_text.lower()
 
