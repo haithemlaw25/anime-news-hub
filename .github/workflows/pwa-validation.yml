@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - maintenance/phase-1-pwa-validation
+      - maintenance/phase-2-performance
     paths:
       - "public/**"
       - "tests/**"
@@ -36,9 +37,10 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Validate PWA source
+      - name: Validate source and performance rules
         run: |
           python tests/validate_pwa.py
+          python tests/validate_performance.py
           node --check public/sw.js
           node --check public/js/app.js
           python -m json.tool public/manifest.json > /dev/null
