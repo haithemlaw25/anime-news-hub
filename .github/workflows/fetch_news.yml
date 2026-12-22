@@ -42,6 +42,9 @@ jobs:
           MAL_CLIENT_ID: ${{ secrets.MAL_CLIENT_ID }}
         run: python scraper/fetcher.py
 
+      - name: Validate data and security checks
+        run: python tests/validate_data.py
+
       - name: Configure Git and push updated data files
         run: |
           git config user.name "github-actions[bot]"
