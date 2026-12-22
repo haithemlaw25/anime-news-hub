@@ -1212,8 +1212,8 @@
         "description",
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:200927": {
       "title": "The Apothecary Diaries Season 3 Part 2",
@@ -1223,14 +1223,25 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:196257": {
       "title": "Monthly Trilemma",
       "category": "manga",
       "anilist_id": 196257,
       "mal_id": 179026,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 2,
+      "exhausted": false
+    },
+    "al:205374": {
+      "title": "The Crow",
+      "category": "donghua",
+      "anilist_id": 205374,
+      "mal_id": 62702,
       "missing": [
         "mal_score"
       ],

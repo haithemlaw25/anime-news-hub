@@ -1563,7 +1563,7 @@
           "trailer_url": null,
           "description": "A girl who is troubled by her voice that doesn't match her appearance, and a girl who feels she has reached her limits in songwriting. The story of two young musicians. (Source: Ichijinsha, translated)",
           "description_ar": "فتاة تُعاني من عدم تطابق صوتها مع مظهرها الخارجي، وأخرى تشعر بأنها وصلت إلى حدودها القصوى في كتابة الأغاني. قصة موسيقيتين شابتين. (المصدر: إيتشي جينشا، مترجم)",
-          "match_confidence": 0.17,
+          "match_confidence": 0.29,
           "status_verified": false,
           "trailer_verified": false
         },
@@ -2491,7 +2491,10 @@
           "anilist_url": null,
           "mal_url": "https://myanimelist.net/anime/62844",
           "trailer_url": null,
-          "description": "Original Kusuriya no Hitorigoto movie."
+          "description": "Original Kusuriya no Hitorigoto movie.",
+          "match_confidence": 0.44,
+          "status_verified": false,
+          "trailer_verified": false
         },
         "image": "https://cdn.myanimelist.net/images/anime/1751/160650l.jpg",
         "genres": [
@@ -3497,6 +3500,409 @@
         ],
         "is_adult": false
       }
+    },
+    "manga:152505": {
+      "updated_at": 1797955138,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 152505,
+          "title_en": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+          "title_romaji": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+          "title_native": null,
+          "format": null,
+          "episodes": null,
+          "chapters": 0,
+          "status": "currently_publishing",
+          "score": 63,
+          "mal_score": 6.3,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/manga/2/270081l.jpg",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Comedy",
+            "Fantasy",
+            "Shounen"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/manga/152505",
+          "trailer_url": null,
+          "description": "Rein the Enchanter is a support mage with the ability to enhance weapons and armor. But when he gets fired from his guild for the simple reason that he's already enchanted everything they own, he decides to take the power back into his own hands—literally! Rein recalls every enchantment he ever put on his guildmates' gear, retrieving the bonus points for himself. But does he really not have anything better to enchant with them than some Plain Clothes and a Copper Sword...? Come along on a cheat-tier journey from the most common of common origins! (Source: Kodansha)"
+        },
+        "image": "https://cdn.myanimelist.net/images/manga/2/270081l.jpg",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Comedy",
+          "Fantasy",
+          "Shounen"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:63098": {
+      "updated_at": 1797955138,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 63098,
+          "title_en": "Psyren",
+          "title_romaji": "Psyren",
+          "title_native": null,
+          "format": null,
+          "episodes": 10,
+          "chapters": null,
+          "status": "currently_airing",
+          "score": 66,
+          "mal_score": 6.6,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1000/160405l.jpg",
+          "genres": [
+            "Action",
+            "High Stakes Game",
+            "Shounen",
+            "Supernatural",
+            "Survival",
+            "Suspense"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/63098",
+          "trailer_url": null,
+          "description": "Ageha Yoshina is a self-confident high school student who helps others for a fee. On his way back from a job, he finds a strange calling card with the word \"Psyren\" imprinted left behind in a phone booth and decides to keep it, unaware of its purpose. The very next day, Ageha discovers that his classmate Sakurako Amamiya has the exact same calling card in her possession. When he questions her, Sakurako asks him to save her, signaling the day his troubles begin. Confused by the circumstances of this encounter, Ageha realizes something is wrong when Sakurako goes missing. In an attempt to figure out what is happening, he decides to call the number provided on the calling card and is asked..."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1000/160405l.jpg",
+        "genres": [
+          "Action",
+          "High Stakes Game",
+          "Shounen",
+          "Supernatural",
+          "Survival",
+          "Suspense"
+        ],
+        "is_adult": false
+      }
+    },
+    "manga:147863": {
+      "updated_at": 1797955139,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 147863,
+          "title_en": "Nano Machine",
+          "title_romaji": "Nano Machine",
+          "title_native": null,
+          "format": null,
+          "episodes": null,
+          "chapters": 0,
+          "status": "currently_publishing",
+          "score": 80,
+          "mal_score": 8.0,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/manga/1/312579l.jpg",
+          "genres": [
+            "Action",
+            "Adventure",
+            "Fantasy",
+            "Martial Arts",
+            "Sci-Fi"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/manga/147863",
+          "trailer_url": null,
+          "description": "Nanotechnology meets martial arts at the Mashin Academy. Yeo-un's mother may not be one of the High Priest's six official wives, but his father's blood still qualifies him for a chance at the position of Minor Priest. Will a mysterious nanomachine injection from a future descendent help Yeo-un in this fierce competition against his powerful half-siblings? (Source: Webtoon Entertainment)"
+        },
+        "image": "https://cdn.myanimelist.net/images/manga/1/312579l.jpg",
+        "genres": [
+          "Action",
+          "Adventure",
+          "Fantasy",
+          "Martial Arts",
+          "Sci-Fi"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:62524": {
+      "updated_at": 1797955140,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 62524,
+          "title_en": "#I'm Looking For a Zombie",
+          "title_romaji": "#Zombie Sagashitemasu",
+          "title_native": null,
+          "format": null,
+          "episodes": 12,
+          "chapters": null,
+          "status": "currently_airing",
+          "score": 66,
+          "mal_score": 6.6,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1521/161430l.jpg",
+          "genres": [
+            "Adventure",
+            "Shounen",
+            "Survival"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/62524",
+          "trailer_url": null,
+          "description": "Set in a world where 90% of humanity has contracted and died from a deadly, virulent disease, only to rise again as attacking zombies, thirteen years have passed since the \"Red Day\" of societal collapse. The surviving humans now live away from the big cities, still hoping to reclaim them one day. An entirely new generation, unaware of the pre-Red Day world, is coming into its own. The story begins when Aki, who has no memories of the world before its fall, escapes her village with her close friends Haru and Natsuki to search for her missing father. As they venture into the outside world, they find themselves surrounded by zombies on all sides! Along the way, they rescue Yuu and Sakura..."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1521/161430l.jpg",
+        "genres": [
+          "Adventure",
+          "Shounen",
+          "Survival"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:34599": {
+      "updated_at": 1797955151,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 34599,
+          "title_en": "Made in Abyss",
+          "title_romaji": "Made in Abyss",
+          "title_native": null,
+          "format": null,
+          "episodes": 13,
+          "chapters": null,
+          "status": "finished_airing",
+          "score": 86,
+          "mal_score": 8.6,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/6/86733l.jpg",
+          "genres": [
+            "Adventure",
+            "Drama",
+            "Fantasy",
+            "Gore",
+            "Mystery",
+            "Sci-Fi"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/34599",
+          "trailer_url": null,
+          "description": "The Abyss—a gaping chasm stretching down into the depths of the earth, filled with mysterious creatures and relics from a time long past. How did it come to be? What lies at the bottom? Countless brave individuals, known as Divers, have sought to solve these mysteries of the Abyss, fearlessly descending into its darkest realms. The best and bravest of the Divers, the White Whistles, are hailed as legends by those who remain on the surface. Riko, daughter of the missing White Whistle Lyza the Annihilator, aspires to become like her mother and explore the furthest reaches of the Abyss. However, just a novice Red Whistle herself, she is only permitted to roam its most upper layer. Even so..."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/6/86733l.jpg",
+        "genres": [
+          "Adventure",
+          "Drama",
+          "Fantasy",
+          "Gore",
+          "Mystery",
+          "Sci-Fi"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:33003": {
+      "updated_at": 1797955152,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 33003,
+          "title_en": "Magical Girl Raising Project",
+          "title_romaji": "Mahou Shoujo Ikusei Keikaku",
+          "title_native": null,
+          "format": null,
+          "episodes": 12,
+          "chapters": null,
+          "status": "finished_airing",
+          "score": 70,
+          "mal_score": 7.0,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/2/81087l.jpg",
+          "genres": [
+            "Action",
+            "Gore",
+            "High Stakes Game",
+            "Mahou Shoujo",
+            "Survival",
+            "Suspense"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/33003",
+          "trailer_url": null,
+          "description": "For many girls in N-City, playing the popular social role-playing game Magical Girl Raising Project is as close as they could come to being a real magical girl. However, for some rare players, that dream can become a reality. One such girl is Koyuki Himekawa, who receives a notification one night that she has been selected to become a magical girl, her in-game avatar Snow White. As Koyuki and other chosen players in the city begin helping those in need, they all receive yet another notification: the admins have decided that they want to reduce the number of magical girls. Whoever collects the least amount of Magical Candies—which are awarded for their magical girl activities—in their..."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/2/81087l.jpg",
+        "genres": [
+          "Action",
+          "Gore",
+          "High Stakes Game",
+          "Mahou Shoujo",
+          "Survival",
+          "Suspense"
+        ],
+        "is_adult": false
+      }
+    },
+    "manga:164016": {
+      "updated_at": 1797955153,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 164016,
+          "title_en": "The Long Way of the Warrior",
+          "title_romaji": "The Long Way of the Warrior",
+          "title_native": null,
+          "format": null,
+          "episodes": null,
+          "chapters": 0,
+          "status": "currently_publishing",
+          "score": 70,
+          "mal_score": 7.0,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/manga/2/291305l.jpg",
+          "genres": [
+            "Action",
+            "Fantasy",
+            "Historical",
+            "Martial Arts"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/manga/164016",
+          "trailer_url": null,
+          "description": "In the second half of the 2nd century, Naru, a warrior from the Mahan tribal union of Goguryeo, was sold as a gladiator-slave to the Roman Empire and waged a desperate struggle for freedom. (Source: Naver Corporation, translated)",
+          "match_confidence": 0.85,
+          "status_verified": false,
+          "trailer_verified": false
+        },
+        "image": "https://cdn.myanimelist.net/images/manga/2/291305l.jpg",
+        "genres": [
+          "Action",
+          "Fantasy",
+          "Historical",
+          "Martial Arts"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:62702": {
+      "updated_at": 1797955155,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 62702,
+          "title_en": "The Crow",
+          "title_romaji": "Chu Wu",
+          "title_native": null,
+          "format": null,
+          "episodes": 0,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "mal_score": null,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1048/155891l.jpg",
+          "genres": [
+            "Action",
+            "Fantasy",
+            "Urban Fantasy"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/62702",
+          "trailer_url": null,
+          "description": "The dead transformed into vengeful spirits, crossing through a gate to bring calamity to the human world. The delivery man Zhang Zha accidentally entered a haunted graveyard, unleashing a disaster as spirits crossed into the human world. A cast of extraordinary figures became involved. Amid a series of battles and adventures, Zhang grew stronger and a modern martial world story filled with mystery and excitement unfolded. (Source: Youku)"
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1048/155891l.jpg",
+        "genres": [
+          "Action",
+          "Fantasy",
+          "Urban Fantasy"
+        ],
+        "is_adult": false
+      }
+    },
+    "manga:155209": {
+      "updated_at": 1797955157,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 155209,
+          "title_en": "Nippon Sangoku",
+          "title_romaji": "Nippon Sangoku",
+          "title_native": null,
+          "format": null,
+          "episodes": null,
+          "chapters": 0,
+          "status": "currently_publishing",
+          "score": 78,
+          "mal_score": 7.8,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/manga/3/275756l.jpg",
+          "genres": [
+            "Drama",
+            "Eligible Titles for You Should Read This",
+            "Military"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/manga/155209",
+          "trailer_url": null,
+          "description": "In the near future, after the collapse of civilization, a young man rises up to reunite Japan, which has once again returned to the warring Sengoku period. His name is Aoteru Misumi. Later described as a rare military genius, his legend now begins! (Source: Shogakukan, translated)"
+        },
+        "image": "https://cdn.myanimelist.net/images/manga/3/275756l.jpg",
+        "genres": [
+          "Drama",
+          "Eligible Titles for You Should Read This",
+          "Military"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:54875": {
+      "updated_at": 1797955158,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 54875,
+          "title_en": "My Heroic Husband",
+          "title_romaji": "Zhui Xu",
+          "title_native": null,
+          "format": null,
+          "episodes": 12,
+          "chapters": null,
+          "status": "finished_airing",
+          "score": 74,
+          "mal_score": 7.3,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1657/153549l.jpg",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Historical",
+            "Martial Arts"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/54875",
+          "trailer_url": null,
+          "description": "The business elite—Yi Ning traveled to the Wu Dynasty in an alternate history, and became a son-in-law with a low status—surnamed Ning, named Yi, and a courtesy name Liheng. Because Yi Ning dreamed of martial arts since childhood, he simply hid his already familiar business skills in the second life, and aspired to become a generation of heroes. Unexpectedly, the morals of the world are not as simple as he thought. After becoming Ning Yi, not only was he involved in important court cases, but the Su family that he had joined was also threatened by powerful enemies... (Source: Bilibili, translated)"
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1657/153549l.jpg",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Historical",
+          "Martial Arts"
+        ],
+        "is_adult": false
+      }
     }
   },
   "aliases": {
@@ -3578,7 +3984,11 @@
     "anime:½": "anime:1007",
     "manga::": "manga:1631",
     "anime:, !": "anime:63409",
-    "anime:, .": "anime:63409"
+    "anime:, .": "anime:63409",
+    "manga:- -": "manga:152505",
+    "manga:. , \" \" , , ?": "manga:152505",
+    "anime:# '": "anime:62524",
+    "anime:#": "anime:62524"
   },
   "misses": {
     "manga:’": 1797865313,
