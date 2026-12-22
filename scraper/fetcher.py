@@ -303,6 +303,71 @@ def _is_generic_or_missing_summary(summary: str | None, title: str = "") -> bool
     return False
 
 
+def _is_public_http_url(url: str) -> bool:
+    # Validate that URL uses http/https and resolves only to public IP addresses (SSRF guard).
+    import ipaddress
+    import socket
+    from urllib.parse import urlparse
+
+    try:
+        parsed = urlparse(url)
+    except Exception:
+        return False
+
+    if parsed.scheme.lower() not in ("http", "https") or not parsed.hostname:
+        return False
+
+    hostname = parsed.hostname.strip().lower().rstrip(".")
+    if not hostname:
+        return False
+
+    blocked_exact = {"localhost", "ip6-localhost", "ip6-loopback"}
+    blocked_suffixes = (".localhost", ".local", ".internal", ".home.arpa")
+    if hostname in blocked_exact or hostname.endswith(blocked_suffixes):
+        return False
+
+    def _is_safe_ip(ip_obj) -> bool:
+        return not (
+            ip_obj.is_private
+            or ip_obj.is_loopback
+            or ip_obj.is_link_local
+            or ip_obj.is_multicast
+            or ip_obj.is_reserved
+            or ip_obj.is_unspecified
+        )
+
+    # Direct IP literal check
+    try:
+        ip_obj = ipaddress.ip_address(hostname)
+        return _is_safe_ip(ip_obj)
+    except ValueError:
+        pass
+
+    # DNS resolution check for all returned records
+    try:
+        port = parsed.port or (443 if parsed.scheme.lower() == "https" else 80)
+        infos = socket.getaddrinfo(hostname, port, type=socket.SOCK_STREAM)
+    except Exception:
+        return False
+
+    if not infos:
+        return False
+
+    for info in infos:
+        sockaddr = info[4]
+        if not sockaddr:
+            return False
+        ip_str = sockaddr[0]
+        try:
+            ip_obj = ipaddress.ip_address(ip_str)
+        except ValueError:
+            return False
+        if not _is_safe_ip(ip_obj):
+            return False
+
+    return True
+
+
 def _build_og_session() -> requests.Session:
     """Create a requests Session with NO retries for fast-failing OG metadata fetches."""
     session = requests.Session()
@@ -328,17 +393,48 @@ def fetch_og_metadata(
         with _BLOCKED_OG_LOCK:
             if host in _BLOCKED_OG_HOSTS:
                 return None, None
+    from urllib.parse import urljoin
+
+    current_url = article_url
+    max_redirects = 5
+    response = None
     try:
-        response = session.get(
-            article_url,
-            headers=HEADERS,
-            timeout=(3.0, 4.0),
-            stream=True,
-        )
-        if response.status_code in (403, 429):
-            if host:
+        for _ in range(max_redirects + 1):
+            if not _is_public_http_url(current_url):
+                return None, None
+            current_host = urlparse(current_url).netloc.lower()
+            if current_host:
                 with _BLOCKED_OG_LOCK:
-                    _BLOCKED_OG_HOSTS.add(host)
+                    if current_host in _BLOCKED_OG_HOSTS:
+                        return None, None
+            response = session.get(
+                current_url,
+                headers=HEADERS,
+                timeout=(3.0, 4.0),
+                stream=True,
+                allow_redirects=False,
+            )
+            if response.status_code in (403, 429):
+                if current_host:
+                    with _BLOCKED_OG_LOCK:
+                        _BLOCKED_OG_HOSTS.add(current_host)
+                response.close()
+                return None, None
+            if response.status_code in (301, 302, 303, 307, 308):
+                location = (response.headers.get("Location") or "").strip()
+                response.close()
+                response = None
+                if not location:
+                    return None, None
+                current_url = urljoin(current_url, location)
+                continue
+            break
+        else:
+            if response is not None:
+                response.close()
+            return None, None
+
+        if response is None:
             return None, None
         response.raise_for_status()
         content = b""
