@@ -299,14 +299,29 @@ def _merge_article(existing: dict[str, Any], incoming: dict[str, Any]) -> dict[s
 
 
 def _write_json(path: Path, payload: dict[str, Any], compact: bool = True) -> int:
-    """Write JSON atomically and return byte size."""
+    """Write JSON atomically via temp file + os.replace() and return byte size."""
+    import os
+    import tempfile
+
     path.parent.mkdir(parents=True, exist_ok=True)
     if compact:
         raw = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
     else:
         raw = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
     encoded = raw.encode("utf-8")
-    path.write_bytes(encoded)
+    fd, tmp_name = tempfile.mkstemp(dir=path.parent, prefix=f".{path.name}.", suffix=".tmp")
+    try:
+        with os.fdopen(fd, "wb") as tmp_fh:
+            tmp_fh.write(encoded)
+            tmp_fh.flush()
+            os.fsync(tmp_fh.fileno())
+        os.replace(tmp_name, path)
+    except Exception:
+        try:
+            os.unlink(tmp_name)
+        except OSError:
+            pass
+        raise
     return len(encoded)
 
 
@@ -415,6 +430,23 @@ def _fit_latest_under_budget(
                 if len(val) > 140:
                     item[field] = val[:137].rstrip() + "..."
         payload = {"last_updated": last_updated, "count": len(items), "articles": items}
+        encoded_len = len(json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
+
+    # Third pass: trim summaries further to 90 chars if still over budget
+    if encoded_len > max_bytes:
+        for item in items:
+            for field in ("summary", "summary_ar"):
+                val = item.get(field) or ""
+                if len(val) > 90:
+                    item[field] = val[:87].rstrip() + "..."
+        payload = {"last_updated": last_updated, "count": len(items), "articles": items}
+        encoded_len = len(json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
+
+    # Final pass: drop oldest trailing items from latest.json until under max_bytes (feed.json keeps all)
+    while encoded_len > max_bytes and len(items) > 1:
+        items.pop()
+        payload = {"last_updated": last_updated, "count": len(items), "articles": items}
+        encoded_len = len(json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
 
     return payload
 
