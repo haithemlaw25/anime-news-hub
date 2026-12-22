@@ -4,6 +4,7 @@ The test serves the static public/ directory on localhost so Chromium can exerci
 real Service Worker and Cache Storage behavior without touching production.
 """
 import os
+from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
