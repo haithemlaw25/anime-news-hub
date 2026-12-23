@@ -373,6 +373,7 @@ def test_accessibility_keyboard_names_and_responsive_layout():
         page.keyboard.press("Escape")
         assert "is-open" not in (page.locator("#otakuSidebar").get_attribute("class") or "")
         assert page.evaluate("() => document.activeElement.id") == "otakuSidebarToggle"
+        page.wait_for_function("() => document.getElementById('otakuSidebarOverlay').hidden")
 
         # Article reader opens from a feed card and closes with Escape.
         page.locator("#news-grid .card-read-btn").first.click()
