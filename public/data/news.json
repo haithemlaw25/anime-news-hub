@@ -1,6 +1,298 @@
 {
-  "last_updated": "2026-12-22T21:35:02Z",
+  "last_updated": "2026-12-23T02:36:36Z",
   "articles": [
+    {
+      "id": "ce2af87baf69a0a47450acb3338abe34",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-22/daruma-matsuura-steel-of-the-celestial-shadows-manga-resumes-after-8-months/.245112",
+      "source": "Anime News Network",
+      "category": "manga",
+      "published_at": "2026-12-23T02:00:00Z",
+      "published_epoch": 1797991200,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gYA/cms/news.8/221849/714uapy30xl._sl1500_.jpg",
+      "title_original": "Daruma Matsuura's Steel of the Celestial Shadows Manga Resumes After 8 Months",
+      "summary_original": "Manga went on hiatus after 87th chapter on April 24",
+      "title_ar": "مانجا Steel of the Celestial Shadows للكاتب داروما ماتسورا تستأنف بعد 8 أشهر",
+      "summary_ar": "دخلت المانجا في فترة توقف مؤقت بعد الفصل 87 في 24 أبريل.",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Drama",
+        "Romance",
+        "Supernatural"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 119004,
+        "mal_id": 127482,
+        "title_en": "Steel of the Celestial Shadows",
+        "title_romaji": "Taiyou to Tsuki no Hagane",
+        "title_native": "太陽と月の鋼",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": 0,
+        "status": "currently_publishing",
+        "score": 69,
+        "anilist_score": 6.9,
+        "studio_or_author": "Daruma Matsuura",
+        "cover_image": "https://cdn.myanimelist.net/images/manga/1/236244l.jpg",
+        "genres": [
+          "Eligible Titles for You Should Read This",
+          "Fantasy",
+          "Historical",
+          "Samurai",
+          "Seinen"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/119004",
+        "mal_url": "https://myanimelist.net/manga/127482",
+        "trailer_url": "https://www.youtube.com/watch?v=WGXkR3-8wtc",
+        "description": "It is said that a samurai’s spirit rests in their sword—and Konosuke can’t even pick one up thanks to a cruel curse that repels anything made of metal that gets near him. Destitute and hopeless, he decides to end it all. But when a beautiful and mysterious woman saves his life and his soul, it is the beginning of Ryudo’s journey into a strange world of magic that exists a step away from his own. (Source: VIZ Media)",
+        "match_confidence": 0.85,
+        "status_verified": false,
+        "trailer_verified": false,
+        "mal_score": 7.3,
+        "description_ar": "يُقال إن روح الساموراي تستقر في سيفه — لكن كونوسوكي لا يستطيع حتى أن يلتقط سيفًا بسبب لعنة قاسية تبتعد أي شيء مصنوع من المعدن يقترب منه. بلا مأوى وبلا أمل، يقرر إنهاء كل شيء. لكن عندما تنقذه امرأة جميلة وغامضة من حياته ومن روحه، يصبح ذلك بداية رحلة ريدو إلى عالم سحري غريب يبعد خطوة واحدة عن عالمه. (المصدر: VIZ Media)"
+      }
+    },
+    {
+      "id": "d4b40b36be8a465d5af584bc8bd6b595",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-22/live-action-midnight-diner-series-gets-7th-season-in-2027/.245144",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-23T01:22:02Z",
+      "published_epoch": 1797988922,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJD/cms/news.10/245144/shinyashokudo-season7.jpg",
+      "title_original": "Live-Action Midnight Diner Series Gets 7th Season in 2027",
+      "summary_original": "Kaoru Kobayashi returns as Master after season 6 ended on Tuesday",
+      "title_ar": "مسلسل Midnight Diner الواقعي يحصل على موسم سابع في 2027",
+      "summary_ar": "يعود كاورو كوباياشي بدور 'المعلم' بعد انتهاء الموسم السادس يوم الثلاثاء.",
+      "youtube_id": null,
+      "genres": [
+        "Slice of Life",
+        "Sports",
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 177418,
+        "mal_id": 170300,
+        "title_en": "Ao Ashi: Midnight Dinner",
+        "title_romaji": "Ao Ashi: Midnight Dinner",
+        "title_native": "アオアシ ミッドナイト・ダイナー",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": 2,
+        "status": "finished",
+        "score": 67,
+        "anilist_score": 6.7,
+        "studio_or_author": "Yuugo Kobayashi",
+        "cover_image": "https://cdn.myanimelist.net/images/manga/2/303057l.jpg",
+        "genres": [
+          "Seinen"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/177418",
+        "mal_url": "https://myanimelist.net/manga/170300",
+        "trailer_url": null,
+        "description": "The main character here is Taira Nakamura, a senior member on the same J Youth team as Ashito Aoi, the protagonist of Ao Ashi . Taira is popular with his teammates, but he retired in the middle of his second year of high school, saying he wanted to become a police officer like his father. In this long-awaited side story, we focus on a side of him that was not depicted in the main storyline. (Source: PR Times, translated)",
+        "match_confidence": 0.23,
+        "status_verified": false,
+        "trailer_verified": false,
+        "mal_score": 7.2,
+        "description_ar": "الشخصية الرئيسية هنا هي تايرا ناكامورا، عضو كبير في فريق J Youth نفسه مع آشيتو أوي، بطل سلسلة Ao Ashi. تايرا محبوب بين زملائه، لكنه تقاعد في منتصف عامه الثاني في المدرسة الثانوية، قائلاً إنه يريد أن يصبح ضابط شرطة مثل والده. في هذه القصة الجانبية التي طال انتظارها، نركز على جانب من شخصيته لم يُصوّر في القصة الرئيسية. (المصدر: PR Times، مترجم)"
+      }
+    },
+    {
+      "id": "d872c9415f671ad4d330117ac5b27f49",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-22/akira-tosaka-launches-a-devil-in-love-tells-lies-manga/.245107",
+      "source": "Anime News Network",
+      "category": "manga",
+      "published_at": "2026-12-23T01:00:00Z",
+      "published_epoch": 1797987600,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gYI/cms/news.10/245107/hadd3o2auaahyxb.png.jpg",
+      "title_original": "Akira Tōsaka Launches A Devil in Love Tells Lies Manga",
+      "summary_original": "School rom-com manga debuts on December 29 // Kodansha's Magazine Pocket platform announced on Monday that Akira Tōsaka will launch a new school romantic comedy...",
+      "title_ar": "أكيرا توساكا يطلق مانجا A Devil in Love Tells Lies",
+      "summary_ar": "تُطلق مانجا الكوميديا الرومانسية المدرسية في 29 ديسمبر // أعلنت منصة Magazine Pocket التابعة لكودانشا يوم الاثنين أن أكيرا توساكا سيطلق مانجا رومانسية مدرسية جديدة.",
+      "youtube_id": null,
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "b0a0586e718589e4c72787ebbc764bdc",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE15Z0JORlQwcDRsZ0poWFNtd0JPejlpU0w4TzBzVFRFYW9zR1gzRUZia2I2RHhjd3ZUX3pzWnR6WVNSeWxoVDdB?oc=5",
+      "source": "Tapas News",
+      "category": "manhwa",
+      "published_at": "2026-12-23T00:23:18Z",
+      "published_epoch": 1797985398,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx108833-1mzvRXM1QYLu.jpg",
+      "title_original": "SPECIAL EPISODE - Little Red Riding Hood - tapas.io",
+      "summary_original": "SPECIAL EPISODE - Little Red Riding Hood tapas.io",
+      "title_ar": "حلقة خاصة - Little Red Riding Hood - tapas.io",
+      "summary_ar": "حلقة خاصة - Little Red Riding Hood على tapas.io.",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Supernatural"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 108833,
+        "mal_id": 147913,
+        "title_en": "The Wolf & Red Riding Hood",
+        "title_romaji": "The Wolf & Red Riding Hood",
+        "title_native": "늑대와 빨간모자",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": 63,
+        "status": "FINISHED",
+        "score": 70,
+        "anilist_score": 7.0,
+        "studio_or_author": "Xuann",
+        "cover_image": "https://cdn.myanimelist.net/images/manga/3/262518l.webp",
+        "genres": [
+          "Comedy",
+          "Romance",
+          "School",
+          "Supernatural"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/108833",
+        "mal_url": "https://myanimelist.net/manga/147913",
+        "trailer_url": null,
+        "description": "High school student Anna wakes up one day to find that she’s super hairy, incredibly strong, and craves meat all the time. Her mom thinks it’s puberty… until Anna grows ears and a tail. Definitely not puberty. Can she figure out how to stop herself from becoming a werewolf before the full moon? (Source: WEBTOON)",
+        "match_confidence": 0.59,
+        "status_verified": false,
+        "trailer_verified": false,
+        "mal_score": 6.9,
+        "description_ar": "تستيقظ طالبة الثانوية أنّا يومًا ما لتكتشف أنها مليئة بالريش، قوية بشكل لا يصدق، وتشتاق إلى اللحوم طوال الوقت. تعتقد والدتها أن هذا هو البلوغ... حتى تنمو أنّا آذانًا وذيلًا. بالتأكيد ليس البلوغ. هل تستطيع أن تجد طريقة لإيقاف نفسها من أن تصبح وحشًا ذئبيًا قبل اكتمال القمر؟ (المصدر: WEBTOON)"
+      }
+    },
+    {
+      "id": "4dc58c4cc755117f2eadf91bbdb856cf",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-22/haruto-shiota-launches-new-kokyu-no-choki-historical-fantasy-manga/.245105",
+      "source": "Anime News Network",
+      "category": "manga",
+      "published_at": "2026-12-23T00:00:00Z",
+      "published_epoch": 1797984000,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI7/cms/news.10/245105/hacmu-6bwaaiam.jpg",
+      "title_original": "Haruto Shiota Launches New Kōkyū no Chōki Historical Fantasy Manga",
+      "summary_original": "Manga adaptation of Rin Touma's novels launched on December 21",
+      "title_ar": "هاروتو شيويتا يطلق مانجا تاريخية خيالية جديدة بعنوان Kōkyū no Chōki",
+      "summary_ar": "أُطلقت نسخة المانجا من روايات رين توما في 21 ديسمبر.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy",
+        "Adventure"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "8b6c04d94d50fc06ece50994d930737a",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbTFuejhQRzdSNzdQN2NWT0J0UGY3SWUtdTF1WGttRW9nM0hBV1d2S3UyTnVvR2J2WnNhaUVFXzJ4aHlvRVhhNWlYOXhGQ3RTVlcyZjNxeUx1ZlJndDJHTjJOYUp3YjU0dEtYdHFzRmg5REtHbzdyQmJvZ3NVN21YZ3BSbkhzeXpRNGc?oc=5",
+      "source": "Kodansha News",
+      "category": "manga",
+      "published_at": "2026-12-22T23:24:18Z",
+      "published_epoch": 1797981858,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNjRlM2IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMxMGI5ODEiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMTBiOTgxIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzEwYjk4MSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5HQTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Score volumes for up to 50% off with Holiday Heroes - Kodansha",
+      "summary_original": "Score volumes for up to 50% off with Holiday Heroes Kodansha",
+      "title_ar": "احصل على مجلدات بخصم يصل إلى 50% مع Holiday Heroes - Kodansha",
+      "summary_ar": "احصل على مجلدات بخصم يصل إلى 50% مع عرض Holiday Heroes من Kodansha.",
+      "youtube_id": null,
+      "genres": [
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "e11c861193f407051ceea88e729d86b1",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-22/misuho-kobota-launches-new-isekai-fire-fantasy-manga/.245138",
+      "source": "Anime News Network",
+      "category": "manga",
+      "published_at": "2026-12-22T23:00:00Z",
+      "published_epoch": 1797980400,
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g21/cms/news.10/245138/hzztkkwakaakvm7.jpg",
+      "title_original": "Misuho Kobota Launches New Isekai FIRE Fantasy Manga",
+      "summary_original": "Isekai Fire Heimin Shōjo wa Konse koso Nonbiri Inkyo ga Shitai! launched on November 19",
+      "title_ar": "ميسوهو كوبوتا يطلق مانجا Isekai FIRE Fantasy جديدة",
+      "summary_ar": "أُطلقت مانجا Isekai Fire Heimin Shōjo wa Konse koso Nonbiri Inkyo ga Shitai! في 19 نوفمبر.",
+      "youtube_id": null,
+      "genres": [
+        "Isekai",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null
+    },
+    {
+      "id": "31643b58e62381bccc49ed4f8ec8ab32",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcWhKMFBaUG9GUVkzUHRNbmo2NWdhMHlraXBJSnNlN3pNR0p2Qmg3cmtqZ1JvQmkxVElZVVZ3UlEyeElDcFI0ZkpFNElFTjNNRDBwQ3o5QXZXMzEtWFQycHUxNU45eFhnUDRBbVZfS1pfUGlva0E1WWZlZXQ4bVFycVUteWt0akJHdUNkQU1YRG1zQTRDc2RoeWotVmR6V1pZR2k5YUc5dm85Sk5oZDBjNi1uNjJwVWNqaGh5QjZRelR5ZkdrOTFzdkVmQjZ1ckJsU1I5UWRFb3pMZFk?oc=5",
+      "source": "Seven Seas Entertainment",
+      "category": "novel",
+      "published_at": "2026-12-22T21:38:28Z",
+      "published_epoch": 1797975508,
+      "image": "https://cdn.myanimelist.net/images/manga/2/303057l.jpg",
+      "title_original": "Seven Seas Licenses Baihe/Girls’ Love Novel Series MY FEELINGS CAN WAIT: YU QING KE DAI by Min Ran - Seven Seas Entertainment",
+      "summary_original": "Seven Seas Licenses Baihe/Girls’ Love Novel Series MY FEELINGS CAN WAIT: YU QING KE DAI by Min Ran Seven Seas Entertainment",
+      "title_ar": "Seven Seas ترخص سلسلة روايات Baihe/Girls’ Love بعنوان MY FEELINGS CAN WAIT: YU QING KE DAI للكاتب مين ران",
+      "summary_ar": "ترخص Seven Seas سلسلة روايات Baihe/Girls’ Love بعنوان MY FEELINGS CAN WAIT: YU QING KE DAI للكاتب مين ران.",
+      "youtube_id": null,
+      "genres": [
+        "Romance"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": null,
+        "mal_id": 170300,
+        "title_en": "Ao Ashi: Midnight Dinner",
+        "title_romaji": "Ao Ashi: Midnight Dinner",
+        "title_native": null,
+        "format": null,
+        "episodes": null,
+        "chapters": 2,
+        "status": "FINISHED",
+        "score": 72,
+        "mal_score": 7.2,
+        "studio_or_author": null,
+        "cover_image": "https://cdn.myanimelist.net/images/manga/2/303057l.jpg",
+        "genres": [
+          "Seinen"
+        ],
+        "is_adult": false,
+        "anilist_url": null,
+        "mal_url": "https://myanimelist.net/manga/170300",
+        "trailer_url": null,
+        "description": "Even as acclaimed actress Jing Xiu's wedding was going on, Weibo was flooded with news about the rising star Ji Youyan's death from alcohol poisoning. Then, another piece of news hit the headlines: Jing Xiu's wedding had been called off due to unforeseen circumstances. When Ji Youyan woke up, she found herself transported back in time. Three years ago, to be exact — two years after her breakup with Jing Xiu. This time, she swears she'll never lose Jing Xiu again...\n\n(Source: Bilibili Comics, edited)",
+        "match_confidence": 0.2,
+        "status_verified": false,
+        "trailer_verified": false,
+        "description_ar": "حتى أثناء حفل زفاف الممثلة المشهورة جين شيو، غمر فيبو أخبار وفاة النجمة الصاعدة جي يويان بسبب التسمم الكحولي. ثم صدمت آخر خبر عناوين الصحف: تم إلغاء زفاف جين شيو بسبب ظروف غير متوقعة. عندما استيقظت جي يويان، وجدت نفسها قد انتقلت عبر الزمن. قبل ثلاث سنوات، بالتحديد — بعد عامين من انفصالها عن جين شيو. هذه المرة، تعهدت بأنها لن تفقد جين شيو مرة أخرى... (المصدر: Bilibili Comics، معدّل)"
+      }
+    },
     {
       "id": "e16b866394b47e4cda7d5cd3cd19e165",
       "url": "https://www.animenewsnetwork.com/news/2026-12-22/inio-asano-yoshikazu-yasuhiko-launch-new-manga-on-march-23/.245109",
@@ -15,12 +307,40 @@
       "summary_ar": "يكتب كل من المانغاكا إينيو أسانو ويوشيكازو ياسوهيكو مانغا جديدة لمجلة On the Corner، وهي مجلة مشتركة جديدة بين شركة كودانشا ومجموعة PARCO. من المقرر أن تبدأ هذه الأعمال الجديدة في الظهور اعتباراً من 23 مارس، مما يثير حماس عشاق الأعمال الأدبية اليابانية لمتابعة أحدث إبداعات هذين الموهوبين في عالم المانغا.",
       "youtube_id": null,
       "genres": [
-        "Drama"
+        "Slice of Life",
+        "Romance"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
-      "work_info": null
+      "work_info": {
+        "anilist_id": 178230,
+        "mal_id": 172287,
+        "title_en": null,
+        "title_romaji": "Kimi ga Hoeru Tame no Uta wo,",
+        "title_native": "キミが吠えるための歌を、",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": null,
+        "status": "RELEASING",
+        "score": 75,
+        "anilist_score": 7.5,
+        "studio_or_author": "Kashikaze",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b178230-gTULb9wRDQq9.jpg",
+        "genres": [
+          "Music",
+          "Romance"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/178230",
+        "mal_url": "https://myanimelist.net/manga/172287",
+        "trailer_url": null,
+        "description": "A girl who is troubled by her voice that doesn't match her appearance, and a girl who feels she has reached her limits in songwriting. The story of two young musicians. (Source: Ichijinsha, translated)",
+        "description_ar": "فتاة تُعاني من عدم تطابق صوتها مع مظهرها الخارجي، وأخرى تشعر بأنها وصلت إلى حدودها القصوى في كتابة الأغاني. قصة موسيقيتين شابتين. (المصدر: إيتشي جينشا، مترجم)",
+        "match_confidence": 0.08,
+        "status_verified": false,
+        "trailer_verified": false
+      }
     },
     {
       "id": "29d8588f0e8c9a9fc683fe4d48936a52",
@@ -36,8 +356,6 @@
       "summary_ar": "انضم كل من يوكي هياما ورينتارو هينوتسو إلى طاقم تمثيل المسلسل الدرامي المستوحى من مانغا My Noisy Roommate (Noisy Roommate: Ie Nashi ni Natta node Ikemen) للكاتب كاهو أوزاكي. يمثل هذا الإعلان إضافة جديدة لطاقم العمل الذي يواصل التحضيرات لإنتاج المسلسل، حيث يتطلع المشاهدون لمعرفة المزيد عن الشخصيات والأحداث التي ستظهر في هذه النسخة الدرامية من القصة الأصلية.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Supernatural",
         "Action"
       ],
       "score": null,
@@ -88,7 +406,6 @@
       "summary_ar": "أعلنت المانغاكا ماري أوكازاكي عن إطلاق مانغا فرعية جديدة بعنوان Kowloon Jyōsai: Tatsuki Dai Ittō، وهي جزء من سلسلة Kowloon Walled City الشهيرة. من المقرر أن تبدأ هذه المانغا الجديدة في الظهور في 23 ديسمبر، مما يضيف فصلاً جديداً إلى عالم القصص المصورة الذي تتبناه أوكازاكي، ويستمر في استكشاف الأحداث والشخصيات المرتبطة بهذا الكون الفريد.",
       "youtube_id": null,
       "genres": [
-        "Action",
         "Adventure"
       ],
       "score": null,
@@ -110,8 +427,7 @@
       "summary_ar": "أعلنت المنصات الرقمية عن مواعيد عرض الموسم الثاني من أنمي Yaiba: Samurai Legend. سيبدأ العرض على منصة Hulu في 9 يناير، بينما سيكون متاحاً على Netflix في 15 مايو. بالإضافة إلى ذلك، أعلنت Hulu عن إصدار النسخة المدبلجة بالإنجليزية من المسلسل في 27 فبراير، مما يتيح للمشاهدين الدوليين فرصة الاستمتاع بالقصة عبر الترجمة أو الدبلجة.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Adventure"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -161,7 +477,7 @@
       "summary_ar": "اختارت شركة الإنتاج آنا ناغاسي لتأدية صوت شخصية جديدة اسمها Spica في فيلم Aikatsu Stars! Hoshiboshi no Progress (The Progress of the Stars)، وهو الفيلم الذي يحتفل بالذكرى العاشرة لإطلاق سلسلة Aikatsu Stars. يواصل طاقم العمل التحضيرات لإنتاج هذا الفيلم الخاص، حيث يتطلع المعجبون لمعرفة المزيد عن الدور الذي ستلعبه ناغاسي في هذه المناسبة الخاصة.",
       "youtube_id": null,
       "genres": [
-        "Slice of Life"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -223,29 +539,30 @@
       "is_adult": false,
       "work_info": {
         "anilist_id": 221444,
-        "mal_id": null,
-        "title_en": null,
+        "mal_id": 65812,
+        "title_en": "Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai",
         "title_romaji": "Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai",
         "title_native": "推しの一途すぎる執着を、私はまだ知らない",
         "format": "TV",
-        "episodes": null,
+        "episodes": 0,
         "chapters": null,
-        "status": "NOT_YET_RELEASED",
+        "status": "not_yet_aired",
         "score": null,
         "anilist_score": null,
         "studio_or_author": "Azusa Izumi",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221444-em65TZNnEBlp.jpg",
+        "cover_image": "https://cdn.myanimelist.net/images/anime/1908/162283l.jpg",
         "genres": [
-          "Fantasy",
-          "Romance"
+          "Isekai",
+          "Romance",
+          "Villainess"
         ],
         "is_adult": false,
         "anilist_url": "https://anilist.co/anime/221444",
-        "mal_url": null,
+        "mal_url": "https://myanimelist.net/anime/65812",
         "trailer_url": null,
         "description": "Seha lives for Alexandrite, her favorite character in a dating sim game. When she learns he dies in other routes, the shock sends her into the game itself as Lady Arianell, a minor side character. Determined to save him, she decides to play the villain and force his romance with the heroine. Her plan seems simple until Alexandrite falls for her instead, his flirtatious brother also takes an interest, and the story veers wildly off-script. Can she save her fave without becoming his downfall? (Source: WEBTOON)",
         "match_confidence": 1.0,
-        "status_verified": true,
+        "status_verified": false,
         "trailer_verified": false,
         "description_ar": "تعيش شيا من أجل ألكسندرِيت، الشخصية المفضلة لديها في لعبة محاكاة المواعدة. عندما تتعلم أنه يُقتل في مسارات أخرى، يرسل الصدمة شيا إلى داخل اللعبة نفسها، حيث تصبح ليدي أريانيل، شخصية جانبية ثانوية. مصممة على إنقاذه، تقرر أن تلعب دور الشرير وتفرض عليه أن يواعد البطلة. يبدو خطتها بسيطة حتى يقع ألكسندرِيت في حبها بدلاً من ذلك، ويأخذ أخوه المغازل اهتمامًا أيضًا، وتتجه القصة بعيدًا عن المسار المخطط له. هل تستطيع إنقاذ شخصيتها المفضلة دون أن تصبح سببًا في سقوطه؟ (المصدر: WEBTOON)"
       }
@@ -264,9 +581,7 @@
       "summary_ar": "كشفت الشركة المنتجة عن الفيديو الترويجي الثاني لأنمي Aoharu Once More، حيث تم الإعلان عن أغنية النهاية. ستقوم كل من الممثل الصوتي تاسوكو كايتو وكازوكي أورا بأداء أغنية النهاية، وهي من إنتاج الموسيقي تونبي. يعكس هذا الإعلان حماس الطاقم الفني والممثلين الصوتيين لإخراج العمل بأفضل شكل ممكن، مع التركيز على الجوانب الموسيقية التي تضيف عمقاً للقصة.",
       "youtube_id": null,
       "genres": [
-        "Drama",
-        "Romance",
-        "Slice of Life"
+        "Drama"
       ],
       "score": null,
       "isNSFW": false,
@@ -474,29 +789,31 @@
       "is_adult": false,
       "work_info": {
         "anilist_id": 187255,
-        "mal_id": null,
-        "title_en": "My Bias is Obsessed with Me",
+        "mal_id": 198870,
+        "title_en": "My Bias Is Obsessed with Me",
         "title_romaji": "Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai",
         "title_native": "推しの一途すぎる執着を、私はまだ知らない",
         "format": "MANGA",
         "episodes": null,
-        "chapters": null,
-        "status": "RELEASING",
+        "chapters": 0,
+        "status": "currently_publishing",
         "score": 64,
         "anilist_score": 6.4,
         "studio_or_author": "Azusa Izumi",
-        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx187255-n71ft2yK6Lxd.jpg",
+        "cover_image": "https://cdn.myanimelist.net/images/manga/1/353750l.jpg",
         "genres": [
-          "Fantasy",
-          "Romance"
+          "Isekai",
+          "Reverse Harem",
+          "Romance",
+          "Villainess"
         ],
         "is_adult": false,
         "anilist_url": "https://anilist.co/manga/187255",
-        "mal_url": null,
+        "mal_url": "https://myanimelist.net/manga/198870",
         "trailer_url": null,
         "description": "Seha lives for Alexandrite, her favorite character in a dating sim game. When she learns he dies in other routes, the shock sends her into the game itself as Lady Arianell, a minor side character. Determined to save him, she decides to play the villain and force his romance with the heroine. Her plan seems simple until Alexandrite falls for her instead, his flirtatious brother also takes an interest, and the story veers wildly off-script. Can she save her fave without becoming his downfall? (Source: WEBTOON)",
         "match_confidence": 0.85,
-        "status_verified": true,
+        "status_verified": false,
         "trailer_verified": false,
         "description_ar": "تعيش شيا من أجل ألكسندرِيت، الشخصية المفضلة لديها في لعبة محاكاة المواعدة. عندما تتعلم أنه يُقتل في مسارات أخرى، يرسل الصدمة شيا إلى داخل اللعبة نفسها، حيث تصبح ليدي أريانيل، شخصية جانبية ثانوية. مصممة على إنقاذه، تقرر أن تلعب دور الشرير وتفرض عليه أن يواعد البطلة. يبدو خطتها بسيطة حتى يقع ألكسندرِيت في حبها بدلاً من ذلك، ويأخذ أخوه المغازل اهتمامًا أيضًا، وتتجه القصة بعيدًا عن المسار المخطط له. هل تستطيع إنقاذ شخصيتها المفضلة دون أن تصبح سببًا في سقوطه؟ (المصدر: WEBTOON)"
       }
@@ -4289,9 +4606,7 @@
       "summary_ar": "أعلنت شركة Muse Asia عن ترخيصها للموسم الثالث من أنمي Dan da Dan، وذلك وفقاً لما أوردته شبكة أخبار الأنمي (Anime News Network). يمثل هذا الإعلان خطوة مهمة لعشاق السلسلة في المنطقة، حيث سيتاح لهم متابعة الأحداث الجديدة في الموسم الثالث من خلال التوزيع الرسمي، مما يعزز من انتشار السلسلة ويضمن وصولها إلى جمهور أوسع.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Comedy",
-        "Supernatural"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -8772,27 +9087,6 @@
       "summary_original": "The upcoming special anime HAIKYU!! Where Monsters Go revealed a new trailer at Jump…",
       "title_ar": "كشف عن مقطع دعائي جديد لأنمي Haikyu!! الخاص: Where Monsters Go",
       "summary_ar": "كُشف عن مقطع دعائي جديد لأنمي Haikyu!! الخاص بعنوان HAIKYU!! Where Monsters Go خلال فعاليات Jump. يركز هذا العمل الخاص على قصة جانبية أو أحداث إضافية مرتبطة بالعالم الرئيسي للسلسلة، مما يوفر للمعجبين نظرة أعمق على الشخصيات والأحداث التي قد لا تكون قد غطتها السلسلة الرئيسية أو الأفلام.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null
-    },
-    {
-      "id": "758703cb0605bc925596a94dc2ccdcfd",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-19/live-action-shirobako-film-casts-nogizaka46-idols/.245021",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-19T21:44:30Z",
-      "published_epoch": 1797716670,
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLC/cms/news.10/245021/cast-kaki-02.webp",
-      "title_original": "Live-Action Shirobako Film Casts Nogizaka46 Idols",
-      "summary_original": "Haruka Kaki, Sakura Endo, Ayame Tsutsui, Aruno Nakanishi, Nagi Inoue star in April 23 film",
-      "title_ar": "فيلم «شيروباكو» الحي يضم نجمات فرقة «نوجيزاكا 46»",
-      "summary_ar": "يشارك كل من هاروكا كاكي، وساكورا إندو، وآيامي تسوتسوي، وأرونو ناكانيشي، وناجي إينو في فيلم «23 أبريل»",
       "youtube_id": null,
       "genres": [
         "Action"

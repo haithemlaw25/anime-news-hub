@@ -1563,7 +1563,7 @@
           "trailer_url": null,
           "description": "A girl who is troubled by her voice that doesn't match her appearance, and a girl who feels she has reached her limits in songwriting. The story of two young musicians. (Source: Ichijinsha, translated)",
           "description_ar": "فتاة تُعاني من عدم تطابق صوتها مع مظهرها الخارجي، وأخرى تشعر بأنها وصلت إلى حدودها القصوى في كتابة الأغاني. قصة موسيقيتين شابتين. (المصدر: إيتشي جينشا، مترجم)",
-          "match_confidence": 0.29,
+          "match_confidence": 0.28,
           "status_verified": false,
           "trailer_verified": false
         },
@@ -4249,6 +4249,122 @@
         ],
         "is_adult": false
       }
+    },
+    "manga:127482": {
+      "updated_at": 1797993358,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 127482,
+          "title_en": "Steel of the Celestial Shadows",
+          "title_romaji": "Taiyou to Tsuki no Hagane",
+          "title_native": null,
+          "format": null,
+          "episodes": null,
+          "chapters": 0,
+          "status": "currently_publishing",
+          "score": 73,
+          "mal_score": 7.3,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/manga/1/236244l.jpg",
+          "genres": [
+            "Eligible Titles for You Should Read This",
+            "Fantasy",
+            "Historical",
+            "Samurai",
+            "Seinen"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/manga/127482",
+          "trailer_url": null,
+          "description": "In early 19th-century Japan, a down-and-out samurai named Kounosuke Ryuudo struggles through his hardscrabble life. His dear departed mother's last hope was for him to live his life as a splendid warrior, but a cruel curse repels and distorts any metal that gets near him. Will he ever be able to wield a sword, much less live the life of an honorable samurai? It is said that a samurai's spirit rests in their sword—and Ryuudo can't even pick one up! Destitute and hopeless, he decides to end it all. But when a beautiful and mysterious woman saves his life and his soul, it is the beginning of Ryuudo's journey into a strange world of magic that exists a step away from his own. (Source: VIZ Media)"
+        },
+        "image": "https://cdn.myanimelist.net/images/manga/1/236244l.jpg",
+        "genres": [
+          "Eligible Titles for You Should Read This",
+          "Fantasy",
+          "Historical",
+          "Samurai",
+          "Seinen"
+        ],
+        "is_adult": false
+      }
+    },
+    "manga:170300": {
+      "updated_at": 1797993359,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 170300,
+          "title_en": "Ao Ashi: Midnight Dinner",
+          "title_romaji": "Ao Ashi: Midnight Dinner",
+          "title_native": null,
+          "format": null,
+          "episodes": null,
+          "chapters": 2,
+          "status": "FINISHED",
+          "score": 72,
+          "mal_score": 7.2,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/manga/2/303057l.jpg",
+          "genres": [
+            "Seinen"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/manga/170300",
+          "trailer_url": null,
+          "description": "Even as acclaimed actress Jing Xiu's wedding was going on, Weibo was flooded with news about the rising star Ji Youyan's death from alcohol poisoning. Then, another piece of news hit the headlines: Jing Xiu's wedding had been called off due to unforeseen circumstances. When Ji Youyan woke up, she found herself transported back in time. Three years ago, to be exact — two years after her breakup with Jing Xiu. This time, she swears she'll never lose Jing Xiu again...\n\n(Source: Bilibili Comics, edited)",
+          "match_confidence": 0.2,
+          "status_verified": false,
+          "trailer_verified": false
+        },
+        "image": "https://cdn.myanimelist.net/images/manga/2/303057l.jpg",
+        "genres": [
+          "Seinen"
+        ],
+        "is_adult": false
+      }
+    },
+    "manga:147913": {
+      "updated_at": 1797993371,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 147913,
+          "title_en": "The Wolf & Red Riding Hood",
+          "title_romaji": "The Wolf & Red Riding Hood",
+          "title_native": null,
+          "format": null,
+          "episodes": null,
+          "chapters": 63,
+          "status": "finished",
+          "score": 69,
+          "mal_score": 6.9,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/manga/3/262518l.webp",
+          "genres": [
+            "Comedy",
+            "Romance",
+            "School",
+            "Supernatural"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/manga/147913",
+          "trailer_url": null,
+          "description": "High school student Anna wakes up one day to find that she's super hairy, incredibly strong, and craves meat all the time. Her mom thinks it's puberty... until Anna grows ears and a tail. Definitely not puberty. Can she figure out how to stop herself from becoming a werewolf before the full moon? (Source: Webtoon Entertainment)"
+        },
+        "image": "https://cdn.myanimelist.net/images/manga/3/262518l.webp",
+        "genres": [
+          "Comedy",
+          "Romance",
+          "School",
+          "Supernatural"
+        ],
+        "is_adult": false
+      }
     }
   },
   "aliases": {
@@ -4328,7 +4444,7 @@
     "anime:! !!!!! //": "anime:61324",
     "manga:'": "manga:140890",
     "anime:½": "anime:1007",
-    "manga::": "manga:149807",
+    "manga::": "manga:170300",
     "anime:, !": "anime:63409",
     "anime:, .": "anime:63409",
     "manga:- -": "manga:152505",
@@ -4337,7 +4453,8 @@
     "anime:#": "anime:62524",
     "anime:' :": "anime:62289",
     "anime:.": "anime:62289",
-    "anime:- : -": "anime:62580"
+    "anime:- : -": "anime:62580",
+    "manga:&": "manga:147913"
   },
   "misses": {
     "manga:’": 1797865313,
@@ -4360,6 +4477,8 @@
     "anime:: $ .": 1797922365,
     "anime:: ?": 1797922365,
     "anime:.: , \" \" , , ? - -": 1797963813,
-    "anime:?": 1797975275
+    "anime:?": 1797975275,
+    "manga:ō ū ō": 1797993371,
+    "manga:ō !": 1797993372
   }
 }
