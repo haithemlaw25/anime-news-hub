@@ -1,0 +1,104 @@
+name: Phase 4 Security Regression Tests
+
+on:
+  push:
+    branches:
+      - maintenance/phase-4-security
+  pull_request:
+    branches:
+      - main
+      - maintenance/phase-4-security
+
+permissions:
+  contents: read
+
+jobs:
+  security-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+          cache-dependency-path: 'scraper/requirements.txt'
+
+      - name: Install scraper and test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r scraper/requirements.txt pytest
+
+      - name: Run SSRF, redirect, RSS-size and SEO regression tests
+        run: |
+          python -m pytest -q tests/test_fetcher_security.py tests/test_seo_pages.py
+
+      - name: Validate published data
+        run: python tests/validate_data.py
+
+      - name: Live RSS smoke test (read-only; no publishing)
+        continue-on-error: true
+        run: |
+          python - <<'PY'
+          import json
+          from scraper import fetcher
+
+          feeds = [
+              ("Google News", "https://news.google.com/rss/search?q=anime+news&hl=en-US&gl=US&ceid=US:en"),
+              ("Reddit", "https://www.reddit.com/r/manhwa/search.rss?q=flair%3ANews+OR+announcement&restrict_sr=1&sort=new"),
+              ("Reddit subreddit RSS", "https://www.reddit.com/r/manhwa/.rss"),
+              ("Anime News Network", "https://www.animenewsnetwork.com/all/rss.xml?ann-edition=us"),
+              ("Anime Corner CDN", "https://animecorner.me/feed/"),
+              ("FeedBurner", "https://feeds.feedburner.com/Animesoulking"),
+          ]
+
+          class RecordingSession:
+              def __init__(self):
+                  self.inner = fetcher._build_session()
+                  self.attempts = []
+
+              def get(self, url, **kwargs):
+                  response = self.inner.get(url, **kwargs)
+                  self.attempts.append({
+                      "requested_url": url,
+                      "status": response.status_code,
+                      "response_url": response.url,
+                  })
+                  return response
+
+              def close(self):
+                  self.inner.close()
+
+          results = []
+          for name, url in feeds:
+              session = RecordingSession()
+              try:
+                  articles = fetcher.fetch_rss_with_timeout(
+                      session, url, name, timeout=15
+                  )
+                  attempts = session.attempts
+                  results.append({
+                      "source": name,
+                      "items_parsed": len(articles),
+                      "http_status": attempts[-1]["status"] if attempts else None,
+                      "redirect_hops": max(0, len(attempts) - 1),
+                      "final_url": attempts[-1]["response_url"] if attempts else None,
+                      "request_attempts": len(attempts),
+                  })
+              finally:
+                  session.close()
+
+          print("LIVE_RSS_SMOKE_RESULTS=" + json.dumps(results, ensure_ascii=False))
+          healthy = sum(
+              1 for item in results
+              if item["http_status"] is not None
+              and 200 <= item["http_status"] < 300
+              and item["items_parsed"] > 0
+          )
+          print(f"LIVE_RSS_SMOKE_HEALTHY={healthy}/{len(results)}")
+          if healthy < 3:
+              raise SystemExit("Live RSS smoke test failed: fewer than 3 feeds returned parsed entries.")
+          PY
