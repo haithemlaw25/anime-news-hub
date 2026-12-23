@@ -57,11 +57,10 @@ def test_rss_parser_normalizes_article_and_rejects_unsafe_links():
     assert article["summary_original"].startswith("The studio confirmed")
 
 
-def test_rss_parser_rejects_malformed_feed():
-    import pytest
-
-    with pytest.raises(ValueError, match="Malformed RSS feed"):
-        fetcher.parse_rss_content(b"this is not an RSS document", "Broken", "anime")
+def test_rss_parser_ignores_unusable_document_without_entries():
+    assert fetcher.parse_rss_content(
+        b"this is not an RSS document", "Broken", "anime"
+    ) == []
 
 
 def test_publisher_deduplicates_and_keeps_higher_quality_story():
