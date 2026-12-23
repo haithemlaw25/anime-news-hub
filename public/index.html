@@ -72,15 +72,16 @@
       </a>
 
       <div class="header-actions">
-  <button type="button" class="oz-theme-toggle" id="oz-theme-toggle" role="switch" aria-checked="false" aria-label="Theme" data-theme-state="auto"><span class="oz-theme-track" aria-hidden="true"><span class="oz-theme-thumb"><svg class="oz-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg><svg class="oz-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span></span></button>
+  <button type="button" class="oz-theme-toggle" id="oz-theme-toggle" role="switch" aria-checked="false" aria-label="تبديل المظهر" data-i18n-aria="theme_toggle" data-theme-state="auto"><span class="oz-theme-track" aria-hidden="true"><span class="oz-theme-thumb"><svg class="oz-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg><svg class="oz-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span></span></button>
         <div class="oz-search-container" id="oz-search-box">
-          <input checked class="oz-search-checkbox" id="oz-search-toggle" type="checkbox" aria-label="Search">
+          <input checked class="oz-search-checkbox" id="oz-search-toggle" type="checkbox" aria-label="تبديل البحث" data-i18n-aria="toggle_search">
           <div class="oz-search-mainbox">
             <div class="oz-search-icon-wrap" aria-hidden="true">
               <svg viewBox="0 0 512 512" height="1em" xmlns="http://www.w3.org/2000/svg" class="oz-search-icon">
                 <path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288z"></path>
               </svg>
             </div>
+            <label for="oz-search-input" class="visually-hidden" data-i18n="search_label">ابحث في الأخبار</label>
             <input class="oz-search-input" id="oz-search-input" placeholder="ابحث عن خبر..." type="text" autocomplete="off">
           </div>
         </div>
@@ -279,7 +280,7 @@
               <div class="auth-signed-in" id="auth-signed-in" hidden>
                 <div class="auth-user-row">
                   <div class="auth-avatar-wrap">
-                    <img id="auth-avatar" src="" alt="" hidden>
+                    <img id="auth-avatar" alt="" hidden>
                     <span class="auth-avatar-fallback" id="auth-avatar-fallback" aria-hidden="true">U</span>
                   </div>
                   <div class="auth-user-meta">
@@ -557,7 +558,7 @@
       </div>
 
       <div class="modal-poster-wrap" id="modal-poster-wrap">
-        <img id="modal-poster" src="" alt="" loading="lazy">
+        <img id="modal-poster" alt="" loading="lazy">
       </div>
 
       <div class="modal-content">
@@ -595,7 +596,7 @@
 
           <div class="work-info-body">
             <div class="work-poster-wrap" id="work-poster-wrap">
-              <img id="work-poster" src="" alt="" loading="lazy">
+              <img id="work-poster" alt="" loading="lazy">
             </div>
             <div class="work-details">
               <h3 class="work-title-main" id="work-title-main"></h3>

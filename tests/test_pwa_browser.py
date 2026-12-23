@@ -307,3 +307,96 @@ def test_generated_news_page_opens_directly_with_service_worker():
 
         context.close()
         browser.close()
+
+
+
+def test_accessibility_keyboard_names_and_responsive_layout():
+    with sync_playwright() as playwright:
+        browser = playwright.chromium.launch()
+        context = browser.new_context(service_workers="block")
+        page = context.new_page(viewport={"width": 1280, "height": 900})
+        page.goto(BASE_URL, wait_until="domcontentloaded")
+        page.wait_for_function(
+            "() => document.querySelectorAll('#news-grid .news-card').length > 0",
+            timeout=20_000,
+        )
+
+        audit = page.evaluate("""() => {
+          const inputs = [...document.querySelectorAll('input:not([type="hidden"]), select, textarea')]
+            .filter((el) => el.getClientRects().length);
+          const unnamedInputs = inputs.filter((el) =>
+            !(el.labels && el.labels.length) &&
+            !el.getAttribute('aria-label') &&
+            !el.getAttribute('aria-labelledby') &&
+            !el.getAttribute('title')
+          ).map((el) => el.id || el.outerHTML.slice(0, 100));
+          const unnamedButtons = [...document.querySelectorAll('button')]
+            .filter((el) => el.getClientRects().length)
+            .filter((el) => !el.getAttribute('aria-label') &&
+              !el.getAttribute('aria-labelledby') &&
+              !el.getAttribute('title') &&
+              !el.textContent.trim())
+            .map((el) => el.id || el.outerHTML.slice(0, 100));
+          return {
+            unnamedInputs,
+            unnamedButtons,
+            emptyImageSources: [...document.querySelectorAll('img[src=""]')].map((el) => el.id || el.outerHTML)
+          };
+        }""")
+        assert not audit["unnamedInputs"], audit
+        assert not audit["unnamedButtons"], audit
+        assert not audit["emptyImageSources"], audit
+
+        # Keyboard users must see a focus indicator on custom-styled controls.
+        page.locator("#filter-category").evaluate("(el) => el.focus({ focusVisible: true })")
+        outline = page.locator("#filter-category").evaluate(
+            "(el) => getComputedStyle(el).outlineStyle + ' ' + getComputedStyle(el).outlineWidth"
+        )
+        assert "solid" in outline and "2px" in outline, outline
+
+        # Escape closes the compact search and returns focus to its toggle.
+        page.locator("#oz-search-toggle").uncheck()
+        page.locator("#oz-search-input").fill("keyboard test")
+        page.keyboard.press("Escape")
+        assert page.locator("#oz-search-toggle").is_checked()
+        assert page.evaluate("() => document.activeElement.id") == "oz-search-toggle"
+
+        # Escape closes the drawer and restores focus to its opener.
+        page.locator("#otakuSidebarToggle").click()
+        assert "is-open" in (page.locator("#otakuSidebar").get_attribute("class") or "")
+        page.keyboard.press("Escape")
+        assert "is-open" not in (page.locator("#otakuSidebar").get_attribute("class") or "")
+        assert page.evaluate("() => document.activeElement.id") == "otakuSidebarToggle"
+
+        # No horizontal overflow or overlapping header controls at common breakpoints.
+        for width in (360, 768, 1280, 1440):
+            page.set_viewport_size({"width": width, "height": 900})
+            for theme in ("dark", "light"):
+                page.locator("html").evaluate("(el, value) => el.setAttribute('data-theme', value)", theme)
+                page.wait_for_timeout(80)
+                dimensions = page.evaluate("""() => {
+                  const header = document.querySelector('.header-actions');
+                  const controls = [...header.children].filter((el) => el.getClientRects().length)
+                    .map((el) => ({ id: el.id || el.className, rect: el.getBoundingClientRect().toJSON() }));
+                  let overlap = false;
+                  for (let i = 0; i < controls.length; i++) {
+                    for (let j = i + 1; j < controls.length; j++) {
+                      const a = controls[i].rect, b = controls[j].rect;
+                      if (a.left < b.right - 1 && a.right > b.left + 1 &&
+                          a.top < b.bottom - 1 && a.bottom > b.top + 1) overlap = true;
+                    }
+                  }
+                  return {
+                    viewport: innerWidth,
+                    document: document.documentElement.scrollWidth,
+                    body: document.body.scrollWidth,
+                    overlap,
+                    controls
+                  };
+                }""")
+                assert dimensions["document"] <= width, dimensions
+                assert dimensions["body"] <= width, dimensions
+                assert not dimensions["overlap"], dimensions
+
+        context.close()
+        browser.close()
