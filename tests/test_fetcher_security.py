@@ -158,7 +158,7 @@ def test_rss_response_has_independent_eight_mb_limit(monkeypatch):
     ],
 )
 def test_rss_rejects_dtd_and_entity_declarations_in_utf16_utf32(encoding, bom):
-    payload = '<!DOCTYPE rss [<!ENTITY x "boom">]><rss>&x;</rss>'
+    payload = ' \n<!DOCTYPE rss [<!ENTITY x "boom">]><rss>&x;</rss>'
     encoded = bom + payload.encode(encoding)
     assert fetcher._is_safe_rss_xml(encoded) is False
 
@@ -177,7 +177,7 @@ def test_rss_rejects_dtd_and_entity_declarations_in_utf16_utf32(encoding, bom):
     ],
 )
 def test_rss_accepts_valid_utf16_utf32_xml(encoding, bom):
-    payload = '<rss><channel><title>Anime News</title></channel></rss>'
+    payload = ' \n<rss><channel><title>Anime News</title></channel></rss>'
     encoded = bom + payload.encode(encoding)
     assert fetcher._is_safe_rss_xml(encoded) is True
 
