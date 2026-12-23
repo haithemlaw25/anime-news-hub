@@ -350,7 +350,11 @@ def test_accessibility_keyboard_names_and_responsive_layout():
         assert not audit["emptyImageSources"], audit
 
         # Keyboard users must see a focus indicator on custom-styled controls.
-        page.locator("#filter-category").evaluate("(el) => el.focus()")
+        for _ in range(80):
+            if page.evaluate("() => document.activeElement.id") == "filter-category":
+                break
+            page.keyboard.press("Tab")
+        assert page.evaluate("() => document.activeElement.id") == "filter-category"
         outline = page.locator("#filter-category").evaluate(
             "(el) => getComputedStyle(el).outlineStyle + ' ' + getComputedStyle(el).outlineWidth"
         )
