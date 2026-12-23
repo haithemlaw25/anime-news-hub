@@ -448,10 +448,40 @@ def _read_limited_response(response: requests.Response, max_bytes: int) -> bytes
 
 
 def _is_safe_rss_xml(content: bytes) -> bool:
-    """Reject DTD/entity declarations before feedparser sees untrusted XML."""
-    # Strip interleaved NUL bytes so UTF-16/UTF-32 XML cannot bypass the check.
-    upper = content.replace(b"\\x00", b"").upper()
-    return b"<!DOCTYPE" not in upper and b"<!ENTITY" not in upper
+    """Reject DTD/entity declarations in ASCII, UTF-16, and UTF-32 XML."""
+    import codecs
+
+    # XML's initial '<' and optional '<?' make the byte order detectable
+    # even when the document has no BOM.
+    if content.startswith(codecs.BOM_UTF32_LE):
+        encoding = "utf-32"
+    elif content.startswith(codecs.BOM_UTF32_BE):
+        encoding = "utf-32"
+    elif content.startswith(codecs.BOM_UTF16_LE):
+        encoding = "utf-16"
+    elif content.startswith(codecs.BOM_UTF16_BE):
+        encoding = "utf-16"
+    elif len(content) >= 4 and content[:4] == b"\\x00\\x00\\x00<":
+        encoding = "utf-32-be"
+    elif len(content) >= 4 and content[:4] == b"<\\x00\\x00\\x00":
+        encoding = "utf-32-le"
+    elif len(content) >= 4 and content[:4] == b"\\x00<\\x00?":
+        encoding = "utf-16-be"
+    elif len(content) >= 4 and content[:4] == b"<\\x00?\\x00":
+        encoding = "utf-16-le"
+    else:
+        # Latin-1 preserves ASCII markup bytes and cannot fail for legacy
+        # single-byte XML encodings.
+        encoding = "latin-1"
+
+    try:
+        text = content.decode(encoding)
+    except (UnicodeDecodeError, LookupError):
+        # Malformed/ambiguous encoded XML is rejected rather than passed on.
+        return False
+
+    upper = text.upper()
+    return "<!DOCTYPE" not in upper and "<!ENTITY" not in upper
 
 
 def _build_og_session() -> requests.Session:
