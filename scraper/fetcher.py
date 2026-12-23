@@ -461,13 +461,13 @@ def _is_safe_rss_xml(content: bytes) -> bool:
         encoding = "utf-16"
     elif content.startswith(codecs.BOM_UTF16_BE):
         encoding = "utf-16"
-    elif len(content) >= 4 and content[:4] == b"\\x00\\x00\\x00<":
+    elif len(content) >= 4 and content[:4] == b"\x00\x00\x00<":
         encoding = "utf-32-be"
-    elif len(content) >= 4 and content[:4] == b"<\\x00\\x00\\x00":
+    elif len(content) >= 4 and content[:4] == b"<\x00\x00\x00":
         encoding = "utf-32-le"
-    elif len(content) >= 4 and content[:4] == b"\\x00<\\x00?":
+    elif len(content) >= 4 and content[:4] == b"\x00<\x00?":
         encoding = "utf-16-be"
-    elif len(content) >= 4 and content[:4] == b"<\\x00?\\x00":
+    elif len(content) >= 4 and content[:4] == b"<\x00?\x00":
         encoding = "utf-16-le"
     else:
         # Latin-1 preserves ASCII markup bytes and cannot fail for legacy
