@@ -1,6 +1,101 @@
 {
-  "last_updated": "2026-12-23T12:53:23Z",
+  "last_updated": "2026-12-23T14:18:22Z",
   "articles": [
+    {
+      "id": "63b1d3c15c82442504105a660a2b511a",
+      "url": "https://anilist.co/anime/221491",
+      "source": "AniList Anime Releases",
+      "category": "anime",
+      "published_at": "2026-12-23T14:17:27Z",
+      "published_epoch": 1798035447,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221491-BP9ZAsJJPCCJ.png",
+      "title_original": "New Anime Announcement: Korette Proseka?",
+      "summary_original": "New Anime Announcement: Korette Proseka? has been added to AniList. Check the official work card below for details and synopsis.",
+      "title_ar": "إعلان عن أنمي جديد: كوريتت بروسيكا؟",
+      "summary_ar": "تمت إضافة الإعلان الجديد عن الأنمي كوريتت بروسيكا؟ إلى موقع أني ليست. يرجى مراجعة بطاقة العمل الرسمية أدناه للاطلاع على التفاصيل والموجز الكامل.",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Slice of Life",
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221491,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Korette Proseka?",
+        "title_native": "これってぷろせか？",
+        "format": "ONA",
+        "episodes": 10,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": null,
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221491-BP9ZAsJJPCCJ.png",
+        "genres": [
+          "Comedy",
+          "Slice of Life"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/anime/221491",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null,
+        "match_confidence": 1.0,
+        "status_verified": true,
+        "trailer_verified": false
+      }
+    },
+    {
+      "id": "3e7a1d8be7b02490fbcde1af88e2b547",
+      "url": "https://anilist.co/manga/221486",
+      "source": "AniList Manhwa Releases",
+      "category": "manhwa",
+      "published_at": "2026-12-23T14:17:27Z",
+      "published_epoch": 1798035447,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221486-IPdD5d9I7Mi2.jpg",
+      "title_original": "New Manhwa Announcement: Yorijeonjaeng",
+      "summary_original": "New Manhwa Announcement: Yorijeonjaeng has been added to AniList. Check the official work card below for details and synopsis.",
+      "title_ar": "إعلان عن مانهوا جديدة: يوري جيونج",
+      "summary_ar": "تمت إضافة الإعلان الجديد عن المانهوا يوري جيونج إلى موقع أني ليست. يرجى مراجعة بطاقة العمل الرسمية أدناه للاطلاع على التفاصيل والموجز الكامل.",
+      "youtube_id": null,
+      "genres": [
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221486,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Yorijeonjaeng",
+        "title_native": "요리전쟁",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": null,
+        "status": "RELEASING",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "HO9",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221486-IPdD5d9I7Mi2.jpg",
+        "genres": [
+          "Drama"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/221486",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null,
+        "match_confidence": 1.0,
+        "status_verified": true,
+        "trailer_verified": false
+      }
+    },
     {
       "id": "f0eb0495ce165b7246eb4c0cb1673fa8",
       "url": "https://anilist.co/anime/221474",
@@ -6548,9 +6643,6 @@
       "summary_ar": "أعلنت شركة الإنتاج عن إصدار فيديو جديد لأنمي Though I Am an Inept Villainess، يكشف عن أغنية النهاية القادمة. ستؤدي المغنية Ren Gochō أغنية \"Enbu\"، والتي ستظهر لأول مرة في الحلقة التي تبث في 10 يناير. يأتي هذا الإعلان ضمن سلسلة من التحديثات حول العرض، حيث يستمر الأنمي في جذب انتباه المعجبين الذين يتطلعون إلى معرفة المزيد عن القصة والشخصيات.",
       "youtube_id": null,
       "genres": [
-        "Romance",
-        "Fantasy",
-        "Comedy",
         "Isekai"
       ],
       "score": null,

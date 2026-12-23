@@ -1278,8 +1278,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:206298": {
       "title": "Medalist Movie",
@@ -1289,8 +1289,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:219282": {
       "title": "Bocchi the Rock! Movie: Hoshi no Ashiato",
@@ -1300,8 +1300,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:221470": {
       "title": "Ikkitousen: Archetype Advent",
@@ -1311,8 +1311,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:217330": {
       "title": "That Time I Got Reincarnated as a Slime: Clayman's Revenge",
