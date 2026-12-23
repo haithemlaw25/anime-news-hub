@@ -374,6 +374,12 @@ def test_accessibility_keyboard_names_and_responsive_layout():
         assert "is-open" not in (page.locator("#otakuSidebar").get_attribute("class") or "")
         assert page.evaluate("() => document.activeElement.id") == "otakuSidebarToggle"
 
+        # Article reader opens from a feed card and closes with Escape.
+        page.locator("#news-grid .card-read-btn").first.click()
+        page.wait_for_function("() => document.getElementById('article-modal').open")
+        page.keyboard.press("Escape")
+        page.wait_for_function("() => !document.getElementById('article-modal').open")
+
         # No horizontal overflow or overlapping header controls at common breakpoints.
         for width in (360, 768, 1280, 1440):
             page.set_viewport_size({"width": width, "height": 900})
