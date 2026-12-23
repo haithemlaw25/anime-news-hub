@@ -48,6 +48,7 @@ jobs:
           feeds = [
               ("Google News", "https://news.google.com/rss/search?q=anime+news&hl=en-US&gl=US&ceid=US:en"),
               ("Reddit", "https://www.reddit.com/r/manhwa/search.rss?q=flair%3ANews+OR+announcement&restrict_sr=1&sort=new"),
+              ("Reddit subreddit RSS", "https://www.reddit.com/r/manhwa/.rss"),
               ("Anime News Network", "https://www.animenewsnetwork.com/all/rss.xml?ann-edition=us"),
               ("Anime Corner CDN", "https://animecorner.me/feed/"),
               ("FeedBurner", "https://feeds.feedburner.com/Animesoulking"),
