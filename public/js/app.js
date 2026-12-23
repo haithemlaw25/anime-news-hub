@@ -1057,6 +1057,39 @@
     }
   }
 
+  function sanitizeUrl(value, options = {}) {
+    if (typeof value !== 'string') return '';
+    const raw = value.trim();
+    if (!raw || /[\u0000-\u001f\u007f\\]/.test(raw) || raw.startsWith('//')) return '';
+
+    const allowRelative = options.allowRelative === true;
+    if (/^https?:\/\//i.test(raw)) {
+      try {
+        const parsed = new URL(raw);
+        if (!['http:', 'https:'].includes(parsed.protocol) || parsed.username || parsed.password) return '';
+        if (options.allowedDomain) {
+          const domain = String(options.allowedDomain).toLowerCase();
+          const hostname = parsed.hostname.toLowerCase();
+          if (hostname !== domain && !hostname.endsWith('.' + domain)) return '';
+        }
+        return parsed.href;
+      } catch (_) {
+        return '';
+      }
+    }
+
+    if (allowRelative && raw.startsWith('/') && !raw.startsWith('//')) {
+      try {
+        const parsed = new URL(raw, window.location.origin);
+        if (parsed.origin !== window.location.origin) return '';
+        return parsed.pathname + parsed.search + parsed.hash;
+      } catch (_) {
+        return '';
+      }
+    }
+    return '';
+  }
+
   function createNewsCard(article) {
     const card = document.createElement('article');
     card.className = 'news-card';
@@ -1078,12 +1111,15 @@
     img.loading = 'lazy';
     img.decoding = 'async';
     img.alt = getArticleTitle(article);
-    if (article.image) {
-      img.src = article.image;
+    const safeImageUrl = sanitizeUrl(article.image);
+    if (safeImageUrl) {
+      img.src = safeImageUrl;
     } else {
+      img.hidden = true;
       poster.classList.add('is-img-error');
     }
     img.addEventListener('error', () => {
+      img.hidden = true;
       poster.classList.add('is-img-error');
     });
 
@@ -1636,7 +1672,7 @@
       dom.workTrailerWrap.hidden = true;
     }
     if (dom.workTrailerFallback) {
-      dom.workTrailerFallback.href = '#';
+      dom.workTrailerFallback.removeAttribute('href');
       dom.workTrailerFallback.textContent = '';
     }
   }
@@ -1862,13 +1898,14 @@
 
     renderWorkScorePills(meta);
 
-    if (meta.cover) {
+    const safeWorkCoverUrl = sanitizeUrl(meta.cover);
+    if (safeWorkCoverUrl) {
       dom.workPosterWrap.hidden = false;
       dom.workPoster.onerror = () => {
         dom.workPosterWrap.hidden = true;
         dom.workPoster.removeAttribute('src');
       };
-      dom.workPoster.src = meta.cover;
+      dom.workPoster.src = safeWorkCoverUrl;
       dom.workPoster.alt = meta.titleMain;
     } else {
       dom.workPosterWrap.hidden = true;
@@ -1919,25 +1956,29 @@
     dom.workGenres.replaceChildren(genresFrag);
     dom.workGenres.hidden = genresList.length === 0;
 
-    if (meta.anilistUrl) {
+    const safeAnilistUrl = sanitizeUrl(meta.anilistUrl, { allowedDomain: 'anilist.co' });
+    if (safeAnilistUrl) {
       dom.workAnilistLink.hidden = false;
-      dom.workAnilistLink.href = meta.anilistUrl;
+      dom.workAnilistLink.href = safeAnilistUrl;
       dom.workAnilistLink.textContent = t('work_view_anilist');
     } else {
+      dom.workAnilistLink.removeAttribute('href');
       dom.workAnilistLink.hidden = true;
     }
 
-    if (meta.malUrl) {
+    const safeMalUrl = sanitizeUrl(meta.malUrl, { allowedDomain: 'myanimelist.net' });
+    if (safeMalUrl) {
       dom.workMalLink.hidden = false;
-      dom.workMalLink.href = meta.malUrl;
+      dom.workMalLink.href = safeMalUrl;
       dom.workMalLink.textContent = t('work_view_mal');
     } else {
+      dom.workMalLink.removeAttribute('href');
       dom.workMalLink.hidden = true;
     }
 
     const actionsWrap = dom.workAnilistLink?.parentElement;
     if (actionsWrap) {
-      actionsWrap.hidden = !meta.anilistUrl && !meta.malUrl;
+      actionsWrap.hidden = !safeAnilistUrl && !safeMalUrl;
     }
 
     renderWorkTrailer(meta);
@@ -2097,16 +2138,18 @@
 
     const workCover = (article.work_info && article.work_info.cover_image) ? String(article.work_info.cover_image).trim() : '';
     const sameAsWorkCover = Boolean(article.image && workCover && String(article.image).trim() === workCover);
-    if (article.image && !sameAsWorkCover) {
+    const safeModalImageUrl = sanitizeUrl(article.image);
+    if (safeModalImageUrl && !sameAsWorkCover) {
       dom.modalPosterWrap.hidden = false;
-      dom.modalPoster.src = article.image;
+      dom.modalPoster.src = safeModalImageUrl;
       dom.modalPoster.alt = getArticleTitle(article);
       dom.modalPoster.onerror = () => {
         dom.modalPosterWrap.hidden = true;
+        dom.modalPoster.removeAttribute('src');
       };
     } else {
       dom.modalPosterWrap.hidden = true;
-      dom.modalPoster.src = '';
+      dom.modalPoster.removeAttribute('src');
     }
 
     // Tags: Category + localized Genres (synced with work_info.genres when present)
@@ -2139,17 +2182,7 @@
       dom.modalSummary.replaceChildren(pFrag);
     }
 
-    let safeExternalUrl = '';
-    if (article.url) {
-      try {
-        const parsedUrl = new URL(article.url);
-        if (parsedUrl.protocol === 'http:' || parsedUrl.protocol === 'https:') {
-          safeExternalUrl = parsedUrl.href;
-        }
-      } catch (_) {
-        safeExternalUrl = '';
-      }
-    }
+    const safeExternalUrl = sanitizeUrl(article.url);
     if (safeExternalUrl) {
       dom.modalExternalLink.href = safeExternalUrl;
       dom.modalExternalLink.hidden = false;
@@ -2449,8 +2482,8 @@
           snap.docs.forEach((doc) => batch.delete(doc.ref));
           await batch.commit();
         }
-      } catch {
-        // Ignore Firestore cleanup error when offline
+      } catch (error) {
+        console.warn('[Firestore] Bookmark cleanup failed:', error);
       }
     }
   }
@@ -2461,7 +2494,33 @@
 
   function loadExternalScript(src) {
     return new Promise((resolve, reject) => {
-      const existing = document.querySelector(`script[src="${src}"]`);
+      const safeSrc = sanitizeUrl(src);
+      if (!safeSrc) {
+        reject(new Error('Rejected external script URL'));
+        return;
+      }
+      let parsedSrc;
+      try {
+        parsedSrc = new URL(safeSrc);
+      } catch (_) {
+        reject(new Error('Rejected external script URL'));
+        return;
+      }
+      if (
+        parsedSrc.protocol !== 'https:' ||
+        parsedSrc.hostname !== 'www.gstatic.com' ||
+        (parsedSrc.port && parsedSrc.port !== '443') ||
+        parsedSrc.username ||
+        parsedSrc.password ||
+        parsedSrc.search ||
+        parsedSrc.hash ||
+        !/^\/firebasejs\/\d+\.\d+\.\d+\/firebase-(?:app|auth|firestore)-compat\.js$/.test(parsedSrc.pathname)
+      ) {
+        reject(new Error('Rejected external script URL'));
+        return;
+      }
+      const scriptUrl = parsedSrc.href;
+      const existing = document.querySelector(`script[src="${scriptUrl}"]`);
       if (existing) {
         if (existing.dataset.loaded === 'true') {
           resolve();
@@ -2472,7 +2531,7 @@
         return;
       }
       const script = document.createElement('script');
-      script.src = src;
+      script.src = scriptUrl;
       script.async = true;
       script.addEventListener('load', () => {
         script.dataset.loaded = 'true';
@@ -2480,6 +2539,14 @@
       }, { once: true });
       script.addEventListener('error', () => reject(new Error(`Failed to load ${src}`)), { once: true });
       document.head.appendChild(script);
+    });
+  }
+
+  if (window.__OTAKU_SECURITY_TEST_MODE__ === true) {
+    Object.defineProperty(window, '__OTAKU_SECURITY_TEST_API__', {
+      configurable: false,
+      enumerable: false,
+      value: Object.freeze({ sanitizeUrl, loadExternalScript }),
     });
   }
 
@@ -2499,8 +2566,9 @@
     if (dom.authName) dom.authName.textContent = displayName;
     if (dom.authEmail) dom.authEmail.textContent = user.email || '';
 
-    if (user.photoURL && dom.authAvatar) {
-      dom.authAvatar.src = user.photoURL;
+    const safePhotoUrl = sanitizeUrl(user.photoURL);
+    if (safePhotoUrl && dom.authAvatar) {
+      dom.authAvatar.src = safePhotoUrl;
       dom.authAvatar.alt = displayName;
       dom.authAvatar.hidden = false;
       if (dom.authAvatarFallback) dom.authAvatarFallback.hidden = true;
@@ -2570,8 +2638,8 @@
           renderSavedView();
         }
       }
-    } catch {
-      // Ignore transient Firestore sync errors
+    } catch (error) {
+      console.warn('[Firestore] Bookmark sync failed:', error);
     }
   }
 
@@ -2584,8 +2652,8 @@
         .collection('bookmarks')
         .doc(articleId)
         .set(payload, { merge: true });
-    } catch {
-      // Ignore offline write failures
+    } catch (error) {
+      console.warn('[Firestore] Bookmark write failed:', error);
     }
   }
 
@@ -2598,8 +2666,8 @@
         .collection('bookmarks')
         .doc(articleId)
         .delete();
-    } catch {
-      // Ignore offline delete failures
+    } catch (error) {
+      console.warn('[Firestore] Bookmark delete failed:', error);
     }
   }
 
