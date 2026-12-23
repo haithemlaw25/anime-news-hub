@@ -2509,8 +2509,11 @@
       if (
         parsedSrc.protocol !== 'https:' ||
         parsedSrc.hostname !== 'www.gstatic.com' ||
+        (parsedSrc.port && parsedSrc.port !== '443') ||
         parsedSrc.username ||
         parsedSrc.password ||
+        parsedSrc.search ||
+        parsedSrc.hash ||
         !/^\/firebasejs\/\d+\.\d+\.\d+\/firebase-(?:app|auth|firestore)-compat\.js$/.test(parsedSrc.pathname)
       ) {
         reject(new Error('Rejected external script URL'));
