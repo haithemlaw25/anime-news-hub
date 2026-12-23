@@ -313,8 +313,10 @@ def test_generated_news_page_opens_directly_with_service_worker():
 def test_accessibility_keyboard_names_and_responsive_layout():
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch()
-        context = browser.new_context(service_workers="block")
-        page = context.new_page(viewport={"width": 1280, "height": 900})
+        context = browser.new_context(
+            service_workers="block", viewport={"width": 1280, "height": 900}
+        )
+        page = context.new_page()
         page.goto(BASE_URL, wait_until="domcontentloaded")
         page.wait_for_function(
             "() => document.querySelectorAll('#news-grid .news-card').length > 0",
