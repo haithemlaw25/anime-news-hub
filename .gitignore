@@ -9,3 +9,16 @@ __pycache__/
 *.py[cod]
 .DS_Store
 Thumbs.db
+
+# Internal docs, audits, and local agent configs
+CLAUDE.md
+.claude/
+CURRENT_ARCHITECTURE.md
+DEVELOPMENT_ROADMAP.md
+HOMEPAGE_DESIGN_REPORT.md
+NEWS_PIPELINE_AUDIT.md
+PHASE_1_REPORT.md
+PROJECT_AUDIT.md
+SECURITY_AUDIT.md
+SEO_AUDIT.md
+TEST_REPORT.md
