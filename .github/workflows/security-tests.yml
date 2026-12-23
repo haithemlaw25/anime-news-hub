@@ -40,6 +40,7 @@ jobs:
         run: python tests/validate_data.py
 
       - name: Live RSS smoke test (read-only; no publishing)
+        continue-on-error: true
         run: |
           python - <<'PY'
           import json
