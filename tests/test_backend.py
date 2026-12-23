@@ -12,6 +12,7 @@ def test_classifier_prefers_specific_content_categories():
     assert classify_article("New manga chapter", "Japanese comic update") == "manga"
     assert classify_article("Anime season announced", "Studio confirms release") == "anime"
     assert classify_article("New manga series receives an anime adaptation", "TV anime production confirmed", default_category="manga") == "anime"
+    assert classify_article("New series gets TV anime", "Production announced", default_category="manga") == "anime"
 
 
 def test_relevance_nsfw_and_genre_classification():
