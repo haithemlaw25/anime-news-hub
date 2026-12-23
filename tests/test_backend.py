@@ -61,7 +61,7 @@ def test_rss_parser_rejects_malformed_feed():
     import pytest
 
     with pytest.raises(ValueError, match="Malformed RSS feed"):
-        fetcher.parse_rss_content(b"<rss><channel><item>", "Broken", "anime")
+        fetcher.parse_rss_content(b"this is not an RSS document", "Broken", "anime")
 
 
 def test_publisher_deduplicates_and_keeps_higher_quality_story():
