@@ -148,13 +148,13 @@ def test_rss_response_has_independent_eight_mb_limit(monkeypatch):
     ("encoding", "bom"),
     [
         ("utf-16-le", b""),
-        ("utf-16-le", b"\\xff\\xfe"),
+        ("utf-16-le", b"\xff\xfe"),
         ("utf-16-be", b""),
-        ("utf-16-be", b"\\xfe\\xff"),
+        ("utf-16-be", b"\xfe\xff"),
         ("utf-32-le", b""),
-        ("utf-32-le", b"\\xff\\xfe\\x00\\x00"),
+        ("utf-32-le", b"\xff\xfe\x00\x00"),
         ("utf-32-be", b""),
-        ("utf-32-be", b"\\x00\\x00\\xfe\\xff"),
+        ("utf-32-be", b"\x00\x00\xfe\xff"),
     ],
 )
 def test_rss_rejects_dtd_and_entity_declarations_in_utf16_utf32(encoding, bom):
@@ -167,13 +167,13 @@ def test_rss_rejects_dtd_and_entity_declarations_in_utf16_utf32(encoding, bom):
     ("encoding", "bom"),
     [
         ("utf-16-le", b""),
-        ("utf-16-le", b"\\xff\\xfe"),
+        ("utf-16-le", b"\xff\xfe"),
         ("utf-16-be", b""),
-        ("utf-16-be", b"\\xfe\\xff"),
+        ("utf-16-be", b"\xfe\xff"),
         ("utf-32-le", b""),
-        ("utf-32-le", b"\\xff\\xfe\\x00\\x00"),
+        ("utf-32-le", b"\xff\xfe\x00\x00"),
         ("utf-32-be", b""),
-        ("utf-32-be", b"\\x00\\x00\\xfe\\xff"),
+        ("utf-32-be", b"\x00\x00\xfe\xff"),
     ],
 )
 def test_rss_accepts_valid_utf16_utf32_xml(encoding, bom):
