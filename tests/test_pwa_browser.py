@@ -367,6 +367,7 @@ def test_accessibility_keyboard_names_and_responsive_layout():
         assert page.evaluate("() => document.activeElement.id") == "oz-search-toggle"
 
         # Escape closes the drawer and restores focus to its opener.
+        page.set_viewport_size({"width": 768, "height": 900})
         page.locator("#otakuSidebarToggle").click()
         assert "is-open" in (page.locator("#otakuSidebar").get_attribute("class") or "")
         page.keyboard.press("Escape")
