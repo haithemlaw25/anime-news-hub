@@ -613,7 +613,16 @@ def save_poster_cache(cache: dict[str, str]) -> None:
 
 
 def normalize_title_for_cache(title: str) -> str:
-    return re.sub(r"[^\w\s]", "", title.lower()).strip()
+    text = str(title or "").lower()
+    text = text.translate(str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789"))
+    roman = {"i": "1", "ii": "2", "iii": "3", "iv": "4", "v": "5",
+             "vi": "6", "vii": "7", "viii": "8", "ix": "9", "x": "10"}
+    text = re.sub(
+        r"\b(season|s|part|cour)\s+(viii|vii|vi|ix|iv|iii|ii|v|i|x|\d{1,2})\b",
+        lambda m: f"{m.group(1)} {roman.get(m.group(2), m.group(2))}",
+        text,
+    )
+    return re.sub(r"[^\w\s]", "", text).strip()
 
 
 _SERIES_PREFIX_RE = re.compile(

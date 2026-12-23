@@ -133,6 +133,8 @@ def test_canonical_url_compatibility_and_tracking_parameter_dedup():
     assert len(kept) == 1
     assert kept[0]["image"] == "https://cdn.example.test/garden.jpg"
     assert "season 4" in publisher.normalize_title_for_dedup("The Clockwork Garden Season IV")
+    assert publisher.normalize_title_for_dedup("The Clockwork Garden Season IV") == publisher.normalize_title_for_dedup("The Clockwork Garden Season ٤")
+    assert fetcher.normalize_title_for_cache("Clockwork Garden Season IV") == fetcher.normalize_title_for_cache("Clockwork Garden Season ٤")
 
 
 def test_semantic_dedup_requires_same_work_event_entities_and_single_work():

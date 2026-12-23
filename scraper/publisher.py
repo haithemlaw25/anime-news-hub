@@ -69,6 +69,8 @@ def _is_real_image(url: str | None) -> bool:
     if parsed.scheme not in ("http", "https") or not parsed.hostname:
         return False
     host = parsed.hostname.lower()
+    if host == "news.google.com" or host.endswith(".news.google.com"):
+        return False
     if any(domain.lower() in host for domain in GOOGLE_IMAGE_DOMAINS):
         return False
     if re.search(r"/(?:favicon|sprite|avatar|icon|logo|thumb|thumbnail)(?:[-_/.]|$)", parsed.path, re.I):
@@ -81,6 +83,7 @@ def _is_real_image(url: str | None) -> bool:
 def normalize_title_for_dedup(title: str) -> str:
     """Normalize original-English title text while retaining season/part identity."""
     text = (title or "").strip().lower()
+    text = text.translate(str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789"))
     roman = {"i": "1", "ii": "2", "iii": "3", "iv": "4", "v": "5",
              "vi": "6", "vii": "7", "viii": "8", "ix": "9", "x": "10"}
     text = re.sub(
@@ -162,6 +165,8 @@ def _event_entities(article: dict[str, Any]) -> set[str]:
     ]
     text += " " + " ".join(str(x) for x in official_aliases if x)
     entities: set[str] = set()
+    if wi.get("studio_or_author"):
+        entities.add("studio:" + normalize_title_for_dedup(str(wi["studio_or_author"])))
     for value in re.findall(r"\b(?:19|20)\d{2}\b", text):
         entities.add("year:" + value)
     for value in re.findall(
@@ -280,7 +285,7 @@ def canonicalize_url(url: str | None) -> str:
         path = re.sub(r"/{2,}", "/", parts.path or "/")
         if path != "/":
             path = path.rstrip("/")
-        tracking = {"fbclid", "gclid", "dclid", "mc_cid", "mc_eid", "ref", "ref_src", "source", "campaign", "igshid"}
+        tracking = {"fbclid", "gclid", "gclsrc", "dclid", "mc_cid", "mc_eid", "ref", "ref_src", "source", "campaign", "igshid", "srsltid", "yclid", "msclkid", "vero_id", "mkt_tok"}
         query = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True)
                  if not (k.lower().startswith("utm_") or k.lower() in tracking)]
         query.sort()
