@@ -375,6 +375,12 @@ def test_accessibility_keyboard_names_and_responsive_layout():
         assert page.evaluate("() => document.activeElement.id") == "otakuSidebarToggle"
         page.wait_for_function("() => document.getElementById('otakuSidebarOverlay').hidden")
 
+        # Restore the full feed after the quick-search Escape check.
+        page.locator("#oz-search-toggle").uncheck()
+        page.locator("#oz-search-input").fill("")
+        page.locator("#oz-search-toggle").check()
+        page.wait_for_function("() => document.querySelectorAll('#news-grid .news-card').length > 0")
+
         # Article reader opens from a feed card and closes with Escape.
         page.locator("#news-grid .card-read-btn").first.click()
         page.wait_for_function("() => document.getElementById('article-modal').open")
