@@ -310,6 +310,35 @@ def test_generated_news_page_opens_directly_with_service_worker():
 
 
 
+def test_theme_toggle_switches_and_persists_light_and_dark_modes():
+    with sync_playwright() as playwright:
+        browser = playwright.chromium.launch()
+        context = browser.new_context(service_workers="block")
+        page = context.new_page()
+        page.goto(BASE_URL, wait_until="domcontentloaded")
+
+        toggle = page.locator("#oz-theme-toggle")
+        page.evaluate("() => localStorage.removeItem('otaku_pulse_theme')")
+        page.reload(wait_until="domcontentloaded")
+        toggle = page.locator("#oz-theme-toggle")
+        initial = page.locator("html").get_attribute("data-theme")
+        assert initial in ("dark", "light")
+
+        toggle.click()
+        switched = "light" if initial == "dark" else "dark"
+        assert page.locator("html").get_attribute("data-theme") == switched
+        assert page.locator("#oz-theme-toggle").get_attribute("aria-checked") == str(switched == "light")
+        assert page.evaluate("() => localStorage.getItem('otaku_pulse_theme')") == switched
+
+        page.reload(wait_until="domcontentloaded")
+        assert page.locator("html").get_attribute("data-theme") == switched
+        page.locator("#oz-theme-toggle").click()
+        assert page.locator("html").get_attribute("data-theme") == initial
+
+        context.close()
+        browser.close()
+
+
 def test_accessibility_keyboard_names_and_responsive_layout():
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch()

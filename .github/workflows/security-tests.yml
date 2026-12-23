@@ -1,4 +1,4 @@
-name: Phase 4 Security Regression Tests
+name: Security and Backend Regression Tests
 
 on:
   push:
@@ -6,10 +6,12 @@ on:
       - maintenance/phase-4-security
       - maintenance/phase-4-hardening
       - maintenance/phase-5-a11y-responsive
+      - maintenance/phase-6-tests-ci
   pull_request:
     branches:
       - main
       - maintenance/phase-4-security
+      - maintenance/phase-6-tests-ci
 
 permissions:
   contents: read
@@ -36,7 +38,7 @@ jobs:
 
       - name: Run SSRF, redirect, RSS-size and SEO regression tests
         run: |
-          python -m pytest -q tests/test_fetcher_security.py tests/test_seo_pages.py tests/test_firestore_rules.py
+          python -m pytest -q tests/test_fetcher_security.py tests/test_seo_pages.py tests/test_firestore_rules.py tests/test_backend.py
 
       - name: Validate published data
         run: python tests/validate_data.py
@@ -50,8 +52,8 @@ jobs:
 
           feeds = [
               ("Google News", "https://news.google.com/rss/search?q=anime+news&hl=en-US&gl=US&ceid=US:en"),
-              ("Reddit", "https://www.reddit.com/r/manhwa/search.rss?q=flair%3ANews+OR+announcement&restrict_sr=1&sort=new"),
-              ("Reddit subreddit RSS", "https://www.reddit.com/r/manhwa/.rss"),
+              ("Manhwa Community via Google News", "https://news.google.com/rss/search?q=site:reddit.com/r/manhwa+news+OR+announcement&hl=en-US&gl=US&ceid=US:en"),
+              ("Donghua Community via Google News", "https://news.google.com/rss/search?q=site:reddit.com/r/Donghua+news+OR+trailer&hl=en-US&gl=US&ceid=US:en"),
               ("Anime News Network", "https://www.animenewsnetwork.com/all/rss.xml?ann-edition=us"),
               ("Anime Corner CDN", "https://animecorner.me/feed/"),
               ("FeedBurner", "https://feeds.feedburner.com/Animesoulking"),
@@ -101,6 +103,6 @@ jobs:
               and item["items_parsed"] > 0
           )
           print(f"LIVE_RSS_SMOKE_HEALTHY={healthy}/{len(results)}")
-          if healthy < 3:
-              raise SystemExit("Live RSS smoke test failed: fewer than 3 feeds returned parsed entries.")
+          if healthy < len(feeds):
+              raise SystemExit(f"Live RSS smoke test warning: {healthy}/{len(feeds)} feeds returned parsed entries.")
           PY

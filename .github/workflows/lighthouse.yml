@@ -1,0 +1,91 @@
+name: Lighthouse (warning-only)
+
+on:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "public/**"
+      - "scraper/**"
+      - "tests/**"
+      - ".github/workflows/lighthouse.yml"
+  push:
+    branches:
+      - maintenance/phase-6-tests-ci
+    paths:
+      - "public/**"
+      - "scraper/**"
+      - "tests/**"
+      - ".github/workflows/lighthouse.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    continue-on-error: true
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Set up Chrome
+        id: chrome
+        uses: browser-actions/setup-chrome@v2
+
+      - name: Install Lighthouse
+        run: npm install --global lighthouse@12
+
+      - name: Start local preview
+        run: |
+          python3 -m http.server 4173 --directory public > /tmp/otaku-lighthouse-server.log 2>&1 &
+          for attempt in $(seq 1 20); do
+            if curl --fail http://127.0.0.1:4173/ > /dev/null; then
+              exit 0
+            fi
+            sleep 1
+          done
+          cat /tmp/otaku-lighthouse-server.log
+          exit 1
+
+      - name: Run Lighthouse and report advisory scores
+        continue-on-error: true
+        run: |
+          lighthouse http://127.0.0.1:4173/ \
+            --chrome-path="${{ steps.chrome.outputs.chrome-path }}" \
+            --chrome-flags="--headless --no-sandbox" \
+            --only-categories=performance,accessibility,best-practices,seo \
+            --output=json --output-path=/tmp/lighthouse.json --quiet
+          node - <<'NODE'
+          const fs = require('fs');
+          const report = JSON.parse(fs.readFileSync('/tmp/lighthouse.json', 'utf8'));
+          const categories = report.categories;
+          const limits = {performance: 0.70, accessibility: 0.90, 'best-practices': 0.90, seo: 0.90};
+          let warnings = 0;
+          for (const [name, minimum] of Object.entries(limits)) {
+            const score = categories[name]?.score;
+            const pct = score == null ? 'n/a' : Math.round(score * 100);
+            console.log(`LIGHTHOUSE_${name.toUpperCase().replaceAll('-', '_')}=${pct}`);
+            if (score == null || score < minimum) {
+              console.log(`::warning::Lighthouse ${name} score ${pct}; advisory target is ${Math.round(minimum * 100)}.`);
+              warnings++;
+            }
+          }
+          console.log(`LIGHTHOUSE_ADVISORY_WARNINGS=${warnings}`);
+          NODE
+
+      - name: Upload Lighthouse report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse-report
+          path: /tmp/lighthouse.json
+          if-no-files-found: ignore
+          retention-days: 7

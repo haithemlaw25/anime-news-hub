@@ -9,13 +9,16 @@ on:
       - maintenance/phase-3-seo
       - maintenance/phase-4-hardening
       - maintenance/phase-5-a11y-responsive
+      - maintenance/phase-6-tests-ci
     paths:
       - "public/**"
+      - "scraper/**"
       - "tests/**"
       - ".github/workflows/pwa-validation.yml"
   pull_request:
     branches:
       - main
+      - maintenance/phase-6-tests-ci
     paths:
       - "public/**"
       - "tests/**"
@@ -58,7 +61,7 @@ jobs:
           python -m playwright install chromium
 
       - name: Run SEO generator unit tests
-        run: pytest -vv tests/test_seo_pages.py
+        run: pytest -vv tests/test_seo_pages.py tests/test_backend.py
 
       - name: Start local preview server
         run: |
