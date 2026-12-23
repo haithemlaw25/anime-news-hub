@@ -7,6 +7,7 @@ on:
       - maintenance/phase-1-pwa-validation
       - maintenance/phase-2-performance
       - maintenance/phase-3-seo
+      - maintenance/phase-4-hardening
     paths:
       - "public/**"
       - "tests/**"
@@ -60,7 +61,7 @@ jobs:
 
       - name: Start local preview server
         run: |
-          python -m http.server 4173 --directory public > /tmp/otaku-pwa-server.log 2>&1 &
+          python tests/serve_with_headers.py --port 4173 > /tmp/otaku-pwa-server.log 2>&1 &
           for attempt in $(seq 1 20); do
             if curl --fail http://127.0.0.1:4173/ > /dev/null; then
               exit 0
@@ -74,4 +75,4 @@ jobs:
         env:
           PWA_BASE_URL: http://127.0.0.1:4173
         timeout-minutes: 8
-        run: pytest -vv -s --timeout=90 --timeout-method=thread tests/test_pwa_browser.py
+        run: pytest -vv -s --timeout=90 --timeout-method=thread tests/test_pwa_browser.py tests/test_security_browser.py
