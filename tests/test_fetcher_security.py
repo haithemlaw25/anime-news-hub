@@ -144,11 +144,48 @@ def test_rss_response_has_independent_eight_mb_limit(monkeypatch):
     parse.assert_not_called()
 
 
+@pytest.mark.parametrize(
+    ("encoding", "bom"),
+    [
+        ("utf-16-le", b""),
+        ("utf-16-le", b"\\xff\\xfe"),
+        ("utf-16-be", b""),
+        ("utf-16-be", b"\\xfe\\xff"),
+        ("utf-32-le", b""),
+        ("utf-32-le", b"\\xff\\xfe\\x00\\x00"),
+        ("utf-32-be", b""),
+        ("utf-32-be", b"\\x00\\x00\\xfe\\xff"),
+    ],
+)
+def test_rss_rejects_dtd_and_entity_declarations_in_utf16_utf32(encoding, bom):
+    payload = '<!DOCTYPE rss [<!ENTITY x "boom">]><rss>&x;</rss>'
+    encoded = bom + payload.encode(encoding)
+    assert fetcher._is_safe_rss_xml(encoded) is False
+
+
+@pytest.mark.parametrize(
+    ("encoding", "bom"),
+    [
+        ("utf-16-le", b""),
+        ("utf-16-le", b"\\xff\\xfe"),
+        ("utf-16-be", b""),
+        ("utf-16-be", b"\\xfe\\xff"),
+        ("utf-32-le", b""),
+        ("utf-32-le", b"\\xff\\xfe\\x00\\x00"),
+        ("utf-32-be", b""),
+        ("utf-32-be", b"\\x00\\x00\\xfe\\xff"),
+    ],
+)
+def test_rss_accepts_valid_utf16_utf32_xml(encoding, bom):
+    payload = '<rss><channel><title>Anime News</title></channel></rss>'
+    encoded = bom + payload.encode(encoding)
+    assert fetcher._is_safe_rss_xml(encoded) is True
+
+
 def test_rss_rejects_dtd_and_entity_declarations():
     assert fetcher._is_safe_rss_xml(b"<rss><channel></channel></rss>") is True
     payload = b'<!DOCTYPE rss [<!ENTITY x "boom">]><rss>&x;</rss>'
     assert fetcher._is_safe_rss_xml(payload) is False
-    assert fetcher._is_safe_rss_xml(payload.decode("ascii").encode("utf-16")) is False
 
 
 def test_rss_fetch_passes_normal_feed_and_closes_response(monkeypatch):
