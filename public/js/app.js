@@ -1672,7 +1672,7 @@
       dom.workTrailerWrap.hidden = true;
     }
     if (dom.workTrailerFallback) {
-      dom.workTrailerFallback.href = '#';
+      dom.workTrailerFallback.removeAttribute('href');
       dom.workTrailerFallback.textContent = '';
     }
   }
