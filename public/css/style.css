@@ -392,6 +392,8 @@ html[lang="en"] [data-lang-only="ar"] {
 }
 
 .search-input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
   border-color: var(--accent);
   background-color: var(--bg-elevated);
 }
@@ -501,7 +503,7 @@ html[lang="en"] [data-lang-only="ar"] {
   background-color: var(--bg-elevated-hover);
 }
 
-.filter-select:focus-visible {
+.filter-select:focus {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
   border-color: var(--accent);
@@ -2198,6 +2200,8 @@ html[dir="rtl"] .saved-back-icon {
 }
 
 .saved-search-input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
   border-color: var(--accent);
 }
 
@@ -2848,7 +2852,7 @@ html[data-theme="light"] .oz-search-input {
   color: #0f172a;
 }
 
-.oz-search-input:focus-visible {
+.oz-search-input:focus {
   outline: 2px solid var(--accent);
   outline-offset: -2px;
   border-radius: 4px;

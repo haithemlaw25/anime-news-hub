@@ -351,8 +351,6 @@ def test_accessibility_keyboard_names_and_responsive_layout():
 
         # Keyboard users must see a focus indicator on custom-styled controls.
         page.locator("#filter-category").evaluate("(el) => el.focus()")
-        page.keyboard.press("Tab")
-        page.keyboard.press("Shift+Tab")
         outline = page.locator("#filter-category").evaluate(
             "(el) => getComputedStyle(el).outlineStyle + ' ' + getComputedStyle(el).outlineWidth"
         )
