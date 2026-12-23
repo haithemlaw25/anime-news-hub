@@ -4207,7 +4207,7 @@
       }
     },
     "anime:57334": {
-      "updated_at": 1797975285,
+      "updated_at": 1798026009,
       "result": {
         "work_info": {
           "anilist_id": null,
@@ -4236,7 +4236,7 @@
           "description": "Reeling from her recent breakup, Momo Ayase, a popular high schooler, shows kindness to her socially awkward schoolmate, Ken Takakura, by standing up to his bullies. Takakura misunderstands her intentions, believing he has made a new friend who shares his obsession with aliens and UFOs. However, Momo's own eccentric occult beliefs lie in the supernatural realm; she thinks aliens do not exist. A rivalry quickly brews as each becomes determined to prove the other wrong. Despite their initial clash over their opposing beliefs, Momo and Takakura form an unexpected but intimate friendship, a bond forged in a series of supernatural battles and bizarre encounters with urban legends and...",
           "imdb_score": 8.2,
           "imdb_url": "https://www.imdb.com/title/tt33343397/",
-          "match_confidence": 0.85,
+          "match_confidence": 0.95,
           "status_verified": false,
           "trailer_verified": false
         },
@@ -4365,6 +4365,276 @@
         ],
         "is_adult": false
       }
+    },
+    "anime:65066": {
+      "updated_at": 1798025981,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 65066,
+          "title_en": "Sekiro: No Defeat",
+          "title_romaji": "Sekiro: No Defeat (TV)",
+          "title_native": null,
+          "format": null,
+          "episodes": 8,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "mal_score": null,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1927/160249l.jpg",
+          "genres": [
+            "Action",
+            "Historical",
+            "Samurai"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/65066",
+          "trailer_url": null,
+          "description": "The time is Sengoku. Japan is fractured into many independent nations entangled in ceaseless war. At the center lies Ashina, a land of sacred earth and ancient mystery. Two decades after Sword Saint Isshin Ashina reclaimed the region in a brutal coup, a new threat emerges from within: The Interior Ministry. Desperate to protect his homeland, Isshin's grandson Genichiro turns to forbidden powers. The only hope lies in a kidnapped boy — the Divine Heir — and his silent protector: a loyal shinobi known only as Sekiro. This is the story of a lord and his retainer — and their quest to restore balance to a nation on the edge. (Source: Crunchyroll)"
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1927/160249l.jpg",
+        "genres": [
+          "Action",
+          "Historical",
+          "Samurai"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:63326": {
+      "updated_at": 1798025982,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 63326,
+          "title_en": "Medalist Movie",
+          "title_romaji": "Medalist Movie",
+          "title_native": null,
+          "format": null,
+          "episodes": 1,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "mal_score": null,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1151/162291l.jpg",
+          "genres": [
+            "Drama",
+            "Performing Arts",
+            "Seinen",
+            "Sports"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/63326",
+          "trailer_url": null,
+          "description": "Sequel to Medalist 2nd Season."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1151/162291l.jpg",
+        "genres": [
+          "Drama",
+          "Performing Arts",
+          "Seinen",
+          "Sports"
+        ],
+        "is_adult": false
+      }
+    },
+    "manga:135455": {
+      "updated_at": 1798025983,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 135455,
+          "title_en": "My Deer Friend Nokotan",
+          "title_romaji": "Shikanoko Nokonoko Koshitantan",
+          "title_native": null,
+          "format": null,
+          "episodes": null,
+          "chapters": 0,
+          "status": "currently_publishing",
+          "score": 74,
+          "mal_score": 7.4,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/manga/2/243191l.jpg",
+          "genres": [
+            "Comedy",
+            "Eligible Titles for You Should Read This",
+            "Gag Humor",
+            "School",
+            "Shounen"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/manga/135455",
+          "trailer_url": null,
+          "description": "No one knows Torako used to be a delinquent. All of her classmates only know her as the perfect student. But everything changes when Nokotan, a transfer student with antlers, enters her life. Antlers aren't the only thing strange about Nokotan. Her deer nose can sniff out Torako's secret past! Whether it's at school or the zoo, chaos follows this doe-eyed girl's every step. Torako has so many questions! Is Nokotan a deer, a girl, or something in-between? (Source: Seven Seas Entertainment)"
+        },
+        "image": "https://cdn.myanimelist.net/images/manga/2/243191l.jpg",
+        "genres": [
+          "Comedy",
+          "Eligible Titles for You Should Read This",
+          "Gag Humor",
+          "School",
+          "Shounen"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:65302": {
+      "updated_at": 1798025995,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 65302,
+          "title_en": "Bocchi the Rock! Movie: Hoshi no Ashiato",
+          "title_romaji": "Bocchi the Rock! Movie: Hoshi no Ashiato",
+          "title_native": null,
+          "format": null,
+          "episodes": 1,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "mal_score": null,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1613/160830l.jpg",
+          "genres": [
+            "CGDCT",
+            "Comedy",
+            "Music"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/65302",
+          "trailer_url": null,
+          "description": "Prequel to Bocchi the Rock! set prior to Kessoku Band's formation. This movie adapts the one-shot focusing on the past of Seika and Nijika Ijichi, Offering Flowers of Love to the Stars, found in volume 5 of the manga."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1613/160830l.jpg",
+        "genres": [
+          "CGDCT",
+          "Comedy",
+          "Music"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:65816": {
+      "updated_at": 1798025996,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 65816,
+          "title_en": "Ikkitousen: Archetype Advent",
+          "title_romaji": "Ikkitousen: Archetype Advent",
+          "title_native": null,
+          "format": null,
+          "episodes": 4,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "mal_score": null,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1332/162290l.jpg",
+          "genres": [
+            "Action",
+            "Ecchi",
+            "Martial Arts",
+            "School",
+            "Seinen",
+            "Super Power"
+          ],
+          "is_adult": true,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/65816",
+          "trailer_url": null,
+          "description": "Magatama jewels contain the souls of heroes from the Three Kingdom period. The fighters who inherit them also inherit the heroes' fates, battling for control of the Kanto region. Now, that power is on the verge of falling into the hands of Dong Zhuo (Chuuei Toutaku), the tyrant of Rakuyou High School. As prestigious schools such as Kyoshou and Seitou rise to oppose him, the arrival of a new transfer student at Nanyou Academy, Hakufu Sonsaku, sets fate in motion. Always seeking stronger opponents, Hakufu challenges one formidable fighter after another. Almost as if guided by the dragon sleeping within her, she finds herself drawn toward her destined rival, Ukitsu. As the ambitions and..."
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1332/162290l.jpg",
+        "genres": [
+          "Action",
+          "Ecchi",
+          "Martial Arts",
+          "School",
+          "Seinen",
+          "Super Power"
+        ],
+        "is_adult": true
+      }
+    },
+    "anime:65070": {
+      "updated_at": 1798025997,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 65070,
+          "title_en": "That Time I Got Reincarnated as a Slime: Clayman's Revenge",
+          "title_romaji": "Tensei shitara Slime Datta Ken: Clayman Revenge",
+          "title_native": null,
+          "format": null,
+          "episodes": 0,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "mal_score": null,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1573/162287l.jpg",
+          "genres": [
+            "Fantasy",
+            "Reincarnation",
+            "Shounen"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/65070",
+          "trailer_url": null,
+          "description": "After that final scream rang out during the Walpurgis Festival, the dreams of the Marionette Master were thought to be done for good. But either through the vagaries of fate or the decision of the world at large, Clayman's theater has opened up for one more act. (Source: Kodansha)",
+          "match_confidence": 0.32,
+          "status_verified": false,
+          "trailer_verified": false
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1573/162287l.jpg",
+        "genres": [
+          "Fantasy",
+          "Reincarnation",
+          "Shounen"
+        ],
+        "is_adult": false
+      }
+    },
+    "anime:65608": {
+      "updated_at": 1798025998,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 65608,
+          "title_en": "Kuru Hi mo Neko Me~waku",
+          "title_romaji": "Kuru Hi mo Neko Me~waku",
+          "title_native": null,
+          "format": null,
+          "episodes": 0,
+          "chapters": null,
+          "status": "not_yet_aired",
+          "score": null,
+          "mal_score": null,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1075/161477l.jpg",
+          "genres": [
+            "Comedy"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/65608",
+          "trailer_url": null,
+          "description": "Yuriko Murakami is a college student who is repeatedly summoned by evolved bipedal cats living in the future. Having inherited human culture, the cats adore Yuriko and look to her for guidance, but their strange requests lead to a series of peculiar daily encounters. (Source: MAL News)"
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1075/161477l.jpg",
+        "genres": [
+          "Comedy"
+        ],
+        "is_adult": false
+      }
     }
   },
   "aliases": {
@@ -4372,7 +4642,7 @@
     "anime:アオアシ 第 期第 クール": "anime:65766",
     "anime:劇場版 ダンダダン": "anime:65794",
     "anime:劇場版 僕のヒーローアカデミア （仮）": "anime:65786",
-    "anime::": "anime:62580",
+    "anime::": "anime:65070",
     "anime:ラスボス少女アカリ ～ワタシより強いやつに会いに現代に行く～": "anime:65785",
     "anime:星旅少年": "anime:65778",
     "anime:窓 ( )": "anime:65775",
@@ -4454,7 +4724,11 @@
     "anime:' :": "anime:62289",
     "anime:.": "anime:62289",
     "anime:- : -": "anime:62580",
-    "manga:&": "manga:147913"
+    "manga:&": "manga:147913",
+    "anime:: ( )": "anime:65066",
+    "anime:! :": "anime:65302",
+    "anime:: '": "anime:65070",
+    "anime:~": "anime:65608"
   },
   "misses": {
     "manga:’": 1797865313,
@@ -4479,6 +4753,9 @@
     "anime:.: , \" \" , , ? - -": 1797963813,
     "anime:?": 1797975275,
     "manga:ō ū ō": 1797993371,
-    "manga:ō !": 1797993372
+    "manga:ō !": 1797993372,
+    "manga:, ' ō": 1798026000,
+    "manga:ō": 1798026004,
+    "manga:%": 1798026006
   }
 }

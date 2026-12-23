@@ -1256,8 +1256,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:216404": {
       "title": "Aoharu Once More",
@@ -1267,7 +1267,73 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 2,
+      "attempts": 3,
+      "exhausted": true
+    },
+    "al:197620": {
+      "title": "Sekiro: No Defeat",
+      "category": "anime",
+      "anilist_id": 197620,
+      "mal_id": 65066,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "al:206298": {
+      "title": "Medalist Movie",
+      "category": "anime",
+      "anilist_id": 206298,
+      "mal_id": 63326,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "al:219282": {
+      "title": "Bocchi the Rock! Movie: Hoshi no Ashiato",
+      "category": "anime",
+      "anilist_id": 219282,
+      "mal_id": 65302,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "al:221470": {
+      "title": "Ikkitousen: Archetype Advent",
+      "category": "anime",
+      "anilist_id": 221470,
+      "mal_id": 65816,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "al:217330": {
+      "title": "That Time I Got Reincarnated as a Slime: Clayman's Revenge",
+      "category": "anime",
+      "anilist_id": 217330,
+      "mal_id": 65070,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
+      "exhausted": false
+    },
+    "mal:65070": {
+      "title": "That Time I Got Reincarnated as a Slime: Clayman's Revenge",
+      "category": "anime",
+      "anilist_id": null,
+      "mal_id": 65070,
+      "missing": [
+        "mal_score"
+      ],
+      "attempts": 1,
       "exhausted": false
     }
   }
