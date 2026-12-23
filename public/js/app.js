@@ -2482,8 +2482,8 @@
           snap.docs.forEach((doc) => batch.delete(doc.ref));
           await batch.commit();
         }
-      } catch {
-        // Ignore Firestore cleanup error when offline
+      } catch (error) {
+        console.warn('[Firestore] Bookmark cleanup failed:', error);
       }
     }
   }
