@@ -1,9 +1,50 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    match /users/{userId} {
-      allow read, write: if request.auth != null && request.auth.uid == userId;
+    function isValidBookmark(data) {
+      return data.keys().hasAll([
+          'id', 'title', 'title_ar', 'summary', 'summary_ar', 'url',
+          'source', 'category', 'genres', 'image', 'published_at',
+          'is_adult', 'work_info', 'saved_at'
+        ])
+        && data.id is string && data.id.size() <= 256
+        && data.title is string && data.title.size() <= 8000
+        && data.summary is string && data.summary.size() <= 60000
+        && data.url is string && data.url.size() <= 4096
+        && data.source is string && data.source.size() <= 1000
+        && data.category is string && data.category.size() <= 200
+        && data.published_at is string && data.published_at.size() <= 200
+        && data.saved_at is string && data.saved_at.size() <= 100
+        && data.is_adult is bool
+        && (!data.keys().hasAny(['title_ar'])
+            || data.title_ar == null
+            || (data.title_ar is string && data.title_ar.size() <= 16000))
+        && (!data.keys().hasAny(['summary_ar'])
+            || data.summary_ar == null
+            || (data.summary_ar is string && data.summary_ar.size() <= 100000))
+        && (!data.keys().hasAny(['image'])
+            || data.image == null
+            || (data.image is string && data.image.size() <= 8192))
+        && (!data.keys().hasAny(['genres'])
+            || data.genres == null
+            || (data.genres is list && data.genres.size() <= 30))
+        && (data.work_info == null
+            || (data.work_info is map && data.work_info.size() <= 40));
     }
+
+    match /users/{userId} {
+      allow read, write: if request.auth != null
+                         && request.auth.uid == userId;
+
+      match /bookmarks/{articleId} {
+        allow read, delete: if request.auth != null
+                            && request.auth.uid == userId;
+        allow create, update: if request.auth != null
+                              && request.auth.uid == userId
+                              && isValidBookmark(request.resource.data);
+      }
+    }
+
     match /{document=**} {
       allow read, write: if false;
     }
