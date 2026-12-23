@@ -29,7 +29,12 @@ service cloud.firestore {
             || data.genres == null
             || (data.genres is list && data.genres.size() <= 30))
         && (data.work_info == null
-            || (data.work_info is map && data.work_info.size() <= 40));
+            || (data.work_info is map
+                && data.work_info.size() <= 40
+                && (!data.work_info.keys().hasAny(['genres'])
+                    || data.work_info.genres == null
+                    || (data.work_info.genres is list
+                        && data.work_info.genres.size() <= 30))));
     }
 
     match /users/{userId} {
