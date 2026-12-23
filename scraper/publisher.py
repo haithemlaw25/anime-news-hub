@@ -153,7 +153,7 @@ def _work_id(article: dict[str, Any]) -> str:
 
 def _multi_work(article: dict[str, Any]) -> bool:
     title = str(article.get("title_original") or article.get("title") or "")
-    return bool(re.search(r"\s(?:\+|&| and | / )\s*", title, re.I))
+    return bool(re.search(r"\s(?:\+|&|and|/|;|,|\|)\s*", title, re.I))
 
 
 def _event_entities(article: dict[str, Any]) -> set[str]:

@@ -1116,7 +1116,7 @@ def extract_series_title_candidates(headline: str, summary: str = "") -> list[st
             value = value.strip()
             if value and value not in candidates:
                 candidates.append(value)
-        parts = re.split(r"\s+(?:\+|&|and|with)\s+|[;|]\s*", source, flags=re.I)
+        parts = re.split(r"\s+(?:\+|&|and|with)\s+|[;|,]\s*", source, flags=re.I)
         for part in parts:
             candidate = extract_series_title(part)
             if len(candidate) >= 4 and candidate not in candidates:
@@ -2190,7 +2190,7 @@ def resolve_official_metadata(cached_posters: dict[str, str], items: list[dict[s
         media_type, anilist_id, mal_id = extract_official_ids_from_url(item.get("url"))
 
         title_candidates = extract_series_title_candidates(title, summary)
-        if re.search(r"\s(?:\+|&|\band\b|/|;|\|)\s", title, re.I) and len(title_candidates) > 1:
+        if re.search(r"\s(?:\+|&|\band\b|/|;|,|\|)\s", title, re.I) and len(title_candidates) > 1:
             item.setdefault("work_info", None)
             continue
         search_key = (
@@ -3017,7 +3017,7 @@ def main() -> None:
 
             if _works_db is not None and (not image_url or not item.get("work_info")):
                 _ep = "manga" if item.get("category") in ("manga", "manhwa", "novel") else "anime"
-                is_grouped_story = bool(re.search(r"\s(?:\+|&|\band\b|/|;|\|)\s", item.get("title_original", ""), re.I))
+                is_grouped_story = bool(re.search(r"\s(?:\+|&|\band\b|/|;|,|\|)\s", item.get("title_original", ""), re.I))
                 _hw = None if is_grouped_story else _works_db.match_title_in_text(_ep, item.get("title_original", ""))
                 if _hw:
                     if not image_url and _hw.get("image"):

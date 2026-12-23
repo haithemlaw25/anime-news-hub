@@ -196,6 +196,7 @@ def test_work_title_extraction_uses_english_description_and_strips_generic_noise
         'Both "That Time I Got Reincarnated as a Slime" and "Clayman\'s Revenge" are discussed.',
     )
     assert len(grouped) >= 2
+    assert len(fetcher.extract_series_title_candidates("The Glass Comet, The Clockwork Garden")) >= 2
     assert fetcher.extract_series_title(
         "The Clockwork Garden S2 teaser",
         'The upcoming "The Clockwork Garden" season two teaser has been confirmed.',
