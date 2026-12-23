@@ -1278,7 +1278,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:206298": {
@@ -1289,7 +1289,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:219282": {
@@ -1300,7 +1300,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:221470": {
@@ -1311,7 +1311,7 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
+      "attempts": 2,
       "exhausted": false
     },
     "al:217330": {
@@ -1322,8 +1322,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "mal:65070": {
       "title": "That Time I Got Reincarnated as a Slime: Clayman's Revenge",
