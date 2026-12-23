@@ -7,11 +7,23 @@ from playwright.sync_api import sync_playwright
 BASE_URL = os.environ.get("PWA_BASE_URL", "http://127.0.0.1:4173")
 
 
+def _stub_firebase_sdk(page):
+    page.route(
+        "https://www.gstatic.com/firebasejs/**",
+        lambda route: route.fulfill(
+            status=200,
+            content_type="application/javascript",
+            body="window.__firebaseScriptLoaded = true;",
+        ),
+    )
+
+
 def test_sanitize_url_rejects_unsafe_schemes_and_enforces_domains():
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch()
         page = browser.new_page()
         page.add_init_script("window.__OTAKU_SECURITY_TEST_MODE__ = true;")
+        _stub_firebase_sdk(page)
         page.goto(BASE_URL, wait_until="domcontentloaded")
         result = page.evaluate("""() => {
           const sanitize = window.__OTAKU_SECURITY_TEST_API__.sanitizeUrl;
@@ -47,12 +59,8 @@ def test_load_external_script_enforces_firebase_gstatic_allowlist():
         browser = playwright.chromium.launch()
         page = browser.new_page()
         page.add_init_script("window.__OTAKU_SECURITY_TEST_MODE__ = true;")
+        _stub_firebase_sdk(page)
         page.goto(BASE_URL, wait_until="domcontentloaded")
-        page.route(
-            "https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js",
-            lambda route: route.fulfill(status=200, content_type="application/javascript",
-                                        body="window.__firebaseScriptLoaded = true;"),
-        )
         result = page.evaluate("""async () => {
           const loader = window.__OTAKU_SECURITY_TEST_API__.loadExternalScript;
           const attempts = [];
@@ -85,6 +93,7 @@ def test_pages_csp_and_hsts_headers_have_no_browser_csp_violations():
         browser = playwright.chromium.launch()
         page = browser.new_page()
         violations = []
+        _stub_firebase_sdk(page)
         page.on("console", lambda message: violations.append(message.text)
                 if "content security policy" in message.text.lower() else None)
         page.on("requestfailed", lambda request: violations.append(request.failure or "request failed")
