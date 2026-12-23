@@ -8,16 +8,18 @@ from typing import Any
 DB_PATH = Path(__file__).resolve().parent / "works_db.json"
 TTL_ONGOING = 7 * 86400
 TTL_FINISHED = 30 * 86400
-TTL_MISS = 48 * 3600
+TTL_MISS = 72 * 3600
+TTL_SUSPECT = 12 * 3600
 
 _STATE: dict[str, Any] | None = None
 _DIRTY = False
+_ALIAS_INDEX: dict[str, set[str]] | None = None
 
 
 def _norm(text: str | None) -> str:
     if not text:
         return ""
-    s = re.sub(r"[a-z0-9\u0600-\u06ff]+", " ", text.lower()).strip()
+    s = re.sub(r"[^a-z0-9\u0600-\u06ff]+", " ", text.lower()).strip()
     return re.sub(r"\s+", " ", s)
 
 
@@ -91,49 +93,61 @@ def get_by_title(endpoint: str, search_title: str) -> tuple[str, dict[str, Any] 
 
 
 def match_title_in_text(endpoint: str, headline: str) -> dict[str, Any] | None:
-    nh = f" {_norm(headline)} "
-    if len(nh.strip()) < 4:
+    global _ALIAS_INDEX
+    normalized = _norm(headline)
+    if len(normalized) < 4:
         return None
     db = load_db()
+    if _ALIAS_INDEX is None:
+        index: dict[str, set[str]] = {}
+        for alias_key in db["aliases"]:
+            ep, _, alias = alias_key.rpartition(":")
+            if not alias:
+                continue
+            for token in set(alias.split()):
+                index.setdefault(f"{ep}:{token}", set()).add(alias_key)
+        _ALIAS_INDEX = index
     prefix = f"{endpoint}:"
-    best_key = None
-    best_len = 0
-    for alias_key, work_key in db["aliases"].items():
-        if not alias_key.startswith(prefix):
-            continue
+    candidates: set[str] = set()
+    for token in set(normalized.split()):
+        candidates.update(_ALIAS_INDEX.get(prefix + token, set()))
+    padded = f" {normalized} "
+    best_key, best_len = None, 0
+    for alias_key in candidates:
         alias = alias_key[len(prefix):]
-        if len(alias) < 4:
+        if len(alias) < 4 or f" {alias} " not in padded:
             continue
-        if f" {alias} " in nh and len(alias) > best_len:
-            entry = db["works"].get(work_key)
-            if isinstance(entry, dict) and isinstance(entry.get("result"), dict):
-                best_key = work_key
-                best_len = len(alias)
-    if best_key:
-        return db["works"][best_key].get("result")
-    return None
+        work_key = db["aliases"].get(alias_key)
+        entry = db["works"].get(work_key)
+        if isinstance(entry, dict) and isinstance(entry.get("result"), dict) and len(alias) > best_len:
+            best_key, best_len = work_key, len(alias)
+    return db["works"][best_key].get("result") if best_key else None
 
 
 def put_work(endpoint: str, result: dict[str, Any], search_title: str | None = None) -> None:
-    global _DIRTY
+    global _DIRTY, _ALIAS_INDEX
     if not isinstance(result, dict):
         return
     wi = result.get("work_info") or {}
-    mal_id = wi.get("mal_id")
-    if not mal_id:
+    official_id = wi.get("anilist_id") or wi.get("mal_id")
+    if not official_id:
         return
     db = load_db()
-    work_key = f"{endpoint}:{int(mal_id)}"
+    provider = "anilist" if wi.get("anilist_id") else endpoint
+    work_key = f"{provider}:{int(official_id)}"
     db["works"][work_key] = {
         "updated_at": int(time.time()),
         "result": result,
     }
-    for t in (search_title, wi.get("title"), wi.get("title_en"), wi.get("title_english"), wi.get("title_romaji"), wi.get("title_native")):
+    aliases = [search_title, wi.get("title"), wi.get("title_en"), wi.get("title_english"), wi.get("title_romaji"), wi.get("title_native")]
+    aliases.extend(wi.get("synonyms") or [])
+    for t in aliases:
         nt = _norm(t)
         if nt:
             db["aliases"][f"{endpoint}:{nt}"] = work_key
             db["misses"].pop(f"{endpoint}:{nt}", None)
     _DIRTY = True
+    _ALIAS_INDEX = None
 
 
 def put_miss(endpoint: str, search_title: str) -> None:

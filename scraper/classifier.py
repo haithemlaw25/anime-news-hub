@@ -111,6 +111,9 @@ def classify_article(
     combined = f"{title} {summary}".lower()
     source_lower = (source or "").lower()
 
+    if re.search(r"\b(?:anime adaptation|adapted into (?:a )?tv anime|tv anime production|anime series adaptation)\b", combined):
+        return "anime"
+
     if "donghua" in source_lower or any(kw in combined for kw in DONGHUA_KEYWORDS):
         return "donghua"
 

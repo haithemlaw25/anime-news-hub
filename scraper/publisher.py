@@ -58,54 +58,141 @@ _STOPWORDS = frozenset({
 
 
 def _is_real_image(url: str | None) -> bool:
-    if not url:
+    if not url or not isinstance(url, str):
         return False
-    lower = url.strip().lower()
-    if not lower or lower.startswith("data:image"):
+    from urllib.parse import urlparse
+    value = url.strip()
+    try:
+        parsed = urlparse(value)
+    except ValueError:
         return False
-    return not any(domain in lower for domain in GOOGLE_IMAGE_DOMAINS)
+    if parsed.scheme not in ("http", "https") or not parsed.hostname:
+        return False
+    host = parsed.hostname.lower()
+    if any(domain.lower() in host for domain in GOOGLE_IMAGE_DOMAINS):
+        return False
+    if re.search(r"/(?:favicon|sprite|avatar|icon|logo|thumb|thumbnail)(?:[-_/.]|$)", parsed.path, re.I):
+        return False
+    if re.search(r"(?:width|height|[?&]w|[?&]h)=(?:[0-9]{1,2})(?:&|$)", value, re.I):
+        return False
+    return not value.lower().startswith("data:")
 
 
 def normalize_title_for_dedup(title: str) -> str:
-    """Normalize a headline by stripping source suffixes, quotes, punctuation, and news boilerplate."""
-    text = (title or "").strip()
-    text = _SOURCE_SUFFIX_RE.sub("", text)
-    text = re.sub(r"^(?:new\s+(?:anime|manga|manhwa|donghua|novel)\s+announcement)\s*:\s*", "", text, flags=re.IGNORECASE)
-    text = _BOILERPLATE_RE.sub(" ", text)
-    text = re.sub(r"[^a-z0-9\u0600-\u06ff]+", " ", text.lower())
+    """Normalize original-English title text while retaining season/part identity."""
+    text = (title or "").strip().lower()
+    roman = {"i": "1", "ii": "2", "iii": "3", "iv": "4", "v": "5",
+             "vi": "6", "vii": "7", "viii": "8", "ix": "9", "x": "10"}
+    text = re.sub(
+        r"\b(season|part|cour|s)\s+(i{1,3}|iv|v?i{0,3}|ix|x|\d{1,2})\b",
+        lambda m: f"{m.group(1)} {roman.get(m.group(2), m.group(2))}",
+        text, flags=re.I,
+    )
+    text = re.sub(r"\b(1st|first|2nd|second|3rd|third|4th|fourth|5th|fifth)\s+(season|cour|part)\b",
+                  lambda m: f"{m.group(2)} { {'1st':'1','first':'1','2nd':'2','second':'2','3rd':'3','third':'3','4th':'4','fourth':'4','5th':'5','fifth':'5'}[m.group(1)]}", text)
+    text = re.sub(r"[^a-z0-9]+", " ", text)
     return re.sub(r"\s+", " ", text).strip()
 
 
 def extract_core_tokens(title: str) -> set[str]:
-    """Extract meaningful series tokens from a normalized title."""
     norm = normalize_title_for_dedup(title)
     return {tok for tok in norm.split() if len(tok) >= 2 and tok not in _STOPWORDS}
 
 
 def compute_title_similarity(title_a: str, title_b: str) -> float:
-    """Return semantic similarity [0.0, 1.0] combining normalized SequenceMatcher and token Jaccard."""
-    norm_a = normalize_title_for_dedup(title_a)
-    norm_b = normalize_title_for_dedup(title_b)
-    if not norm_a or not norm_b or len(norm_a) < 6 or len(norm_b) < 6:
+    norm_a, norm_b = normalize_title_for_dedup(title_a), normalize_title_for_dedup(title_b)
+    if not norm_a or not norm_b:
         return 0.0
     seq_ratio = difflib.SequenceMatcher(None, norm_a, norm_b).ratio()
-    tok_a = extract_core_tokens(title_a)
-    tok_b = extract_core_tokens(title_b)
-    if tok_a and tok_b:
-        union = tok_a | tok_b
-        jaccard = len(tok_a & tok_b) / len(union) if union else 0.0
-        return max(seq_ratio, jaccard)
-    return seq_ratio
+    tok_a, tok_b = extract_core_tokens(title_a), extract_core_tokens(title_b)
+    union = tok_a | tok_b
+    jaccard = len(tok_a & tok_b) / len(union) if union else 0.0
+    return max(seq_ratio, jaccard)
 
 
-def _article_quality_score(article: dict[str, Any]) -> tuple[int, int, int, int]:
-    """Score an article so deduplication keeps the item with a valid image and longer summary."""
+_EVENT_PATTERNS = (
+    ("teaser", re.compile(r"\bteasers?\b", re.I)),
+    ("pv", re.compile(r"\bPV\b|promotional video", re.I)),
+    ("main_trailer", re.compile(r"\b(?:main|official|full)?\s*trailers?\b", re.I)),
+    ("op", re.compile(r"\b(?:opening|op)\s*(?:theme|song|sequence|video)?\b", re.I)),
+    ("ed", re.compile(r"\b(?:ending|ed)\s*(?:theme|song|sequence|video)?\b", re.I)),
+    ("release_date", re.compile(r"\b(?:release|premiere|air(?:ing)?|broadcast)\s+date\b|\bpremieres?\s+on\b", re.I)),
+    ("adaptation", re.compile(r"\banime adaptation\b|\badapted into (?:a )?tv anime\b", re.I)),
+    ("renewal", re.compile(r"\b(?:renewed|greenlit|new season confirmed|season \d+ (?:announced|confirmed))\b", re.I)),
+    ("cast", re.compile(r"\b(?:cast|voice cast|voices?|joins? the cast)\b", re.I)),
+    ("visual", re.compile(r"\b(?:key visual|new visual|character visual|poster revealed)\b", re.I)),
+    ("movie", re.compile(r"\b(?:movie|film) announced\b", re.I)),
+)
+def _event_type(article: dict[str, Any]) -> str:
+    text = " ".join(str(article.get(k) or "") for k in ("title_original", "title", "summary_original", "summary"))
+    for event, pattern in _EVENT_PATTERNS:
+        if pattern.search(text):
+            return event
+    return "unspecified"
+
+
+def _work_ids(article: dict[str, Any]) -> set[str]:
+    wi = article.get("work_info")
+    if not isinstance(wi, dict):
+        return set()
+    ids = set()
+    if wi.get("anilist_id"):
+        ids.add("al:" + str(wi["anilist_id"]))
+    if wi.get("mal_id"):
+        ids.add("mal:" + str(wi["mal_id"]))
+    return ids
+
+
+def _work_id(article: dict[str, Any]) -> str:
+    ids = _work_ids(article)
+    return sorted(ids)[0] if ids else ""
+
+
+def _multi_work(article: dict[str, Any]) -> bool:
+    title = str(article.get("title_original") or article.get("title") or "")
+    return bool(re.search(r"\s(?:\+|&| and | / )\s*", title, re.I))
+
+
+def _event_entities(article: dict[str, Any]) -> set[str]:
+    text = " ".join(str(article.get(k) or "") for k in ("title_original", "title", "summary_original"))
+    wi = article.get("work_info") if isinstance(article.get("work_info"), dict) else {}
+    official_aliases = [
+        wi.get("title_en"), wi.get("title_english"), wi.get("title_romaji"), wi.get("title_native"),
+        *(wi.get("synonyms") or []),
+    ]
+    text += " " + " ".join(str(x) for x in official_aliases if x)
+    entities: set[str] = set()
+    for value in re.findall(r"\b(?:19|20)\d{2}\b", text):
+        entities.add("year:" + value)
+    for value in re.findall(
+        r"\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|"
+        r"Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+\d{1,2}(?:,?\s+\d{4})?\b",
+        text, re.I,
+    ):
+        entities.add("date:" + normalize_title_for_dedup(value))
+    for value in re.findall(r"\b(?:season|cour|part)\s+\d{1,2}\b", text, re.I):
+        entities.add("season:" + normalize_title_for_dedup(value))
+    for value in re.findall(r"\b[A-Z][a-z]+(?:\s+[A-Z][a-z]+){0,2}\b", text):
+        if value.lower() not in {"the studio", "new trailer", "key visual"}:
+            entities.add("name:" + normalize_title_for_dedup(value))
+    return entities
+
+
+def _article_quality_score(article: dict[str, Any]) -> tuple[int, int, int, int, int, int]:
     img = article.get("image") or article.get("image_candidate") or ""
     has_img = 1 if _is_real_image(img) else 0
+    wi = article.get("work_info") if isinstance(article.get("work_info"), dict) else {}
+    has_work = 1 if _work_ids(article) else 0
+    work_detail = sum(bool(wi.get(key)) for key in (
+        "title_en", "title_romaji", "title_native", "synonyms", "format",
+        "status", "genres", "studio_or_author", "description", "cover_image",
+    ))
     summary = str(article.get("summary") or article.get("summary_original") or "")
-    has_ar = 1 if re.search(r"[\u0600-\u06ff]", str(article.get("title_ar") or "")) else 0
+    malformed = bool(re.search(r"<[^>]+>|&(?:nbsp|amp|lt|gt);|\ufffd", summary, re.I))
+    summary_score = min(len(summary), 2000) - (250 if malformed else 0)
+    direct = 0 if re.search(r"news\.google\.com|feedproxy|news\.yahoo\.com", str(article.get("url") or ""), re.I) else 1
     epoch, _ = _parse_sort_key(article)
-    return (has_img, len(summary), has_ar, epoch)
+    return has_img, has_work, work_detail, summary_score, direct, epoch
 
 
 def deduplicate_articles(
@@ -113,50 +200,93 @@ def deduplicate_articles(
     threshold: float = TITLE_SIMILARITY_THRESHOLD,
     window_seconds: int = MAX_ARTICLE_AGE_SECONDS,
 ) -> tuple[list[dict[str, Any]], int]:
-    """Remove cross-source semantic duplicates within a 72-hour window, keeping highest quality."""
+    """Two-pass dedup: exact canonical URL always; semantic only after verified work IDs exist."""
     kept: list[dict[str, Any]] = []
-    kept_epochs: list[int] = []
-    kept_titles: list[str] = []
+    url_index: dict[str, int] = {}
+    work_event_index: dict[tuple[str, str], list[int]] = {}
     removed = 0
-
     for art in articles:
-        title = str(art.get("title") or art.get("title_original") or "").strip()
+        title = str(art.get("title_original") or art.get("title") or "")
+        url = canonicalize_url(art.get("url"))
         epoch, _ = _parse_sort_key(art)
-        if not title:
-            kept.append(art)
-            kept_epochs.append(epoch)
-            kept_titles.append("")
-            continue
+        candidate_ids = _work_ids(art)
+        candidate_id = _work_id(art)
+        source = str(art.get("source") or "")
+        auto_release = source.lower().startswith("anilist")
+        dup_idx: int | None = url_index.get(url) if url else None
 
-        dup_idx: int | None = None
-        for idx, existing_title in enumerate(kept_titles):
-            if not existing_title:
-                continue
-            existing_epoch = kept_epochs[idx]
-            if epoch > 0 and existing_epoch > 0 and abs(epoch - existing_epoch) > window_seconds:
-                continue
-            if compute_title_similarity(title, existing_title) >= threshold:
+        if dup_idx is None and candidate_ids and not auto_release and not _multi_work(art) and _event_type(art) != "unspecified":
+            entities = _event_entities(art)
+            candidate_indexes = set()
+            for work_id in candidate_ids:
+                candidate_indexes.update(work_event_index.get((work_id, _event_type(art)), []))
+            for idx in sorted(candidate_indexes):
+                existing = kept[idx]
+                if _multi_work(existing) or str(existing.get("source") or "").lower().startswith("anilist"):
+                    continue
+                old_epoch, _ = _parse_sort_key(existing)
+                if epoch > 0 and old_epoch > 0 and abs(epoch - old_epoch) > window_seconds:
+                    continue
+                old_entities = _event_entities(existing)
+                if not entities or not old_entities or not entities.intersection(old_entities):
+                    continue
+                conflict = False
+                for prefix in ("date:", "year:", "season:"):
+                    left = {x for x in entities if x.startswith(prefix)}
+                    right = {x for x in old_entities if x.startswith(prefix)}
+                    if left and right and not left.intersection(right):
+                        conflict = True
+                        break
+                if conflict:
+                    continue
                 dup_idx = idx
                 break
 
         if dup_idx is None:
+            idx = len(kept)
             kept.append(art)
-            kept_epochs.append(epoch)
-            kept_titles.append(title)
-        else:
-            removed += 1
-            if _article_quality_score(art) > _article_quality_score(kept[dup_idx]):
-                kept[dup_idx] = art
-                kept_epochs[dup_idx] = epoch
-                kept_titles[dup_idx] = title
+            if url:
+                url_index[url] = idx
+            if candidate_ids and not auto_release and not _multi_work(art) and _event_type(art) != "unspecified":
+                for work_id in candidate_ids:
+                    work_event_index.setdefault((work_id, _event_type(art)), []).append(idx)
+            continue
 
+        removed += 1
+        if _article_quality_score(art) > _article_quality_score(kept[dup_idx]):
+            old = kept[dup_idx]
+            kept[dup_idx] = art
+            old_url = canonicalize_url(old.get("url"))
+            if old_url:
+                url_index.pop(old_url, None)
+            if url:
+                url_index[url] = dup_idx
     return kept, removed
 
 
 def canonicalize_url(url: str | None) -> str:
-    """Return a normalized canonical URL string for deduplication."""
-    return (url or "").strip()
-
+    """Canonicalize HTTP(S) URL and remove common tracking parameters."""
+    from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+    value = (url or "").strip()
+    if not value:
+        return ""
+    try:
+        parts = urlsplit(value)
+        if parts.scheme.lower() not in ("http", "https") or not parts.hostname:
+            return value.rstrip("/")
+        host = parts.hostname.lower()
+        if parts.port and not ((parts.scheme.lower() == "http" and parts.port == 80) or (parts.scheme.lower() == "https" and parts.port == 443)):
+            host = f"{host}:{parts.port}"
+        path = re.sub(r"/{2,}", "/", parts.path or "/")
+        if path != "/":
+            path = path.rstrip("/")
+        tracking = {"fbclid", "gclid", "dclid", "mc_cid", "mc_eid", "ref", "ref_src", "source", "campaign", "igshid"}
+        query = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True)
+                 if not (k.lower().startswith("utm_") or k.lower() in tracking)]
+        query.sort()
+        return urlunsplit((parts.scheme.lower(), host, path, urlencode(query, doseq=True), ""))
+    except Exception:
+        return value.rstrip("/")
 
 def compute_article_id(url: str) -> str:
     """Return deterministic MD5 ID for a canonical article URL."""
@@ -268,10 +398,7 @@ def _merge_article(existing: dict[str, Any], incoming: dict[str, Any]) -> dict[s
         elif key == "image":
             incoming_img = str(val or "").strip()
             existing_img = str(merged.get("image") or "").strip()
-            if incoming_img and (
-                not existing_img
-                or (existing_img.startswith("data:image") and not incoming_img.startswith("data:image"))
-            ):
+            if incoming_img and _is_real_image(incoming_img) and not _is_real_image(existing_img):
                 merged["image"] = incoming_img
         elif key == "work_info":
             if isinstance(val, dict):
