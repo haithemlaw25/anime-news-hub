@@ -78,6 +78,8 @@
       sync_complete: 'الموجز محدث',
       sync_error: 'تعذر تحديث الموجز',
       search_label: 'ابحث في الأخبار',
+      toggle_search: 'تبديل البحث السريع',
+      theme_toggle: 'تبديل المظهر',
       search_placeholder: 'ابحث عن أنمي، مانغا، استوديو...',
       clear_search: 'مسح البحث',
       close_search: 'إغلاق',
@@ -164,6 +166,8 @@
       sync_complete: 'Feed synced',
       sync_error: 'Sync failed',
       search_label: 'Search news',
+      toggle_search: 'Toggle quick search',
+      theme_toggle: 'Toggle color theme',
       search_placeholder: 'Search anime, manga, studio...',
       clear_search: 'Clear search',
       close_search: 'Close',
@@ -2867,6 +2871,7 @@
         if (e.key === 'Escape' && !ozToggle.checked) {
           ozToggle.checked = true;
           ozInput.blur();
+          ozToggle.focus();
         }
       });
       const ozSearchBox = document.getElementById('oz-search-box');
@@ -3095,9 +3100,10 @@
         requestAnimationFrame(() => otakuSbOverlay.classList.add('is-visible'));
       }
       document.body.style.overflow = 'hidden';
+      requestAnimationFrame(() => otakuSbClose?.focus());
     }
 
-    function closeOtakuSidebar() {
+    function closeOtakuSidebar({ restoreFocus = true } = {}) {
       if (!otakuSidebar) return;
       otakuSidebar.classList.remove('is-open');
       otakuSbToggle?.setAttribute('aria-expanded', 'false');
@@ -3106,15 +3112,40 @@
         setTimeout(() => { otakuSbOverlay.hidden = true; }, 200);
       }
       document.body.style.overflow = '';
+      if (restoreFocus) otakuSbToggle?.focus();
     }
 
     otakuSbToggle?.addEventListener('click', () => {
       otakuSidebar?.classList.contains('is-open') ? closeOtakuSidebar() : openOtakuSidebar();
     });
-    otakuSbClose?.addEventListener('click', closeOtakuSidebar);
-    otakuSbOverlay?.addEventListener('click', closeOtakuSidebar);
+    otakuSbClose?.addEventListener('click', () => closeOtakuSidebar());
+    otakuSbOverlay?.addEventListener('click', () => closeOtakuSidebar());
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && otakuSidebar?.classList.contains('is-open')) closeOtakuSidebar();
+      if (!otakuSidebar?.classList.contains('is-open')) return;
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        closeOtakuSidebar();
+        return;
+      }
+      if (e.key === 'Tab') {
+        const focusable = [...otakuSidebar.querySelectorAll(
+          'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
+        )].filter((el) => el.getClientRects().length && getComputedStyle(el).visibility !== 'hidden');
+        if (!focusable.length) {
+          e.preventDefault();
+          otakuSbClose?.focus();
+          return;
+        }
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (e.shiftKey && (document.activeElement === first || !otakuSidebar.contains(document.activeElement))) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && (document.activeElement === last || !otakuSidebar.contains(document.activeElement))) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
     });
 
     otakuSidebar?.querySelectorAll('.otaku-sub-toggle').forEach((btn) => {

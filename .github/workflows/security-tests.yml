@@ -5,6 +5,7 @@ on:
     branches:
       - maintenance/phase-4-security
       - maintenance/phase-4-hardening
+      - maintenance/phase-5-a11y-responsive
   pull_request:
     branches:
       - main
