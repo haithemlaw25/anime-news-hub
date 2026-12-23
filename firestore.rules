@@ -3,8 +3,8 @@ service cloud.firestore {
   match /databases/{database}/documents {
     function isValidBookmark(data) {
       return data.keys().hasAll([
-          'id', 'title', 'title_ar', 'summary', 'summary_ar', 'url',
-          'source', 'category', 'genres', 'image', 'published_at',
+          'id', 'title', 'summary', 'url',
+          'source', 'category', 'published_at',
           'is_adult', 'work_info', 'saved_at'
         ])
         && data.id is string && data.id.size() <= 256
