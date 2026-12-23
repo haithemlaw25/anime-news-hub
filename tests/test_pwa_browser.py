@@ -327,7 +327,7 @@ def test_theme_toggle_switches_and_persists_light_and_dark_modes():
         toggle.click()
         switched = "light" if initial == "dark" else "dark"
         assert page.locator("html").get_attribute("data-theme") == switched
-        assert page.locator("#oz-theme-toggle").get_attribute("aria-checked") == str(switched == "light")
+        assert page.locator("#oz-theme-toggle").get_attribute("aria-checked") == str(switched == "light").lower()
         assert page.evaluate("() => localStorage.getItem('otaku_pulse_theme')") == switched
 
         page.reload(wait_until="domcontentloaded")
