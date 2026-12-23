@@ -38,3 +38,65 @@ jobs:
 
       - name: Validate published data
         run: python tests/validate_data.py
+
+      - name: Live RSS smoke test (read-only; no publishing)
+        run: |
+          python - <<'PY'
+          import json
+          from scraper import fetcher
+
+          feeds = [
+              ("Google News", "https://news.google.com/rss/search?q=anime+news&hl=en-US&gl=US&ceid=US:en"),
+              ("Reddit", "https://www.reddit.com/r/anime/search.rss?q=news+OR+announcement&restrict_sr=1&sort=new"),
+              ("Anime News Network", "https://www.animenewsnetwork.com/all/rss.xml?ann-edition=us"),
+              ("Anime Corner CDN", "https://animecorner.me/feed/"),
+              ("FeedBurner", "https://feeds.feedburner.com/Animesoulking"),
+          ]
+
+          class RecordingSession:
+              def __init__(self):
+                  self.inner = fetcher._build_session()
+                  self.attempts = []
+
+              def get(self, url, **kwargs):
+                  response = self.inner.get(url, **kwargs)
+                  self.attempts.append({
+                      "requested_url": url,
+                      "status": response.status_code,
+                      "response_url": response.url,
+                  })
+                  return response
+
+              def close(self):
+                  self.inner.close()
+
+          results = []
+          for name, url in feeds:
+              session = RecordingSession()
+              try:
+                  articles = fetcher.fetch_rss_with_timeout(
+                      session, url, name, timeout=15
+                  )
+                  attempts = session.attempts
+                  results.append({
+                      "source": name,
+                      "items_parsed": len(articles),
+                      "http_status": attempts[-1]["status"] if attempts else None,
+                      "redirect_hops": max(0, len(attempts) - 1),
+                      "final_url": attempts[-1]["response_url"] if attempts else None,
+                      "request_attempts": len(attempts),
+                  })
+              finally:
+                  session.close()
+
+          print("LIVE_RSS_SMOKE_RESULTS=" + json.dumps(results, ensure_ascii=False))
+          healthy = sum(
+              1 for item in results
+              if item["http_status"] is not None
+              and 200 <= item["http_status"] < 300
+              and item["items_parsed"] > 0
+          )
+          print(f"LIVE_RSS_SMOKE_HEALTHY={healthy}/{len(results)}")
+          if healthy < 3:
+              raise SystemExit("Live RSS smoke test failed: fewer than 3 feeds returned parsed entries.")
+          PY
