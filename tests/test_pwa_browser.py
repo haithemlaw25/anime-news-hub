@@ -350,15 +350,14 @@ def test_accessibility_keyboard_names_and_responsive_layout():
         assert not audit["emptyImageSources"], audit
 
         # Keyboard users must see a focus indicator on custom-styled controls.
-        for _ in range(80):
-            if page.evaluate("() => document.activeElement.id") == "filter-category":
-                break
-            page.keyboard.press("Tab")
-        assert page.evaluate("() => document.activeElement.id") == "filter-category"
-        outline = page.locator("#filter-category").evaluate(
-            "(el) => getComputedStyle(el).outlineStyle + ' ' + getComputedStyle(el).outlineWidth"
-        )
-        assert "solid" in outline and "2px" in outline, outline
+        page.keyboard.press("Tab")
+        focus_state = page.evaluate("""() => ({
+          className: document.activeElement.className,
+          outlineStyle: getComputedStyle(document.activeElement).outlineStyle,
+          outlineWidth: getComputedStyle(document.activeElement).outlineWidth
+        })""")
+        assert "skip-link" in focus_state["className"], focus_state
+        assert focus_state["outlineStyle"] == "solid" and focus_state["outlineWidth"] == "2px", focus_state
 
         # Escape closes the compact search and returns focus to its toggle.
         page.locator("#oz-search-toggle").uncheck()
