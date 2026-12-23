@@ -59,6 +59,8 @@ def test_load_external_script_enforces_firebase_gstatic_allowlist():
           for (const url of [
             'https://evil.example/firebasejs/10.14.1/firebase-app-compat.js',
             'http://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js',
+            'https://www.gstatic.com:444/firebasejs/10.14.1/firebase-app-compat.js',
+            'https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js?redirect=https://evil.example',
             'https://www.gstatic.com/other/firebase-app-compat.js',
             'https://www.gstatic.com/firebasejs/10.14.1/firebase-evil-compat.js'
           ]) {
@@ -72,7 +74,7 @@ def test_load_external_script_enforces_firebase_gstatic_allowlist():
             scriptCount: document.querySelectorAll('script[src*="firebase-app-compat.js"]').length
           };
         }""")
-        assert result["rejected"] == [True, True, True, True], result
+        assert result["rejected"] == [True, True, True, True, True, True], result
         assert result["loaded"], result
         assert result["scriptCount"] == 1, result
         browser.close()
