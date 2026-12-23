@@ -407,9 +407,9 @@ RSS_SOURCES: list[tuple[str, str, str | None, str]] = [
         "manhwa",
     ),
     (
-        "https://www.reddit.com/r/manhwa/search.rss?q=flair%3ANews+OR+announcement&restrict_sr=1&sort=new",
-        "Manhwa Community Feed",
         "https://news.google.com/rss/search?q=site:reddit.com/r/manhwa+news+OR+announcement&hl=en-US&gl=US&ceid=US:en",
+        "Manhwa Community Feed",
+        None,
         "manhwa",
     ),
     # --- Donghua (3 RSS + 1 AniList GraphQL = 4) ---
@@ -426,9 +426,9 @@ RSS_SOURCES: list[tuple[str, str, str | None, str]] = [
         "donghua",
     ),
     (
-        "https://www.reddit.com/r/Donghua/search.rss?q=trailer+OR+news+OR+announcement&restrict_sr=1&sort=new",
-        "Donghua Community Feed",
         "https://news.google.com/rss/search?q=site:reddit.com/r/Donghua+news+OR+trailer&hl=en-US&gl=US&ceid=US:en",
+        "Donghua Community Feed",
+        None,
         "donghua",
     ),
     # --- Novels (4 RSS + AniList Novel Releases merged into Light Novel Releases = 4) ---
@@ -451,9 +451,9 @@ RSS_SOURCES: list[tuple[str, str, str | None, str]] = [
         "novel",
     ),
     (
-        "https://www.reddit.com/r/LightNovels/search.rss?q=flair%3ANews+OR+License&restrict_sr=1&sort=new",
-        "Light Novel Releases",
         "https://news.google.com/rss/search?q=site:reddit.com/r/LightNovels+news+OR+license&hl=en-US&gl=US&ceid=US:en",
+        "Light Novel Releases",
+        None,
         "novel",
     ),
 ]
