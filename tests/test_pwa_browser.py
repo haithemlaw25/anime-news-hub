@@ -234,6 +234,10 @@ def test_manual_refresh_fetches_latest_without_timestamp_query():
             "title_ar": "اختبار وصول خبر جديد عبر التحديث اليدوي",
             "summary": "Synthetic browser-test article used only to verify manual refresh.",
             "summary_ar": "خبر تجريبي للتحقق من زر التحديث اليدوي.",
+            "is_adult": False,
+            "isNSFW": False,
+            "genres": [],
+            "work_info": None,
             "published_at": (datetime.fromisoformat(latest["articles"][0]["published_at"].replace("Z", "+00:00")) + timedelta(seconds=1)).isoformat().replace("+00:00", "Z"),
         })
         refreshed_payload = dict(latest)
