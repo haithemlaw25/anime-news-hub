@@ -4,6 +4,7 @@ The test serves the static public/ directory on localhost so Chromium can exerci
 real Service Worker and Cache Storage behavior without touching production.
 """
 import os
+from datetime import datetime, timedelta
 from pathlib import Path
 
 from playwright.sync_api import sync_playwright
@@ -233,10 +234,10 @@ def test_manual_refresh_fetches_latest_without_timestamp_query():
             "title_ar": "اختبار وصول خبر جديد عبر التحديث اليدوي",
             "summary": "Synthetic browser-test article used only to verify manual refresh.",
             "summary_ar": "خبر تجريبي للتحقق من زر التحديث اليدوي.",
-            "published_at": "2026-12-22T23:59:00Z",
+            "published_at": (datetime.fromisoformat(latest["articles"][0]["published_at"].replace("Z", "+00:00")) + timedelta(seconds=1)).isoformat().replace("+00:00", "Z"),
         })
         refreshed_payload = dict(latest)
-        refreshed_payload["last_updated"] = "2026-12-22T23:59:59Z"
+        refreshed_payload["last_updated"] = fresh_article["published_at"]
         refreshed_payload["articles"] = [fresh_article] + latest["articles"]
         refreshed_payload["count"] = len(refreshed_payload["articles"])
 
