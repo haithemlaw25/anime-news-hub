@@ -176,6 +176,14 @@ def extract_event(article: dict[str, Any]) -> dict[str, Any]:
     if slots.get("volume_num") is not None or slots.get("chapter_num") is not None:
         events.add("chapter_vol")
     media = {name for name, pattern in _MEDIUM_PATTERNS.items() if pattern.search(text)}
+    if not media:
+        fmt = str(_work_info(article).get("format") or "").upper()
+        if fmt in {"TV", "TV_SHORT", "MOVIE", "OVA", "ONA", "SPECIAL"}:
+            media.add("anime")
+        elif fmt in {"MANGA", "ONE_SHOT"}:
+            media.add("manga")
+        elif fmt in {"NOVEL"}:
+            media.add("light_novel")
     if not media and re.search(r"\bseason\s*\d+\b", text, re.I) and re.search(r"\b(?:trailer|teaser|pv)\b", text, re.I):
         media.add("anime")
     if "adaptation" in events and len(media) > 1:
