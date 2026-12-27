@@ -2937,7 +2937,7 @@ def fetch_all_feeds_concurrently() -> list[dict[str, Any]]:
         scheduled_names: set[str] = set()
         for feed_url, source_name, fallback_url, category in RSS_SOURCES:
             low = source_name.lower()
-            if "tapas" in low or "manhwa community feed" in low:
+            if "tapas" in low or "manhwa community feed" in low or "light novel releases" in low or "donghua community feed" in low:
                 _record_source_health(source_name, "disabled_by_registry", 0, "Excluded by ranked source registry policy")
                 continue
             meta = source_meta(source_name, feed_url)
