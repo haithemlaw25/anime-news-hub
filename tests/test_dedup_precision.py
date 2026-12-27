@@ -168,15 +168,15 @@ def test_mixed_promo_and_major_announcement_is_allowed():
 
 def test_anchor_only_comparison_prevents_transitive_merge():
     a = _article(
-        "Example Anime Season 2 Trailer", work_id=110, priority=100, hours_ago=10,
+        "Example Anime Season 2 Trailer", work_id=110, priority=100, hours_ago=10, source="Anchor A",
         summary="The production committee confirms a planned premiere in 2027.",
     )
     b = _article(
-        "Example Anime Season 2 Trailer", work_id=110, priority=90, hours_ago=8,
+        "Example Anime Season 2 Trailer", work_id=110, priority=90, hours_ago=8, source="Secondary B",
         summary="A trailer has been released for the upcoming second season.",
     )
     c = _article(
-        "Example Anime Season 2 Trailer", work_id=110, priority=80, hours_ago=6,
+        "Example Anime Season 2 Trailer", work_id=110, priority=80, hours_ago=6, source="Candidate C",
         summary="The production committee confirms a planned premiere in 2028.",
     )
     ab = classify_pair(b, a)
