@@ -320,6 +320,36 @@ def test_image_validation_cover_priority_og_fallback_and_translation_sanitizer(m
     assert attempts == ["https://publisher.example/dead"]
 
 
+def test_rss_source_health_distinguishes_primary_fallback_and_failure(monkeypatch):
+    class FakeSession:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *_args):
+            return False
+
+    monkeypatch.setattr(fetcher, "_build_session", FakeSession)
+    fetcher._SOURCE_HEALTH.clear()
+
+    def primary_fails_then_fallback_works(_session, url, _name, _category):
+        if url == "primary":
+            raise ValueError("primary unavailable")
+        return [{"id": "fallback-article"}]
+
+    monkeypatch.setattr(fetcher, "_parse_rss_url", primary_fails_then_fallback_works)
+    articles = fetcher.fetch_rss_source("primary", "Unit Source", "fallback", "anime")
+    assert articles == [{"id": "fallback-article"}]
+    assert fetcher._SOURCE_HEALTH["Unit Source"]["status"] == "fallback_ok"
+    assert fetcher._SOURCE_HEALTH["Unit Source"]["items"] == 1
+
+    monkeypatch.setattr(
+        fetcher, "_parse_rss_url",
+        lambda *_args: (_ for _ in ()).throw(ValueError("source unavailable")),
+    )
+    fetcher.fetch_rss_source("primary", "Broken Source", None, "anime")
+    assert fetcher._SOURCE_HEALTH["Broken Source"]["status"] == "failed"
+
+
 def test_remote_image_probe_requires_raster_signature_and_caches_results(monkeypatch):
     assert fetcher._has_raster_image_signature(b"\x89PNG\r\n\x1a\n" + b"0" * 24)
     assert fetcher._has_raster_image_signature(b"\xff\xd8\xff" + b"0" * 29)
