@@ -320,7 +320,9 @@ def canonicalize_url(url: str | None) -> str:
         if parts.scheme.lower() not in ("http", "https") or not parts.hostname:
             return value.rstrip("/")
         host = parts.hostname.lower()
-        if parts.port and not ((parts.scheme.lower() == "http" and parts.port == 80) or (parts.scheme.lower() == "https" and parts.port == 443)):
+        if host.startswith("www."):
+            host = host[4:]
+        if parts.port and parts.port not in (80, 443):
             host = f"{host}:{parts.port}"
         path = re.sub(r"/{2,}", "/", parts.path or "/")
         if path != "/":
@@ -329,7 +331,7 @@ def canonicalize_url(url: str | None) -> str:
         query = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True)
                  if not (k.lower().startswith("utm_") or k.lower() in tracking)]
         query.sort()
-        return urlunsplit((parts.scheme.lower(), host, path, urlencode(query, doseq=True), ""))
+        return urlunsplit(("https", host, path, urlencode(query, doseq=True), ""))
     except Exception:
         return value.rstrip("/")
 
