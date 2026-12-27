@@ -103,6 +103,9 @@ def test_core_feed_search_filters_and_bookmarks():
             "() => document.querySelectorAll('#news-grid .news-card').length >= 24",
             timeout=20_000,
         )
+        assert page.locator("#news-grid .news-card img").nth(0).get_attribute("loading") == "eager"
+        assert page.locator("#news-grid .news-card img").nth(0).get_attribute("fetchpriority") == "high"
+        assert page.locator("#news-grid .news-card img").nth(2).get_attribute("loading") == "lazy"
         page.wait_for_function(
             """() => {
               const status = document.getElementById('feed-sync-state');
