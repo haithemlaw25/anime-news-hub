@@ -45,6 +45,10 @@ jobs:
       - name: Validate published data
         run: python tests/validate_data.py
 
+      - name: Live image reachability smoke test (read-only; no publishing)
+        continue-on-error: true
+        run: python tests/live_image_smoke.py
+
       - name: Live RSS smoke test (read-only; no publishing)
         continue-on-error: true
         run: |
