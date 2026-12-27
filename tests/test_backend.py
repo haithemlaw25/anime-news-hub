@@ -104,6 +104,7 @@ def test_publisher_deduplicates_and_keeps_higher_quality_story():
     base = {
         "url": "https://source-a.example/frieren-season-2",
         "source": "Source A",
+        "priority": 90,
         "title": "Frieren Season 2 release date announced",
         "title_original": "Frieren Season 2 release date announced",
         "published_at": "2026-12-22T12:00:00Z",
@@ -119,6 +120,7 @@ def test_publisher_deduplicates_and_keeps_higher_quality_story():
         "summary_original": "Frieren Season 2 premiere date in March 2027. A substantially longer summary with useful context about the production and expected release window.",
         "image": "https://cdn.example.com/frieren.jpg",
         "source": "Trusted source",
+        "priority": 100,
     }
     kept, removed = publisher.deduplicate_articles([base, enriched], threshold=0.8)
     assert removed == 1
