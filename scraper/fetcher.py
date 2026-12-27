@@ -3307,16 +3307,41 @@ def main() -> None:
 
     translate_work_descriptions(sorted_articles, groq_api_key=groq_api_key)
 
-    # Final image order: RSS candidate -> trusted official cover -> bounded OG fallback -> category placeholder.
+    # Final image order: RSS candidate -> verified official cover -> bounded OG fallback -> placeholder.
     metadata_state = load_metadata_cache()
-    og_fallback_count = apply_og_image_fallback(sorted_articles, metadata_state)
-    if og_fallback_count:
-        logger.info("OG image fallback supplied %d images (bounded to 10/run)", og_fallback_count)
     image_checked, image_failed, image_deferred = verify_article_images(
         sorted_articles, metadata_state, max_requests=48
     )
+
+    placeholders = {str(value).strip().lower() for value in CATEGORY_PLACEHOLDERS.values() if value}
+    for article in sorted_articles:
+        current_image = str(article.get("image") or "").strip().lower()
+        if current_image and current_image not in placeholders:
+            continue
+        work_info = article.get("work_info") if isinstance(article.get("work_info"), dict) else {}
+        official_cover = work_info.get("cover_image")
+        if is_valid_image_url(official_cover) and str(official_cover).strip().lower() not in placeholders:
+            article["image"] = official_cover
+
+    cover_checked, cover_failed, cover_deferred = verify_article_images(
+        sorted_articles, metadata_state, max_requests=16
+    )
+    image_checked += cover_checked
+    image_failed += cover_failed
+    image_deferred += cover_deferred
+
+    og_fallback_count = apply_og_image_fallback(sorted_articles, metadata_state)
+    if og_fallback_count:
+        logger.info("OG image fallback supplied %d images (bounded to 10/run)", og_fallback_count)
+    og_checked, og_failed, og_deferred = verify_article_images(
+        sorted_articles, metadata_state, max_requests=10
+    )
+    image_checked += og_checked
+    image_failed += og_failed
+    image_deferred += og_deferred
+
     logger.info(
-        "Image verification: %d checked, %d replaced, %d deferred by per-run cap.",
+        "Image verification: %d checked, %d replaced, %d deferred by per-run caps.",
         image_checked, image_failed, image_deferred,
     )
     save_metadata_cache(metadata_state)
