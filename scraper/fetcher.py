@@ -3314,6 +3314,7 @@ def main() -> None:
     )
 
     placeholders = {str(value).strip().lower() for value in CATEGORY_PLACEHOLDERS.values() if value}
+    cover_candidates = []
     for article in sorted_articles:
         current_image = str(article.get("image") or "").strip().lower()
         if current_image and current_image not in placeholders:
@@ -3322,19 +3323,25 @@ def main() -> None:
         official_cover = work_info.get("cover_image")
         if is_valid_image_url(official_cover) and str(official_cover).strip().lower() not in placeholders:
             article["image"] = official_cover
+            cover_candidates.append(article)
 
     cover_checked, cover_failed, cover_deferred = verify_article_images(
-        sorted_articles, metadata_state, max_requests=16
+        cover_candidates, metadata_state, max_requests=16
     )
     image_checked += cover_checked
     image_failed += cover_failed
     image_deferred += cover_deferred
 
+    images_before_og = {article.get("id"): article.get("image") for article in sorted_articles}
     og_fallback_count = apply_og_image_fallback(sorted_articles, metadata_state)
     if og_fallback_count:
         logger.info("OG image fallback supplied %d images (bounded to 10/run)", og_fallback_count)
+    og_candidates = [
+        article for article in sorted_articles
+        if article.get("image") and article.get("image") != images_before_og.get(article.get("id"))
+    ]
     og_checked, og_failed, og_deferred = verify_article_images(
-        sorted_articles, metadata_state, max_requests=10
+        og_candidates, metadata_state, max_requests=10
     )
     image_checked += og_checked
     image_failed += og_failed
