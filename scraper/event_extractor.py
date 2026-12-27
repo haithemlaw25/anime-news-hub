@@ -44,7 +44,7 @@ _MEDIUM_PATTERNS = {
     "live_action": re.compile(r"\b(?:live[\s-]?action|真人版)\b|تمثيل حي", re.I),
     "game": re.compile(r"\b(?:video game|mobile game|game adaptation|game)\b|ゲーム|لعبة|ألعاب", re.I),
 }
-_UPDATE_RE = re.compile(r"\b(?:update|delayed|postponed|confirmed|new|second|2nd|final|main trailer|full trailer|additional|added)\b|続報|延期|第2弾|新PV|最終|追加|تحديث|تأجيل|الثاني|نهائي", re.I)
+_UPDATE_RE = re.compile(r"\b(?:update|delayed|postponed|confirmed|new|second|2nd|final|main trailer|full trailer|teaser|additional|added)\b|続報|延期|第2弾|新PV|最終|追加|تحديث|تأجيل|الثاني|نهائي", re.I)
 _ALIAS_TOKEN_RE = re.compile(r"[a-z0-9]+|[\u3040-\u30ff\u3400-\u9fff]+|[\u0600-\u06ff]+", re.I)
 _YEAR_RE = re.compile(r"\b(20\d{2})\b")
 _DIGIT_TRANSLATION = str.maketrans("٠١٢٣٤٥٦٧٨٩０１２３４５６７８９", "01234567890123456789")
@@ -155,7 +155,7 @@ def extract_event(article: dict[str, Any]) -> dict[str, Any]:
         if value is not None:
             slots[key] = value
     pv = re.search(r"\bPV\s*[-#]?\s*(\d{1,2})\b|第\s*(\d{1,2})\s*弾", normalized_digits, re.I)
-    if pv and (re.search(r"\bPV\b|予告|trailer|promotional video", text, re.I)):
+    if pv and (re.search(r"\bPV\s*\d|予告|trailer|teaser|promotional video", text, re.I)):
         slots["pv_num"] = _number(next((g for g in pv.groups() if g), ""))
     year = _YEAR_RE.search(normalized_digits)
     if year:
@@ -176,6 +176,8 @@ def extract_event(article: dict[str, Any]) -> dict[str, Any]:
     if slots.get("volume_num") is not None or slots.get("chapter_num") is not None:
         events.add("chapter_vol")
     media = {name for name, pattern in _MEDIUM_PATTERNS.items() if pattern.search(text)}
+    if not media and re.search(r"\bseason\s*\d+\b", text, re.I) and re.search(r"\b(?:trailer|teaser|pv)\b", text, re.I):
+        media.add("anime")
     if "adaptation" in events and len(media) > 1:
         media.add("anime")
     content_kind = str(article.get("content_kind") or "").lower()
@@ -286,6 +288,10 @@ def hard_veto(candidate: dict[str, Any], anchor: dict[str, Any]) -> list[str]:
             reasons.append("event_type_conflict")
     c_pv, a_pv = c["slots"].get("pv_num"), a["slots"].get("pv_num")
     delta = _epoch(candidate) - _epoch(anchor)
+    c_text, a_text = _article_text(candidate).lower(), _article_text(anchor).lower()
+    if (("teaser" in c["update_markers"] and "main trailer" in a_text) or
+            ("teaser" in a["update_markers"] and "main trailer" in c_text)):
+        reasons.append("trailer_stage_conflict")
     if delta > 12 * 3600 and (c["update_markers"] or (c_pv is not None and a_pv is not None and c_pv > a_pv)):
         reasons.append("follow_up_after_12h")
     return reasons
