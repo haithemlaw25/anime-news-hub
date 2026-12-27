@@ -65,7 +65,7 @@ _ALIASES = {
 
 def source_meta(name: str, url: str = "") -> dict[str, Any]:
     key = str(name or "").strip().lower()
-    canonical = _ALIASES.get(key, key)
+    canonical = _ALIASES.get(key, key).lower()
     for item in SOURCE_REGISTRY:
         if item["name"].lower() == canonical:
             return dict(item)
