@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 import json
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -12,9 +13,61 @@ sys.path.insert(0, str(ROOT))
 def is_http_url(url: str) -> bool:
     try:
         parsed = urlparse(str(url))
-        return parsed.scheme.lower() in ("http", "https") and bool(parsed.netloc)
+        return parsed.scheme.lower() in ("http", "https") and bool(parsed.hostname) and not parsed.username and not parsed.password
     except Exception:
         return False
+
+
+def validate_article(item: dict, filename: str, idx: int, seen_ids: set, seen_urls: set) -> None:
+    from scraper.config import CATEGORY_PLACEHOLDERS
+    from scraper.publisher import canonicalize_url
+
+    item_id = str(item.get("id") or "").strip()
+    assert item_id, f"{filename}[{idx}]: missing article id"
+    assert item_id not in seen_ids, f"{filename}[{idx}]: duplicate id {item_id!r}"
+    seen_ids.add(item_id)
+
+    title = str(item.get("title") or item.get("title_original") or "").strip()
+    assert title, f"{filename}[{idx}]: missing title"
+
+    source = str(item.get("source") or "").strip()
+    assert source, f"{filename}[{idx}]: missing source"
+
+    url = str(item.get("url") or "").strip()
+    assert is_http_url(url), f"{filename}[{idx}]: unsafe or invalid URL {url!r}"
+    canonical_url = canonicalize_url(url)
+    assert canonical_url and canonical_url not in seen_urls, (
+        f"{filename}[{idx}]: duplicate canonical URL {canonical_url!r}"
+    )
+    seen_urls.add(canonical_url)
+
+    published_at = str(item.get("published_at") or "").strip()
+    assert published_at, f"{filename}[{idx}]: missing publication date"
+    try:
+        published = datetime.fromisoformat(published_at.replace("Z", "+00:00"))
+    except (TypeError, ValueError):
+        raise AssertionError(f"{filename}[{idx}]: invalid publication date {published_at!r}")
+    assert published.tzinfo is not None, f"{filename}[{idx}]: publication date must include a timezone"
+    assert published <= datetime.now(timezone.utc).replace(microsecond=0) + __import__("datetime").timedelta(minutes=5), (
+        f"{filename}[{idx}]: publication date is unexpectedly in the future"
+    )
+
+    if item.get("published_epoch") not in (None, ""):
+        try:
+            epoch = float(item["published_epoch"])
+        except (TypeError, ValueError, OverflowError):
+            raise AssertionError(f"{filename}[{idx}]: invalid published_epoch")
+        assert abs(epoch - published.timestamp()) <= 5, (
+            f"{filename}[{idx}]: published_epoch does not match published_at"
+        )
+
+    image = str(item.get("image") or "").strip()
+    category = str(item.get("category") or "general")
+    allowed_placeholders = set(CATEGORY_PLACEHOLDERS.values())
+    assert image, f"{filename}[{idx}]: missing image"
+    assert is_http_url(image) or image in allowed_placeholders, (
+        f"{filename}[{idx}]: image must be an HTTP(S) image URL or a known category placeholder"
+    )
 
 
 def validate_feed_file(filename: str, require_non_empty: bool = True) -> dict:
@@ -31,18 +84,11 @@ def validate_feed_file(filename: str, require_non_empty: bool = True) -> dict:
             f"{filename}: count ({data['count']}) != len(articles) ({len(articles)})"
         )
 
-    seen_ids = set()
-    seen_urls = set()
+    seen_ids: set[str] = set()
+    seen_urls: set[str] = set()
     for idx, item in enumerate(articles):
         assert isinstance(item, dict), f"{filename}[{idx}]: item must be an object"
-        url = (item.get("url") or "").strip()
-        assert is_http_url(url), f"{filename}[{idx}]: unsafe or invalid URL {url!r}"
-        item_id = item.get("id")
-        if item_id:
-            assert item_id not in seen_ids, f"{filename}[{idx}]: duplicate id {item_id!r}"
-            seen_ids.add(item_id)
-        assert url not in seen_urls, f"{filename}[{idx}]: duplicate url {url!r}"
-        seen_urls.add(url)
+        validate_article(item, filename, idx, seen_ids, seen_urls)
 
     print(f"  OK {filename}: {len(articles)} articles, {path.stat().st_size} bytes")
     return data

@@ -206,6 +206,28 @@
             </ul>
           </li>
 
+          <li class="otaku-has-sub">
+            <button type="button" class="otaku-menu-link otaku-sub-toggle" aria-expanded="false" aria-controls="otakuSubContentKinds">
+              <svg class="otaku-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 5h16M4 12h16M4 19h16"/>
+                <circle cx="8" cy="5" r="1.5"/><circle cx="16" cy="12" r="1.5"/><circle cx="10" cy="19" r="1.5"/>
+              </svg>
+              <span class="otaku-menu-text" data-ar="أنواع المحتوى" data-en="Content Types">أنواع المحتوى</span>
+              <svg class="otaku-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m19 9-7 7-7-7"/>
+              </svg>
+            </button>
+            <ul id="otakuSubContentKinds" class="otaku-submenu">
+              <li><button type="button" class="otaku-sub-link" data-sb-content-kind="all"><span data-ar="كل الأنواع" data-en="All Types">كل الأنواع</span><span class="otaku-sub-count" id="otaku-kind-count-all">0</span></button></li>
+              <li><button type="button" class="otaku-sub-link is-active" data-sb-content-kind="news"><span data-ar="أخبار" data-en="News">أخبار</span><span class="otaku-sub-count" id="otaku-kind-count-news">0</span></button></li>
+              <li><button type="button" class="otaku-sub-link" data-sb-content-kind="review"><span data-ar="مراجعات" data-en="Reviews">مراجعات</span><span class="otaku-sub-count" id="otaku-kind-count-review">0</span></button></li>
+              <li><button type="button" class="otaku-sub-link" data-sb-content-kind="schedule"><span data-ar="مواعيد وجداول" data-en="Schedules">مواعيد وجداول</span><span class="otaku-sub-count" id="otaku-kind-count-schedule">0</span></button></li>
+              <li><button type="button" class="otaku-sub-link" data-sb-content-kind="tracker"><span data-ar="متابعة الإصدارات" data-en="Release Trackers">متابعة الإصدارات</span><span class="otaku-sub-count" id="otaku-kind-count-tracker">0</span></button></li>
+              <li><button type="button" class="otaku-sub-link" data-sb-content-kind="merch"><span data-ar="منتجات وفعاليات" data-en="Merch & Events">منتجات وفعاليات</span><span class="otaku-sub-count" id="otaku-kind-count-merch">0</span></button></li>
+              <li><button type="button" class="otaku-sub-link" data-sb-content-kind="ranking"><span data-ar="تصنيفات وترتيبات" data-en="Rankings">تصنيفات وترتيبات</span><span class="otaku-sub-count" id="otaku-kind-count-ranking">0</span></button></li>
+              <li><button type="button" class="otaku-sub-link" data-sb-content-kind="discussion"><span data-ar="نقاشات" data-en="Discussions">نقاشات</span><span class="otaku-sub-count" id="otaku-kind-count-discussion">0</span></button></li>
+            </ul>
+          </li>
 
           <li class="otaku-has-sub">
             <button type="button" class="otaku-menu-link otaku-sub-toggle" aria-expanded="false" aria-controls="otakuSubGenres">
@@ -329,7 +351,7 @@
   </aside>
 
 
-  <!-- Unified 3-Dropdown Filter Bar -->
+  <!-- Unified content/category/genre/source filter bar -->
   <section class="filter-bar" id="filter-bar" aria-label="تصفية الأخبار" data-i18n-aria="filters_aria">
     <div class="container">
       <div class="filter-controls">

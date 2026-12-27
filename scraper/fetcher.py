@@ -11,6 +11,7 @@ import time
 import warnings
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
+from pathlib import Path
 from typing import Any
 from urllib.parse import urljoin, urlparse
 
@@ -30,6 +31,7 @@ try:
     )
     from scraper.config import (
         CATEGORY_PLACEHOLDERS,
+        DONGHUA_KEYWORDS,
         FEED_JSON_PATH,
         GOOGLE_IMAGE_DOMAINS,
         HEADERS,
@@ -46,6 +48,9 @@ try:
         TITLE_SIMILARITY_THRESHOLD,
     )
     from scraper.publisher import (
+        _merge_duplicate_anchor,
+        _source_priority,
+        canonicalize_url,
         compute_article_id,
         deduplicate_articles,
         load_legacy_news_articles,
@@ -62,6 +67,7 @@ except ImportError:
     )
     from config import (
         CATEGORY_PLACEHOLDERS,
+        DONGHUA_KEYWORDS,
         FEED_JSON_PATH,
         GOOGLE_IMAGE_DOMAINS,
         HEADERS,
@@ -78,6 +84,9 @@ except ImportError:
         TITLE_SIMILARITY_THRESHOLD,
     )
     from publisher import (
+        _merge_duplicate_anchor,
+        _source_priority,
+        canonicalize_url,
         compute_article_id,
         deduplicate_articles,
         load_legacy_news_articles,
@@ -87,6 +96,25 @@ except ImportError:
     from translator import translate_articles, translate_work_descriptions
 
 # Ignore BeautifulSoup warning about markup
+try:
+    from scraper.source_registry import (
+        SOURCE_REGISTRY,
+        canonical_source_name,
+        enabled_discovery_sources,
+        enabled_verified_sources,
+        source_meta,
+    )
+    from scraper.relevance_filter import evaluate_relevance
+except ImportError:
+    from source_registry import (
+        SOURCE_REGISTRY,
+        canonical_source_name,
+        enabled_discovery_sources,
+        enabled_verified_sources,
+        source_meta,
+    )
+    from relevance_filter import evaluate_relevance
+
 warnings.filterwarnings("ignore", category=MarkupResemblesLocatorWarning)
 
 logging.basicConfig(
@@ -94,6 +122,31 @@ logging.basicConfig(
     format="%(asctime)s [%(levelname)s] %(message)s",
 )
 logger = logging.getLogger("anime_news_fetcher")
+_SOURCE_HEALTH: dict[str, dict[str, Any]] = {}
+_SOURCE_HEALTH_LOCK = threading.Lock()
+
+
+def _record_source_health(
+    source_name: str,
+    status: str,
+    item_count: int = 0,
+    detail: str | None = None,
+    latency_ms: int | None = None,
+) -> None:
+    """Record source rank, latency, content type and per-run reliability outcome."""
+    meta = source_meta(source_name)
+    record = {
+        "status": status,
+        "items": max(0, int(item_count)),
+        "priority": int(meta.get("priority", 50)),
+        "lang": str(meta.get("lang") or "en"),
+        "content_kind": str(meta.get("content_kind") or "news"),
+        "latency_ms": max(0, int(latency_ms)) if latency_ms is not None else None,
+        "detail": str(detail or "")[:240],
+    }
+    with _SOURCE_HEALTH_LOCK:
+        _SOURCE_HEALTH[source_name] = record
+
 
 YOUTUBE_ID_PATTERN = re.compile(
     r"(?:youtube\.com/(?:watch\?v=|embed/)|youtu\.be/)([A-Za-z0-9_-]{11})"
@@ -111,13 +164,15 @@ _TRACKER_URL_TOKENS = (
 )
 
 
-def _build_session() -> requests.Session:
-    """Create a requests Session with browser-like headers and retry backoff."""
+def _build_session(max_retries: int = 1, backoff_factor: float = 0.25) -> requests.Session:
+    """Create a requests Session with bounded retries so dead hosts cannot stall CI."""
     session = requests.Session()
     session.headers.update(HEADERS)
     retry = Retry(
-        total=2,
-        backoff_factor=0.5,
+        total=max(0, int(max_retries)),
+        connect=max(0, int(max_retries)),
+        read=max(0, int(max_retries)),
+        backoff_factor=max(0.0, float(backoff_factor)),
         status_forcelist=[429, 500, 502, 503, 504],
         allowed_methods=["GET", "POST"],
         raise_on_status=False,
@@ -135,14 +190,10 @@ def is_google_image(url: str | None) -> bool:
     return any(domain in lower for domain in GOOGLE_IMAGE_DOMAINS)
 
 
-def is_duplicate_story(candidate_title: str, existing_norm_titles: list[str]) -> bool:
+def is_duplicate_story(candidate_title: str, existing_norm_titles: set[str] | list[str]) -> bool:
+    """Fast pre-API pass: exact original-English fingerprint only; semantic matching is post-enrichment."""
     norm = normalize_title_for_dedup(candidate_title)
-    if not norm or len(norm) < 8:
-        return False
-    for existing in existing_norm_titles:
-        if difflib.SequenceMatcher(None, norm, existing).ratio() >= TITLE_SIMILARITY_THRESHOLD:
-            return True
-    return False
+    return bool(norm and len(norm) >= 8 and norm in existing_norm_titles)
 
 
 def clean_text(raw_html: str) -> str:
@@ -177,6 +228,7 @@ def parse_to_utc_epoch(raw_date: str | None, parsed_struct: Any = None) -> tuple
                 dt = dt.astimezone(timezone.utc)
             epoch = int(dt.timestamp())
             if epoch > five_min_future:
+                dt = now
                 epoch = now_epoch
             return epoch, dt.strftime("%Y-%m-%dT%H:%M:%SZ")
         except (ValueError, TypeError, OverflowError):
@@ -187,12 +239,13 @@ def parse_to_utc_epoch(raw_date: str | None, parsed_struct: Any = None) -> tuple
             dt = datetime(*parsed_struct[:6], tzinfo=timezone.utc)
             epoch = int(dt.timestamp())
             if epoch > five_min_future:
+                dt = now
                 epoch = now_epoch
             return epoch, dt.strftime("%Y-%m-%dT%H:%M:%SZ")
         except (TypeError, ValueError):
             pass
 
-    return 0, datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    return 0, ""
 
 
 def is_valid_image_url(candidate: str | None) -> bool:
@@ -205,7 +258,23 @@ def is_valid_image_url(candidate: str | None) -> bool:
         return False
     if is_google_image(lowered):
         return False
-    return lowered.startswith("http://") or lowered.startswith("https://")
+    try:
+        parsed = urlparse(lowered)
+        if parsed.scheme not in ("http", "https") or not parsed.hostname:
+            return False
+        if parsed.hostname.lower() == "news.google.com" or parsed.hostname.lower().endswith(".news.google.com"):
+            return False
+        if re.search(r"/(?:favicon|sprite|avatar|icon|logo|thumb|thumbnail)(?:[-_/.]|$)", parsed.path, re.I):
+            return False
+        from urllib.parse import parse_qsl
+        dims = dict(parse_qsl(parsed.query))
+        for key in ("width", "w", "height", "h"):
+            match = re.search(r"\d+", str(dims.get(key) or ""))
+            if match and int(match.group()) < 120:
+                return False
+    except (ValueError, TypeError, AttributeError):
+        return False
+    return True
 
 
 def _parse_dim_px(val: Any) -> int | None:
@@ -385,8 +454,9 @@ def _request_with_safe_redirects(
     url: str,
     *,
     headers: dict[str, str] | None = None,
-    timeout: int | tuple[float, float] = REQUEST_TIMEOUT,
+    timeout: int | float | tuple[float, float] = REQUEST_TIMEOUT,
     max_redirects: int = MAX_HTTP_REDIRECTS,
+    deadline: float | None = None,
 ) -> tuple[requests.Response | None, str]:
     """GET a public HTTP(S) URL, validating every hop and closing redirect responses."""
     current_url = url
@@ -394,12 +464,22 @@ def _request_with_safe_redirects(
     while True:
         if not _is_public_http_url(current_url):
             return None, current_url
+        req_timeout = timeout
+        if deadline is not None:
+            remaining = deadline - time.monotonic()
+            if remaining <= 0.1:
+                raise requests.Timeout(f"Per-source deadline exceeded for {current_url}")
+            if isinstance(timeout, tuple) and len(timeout) == 2:
+                req_timeout = (min(float(timeout[0]), remaining), min(float(timeout[1]), remaining))
+            else:
+                tval = float(timeout)
+                req_timeout = (min(tval, remaining), min(tval, remaining))
         response = None
         try:
             response = session.get(
                 current_url,
                 headers=headers,
-                timeout=timeout,
+                timeout=req_timeout,
                 stream=True,
                 allow_redirects=False,
             )
@@ -423,6 +503,75 @@ def _request_with_safe_redirects(
                 response.close()
         current_url = next_url
         redirects += 1
+
+
+HTML_HEAD_DISCOVERY_MAX_BYTES = 256 * 1024
+FEED_RECENCY_WINDOW_SECONDS = 30 * 86400
+SLOW_CADENCE_RECENCY_SECONDS = 45 * 86400
+
+
+def _read_html_head(response: requests.Response, max_bytes: int = HTML_HEAD_DISCOVERY_MAX_BYTES) -> bytes:
+    """Stream HTML bytes and stop as soon as </head> is seen or max_bytes is reached."""
+    if not hasattr(response, "iter_content"):
+        return _read_limited_response(response, max_bytes)
+    chunks: list[bytes] = []
+    total = 0
+    tail = b""
+    for chunk in response.iter_content(chunk_size=16 * 1024):
+        if not chunk:
+            continue
+        remaining = max_bytes - total
+        if remaining <= 0:
+            break
+        piece = chunk[:remaining]
+        chunks.append(piece)
+        total += len(piece)
+        window = (tail + piece).lower()
+        end_idx = window.find(b"</head>")
+        if end_idx != -1:
+            break
+        tail = window[-16:]
+    return b"".join(chunks)
+
+
+def _candidate_feed_urls(final_url: str, href: str) -> list[str]:
+    """Resolve an alternate feed href, plus a locale-prefixed fallback when omitted (e.g. IGN /ar/)."""
+    raw_href = str(href or "").strip()
+    if not raw_href:
+        return []
+    candidates: list[str] = []
+    primary = urljoin(final_url, raw_href)
+    if _is_safe_http_url(primary):
+        candidates.append(primary)
+    if raw_href.startswith("/") and not raw_href.startswith("//"):
+        parsed_page = urlparse(final_url)
+        segments = [seg for seg in (parsed_page.path or "").split("/") if seg]
+        if segments and re.fullmatch(r"[a-z]{2}(?:-[a-z]{2})?", segments[0], re.I):
+            locale = segments[0]
+            if not raw_href.lower().startswith(f"/{locale.lower()}/"):
+                localized = f"{parsed_page.scheme}://{parsed_page.netloc}/{locale}{raw_href}"
+                if _is_safe_http_url(localized) and localized not in candidates:
+                    candidates.append(localized)
+    return candidates
+
+
+def filter_and_bound_feed_articles(
+    articles: list[dict[str, Any]],
+    *,
+    max_age_seconds: int = FEED_RECENCY_WINDOW_SECONDS,
+    now_epoch: int | None = None,
+) -> list[dict[str, Any]]:
+    """Sort feed entries newest-first and drop stale archive items before caps/dedup."""
+    ordered = sorted(
+        (a for a in articles if isinstance(a, dict)),
+        key=lambda a: int(a.get("published_epoch") or 0),
+        reverse=True,
+    )
+    if max_age_seconds <= 0:
+        return ordered
+    ref_epoch = int(time.time()) if now_epoch is None else int(now_epoch)
+    cutoff = ref_epoch - int(max_age_seconds)
+    return [a for a in ordered if int(a.get("published_epoch") or 0) >= cutoff]
 
 
 def _read_limited_response(response: requests.Response, max_bytes: int) -> bytes:
@@ -516,7 +665,7 @@ def fetch_og_metadata(
     response = None
     try:
         response, final_url = _request_with_safe_redirects(
-            session, article_url, headers=HEADERS, timeout=(3.0, 4.0)
+            session, article_url, headers=HEADERS, timeout=(2.5, 3.0)
         )
         if response is None:
             return None, None
@@ -572,6 +721,131 @@ def fetch_og_image(session: requests.Session, article_url: str) -> str | None:
     return img_out
 
 
+def _has_raster_image_signature(content: bytes) -> bool:
+    """Check common raster image signatures without downloading the whole image."""
+    if content.startswith(b"\x89PNG\r\n\x1a\n"):
+        return True
+    if content.startswith(b"\xff\xd8\xff"):
+        return True
+    if content[:6] in (b"GIF87a", b"GIF89a"):
+        return True
+    if len(content) >= 12 and content[:4] == b"RIFF" and content[8:12] == b"WEBP":
+        return True
+    if len(content) >= 12 and content[4:8] == b"ftyp" and content[8:12] in (b"avif", b"avis"):
+        return True
+    return content.startswith(b"BM")
+
+
+def verify_image_url(image_url: str) -> bool:
+    """Verify a remote image with an SSRF-safe bounded GET and a raster signature check."""
+    if not is_valid_image_url(image_url):
+        return False
+    response = None
+    try:
+        with _build_og_session() as session:
+            response, final_url = _request_with_safe_redirects(
+                session,
+                image_url,
+                headers={**HEADERS, "Range": "bytes=0-31"},
+                timeout=(2.5, 3.0),
+                max_redirects=3,
+            )
+            if response is None or response.status_code not in (200, 206):
+                return False
+            if not is_valid_image_url(final_url):
+                return False
+            content_type = str(response.headers.get("Content-Type") or "").split(";", 1)[0].strip().lower()
+            if not content_type.startswith("image/"):
+                return False
+            first_chunk = next(response.iter_content(chunk_size=32), b"")
+            return _has_raster_image_signature(first_chunk)
+    except Exception as exc:
+        logger.debug("Image probe failed for %s: %s", image_url, exc)
+        return False
+    finally:
+        if response is not None:
+            response.close()
+
+
+def verify_article_images(
+    articles: list[dict[str, Any]],
+    cache: dict[str, Any],
+    max_requests: int = 48,
+) -> tuple[int, int, int]:
+    """Probe a bounded number of unique article images and cache positive/negative results."""
+    entries = cache.setdefault("image_validation_cache", {})
+    if not isinstance(entries, dict):
+        entries = {}
+        cache["image_validation_cache"] = entries
+
+    now = int(time.time())
+    placeholders = {str(value).strip().lower() for value in CATEGORY_PLACEHOLDERS.values() if value}
+    pending: dict[str, tuple[str, list[dict[str, Any]]]] = {}
+    failed = 0
+
+    for article in articles:
+        image_url = str(article.get("image") or "").strip()
+        if not image_url or image_url.lower() in placeholders:
+            continue
+        if not is_valid_image_url(image_url):
+            article["image"] = CATEGORY_PLACEHOLDERS.get(article.get("category"), CATEGORY_PLACEHOLDERS["anime"])
+            failed += 1
+            continue
+
+        key = hashlib.sha256(image_url.encode("utf-8")).hexdigest()
+        cached = entries.get(key)
+        try:
+            cache_expires = int(cached.get("expires_at") or 0) if isinstance(cached, dict) else 0
+        except (TypeError, ValueError, OverflowError):
+            cache_expires = 0
+        if isinstance(cached, dict) and cache_expires > now:
+            if cached.get("ok") is False:
+                article["image"] = CATEGORY_PLACEHOLDERS.get(article.get("category"), CATEGORY_PLACEHOLDERS["anime"])
+                failed += 1
+            continue
+        if key not in pending:
+            pending[key] = (image_url, [])
+        pending[key][1].append(article)
+
+    batch = list(pending.items())[:max(0, int(max_requests))]
+    checked = 0
+    if batch:
+        with ThreadPoolExecutor(max_workers=min(6, len(batch))) as executor:
+            futures = {
+                executor.submit(verify_image_url, image_url): (key, image_url, related_articles)
+                for key, (image_url, related_articles) in batch
+            }
+            for future in as_completed(futures):
+                key, image_url, related_articles = futures[future]
+                try:
+                    valid = bool(future.result())
+                except Exception:
+                    valid = False
+                checked += 1
+                entries[key] = {
+                    "ok": valid,
+                    "expires_at": now + (30 * 86400 if valid else 6 * 3600),
+                }
+                if not valid:
+                    failed += len(related_articles)
+                    for article in related_articles:
+                        article["image"] = CATEGORY_PLACEHOLDERS.get(
+                            article.get("category"), CATEGORY_PLACEHOLDERS["anime"]
+                        )
+
+    if len(entries) > 5000:
+        entries = {
+            key: value for key, value in entries.items()
+            if isinstance(value, dict)
+            and str(value.get("expires_at") or "").isdigit()
+            and int(value.get("expires_at") or 0) > now
+        }
+        cache["image_validation_cache"] = entries
+
+    deferred = max(0, len(pending) - checked)
+    return checked, failed, deferred
+
+
 def extract_youtube_id(*texts: str) -> str | None:
     for text in texts:
         if not text:
@@ -599,7 +873,16 @@ def save_poster_cache(cache: dict[str, str]) -> None:
 
 
 def normalize_title_for_cache(title: str) -> str:
-    return re.sub(r"[^\w\s]", "", title.lower()).strip()
+    text = str(title or "").lower()
+    text = text.translate(str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789"))
+    roman = {"i": "1", "ii": "2", "iii": "3", "iv": "4", "v": "5",
+             "vi": "6", "vii": "7", "viii": "8", "ix": "9", "x": "10"}
+    text = re.sub(
+        r"\b(season|s|part|cour)\s+(viii|vii|vi|ix|iv|iii|ii|v|i|x|\d{1,2})\b",
+        lambda m: f"{m.group(1)} {roman.get(m.group(2), m.group(2))}",
+        text,
+    )
+    return re.sub(r"[^\w\s]", "", text).strip()
 
 
 _SERIES_PREFIX_RE = re.compile(
@@ -623,6 +906,7 @@ _ANILIST_MEDIA_FIELDS = """
   idMal
   siteUrl
   title { english romaji native }
+  synonyms
   description(asHtml: false)
   format
   episodes
@@ -683,28 +967,29 @@ def _is_plausible_title_match(search_title: str, title_en: str | None, title_rom
         if not c_norm:
             continue
         if q_norm in c_norm or c_norm in q_norm:
-            return True
-        if difflib.SequenceMatcher(None, q_norm, c_norm).ratio() >= 0.55:
+            if min(len(q_norm), len(c_norm)) / max(len(q_norm), len(c_norm)) >= 0.78:
+                return True
+        if difflib.SequenceMatcher(None, q_norm, c_norm).ratio() >= 0.78:
             return True
         q_tokens = set(q_norm.split())
         c_tokens = set(c_norm.split())
         if q_tokens and c_tokens:
             overlap = len(q_tokens & c_tokens) / max(len(q_tokens), len(c_tokens))
-            if overlap >= 0.5:
+            if overlap >= 0.75:
                 return True
     return False
 
 
 _SEASON_WORD_MAP = {
-    "2nd": 2, "second": 2, "ii": 2, "الثاني": 2, "الثانية": 2,
+    "1st": 1, "first": 1, "i": 1, "2nd": 2, "second": 2, "ii": 2, "الثاني": 2, "الثانية": 2,
     "3rd": 3, "third": 3, "iii": 3, "الثالث": 3, "الثالثة": 3,
     "4th": 4, "fourth": 4, "iv": 4, "الرابع": 4, "الرابعة": 4,
-    "5th": 5, "fifth": 5, "v": 5, "الخامس": 5, "الخامسة": 5,
+    "5th": 5, "fifth": 5, "v": 5, "vi": 6, "vii": 7, "viii": 8, "ix": 9, "x": 10, "6th": 6, "seventh": 7, "7th": 7, "8th": 8, "eighth": 8, "9th": 9, "ninth": 9, "10th": 10, "tenth": 10, "الخامس": 5, "الخامسة": 5,
 }
 _SEASON_NUM_RE = re.compile(
     r"(?:\b(?:season|s|part|cour)\s*(\d{1,2})\b|"
     r"\b(\d{1,2})(?:st|nd|rd|th)\s+(?:season|cour)\b|"
-    r"\b(II|III|IV)\b|"
+    r"\b(VIII|VII|VI|IX|IV|III|II|V|I|X)\b|"
     r"(?:الموسم|الجزء)\s+(الثاني|الثالث|الرابع|الخامس|الثانية|الثالثة))",
     re.IGNORECASE,
 )
@@ -795,6 +1080,7 @@ def verify_work_metadata(
     work_info: dict[str, Any],
     headline: str,
     *,
+    summary: str = "",
     media_raw: dict[str, Any] | None = None,
     jikan_status: str | None = None,
     today: tuple[int, int, int] | None = None,
@@ -805,14 +1091,19 @@ def verify_work_metadata(
         now = datetime.now(timezone.utc)
         today = (now.year, now.month, now.day)
 
-    fp = parse_headline_fingerprint(headline)
-    search_title = extract_series_title(headline)
+    fp = parse_headline_fingerprint(headline + " " + summary)
+    search_title = extract_series_title(headline, summary)
     q_norm = normalize_title_for_cache(search_title)
 
+    aliases = [
+        work_info.get("title_en"), work_info.get("title_english"),
+        work_info.get("title_romaji"), work_info.get("title_native"),
+        *(work_info.get("synonyms") or []),
+    ]
     confidence = 1.0 if direct_id_match else 0.0
     if not direct_id_match and q_norm:
         best_sim = 0.0
-        for cand in (work_info.get("title_en"), work_info.get("title_romaji")):
+        for cand in aliases:
             c_norm = normalize_title_for_cache(cand or "")
             if not c_norm:
                 continue
@@ -828,11 +1119,23 @@ def verify_work_metadata(
     wi_fmt = str(work_info.get("format") or "").upper()
     fp_fmt = fp.get("media_format")
     if fp_fmt == "MOVIE" and wi_fmt and wi_fmt != "MOVIE":
-        confidence -= 0.25
-    elif fp_fmt == "NOVEL" and wi_fmt and wi_fmt not in ("NOVEL",):
-        confidence -= 0.25
+        confidence = 0.0
+    elif fp_fmt == "NOVEL" and wi_fmt and wi_fmt != "NOVEL":
+        confidence = 0.0
     elif fp_fmt in ("MANGA", "MANHWA") and wi_fmt in ("TV", "MOVIE", "OVA", "ONA"):
-        confidence -= 0.25
+        confidence = 0.0
+    elif fp_fmt == "ANIME" and wi_fmt in ("MANGA", "NOVEL", "ONE_SHOT"):
+        confidence = 0.0
+    if fp.get("season_num"):
+        alias_text = " ".join(str(x or "") for x in aliases) if not direct_id_match else " ".join(
+            str(x or "") for x in (
+                work_info.get("title_en"), work_info.get("title_romaji"),
+                work_info.get("title_native"), *(work_info.get("synonyms") or []),
+            )
+        )
+        alias_season = parse_headline_fingerprint(alias_text).get("season_num")
+        if alias_season != fp["season_num"]:
+            confidence = 0.0
 
     start_date = _parse_anilist_date((media_raw or {}).get("startDate"))
     end_date = _parse_anilist_date((media_raw or {}).get("endDate"))
@@ -917,7 +1220,7 @@ def _extract_studio_or_author(media: dict[str, Any]) -> str | None:
 def _build_work_info_from_anilist(media: dict[str, Any]) -> dict[str, Any]:
     title_obj = media.get("title") or {}
     cover_obj = media.get("coverImage") or {}
-    cover_img = cover_obj.get("extraLarge") or cover_obj.get("large")
+    cover_img = cover_obj.get("extraLarge") or cover_obj.get("large") or media.get("bannerImage")
     cover_img = cover_img if is_valid_image_url(cover_img) else None
     raw_genres = [str(g).strip() for g in (media.get("genres") or []) if g]
     is_adult = bool(media.get("isAdult", False)) or any(
@@ -950,6 +1253,8 @@ def _build_work_info_from_anilist(media: dict[str, Any]) -> dict[str, Any]:
         "title_en": title_obj.get("english") or None,
         "title_romaji": title_obj.get("romaji") or None,
         "title_native": title_obj.get("native") or None,
+        "synonyms": list(media.get("synonyms") or []),
+        "banner_image": media.get("bannerImage") if is_valid_image_url(media.get("bannerImage")) else None,
         "format": media.get("format") or None,
         "episodes": media.get("episodes"),
         "chapters": media.get("chapters"),
@@ -1007,6 +1312,7 @@ def _build_work_info_from_jikan(item: dict[str, Any], endpoint: str) -> dict[str
         "title_en": item.get("title_english") or item.get("title") or None,
         "title_romaji": item.get("title") or None,
         "title_native": item.get("title_japanese") or None,
+        "synonyms": list((item.get("title_synonyms") or [])),
         "format": item.get("type") or None,
         "episodes": item.get("episodes"),
         "chapters": item.get("chapters"),
@@ -1024,58 +1330,121 @@ def _build_work_info_from_jikan(item: dict[str, Any], endpoint: str) -> dict[str
     }
 
 
-def extract_series_title(headline: str) -> str:
-    """Extract the clean series title from a news headline for AniList/Jikan lookup."""
-    text = (headline or "").strip()
-    text = _SERIES_PREFIX_RE.sub("", text)
+def extract_series_title(headline: str, summary: str = "") -> str:
+    """Extract a likely English work title from headline and body without dropping sequel constraints."""
+    title = clean_text(headline or "")
+    body = clean_text(summary or "")
+    combined = title + " " + body[:1200]
+    for candidate_text in (title, body[:1200]):
+        quoted = re.search(r"[\"'\u201c\u2018]([^\"'\u201d\u2019]{3,100})[\"'\u201d\u2019]", candidate_text)
+        if quoted:
+            candidate = quoted.group(1).strip()
+            if len(candidate) >= 4:
+                return candidate[:100]
+    title_tokens = {x.lower() for x in re.findall(r"[A-Za-z][A-Za-z0-9'-]+", title) if len(x) > 3}
+    title_tokens -= {"season", "movie", "anime", "manga", "cour", "part", "trailer", "teaser"}
+    if len(title_tokens) <= 3 and body:
+        phrases = re.findall(r"\b[A-Z][A-Za-z0-9'’-]+(?:\s+[A-Z][A-Za-z0-9'’-]+){1,8}\b", body[:1200])
+        matching = [p for p in phrases if title_tokens.intersection(
+            x.lower() for x in re.findall(r"[A-Za-z][A-Za-z0-9'-]+", p)
+        )]
+        if matching:
+            return max(matching, key=len)[:100]
+    text = _SERIES_PREFIX_RE.sub("", title)
     text = _SERIES_SUFFIX_RE.sub("", text)
-    quoted = re.search(r"[\"'\u201c\u2018]([^\"'\u201d\u2019]{3,80})[\"'\u201d\u2019]", text)
-    if quoted:
-        return quoted.group(1).strip()
+    text = re.sub(r"\s+(?:ULT|ULTIMATE|SPECIAL EDITION|COMPLETE EDITION|NEW PV|PV|CM)\s*$", "", text, flags=re.I)
+    # Strip editorial suffixes, but retain Season/Cour/Part numbers and media format.
+    text = re.sub(r"\s*[:|–—-]\s*(?:official|new|first|latest|full)\s+(?:trailer|teaser|visual|pv|announcement).*$", "", text, flags=re.I)
+    text = re.sub(r"\s+\((?:official|new|latest|trailer|teaser|pv|announcement)\)$", "", text, flags=re.I)
+    if len(text.strip()) < 4:
+        # The headline may abbreviate the work name; use a title-cased named phrase in the English description.
+        match = re.search(r"\b([A-Z][A-Za-z0-9'’:-]+(?:\s+[A-Z][A-Za-z0-9'’:-]+){1,7})\b", body)
+        if match:
+            text = match.group(1)
     split_match = _SERIES_SPLIT_RE.search(text)
     if split_match and split_match.start() >= 4:
-        text = text[: split_match.start()].strip(" :,-–—")
-    return text[:90].strip()
+        text = text[:split_match.start()].strip(" :,-–—")
+    return text[:100].strip()
 
+
+def extract_series_title_candidates(headline: str, summary: str = "") -> list[str]:
+    """Return distinct title candidates from English headline and description."""
+    candidates: list[str] = []
+    for source in (headline or "", summary or ""):
+        quoted = re.findall(r"[\"'\u201c\u2018]([^\"'\u201d\u2019]{4,100})[\"'\u201d\u2019]", source)
+        for value in quoted:
+            value = value.strip()
+            if value and value not in candidates:
+                candidates.append(value)
+        parts = re.split(r"\s+(?:\+|&|and|with)\s+|[;|,]\s*", source, flags=re.I)
+        for part in parts:
+            candidate = extract_series_title(part)
+            if len(candidate) >= 4 and candidate not in candidates:
+                candidates.append(candidate)
+    primary = extract_series_title(headline, summary)
+    if primary and primary not in candidates:
+        candidates.insert(0, primary)
+    return candidates[:5]
 
 def _pick_best_anilist_candidate(
     media_list: list[dict[str, Any]],
     search_title: str,
     headline: str,
 ) -> dict[str, Any] | None:
-    """Pick the best plausible AniList candidate matching headline fingerprint."""
+    """Select a unique high-confidence official match using every AniList title alias."""
     fp = parse_headline_fingerprint(headline)
-    best: dict[str, Any] | None = None
-    best_score = -1.0
+    ranked: list[tuple[float, dict[str, Any]]] = []
+    query_norm = normalize_title_for_cache(search_title)
     for candidate in media_list:
         if not isinstance(candidate, dict):
             continue
-        t_obj = candidate.get("title") or {}
-        if not _is_plausible_title_match(search_title, t_obj.get("english"), t_obj.get("romaji")):
+        title_obj = candidate.get("title") or {}
+        aliases = [
+            title_obj.get("english") or "", title_obj.get("romaji") or "",
+            title_obj.get("native") or "", *(candidate.get("synonyms") or []),
+        ]
+        scores = []
+        for alias in aliases:
+            norm = normalize_title_for_cache(str(alias))
+            if not norm:
+                continue
+            if query_norm == norm:
+                scores.append(1.0)
+            elif query_norm in norm or norm in query_norm:
+                scores.append(min(len(query_norm), len(norm)) / max(len(query_norm), len(norm)))
+            else:
+                scores.append(difflib.SequenceMatcher(None, query_norm, norm).ratio())
+        name_score = max(scores, default=0.0)
+        if name_score < 0.78:
             continue
-        score = 0.0
         fmt = str(candidate.get("format") or "").upper()
-        status = str(candidate.get("status") or "").upper()
-        if fp.get("media_format") == "MOVIE" and fmt == "MOVIE":
-            score += 2.0
-        elif fp.get("media_format") == "NOVEL" and fmt == "NOVEL":
-            score += 2.0
-        if fp.get("is_sequel") or fp.get("is_announcement"):
-            if status in ("NOT_YET_RELEASED", "RELEASING"):
-                score += 2.5
-            cand_titles = f"{t_obj.get('english') or ''} {t_obj.get('romaji') or ''}"
-            cand_fp = parse_headline_fingerprint(cand_titles)
-            if fp.get("season_num") and cand_fp.get("season_num") == fp["season_num"]:
-                score += 3.0
+        expected_format = fp.get("media_format")
+        if expected_format == "MOVIE" and fmt != "MOVIE":
+            continue
+        if expected_format == "NOVEL" and fmt != "NOVEL":
+            continue
+        if expected_format in ("MANGA", "MANHWA") and fmt in ("TV", "MOVIE", "OVA", "ONA"):
+            continue
+        if expected_format == "ANIME" and fmt in ("MANGA", "NOVEL", "ONE_SHOT"):
+            continue
+        if fp.get("season_num"):
+            alias_text = " ".join(str(x or "") for x in aliases)
+            alias_fp = parse_headline_fingerprint(alias_text)
+            if alias_fp.get("season_num") != fp["season_num"]:
+                continue
+        score = name_score * 5.0
         if fp.get("year"):
-            sd = _parse_anilist_date(candidate.get("startDate"))
-            if sd and sd[0] == fp["year"]:
-                score += 2.0
-        if score > best_score:
-            best_score = score
-            best = candidate
-    return best
-
+            start = _parse_anilist_date(candidate.get("startDate"))
+            if start and start[0] == fp["year"]:
+                score += 0.5
+        ranked.append((score, candidate))
+    ranked.sort(key=lambda x: x[0], reverse=True)
+    if not ranked:
+        return None
+    if len(ranked) > 1 and ranked[0][1].get("id") != ranked[1][1].get("id"):
+        if ranked[0][0] - ranked[1][0] < 0.25:
+            return None
+    return ranked[0][1]
 
 def _resolve_sequel_from_anilist_media(
     entry: dict[str, Any],
@@ -1155,6 +1524,7 @@ def fetch_anilist_metadata(
     mal_id: int | None = None,
     media_type: str | None = None,
     canonical_title: str | None = None,
+    summary: str = "",
 ) -> dict[str, Any] | None:
     """Query AniList GraphQL by direct ID or title for full work_info, genres, and isAdult."""
     inferred_type = media_type or (
@@ -1242,15 +1612,17 @@ def fetch_anilist_metadata(
                 resp.raise_for_status()
                 media_list = (resp.json().get("data") or {}).get("Page", {}).get("media", [])
             if media_list:
-                candidate = _pick_best_anilist_candidate(media_list, search_title, title)
+                candidate_headline = f"{title} {summary}".strip()
+                candidate = _pick_best_anilist_candidate(media_list, search_title, candidate_headline)
                 if candidate:
-                    entry = _resolve_sequel_from_anilist_media(candidate, title, inferred_type)
+                    entry = _resolve_sequel_from_anilist_media(candidate, candidate_headline, inferred_type)
 
         if entry:
             work_info = _build_work_info_from_anilist(entry)
             verify_work_metadata(
                 work_info,
                 title,
+                summary=summary,
                 media_raw=entry,
                 direct_id_match=bool(anilist_id or mal_id),
             )
@@ -1495,6 +1867,7 @@ def _fetch_mal_v2_item(mal_id: int, endpoint: str) -> dict[str, Any] | None:
             "url": f"https://myanimelist.net/{endpoint}/{data.get('id')}",
             "title": data.get("title"),
             "title_english": alt.get("en") or None,
+            "title_synonyms": [x for x in [alt.get("ja"), *(alt.get("synonyms") or [])] if x],
             "synopsis": data.get("synopsis"),
             "score": data.get("mean"),
             "status": data.get("status"),
@@ -1558,6 +1931,49 @@ except ImportError:
         _works_db = None
 
 
+def fetch_mal_metadata(
+    title: str,
+    category: str = "anime",
+    mal_id: int | None = None,
+    media_type: str | None = None,
+    canonical_title: str | None = None,
+) -> dict[str, Any] | None:
+    """MAL v2 lookup as an independent provider, before Jikan fallback."""
+    endpoint = media_type.lower() if media_type and media_type.lower() in ("anime", "manga") else (
+        "manga" if category in ("manga", "manhwa", "novel") else "anime"
+    )
+    search_title = (canonical_title or extract_series_title(title)).strip()
+    if _works_db is not None:
+        if mal_id:
+            cached = _works_db.get_by_id("mal:" + endpoint, mal_id)
+            if cached:
+                return cached
+            status, cached = _works_db.get_by_title("mal-id:" + str(mal_id), search_title)
+            if status == "hit" and cached:
+                return cached
+            if status == "miss":
+                return None
+        else:
+            status, cached = _works_db.get_by_title("mal:" + endpoint, search_title)
+            if status == "hit" and cached:
+                return cached
+            if status == "miss":
+                return None
+    raw = _fetch_mal_v2_item(mal_id, endpoint) if mal_id else _fetch_mal_v2_search(search_title, endpoint)
+    if not isinstance(raw, dict):
+        if _works_db is not None and search_title:
+            _works_db.put_miss(("mal-id:" + str(mal_id)) if mal_id else ("mal:" + endpoint), search_title)
+        return None
+    wi = _build_work_info_from_jikan(raw, endpoint)
+    result = {"work_info": wi, "image": wi.get("cover_image"),
+              "genres": wi.get("genres") or [], "is_adult": wi.get("is_adult", False)}
+    if _works_db is not None:
+        _works_db.put_work("mal:" + endpoint, result, search_title=search_title)
+        if mal_id:
+            _works_db.put_work("mal-id:" + str(mal_id), result, search_title=search_title)
+    return result
+
+
 def fetch_jikan_metadata(
     title: str,
     category: str = "anime",
@@ -1565,103 +1981,63 @@ def fetch_jikan_metadata(
     media_type: str | None = None,
     canonical_title: str | None = None,
 ) -> dict[str, Any] | None:
-    """Query Jikan API v4 by MAL ID or title for work_info, cover image, genres, and adult rating."""
-    endpoint = (
-        media_type.lower()
-        if media_type and media_type.lower() in ("anime", "manga")
-        else ("manga" if category in ("manga", "manhwa", "novel") else "anime")
+    """Jikan v4 only; it is deliberately independent from MAL v2 availability."""
+    endpoint = media_type.lower() if media_type and media_type.lower() in ("anime", "manga") else (
+        "manga" if category in ("manga", "manhwa", "novel") else "anime"
     )
+    search_title = (canonical_title or extract_series_title(title)).strip()
     try:
-        if mal_id:
-            if _works_db is not None:
-                cached_w = _works_db.get_by_id(endpoint, mal_id)
-                if cached_w is not None:
-                    print(f"[WORKS_DB] HIT id {endpoint}:{mal_id}", flush=True)
-                    return cached_w
-            mal_item = _fetch_mal_v2_item(mal_id, endpoint)
-            if isinstance(mal_item, dict):
-                work_info = _build_work_info_from_jikan(mal_item, endpoint)
-                res_w = {
-                    "work_info": work_info,
-                    "image": work_info["cover_image"],
-                    "genres": work_info["genres"],
-                    "is_adult": work_info["is_adult"],
-                }
-                if _works_db is not None:
-                    _works_db.put_work(endpoint, res_w)
-                return res_w
-            resp = _request_with_retry(f"https://api.jikan.moe/v4/{endpoint}/{mal_id}")
-            if resp is None or resp.status_code == 404:
+        if _works_db is not None and mal_id:
+            cached = _works_db.get_by_id("jikan:" + endpoint, mal_id)
+            if cached:
+                return cached
+            status, cached = _works_db.get_by_title("jikan-id:" + str(mal_id), search_title)
+            if status == "hit" and cached:
+                return cached
+            if status == "miss":
                 return None
-            resp.raise_for_status()
-            item = resp.json().get("data")
-            if isinstance(item, dict):
-                work_info = _build_work_info_from_jikan(item, endpoint)
-                return {
-                    "work_info": work_info,
-                    "image": work_info["cover_image"],
-                    "genres": work_info["genres"],
-                    "is_adult": work_info["is_adult"],
-                }
-            return None
-
-        if canonical_title is not None:
-            search_title = canonical_title.strip()
-            if not search_title:
+        if _works_db is not None and not mal_id:
+            status, cached = _works_db.get_by_title("jikan:" + endpoint, search_title)
+            if status == "hit" and cached:
+                return cached
+            if status == "miss":
                 return None
-        else:
-            search_title = extract_series_title(title)
-        if not search_title or len(search_title) < 3:
+        url = f"https://api.jikan.moe/v4/{endpoint}/{int(mal_id)}" if mal_id else f"https://api.jikan.moe/v4/{endpoint}"
+        params = None if mal_id else {"q": search_title, "limit": 5}
+        response = _request_with_retry(url, params=params)
+        if response is None or response.status_code == 404:
+            if _works_db is not None and search_title:
+                _works_db.put_miss(("jikan-id:" + str(mal_id)) if mal_id else ("jikan:" + endpoint), search_title)
             return None
-
+        response.raise_for_status()
+        payload = response.json()
+        records = payload.get("data") if isinstance(payload, dict) else []
+        if isinstance(records, dict):
+            records = [records]
+        matches = []
+        for item in records or []:
+            if not isinstance(item, dict):
+                continue
+            aliases = [item.get("title_english"), item.get("title"), item.get("title_japanese")]
+            if mal_id or any(_is_plausible_title_match(search_title, alias, item.get("title")) for alias in aliases if alias):
+                matches.append(item)
+        if len(matches) != 1:
+            if _works_db is not None and search_title:
+                _works_db.put_miss(("jikan-id:" + str(mal_id)) if mal_id else ("jikan:" + endpoint), search_title)
+            return None
+        wi = _build_work_info_from_jikan(matches[0], endpoint)
+        result = {"work_info": wi, "image": wi.get("cover_image"),
+                  "genres": wi.get("genres") or [], "is_adult": wi.get("is_adult", False)}
         if _works_db is not None:
-            st_w, cached_w = _works_db.get_by_title(endpoint, search_title)
-            if st_w == "hit" and cached_w is not None:
-                print(f"[WORKS_DB] HIT title {endpoint}:{search_title}", flush=True)
-                return cached_w
-            if st_w == "miss":
-                return None
-        mal_item = _fetch_mal_v2_search(search_title, endpoint)
-        if isinstance(mal_item, dict):
-            work_info = _build_work_info_from_jikan(mal_item, endpoint)
-            res_w = {
-                "work_info": work_info,
-                "image": work_info["cover_image"],
-                "genres": work_info["genres"],
-                "is_adult": work_info["is_adult"],
-            }
-            if _works_db is not None:
-                _works_db.put_work(endpoint, res_w, search_title=search_title)
-            return res_w
-        resp = _request_with_retry(
-            f"https://api.jikan.moe/v4/{endpoint}",
-            params={"q": search_title, "limit": 1},
-        )
-        if resp is None or resp.status_code == 404:
-            if _works_db is not None:
-                _works_db.put_miss(endpoint, search_title)
-            return None
-        resp.raise_for_status()
-        data = resp.json()
-        if data.get("data"):
-            item = data["data"][0]
-            if _is_plausible_title_match(search_title, item.get("title_english"), item.get("title")):
-                work_info = _build_work_info_from_jikan(item, endpoint)
-                res_w = {
-                    "work_info": work_info,
-                    "image": work_info["cover_image"],
-                    "genres": work_info["genres"],
-                    "is_adult": work_info["is_adult"],
-                }
-                if _works_db is not None:
-                    _works_db.put_work(endpoint, res_w, search_title=search_title)
-                return res_w
-        if _works_db is not None:
-            _works_db.put_miss(endpoint, search_title)
+            _works_db.put_work("jikan:" + endpoint, result, search_title=search_title)
+            if mal_id:
+                _works_db.put_work("jikan-id:" + str(mal_id), result, search_title=search_title)
+        return result
     except Exception as exc:
         logger.debug("Jikan lookup failed for '%s': %s", title, exc)
+        if _works_db is not None and search_title and not mal_id:
+            _works_db.put_miss("jikan:" + endpoint, search_title)
     return None
-
 
 def _fetch_kitsu_synopsis(search_title: str, endpoint: str = "anime") -> str | None:
     """Fallback synopsis lookup from Kitsu API."""
@@ -1992,7 +2368,8 @@ def _needs_poster_enrichment(image_url: str | None) -> bool:
     if not image_url:
         return True
     lowered = image_url.strip().lower()
-    return lowered.startswith("data:image") or is_google_image(lowered)
+    placeholders = {str(v).strip().lower() for v in CATEGORY_PLACEHOLDERS.values() if v}
+    return (not is_valid_image_url(lowered)) or lowered in placeholders
 
 
 def resolve_official_metadata(cached_posters: dict[str, str], items: list[dict[str, Any]]) -> dict[str, str]:
@@ -2049,6 +2426,7 @@ def resolve_official_metadata(cached_posters: dict[str, str], items: list[dict[s
             verify_work_metadata(
                 wi,
                 (target_item.get("title_original") or target_item.get("title") or title_q) if target_item else title_q,
+                summary=(target_item.get("summary_original") or target_item.get("summary") or "") if target_item else "",
                 jikan_status=retry_jk_status,
                 direct_id_match=bool(al_id or mal_id),
             )
@@ -2071,10 +2449,14 @@ def resolve_official_metadata(cached_posters: dict[str, str], items: list[dict[s
         canonical_title = item.get("canonical_title")
         media_type, anilist_id, mal_id = extract_official_ids_from_url(item.get("url"))
 
+        title_candidates = extract_series_title_candidates(title, summary)
+        if re.search(r"\s(?:\+|&|\band\b|/|;|,|\|)\s", title, re.I) and len(title_candidates) > 1:
+            item.setdefault("work_info", None)
+            continue
         search_key = (
             canonical_title.strip()
             if isinstance(canonical_title, str) and canonical_title.strip()
-            else extract_series_title(title)
+            else extract_series_title(title, summary)
         )
         norm_title = normalize_title_for_cache(search_key or title)
 
@@ -2102,22 +2484,49 @@ def resolve_official_metadata(cached_posters: dict[str, str], items: list[dict[s
                 continue
 
             meta = None
+            anilist_cache_status = "none"
             if _works_db is not None:
                 _ep = media_type.lower() if media_type and media_type.lower() in ("anime", "manga") else ("manga" if category in ("manga", "manhwa", "novel") else "anime")
                 if mal_id:
                     meta = _works_db.get_by_id(_ep, mal_id)
                 if meta is None and not anilist_id and not mal_id:
                     meta = _works_db.match_title_in_text(_ep, search_key or title)
+                if meta is None and search_key:
+                    anilist_cache_endpoint = (
+                        "anilist-id:" + str(anilist_id or mal_id)
+                        if (anilist_id or mal_id) else "anilist:" + _ep
+                    )
+                    anilist_cache_status, anilist_cached = _works_db.get_by_title(anilist_cache_endpoint, search_key)
+                    if anilist_cache_status == "hit":
+                        meta = anilist_cached
                 if meta is not None:
                     print(f"[WORKS_DB] EARLY HIT {_ep}:{search_key or mal_id}", flush=True)
-            if meta is None:
+            if meta is None and anilist_cache_status != "miss":
                 meta = fetch_anilist_metadata(
                     title,
                     category=category,
                     anilist_id=anilist_id,
                     mal_id=mal_id,
                     media_type=media_type,
-                    canonical_title=canonical_title if isinstance(canonical_title, str) else None,
+                    canonical_title=search_key,
+                    summary=summary,
+                )
+                if _works_db is not None and search_key:
+                    cache_endpoint = (
+                        "anilist-id:" + str(anilist_id or mal_id)
+                        if (anilist_id or mal_id) else "anilist:" + _ep
+                    )
+                    if meta and isinstance(meta.get("work_info"), dict):
+                        _works_db.put_work(cache_endpoint, meta, search_title=search_key)
+                    else:
+                        _works_db.put_miss(cache_endpoint, search_key)
+            mal_tried = False
+            if not meta:
+                mal_tried = True
+                meta = fetch_mal_metadata(
+                    title, category=category, mal_id=mal_id,
+                    media_type=media_type,
+                    canonical_title=search_key if isinstance(search_key, str) else None,
                 )
             jikan_tried = False
             if not meta or not meta.get("image"):
@@ -2159,10 +2568,22 @@ def resolve_official_metadata(cached_posters: dict[str, str], items: list[dict[s
                 verify_work_metadata(
                     wi,
                     title,
+                    summary=summary,
                     media_raw=meta.get("_media_raw"),
                     jikan_status=jk_status,
                     direct_id_match=bool(anilist_id or mal_id),
                 )
+                if wi.get("match_confidence", 0) < 0.6:
+                    meta = dict(meta)
+                    meta["work_info"] = None
+                    meta["image"] = None
+                    meta["genres"] = []
+                    if _works_db is not None and search_key:
+                        failed_cache_endpoint = (
+                            "anilist-id:" + str(anilist_id or mal_id)
+                            if (anilist_id or mal_id) else "anilist:" + _ep
+                        )
+                        _works_db.put_miss(failed_cache_endpoint, search_key)
                 if _update_pending_retry(metadata_cache, wi, category, omdb_cache, title):
                     meta_dirty = True
 
@@ -2231,6 +2652,7 @@ def parse_rss_content(
         title_original = clean_text(entry.get("title") or "")
         if not url or not title_original or not _is_safe_http_url(url):
             continue
+        url = canonicalize_url(url)
 
         raw_summary = entry.get("summary") or ""
         summary_original = clean_summary(raw_summary)
@@ -2255,13 +2677,28 @@ def parse_rss_content(
         ]
         tag_names = [str(t) for t in tag_names if t]
 
-        if not is_otaku_relevant(title_original, summary_original, tag_names, trusted_source=True):
+        meta = source_meta(source_name)
+        meta["reddit"] = bool(meta.get("reddit") or "community feed" in source_name.lower() or "light novel releases" in source_name.lower())
+        link_values = []
+        for link_item in entry.get("links") or []:
+            if isinstance(link_item, dict) and link_item.get("href"):
+                link_values.append(str(link_item["href"]))
+        relevance_article = {
+            "title_original": title_original, "summary_original": summary_original,
+            "source": source_name, "url": url, "tags": tag_names, "links": link_values,
+            "lang": meta.get("lang", "en"),
+        }
+        allowed, content_kind, relevance_reason = evaluate_relevance(relevance_article, source_meta=meta)
+        if not allowed:
+            logger.info("Quarantined item from %s: %s", source_name, relevance_reason)
             continue
 
         published_epoch, published_at = parse_to_utc_epoch(
             entry.get("published") or entry.get("updated"),
             entry.get("published_parsed") or entry.get("updated_parsed"),
         )
+        if published_epoch <= 0 or not published_at:
+            continue
         image_candidate = extract_entry_image(entry, url)
         youtube_id = extract_youtube_id(url, entry.get("summary") or "", raw_summary)
         is_nsfw = detect_nsfw(title_original, summary_original)
@@ -2282,6 +2719,10 @@ def parse_rss_content(
             "id": compute_article_id(url),
             "url": url,
             "source": source_name,
+            "priority": int(meta.get("priority", 50)),
+            "lang": meta.get("lang", "en"),
+            "content_kind": content_kind,
+            "monitor_only": bool(meta.get("monitor_only")),
             "category": detected_category,
             "published_at": published_at,
             "published_epoch": published_epoch,
@@ -2352,22 +2793,40 @@ def fetch_rss_source(
     fallback_url: str | None = None,
     category: str = "anime",
 ) -> list[dict[str, Any]]:
+    started_at = time.monotonic()
+    def elapsed_ms() -> int:
+        return int((time.monotonic() - started_at) * 1000)
     with _build_session() as session:
+        primary_error = ""
+        primary_status = "failed"
         try:
             articles = _parse_rss_url(session, feed_url, source_name, category)
             if articles:
+                _record_source_health(source_name, "ok", len(articles), "primary", elapsed_ms())
                 logger.info("Source [%s]: fetched %d items", source_name, len(articles))
                 return articles
-            raise ValueError("Feed returned 0 entries")
+            primary_status = "empty"
+            primary_error = "Feed returned 0 valid entries"
         except Exception as exc:
+            primary_status = "failed"
+            primary_error = f"{type(exc).__name__}: {exc}"
             logger.warning("Primary feed failed for %s (%s): %s", source_name, feed_url, exc)
-            if fallback_url:
-                try:
-                    articles = _parse_rss_url(session, fallback_url, source_name, category)
+
+        if fallback_url:
+            try:
+                articles = _parse_rss_url(session, fallback_url, source_name, category)
+                if articles:
+                    _record_source_health(source_name, "fallback_ok", len(articles), primary_error, elapsed_ms())
                     logger.info("Source [%s] (fallback): fetched %d items", source_name, len(articles))
                     return articles
-                except Exception as fb_exc:
-                    logger.warning("Fallback failed for %s (%s): %s", source_name, fallback_url, fb_exc)
+                _record_source_health(source_name, "empty", 0, f"Primary: {primary_error}; fallback returned 0 valid entries", elapsed_ms())
+                logger.warning("Fallback returned 0 valid entries for %s (%s)", source_name, fallback_url)
+            except Exception as fb_exc:
+                detail = f"Primary: {primary_error}; fallback: {type(fb_exc).__name__}: {fb_exc}"
+                _record_source_health(source_name, "failed", 0, detail, elapsed_ms())
+                logger.warning("Fallback failed for %s (%s): %s", source_name, fallback_url, fb_exc)
+        else:
+            _record_source_health(source_name, primary_status, 0, primary_error, elapsed_ms())
     return []
 
 
@@ -2472,23 +2931,581 @@ def fetch_anilist_announcements() -> list[dict[str, Any]]:
                 })
                 group_count += 1
             logger.info("Source [%s]: fetched %d items", source_label, group_count)
+        _record_source_health("AniList GraphQL", "ok" if articles else "empty", len(articles))
     except Exception as exc:
+        _record_source_health("AniList GraphQL", "failed", 0, f"{type(exc).__name__}: {exc}")
         logger.error("Failed to fetch AniList announcements: %s", exc)
     return articles
+
+
+DISCOVERED_FEEDS_CACHE_PATH = (
+    Path(__file__).resolve().parent.parent / "data" / "cache" / "discovered_feeds.json"
+)
+DISCOVERED_FEED_FOUND_TTL_SECONDS = 7 * 86400
+DISCOVERED_FEED_FAILED_TTL_SECONDS = 24 * 3600
+_DISCOVERED_FEEDS_LOCK = threading.Lock()
+
+DEFAULT_MAX_PER_SOURCE = 25
+HIGH_VOLUME_SOURCE_CAPS: dict[str, int] = {
+    "pr times": 15,
+    "oricon news": 15,
+    "mantanweb": 15,
+}
+DEFAULT_CATEGORY_FLOORS: dict[str, int] = {
+    "manhwa": 20,
+    "donghua": 20,
+    "light_novel": 15,
+    "novel": 15,
+}
+
+
+def load_discovered_feeds_cache(path: Path | None = None) -> dict[str, Any]:
+    """Load the non-public discovered-feed manifest safely; corrupt files reset cleanly."""
+    target = path or DISCOVERED_FEEDS_CACHE_PATH
+    empty = {"version": 1, "sources": {}}
+    if not target.exists():
+        return empty
+    try:
+        loaded = json.loads(target.read_text(encoding="utf-8"))
+        if isinstance(loaded, dict) and isinstance(loaded.get("sources"), dict):
+            return {
+                "version": int(loaded.get("version") or 1),
+                "sources": {
+                    str(k): v for k, v in loaded["sources"].items() if isinstance(v, dict)
+                },
+            }
+    except (OSError, UnicodeError, json.JSONDecodeError, TypeError, ValueError):
+        logger.warning("Discovered feeds cache at %s is corrupt; resetting cleanly", target)
+    return empty
+
+
+def save_discovered_feeds_cache(cache: dict[str, Any], path: Path | None = None) -> None:
+    """Persist the discovered-feed manifest atomically outside public/."""
+    target = path or DISCOVERED_FEEDS_CACHE_PATH
+    target.parent.mkdir(parents=True, exist_ok=True)
+    tmp = target.with_suffix(".json.tmp")
+    payload = {
+        "version": 1,
+        "sources": cache.get("sources") if isinstance(cache.get("sources"), dict) else {},
+    }
+    try:
+        tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        os.replace(tmp, target)
+    finally:
+        if tmp.exists():
+            try:
+                tmp.unlink()
+            except OSError:
+                pass
+
+
+def _is_google_news_url(url: str) -> bool:
+    try:
+        host = (urlparse(str(url or "")).hostname or "").lower()
+    except ValueError:
+        return False
+    return host == "news.google.com" or host.endswith(".news.google.com")
+
+
+# Live-verified official XML/API endpoints for sources whose HTML omits <link rel="alternate">.
+VERIFIED_FALLBACK_FEEDS: dict[str, str] = {
+    "LN-News": "https://ln-news.com/feed",
+    "Anime! Anime!": "https://animeanime.jp/rss20/index.rdf",
+    "PR Times": "https://prtimes.jp/index.rdf",
+    "Kodansha": "https://kodansha.us/feed/",
+    "My Donghua Review": "https://mydonghuareview.com/feed/",
+    "ChapterBrief": "https://www.chapterbrief.net/rss.xml",
+    "Yu Alexius": "https://yualexius.com/feed",
+    "IGN Middle East": "https://me.ign.com/ar/anime-2.xml",
+    "ANN - K-Comics": "https://www.animenewsnetwork.com/views/rss.xml?topic=korean",
+    "Anime Corner - Donghua": "https://animecorner.me/category/news/donghua-news/feed/",
+}
+MANGAUPDATES_API_URL = "https://api.mangaupdates.com/v1/series/search"
+TARGETED_LIST_SOURCES: dict[str, str] = {
+    "Yen Press": "https://yenpress.com/news",
+    "Ize Press": "https://yenpress.com/imprint/ize",
+    "NovelBrief": "https://novelbrief.com/blog/category/news",
+}
+
+
+def _discover_alternate_feed(
+    source: dict[str, Any],
+    *,
+    cache_path: Path | None = None,
+    found_ttl_seconds: int = DISCOVERED_FEED_FOUND_TTL_SECONDS,
+    failed_ttl_seconds: int = DISCOVERED_FEED_FAILED_TTL_SECONDS,
+    force_refresh: bool = False,
+) -> str | None:
+    """Discover declared RSS/Atom/RDF alternates (with locale fallback) + TTL manifest cache."""
+    root = str(source.get("url") or "").strip()
+    if not root:
+        return None
+    name = str(source.get("name") or root).strip()
+    target_cache = cache_path or DISCOVERED_FEEDS_CACHE_PATH
+    now = int(time.time())
+
+    if not force_refresh:
+        with _DISCOVERED_FEEDS_LOCK:
+            cache = load_discovered_feeds_cache(target_cache)
+            entry = cache["sources"].get(name)
+            if isinstance(entry, dict) and str(entry.get("source_url") or "").strip() == root:
+                try:
+                    expires_at = int(entry.get("expires_at") or 0)
+                except (TypeError, ValueError, OverflowError):
+                    expires_at = 0
+                if expires_at > now:
+                    status = str(entry.get("status") or "")
+                    cached_feed = str(entry.get("feed_url") or "").strip()
+                    if status == "found" and cached_feed and _is_safe_http_url(cached_feed):
+                        return cached_feed
+                    if status == "no_feed_discovered":
+                        return None
+
+    discovered: str | None = None
+    response = None
+    deadline = time.monotonic() + 10.0
+    try:
+        with _build_session(max_retries=0) as session:
+            response, final_url = _request_with_safe_redirects(
+                session, root, headers=HEADERS, timeout=(3.0, 4.5), max_redirects=3, deadline=deadline
+            )
+            if response is not None and response.status_code < 400:
+                body = _read_html_head(response, HTML_HEAD_DISCOVERY_MAX_BYTES)
+                response.close()
+                response = None
+                soup = BeautifulSoup(body, "html.parser")
+                candidates: list[str] = []
+                for link in soup.find_all("link"):
+                    rel = link.get("rel") or []
+                    rel_values = [str(x).lower() for x in (rel if isinstance(rel, list) else [rel])]
+                    mime = str(link.get("type") or "").lower()
+                    href = str(link.get("href") or "").strip()
+                    if "alternate" not in rel_values or not href:
+                        continue
+                    if mime not in ("application/rss+xml", "application/atom+xml", "application/xml", "text/xml"):
+                        continue
+                    for cand in _candidate_feed_urls(final_url, href):
+                        if cand not in candidates:
+                            candidates.append(cand)
+                if len(candidates) == 1:
+                    discovered = candidates[0]
+                elif candidates:
+                    # Multiple candidates (e.g. root-relative href missing /ar/ locale): pick first HTTP 200 XML.
+                    for cand in candidates:
+                        check_resp = None
+                        try:
+                            check_resp, _ = _request_with_safe_redirects(
+                                session, cand, headers=HEADERS, timeout=(2.5, 3.5), max_redirects=3, deadline=deadline
+                            )
+                            if check_resp is not None and check_resp.status_code < 400:
+                                discovered = cand
+                                break
+                        except Exception:
+                            continue
+                        finally:
+                            if check_resp is not None:
+                                check_resp.close()
+                    if not discovered:
+                        discovered = candidates[0]
+    except Exception as exc:
+        logger.info("RSS discovery failed for %s: %s", name, type(exc).__name__)
+    finally:
+        if response is not None:
+            response.close()
+
+    if not discovered and name in VERIFIED_FALLBACK_FEEDS:
+        discovered = VERIFIED_FALLBACK_FEEDS[name]
+
+    with _DISCOVERED_FEEDS_LOCK:
+        cache = load_discovered_feeds_cache(target_cache)
+        if discovered:
+            cache["sources"][name] = {
+                "source_url": root,
+                "status": "found",
+                "feed_url": discovered,
+                "checked_at": now,
+                "expires_at": now + max(1, int(found_ttl_seconds)),
+                "manual_selector_verification": False,
+            }
+        else:
+            cache["sources"][name] = {
+                "source_url": root,
+                "status": "no_feed_discovered",
+                "feed_url": None,
+                "checked_at": now,
+                "expires_at": now + max(1, int(failed_ttl_seconds)),
+                "manual_selector_verification": True,
+            }
+        save_discovered_feeds_cache(cache, target_cache)
+
+    return discovered
+
+
+def parse_yen_press_list(html_bytes: bytes, source_name: str, base_url: str, category: str = "manga") -> list[dict[str, Any]]:
+    """Targeted lightweight list-page parser for Yen Press / Ize Press (no full-article fetches)."""
+    soup = BeautifulSoup(html_bytes, "html.parser")
+    cards = soup.select(".feat-news-inner-txt, .news-list-txt")
+    if not cards:
+        logger.info("Source [%s]: layout_changed (0 Yen/Ize cards matched)", source_name)
+        return []
+    meta = source_meta(source_name, base_url)
+    items: list[dict[str, Any]] = []
+    for card in cards[:20]:
+        title_el = card.select_one("h3, h2")
+        link_el = card.select_one('a[href*="/news/"], a[href*="/titles/"]') or card.find_parent("a", href=True)
+        if not title_el or not link_el or not link_el.get("href"):
+            continue
+        href = urljoin(base_url, str(link_el["href"]).strip())
+        if not _is_safe_http_url(href):
+            continue
+        title = clean_text(title_el.get_text(" ", strip=True))
+        if not title:
+            continue
+        date_text = ""
+        summary = ""
+        for p in card.select("p"):
+            txt = clean_text(p.get_text(" ", strip=True))
+            if txt.lower().startswith("posted ") and not date_text:
+                m = re.search(r"posted\s+([A-Za-z]{3,9}\s+\d{1,2},?\s+\d{4})", txt, re.I)
+                date_text = m.group(1) if m else ""
+            elif txt and len(txt) > len(summary) and not txt.lower().startswith("posted "):
+                summary = clean_summary(txt)
+        epoch, pub_iso = parse_to_utc_epoch(date_text)
+        if epoch <= 0 or not pub_iso:
+            continue
+        img_el = card.find_parent().select_one("img[src]") if card.find_parent() else None
+        img_url = urljoin(base_url, str(img_el["src"]).strip()) if img_el and img_el.get("src") else None
+        if img_url and not is_valid_image_url(img_url):
+            img_url = None
+        canon = canonicalize_url(href)
+        items.append({
+            "id": compute_article_id(canon),
+            "url": canon,
+            "source": source_name,
+            "priority": int(meta.get("priority", 50)),
+            "lang": meta.get("lang", "en"),
+            "content_kind": meta.get("content_kind", "news"),
+            "monitor_only": bool(meta.get("monitor_only")),
+            "category": classify_article(title, summary, default_category=category, source=source_name),
+            "published_at": pub_iso,
+            "published_epoch": epoch,
+            "image_candidate": img_url,
+            "title_original": title,
+            "summary_original": summary,
+            "youtube_id": None,
+            "genres": extract_genres(title, summary, category=category),
+            "score": None,
+            "isNSFW": detect_nsfw(title, summary),
+        })
+    return filter_and_bound_feed_articles(items)
+
+
+def parse_novelbrief_list(html_bytes: bytes, source_name: str = "NovelBrief", base_url: str = "https://novelbrief.com/blog/category/news") -> list[dict[str, Any]]:
+    """Targeted lightweight list-page parser for NovelBrief (no full-article fetches)."""
+    soup = BeautifulSoup(html_bytes, "html.parser")
+    cards = soup.select("article.nb3-row")
+    if not cards:
+        logger.info("Source [%s]: layout_changed (0 article.nb3-row cards matched)", source_name)
+        return []
+    meta = source_meta(source_name, base_url)
+    items: list[dict[str, Any]] = []
+    for card in cards[:20]:
+        link_el = card.select_one('a[href^="/blog/"]')
+        if not link_el or not link_el.get("href"):
+            continue
+        href = urljoin(base_url, str(link_el["href"]).strip())
+        if not _is_safe_http_url(href):
+            continue
+        title = clean_text(str(link_el.get("aria-label") or ""))
+        if not title:
+            heading = card.select_one("h2, h3")
+            title = clean_text(heading.get_text(" ", strip=True)) if heading else ""
+        if not title:
+            continue
+        time_el = card.select_one("time[datetime]")
+        raw_date = str(time_el.get("datetime") or time_el.get_text(" ", strip=True)) if time_el else ""
+        epoch, pub_iso = parse_to_utc_epoch(raw_date)
+        if epoch <= 0 or not pub_iso:
+            continue
+        p_el = card.select_one("p")
+        summary = clean_summary(p_el.get_text(" ", strip=True)) if p_el else ""
+        img_el = card.select_one("img[src]")
+        img_url = urljoin(base_url, str(img_el["src"]).strip()) if img_el and img_el.get("src") else None
+        if img_url and not is_valid_image_url(img_url):
+            img_url = None
+        canon = canonicalize_url(href)
+        items.append({
+            "id": compute_article_id(canon),
+            "url": canon,
+            "source": source_name,
+            "priority": int(meta.get("priority", 75)),
+            "lang": meta.get("lang", "en"),
+            "content_kind": meta.get("content_kind", "news"),
+            "monitor_only": False,
+            "category": classify_article(title, summary, default_category="novel", source=source_name),
+            "published_at": pub_iso,
+            "published_epoch": epoch,
+            "image_candidate": img_url,
+            "title_original": title,
+            "summary_original": summary,
+            "youtube_id": None,
+            "genres": extract_genres(title, summary, category="novel"),
+            "score": None,
+            "isNSFW": detect_nsfw(title, summary),
+        })
+    return filter_and_bound_feed_articles(items, max_age_seconds=SLOW_CADENCE_RECENCY_SECONDS)
+
+
+def _fetch_mangaupdates_api(source: dict[str, Any]) -> list[dict[str, Any]]:
+    """Fetch recent tracker additions from MangaUpdates official public API v1."""
+    name = str(source.get("name") or "MangaUpdates")
+    started = time.monotonic()
+    items: list[dict[str, Any]] = []
+    try:
+        with _build_session(max_retries=0) as session:
+            resp = session.post(
+                MANGAUPDATES_API_URL,
+                json={"perpage": 15, "page": 1, "orderby": "date_added"},
+                headers={"User-Agent": "anime-news-hub/2.0 (tracker-sync)"},
+                timeout=(3.5, 5.5),
+            )
+            try:
+                if resp.status_code >= 400:
+                    _record_source_health(name, "failed", 0, f"api_http_{resp.status_code}", int((time.monotonic() - started) * 1000))
+                    return []
+                payload = resp.json()
+            finally:
+                resp.close()
+        for row in (payload.get("results") or [])[:15]:
+            rec = row.get("record") if isinstance(row, dict) else None
+            if not isinstance(rec, dict):
+                continue
+            url = str(rec.get("url") or "").strip()
+            title = clean_text(str(rec.get("title") or ""))
+            if not url or not title or not _is_safe_http_url(url):
+                continue
+            canon = canonicalize_url(url)
+            lu = rec.get("last_updated") if isinstance(rec.get("last_updated"), dict) else {}
+            epoch, pub_iso = parse_to_utc_epoch(lu.get("as_rfc3339"))
+            if epoch <= 0 or not pub_iso:
+                continue
+            summary = clean_summary(str(rec.get("description") or ""))
+            img_obj = rec.get("image") if isinstance(rec.get("image"), dict) else {}
+            img_url = None
+            img_u = img_obj.get("url") if isinstance(img_obj.get("url"), dict) else {}
+            cand = str(img_u.get("original") or img_u.get("thumb") or "").strip()
+            if cand and is_valid_image_url(cand):
+                img_url = cand
+            rec_type = str(rec.get("type") or "").lower()
+            cat = "manhwa" if "manhwa" in rec_type or "korean" in rec_type else "manga"
+            items.append({
+                "id": compute_article_id(canon),
+                "url": canon,
+                "source": name,
+                "priority": int(source.get("priority", 55)),
+                "lang": source.get("lang", "en"),
+                "content_kind": "tracker",
+                "monitor_only": False,
+                "category": cat,
+                "published_at": pub_iso,
+                "published_epoch": epoch,
+                "image_candidate": img_url,
+                "title_original": title,
+                "summary_original": summary,
+                "youtube_id": None,
+                "genres": [],
+                "score": rec.get("bayesian_rating"),
+                "isNSFW": detect_nsfw(title, summary),
+            })
+        items = filter_and_bound_feed_articles(items)
+        _record_source_health(name, "ok" if items else "empty", len(items), "api_v1", int((time.monotonic() - started) * 1000))
+    except Exception as exc:
+        _record_source_health(name, "failed", 0, f"api_err:{type(exc).__name__}", int((time.monotonic() - started) * 1000))
+    return items
+
+
+def _fetch_targeted_list_source(source: dict[str, Any]) -> list[dict[str, Any]]:
+    name = str(source.get("name") or "")
+    url = TARGETED_LIST_SOURCES.get(name) or str(source.get("url") or "")
+    category = next(iter(source.get("categories") or ["manga"]), "manga")
+    started = time.monotonic()
+    response = None
+    try:
+        with _build_session(max_retries=0) as session:
+            response, final_url = _request_with_safe_redirects(
+                session, url, headers=HEADERS, timeout=(3.5, 5.5), max_redirects=3, deadline=started + 10.0
+            )
+            if response is None or response.status_code >= 400:
+                status_code = response.status_code if response is not None else "blocked"
+                _record_source_health(name, "failed", 0, f"list_http_{status_code}", int((time.monotonic() - started) * 1000))
+                return []
+            body = _read_limited_response(response, 512 * 1024)
+        if name in ("Yen Press", "Ize Press"):
+            items = parse_yen_press_list(body, name, final_url, category=category)
+        elif name == "NovelBrief":
+            items = parse_novelbrief_list(body, name, final_url)
+        else:
+            items = []
+        _record_source_health(name, "ok" if items else "layout_changed", len(items), "targeted_list", int((time.monotonic() - started) * 1000))
+        return items
+    except Exception as exc:
+        _record_source_health(name, "failed", 0, f"list_err:{type(exc).__name__}", int((time.monotonic() - started) * 1000))
+        return []
+    finally:
+        if response is not None:
+            response.close()
+
+
+def _fetch_discovered_source(source: dict[str, Any]) -> list[dict[str, Any]]:
+    name = str(source.get("name") or "Unknown source")
+    if name == "MangaUpdates":
+        return _fetch_mangaupdates_api(source)
+    if name in TARGETED_LIST_SOURCES:
+        return _fetch_targeted_list_source(source)
+    feed_url = _discover_alternate_feed(source)
+    if not feed_url:
+        _record_source_health(name, "no_feed_discovered", 0, "No declared RSS/Atom alternate; generic list scraping disabled")
+        return []
+    category = next(iter(source.get("categories") or ["anime"]), "anime")
+    items = fetch_rss_source(feed_url, name, None, category)
+    if name == "Anime Corner - Donghua" and items:
+        items = [
+            it for it in items
+            if any(
+                kw in f"{it.get('title_original', '')} {it.get('summary_original', '')}".lower()
+                for kw in DONGHUA_KEYWORDS
+            )
+        ]
+    items = filter_and_bound_feed_articles(items)
+    for item in items:
+        item["priority"] = int(source.get("priority", item.get("priority", 50)))
+        item["lang"] = source.get("lang", item.get("lang", "en"))
+        item["content_kind"] = source.get("content_kind", item.get("content_kind", "news"))
+        item["monitor_only"] = bool(source.get("monitor_only"))
+    return items
+
+
+def decode_google_news_candidates(articles: list[dict[str, Any]], max_items: int = 12) -> int:
+    """Optional bounded Google News redirect decoder; failures preserve the original RSS URL."""
+    pending = [
+        article for article in articles
+        if isinstance(article, dict)
+        and re.search(r"^https?://news\.google\.com/rss/articles/", str(article.get("url") or ""), re.I)
+        and not article.get("resolved_url")
+    ][:max(0, min(24, int(max_items)))]
+    if not pending:
+        return 0
+    try:
+        from googlenewsdecoder import new_decoderv1
+    except Exception:
+        return 0
+    decoded_count = 0
+    for article in pending:
+        try:
+            result = new_decoderv1(str(article.get("url") or ""), interval=0.1)
+            decoded = None
+            if isinstance(result, dict) and result.get("status"):
+                decoded = result.get("decoded_url") or result.get("url")
+            elif isinstance(result, str):
+                decoded = result
+            if decoded and _is_safe_http_url(str(decoded)):
+                article["resolved_url"] = canonicalize_url(str(decoded))
+                decoded_count += 1
+        except Exception as exc:
+            logger.debug("Google News redirect decode skipped: %s", type(exc).__name__)
+    return decoded_count
 
 
 def fetch_all_feeds_concurrently() -> list[dict[str, Any]]:
     raw_candidates: list[dict[str, Any]] = []
     source_counts: dict[str, int] = {}
     ok_sources: list[str] = []
+    fallback_sources: list[str] = []
     empty_sources: list[str] = []
     failed_sources: list[str] = []
+    with _SOURCE_HEALTH_LOCK:
+        _SOURCE_HEALTH.clear()
 
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
         futures = {}
+        seen_urls: set[str] = set()
+        scheduled_names: set[str] = set()
         for feed_url, source_name, fallback_url, category in RSS_SOURCES:
+            low = source_name.lower()
+            if "tapas" in low or "manhwa community feed" in low or "light novel releases" in low or "donghua community feed" in low:
+                _record_source_health(source_name, "disabled_by_registry", 0, "Excluded by ranked source registry policy")
+                continue
+            meta = source_meta(source_name, feed_url)
+            if not meta.get("enabled", True) or meta.get("fetch_mode") == "legacy":
+                _record_source_health(source_name, "disabled_unranked_source", 0, "Not in the approved ranked source registry or awaiting manual URL verification")
+                continue
+            normalized_url = canonicalize_url(feed_url)
+            canon_name = canonical_source_name(source_name).lower()
+            meta_name = str(meta.get("name") or canon_name).strip().lower()
+            meta_rss = canonicalize_url(str(meta.get("rss_url") or ""))
+            # Prefer verified direct RSS URLs over inconsistent legacy Google News search mirrors.
+            if (
+                meta.get("fetch_mode") == "verified_rss"
+                and meta_rss
+                and not _is_google_news_url(meta_rss)
+                and _is_google_news_url(normalized_url)
+            ):
+                _record_source_health(
+                    source_name,
+                    "legacy_google_news_skipped",
+                    0,
+                    f"Skipped Google News mirror in favor of verified RSS for {meta.get('name') or source_name}",
+                )
+                continue
+            if (
+                low in scheduled_names
+                or canon_name in scheduled_names
+                or meta_name in scheduled_names
+                or normalized_url in seen_urls
+            ):
+                _record_source_health(
+                    source_name,
+                    "duplicate_skipped",
+                    0,
+                    f"Already scheduled via {meta.get('name') or source_name}",
+                )
+                continue
+            seen_urls.add(normalized_url)
+            scheduled_names.update({low, canon_name, meta_name})
             future = executor.submit(fetch_rss_source, feed_url, source_name, fallback_url, category)
             futures[future] = source_name
+
+        for source in enabled_verified_sources():
+            name = source["name"]
+            url = source["rss_url"]
+            low = name.lower()
+            canon_name = canonical_source_name(name).lower()
+            normalized_url = canonicalize_url(url)
+            if low in scheduled_names or canon_name in scheduled_names or normalized_url in seen_urls:
+                _record_source_health(name, "duplicate_skipped", 0, "Already scheduled by alias or URL")
+                continue
+            seen_urls.add(normalized_url)
+            scheduled_names.update({low, canon_name})
+            future = executor.submit(fetch_rss_source, url, name, None, next(iter(source.get("categories") or ["anime"])))
+            futures[future] = name
+
+        for source in enabled_discovery_sources():
+            name = source["name"]
+            low = name.lower()
+            canon_name = canonical_source_name(name).lower()
+            normalized_url = canonicalize_url(str(source.get("url") or ""))
+            if (
+                low in scheduled_names
+                or canon_name in scheduled_names
+                or (normalized_url and normalized_url in seen_urls)
+            ):
+                _record_source_health(name, "duplicate_skipped", 0, "Already scheduled by alias or URL")
+                continue
+            if normalized_url:
+                seen_urls.add(normalized_url)
+            scheduled_names.update({low, canon_name})
+            future = executor.submit(_fetch_discovered_source, source)
+            futures[future] = name
 
         future = executor.submit(fetch_anilist_announcements)
         futures[future] = "AniList GraphQL"
@@ -2497,9 +3514,19 @@ def fetch_all_feeds_concurrently() -> list[dict[str, Any]]:
             source_name = futures[future]
             try:
                 result = future.result(timeout=REQUEST_TIMEOUT * 3)
+                health = _SOURCE_HEALTH.get(source_name, {})
+                status = health.get("status", "ok" if result else "empty")
+                if any(item.get("monitor_only") for item in result):
+                    monitor_count = sum(1 for item in result if item.get("monitor_only"))
+                    logger.info("Monitor-only source %s observed %d items (not published)", source_name, monitor_count)
+                    result = [item for item in result if not item.get("monitor_only")]
                 raw_candidates.extend(result)
                 if result:
                     ok_sources.append(f"{source_name}({len(result)})")
+                    if status == "fallback_ok":
+                        fallback_sources.append(source_name)
+                elif status in ("failed", "no_feed_discovered"):
+                    failed_sources.append(source_name)
                 else:
                     empty_sources.append(source_name)
                 for item in result:
@@ -2510,23 +3537,32 @@ def fetch_all_feeds_concurrently() -> list[dict[str, Any]]:
                 logger.warning("Worker error/timeout for %s: %s (skipping gracefully)", source_name, exc)
 
     total_sources = len(futures)
+    with _SOURCE_HEALTH_LOCK:
+        health_snapshot = dict(_SOURCE_HEALTH)
+    for source_name, health in sorted(
+        health_snapshot.items(),
+        key=lambda pair: (-int(pair[1].get("priority", 0)), pair[0].lower()),
+    ):
+        logger.info(
+            "SOURCE_HEALTH name=%s priority=%s status=%s latency_ms=%s items=%s lang=%s kind=%s detail=%s",
+            source_name, health.get("priority"), health.get("status"), health.get("latency_ms"),
+            health.get("items"), health.get("lang"), health.get("content_kind"), health.get("detail"),
+        )
     logger.info(
         "Per-source fetched summary (%d total items across %d active sources): %s",
-        len(raw_candidates),
-        len(source_counts),
+        len(raw_candidates), len(source_counts),
         ", ".join(f"{k}={v}" for k, v in sorted(source_counts.items())),
     )
     logger.info(
-        "Source reliability report: total=%d | ok=%d | empty=%d | failed=%d",
-        total_sources,
-        len(ok_sources),
-        len(empty_sources),
-        len(failed_sources),
+        "Source reliability report: total=%d | ok=%d | empty=%d | failed_or_undiscovered=%d",
+        total_sources, len(ok_sources), len(empty_sources), len(failed_sources),
     )
+    if fallback_sources:
+        logger.warning("Sources using fallback feeds (%d): %s", len(fallback_sources), ", ".join(sorted(fallback_sources)))
     if empty_sources:
         logger.warning("Empty sources (%d): %s", len(empty_sources), ", ".join(sorted(empty_sources)))
     if failed_sources:
-        logger.warning("Failed sources (%d): %s", len(failed_sources), ", ".join(sorted(failed_sources)))
+        logger.warning("Failed/undiscovered sources (%d): %s", len(failed_sources), ", ".join(sorted(failed_sources)))
     return raw_candidates
 
 
@@ -2542,21 +3578,50 @@ def load_existing_articles() -> tuple[list[dict[str, Any]], dict[str, dict[str, 
 
 
 def purge_old_articles(articles: list[dict[str, Any]], max_age_seconds: int) -> list[dict[str, Any]]:
-    """Remove articles older than max_age_seconds."""
-    now_epoch = int(datetime.now(timezone.utc).timestamp())
+    """Drop stale/undated records and normalize malformed or future timestamp fields."""
+    now = datetime.now(timezone.utc)
+    now_epoch = int(now.timestamp())
     cutoff = now_epoch - max_age_seconds
     kept = []
     purged = 0
     for article in articles:
-        epoch = article.get("published_epoch") or 0
-        if not epoch and article.get("published_at"):
-            epoch, _ = parse_to_utc_epoch(str(article.get("published_at")))
-        if epoch and epoch < cutoff:
+        raw_epoch = article.get("published_epoch")
+        try:
+            epoch = int(float(raw_epoch)) if raw_epoch not in (None, "") else 0
+        except (TypeError, ValueError, OverflowError):
+            epoch = 0
+
+        raw_date = str(article.get("published_at") or "").strip()
+        normalized_date = ""
+        if raw_date:
+            parsed_epoch, normalized_date = parse_to_utc_epoch(raw_date)
+            if parsed_epoch > 0:
+                epoch = parsed_epoch
+            elif epoch <= 0:
+                epoch = 0
+
+        if epoch <= 0:
             purged += 1
             continue
+
+        if epoch > now_epoch + 300:
+            epoch = now_epoch
+            normalized_date = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+        elif not normalized_date:
+            normalized_date = datetime.fromtimestamp(epoch, tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+        if epoch < cutoff:
+            purged += 1
+            continue
+
+        if article.get("published_epoch") != epoch or article.get("published_at") != normalized_date:
+            article = dict(article)
+            article["published_epoch"] = epoch
+            article["published_at"] = normalized_date
         kept.append(article)
+
     if purged:
-        logger.info("Purged %d articles older than %d hours", purged, max_age_seconds // 3600)
+        logger.info("Purged %d stale or invalid-date articles (age limit %d hours)", purged, max_age_seconds // 3600)
     return kept
 
 
@@ -2566,6 +3631,7 @@ def repair_suspicious_work_info(
 ) -> int:
     """Capped self-healing pass for existing mismatched or unverified work_info records."""
     repaired = 0
+    seen_work_ids: set[str] = set()
     omdb_cache = load_omdb_cache()
     omdb_dirty = False
 
@@ -2588,6 +3654,10 @@ def repair_suspicious_work_info(
         )
         if not (is_contradictory or needs_verification or missing_scores):
             continue
+        identity = str(wi.get("anilist_id") or wi.get("mal_id") or _metadata_work_key(wi, title))
+        if identity in seen_work_ids:
+            continue
+        seen_work_ids.add(identity)
 
         cat = art.get("category", "anime")
         media_raw: dict[str, Any] | None = None
@@ -2601,6 +3671,7 @@ def repair_suspicious_work_info(
                 anilist_id=al_id,
                 mal_id=mal_id,
                 media_type=media_type,
+                summary=art.get("summary_original") or art.get("summary") or "",
             )
             if al_meta and isinstance(al_meta.get("work_info"), dict):
                 media_raw = al_meta.get("_media_raw")
@@ -2629,6 +3700,7 @@ def repair_suspicious_work_info(
         verify_work_metadata(
             wi,
             title,
+            summary=art.get("summary_original") or art.get("summary") or "",
             media_raw=media_raw,
             jikan_status=jk_status,
             direct_id_match=bool(al_id or mal_id),
@@ -2678,6 +3750,323 @@ def fix_google_images(articles: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return updated
 
 
+def sanitize_translated_text(value: str | None, max_len: int = 1400) -> str:
+    """Final plain-text sanitizer for translated Arabic strings and RSS/template residue."""
+    soup = BeautifulSoup(str(value or ""), "html.parser")
+    for node in soup(["script", "style", "noscript"]):
+        node.decompose()
+    text = soup.get_text(" ", strip=True)
+    text = re.sub(r"(?:&nbsp;|&#160;|&amp;|&quot;|&#39;)", " ", text, flags=re.I)
+    text = re.sub(r"<[^>]*>|\b(?:CDATA|RSS|feedburner)\b", " ", text, flags=re.I)
+    text = re.sub(r"[\uFFFD\u200B-\u200F\u202A-\u202E]", "", text)
+    text = re.sub(r"[<>]{2,}|(?:\(\s*\)|\[\s*\]|\{\s*\})", " ", text)
+    text = re.sub(r"[\u25A1\u25A0\uFFFC]+", " ", text)
+    text = re.sub(r"\s+", " ", text).strip(" \t\r\n-–—|:;")
+    return text[:max_len].strip()
+
+
+def apply_og_image_fallback(
+    articles: list[dict[str, Any]],
+    cache: dict[str, Any],
+    max_requests: int = 10,
+) -> int:
+    """Bounded final image fallback; relies on the existing SSRF-safe redirect validator."""
+    entries = cache.setdefault("og_image_cache", {})
+    if not isinstance(entries, dict):
+        entries = {}
+        cache["og_image_cache"] = entries
+    now = int(time.time())
+    placeholders = {str(v).strip().lower() for v in CATEGORY_PLACEHOLDERS.values() if v}
+    pending = []
+    for article in articles:
+        current_image = str(article.get("image") or "").strip().lower()
+        if is_valid_image_url(current_image) and current_image not in placeholders:
+            continue
+        url = str(article.get("url") or "").strip()
+        if not url:
+            continue
+        host = (urlparse(url).hostname or "").lower()
+        key = hashlib.sha256(url.encode("utf-8")).hexdigest()
+        cached = entries.get(key)
+        if isinstance(cached, dict) and int(cached.get("expires_at") or 0) > now:
+            if is_valid_image_url(cached.get("image")):
+                article["image"] = cached["image"]
+            continue
+        # Aggregator URLs are not scraped; their logos and redirect wrappers are unreliable.
+        if host == "news.google.com" or host.endswith(".news.google.com"):
+            entries[key] = {"image": None, "expires_at": now + 7 * 86400, "reason": "aggregator"}
+            continue
+        pending.append((key, article))
+    requested = 0
+    if not pending:
+        return 0
+    with _build_og_session() as session:
+        for key, article in pending:
+            if requested >= max_requests:
+                break
+            requested += 1
+            image, _ = fetch_og_metadata(session, str(article.get("url") or ""), need_image=True, need_description=False)
+            if image and is_valid_image_url(image):
+                article["image"] = image
+                entries[key] = {"image": image, "expires_at": now + 30 * 86400}
+            else:
+                entries[key] = {"image": None, "expires_at": now + 7 * 86400, "reason": "not-found"}
+    return sum(
+        1 for _, article in pending[:requested]
+        if is_valid_image_url(article.get("image"))
+        and str(article.get("image") or "").strip().lower() not in placeholders
+    )
+
+
+def _article_title_fingerprint(article: dict[str, Any]) -> str:
+    """Fast deterministic same-language fingerprint for obvious duplicate collapse."""
+    raw = str(article.get("title_original") or article.get("title") or "").strip()
+    if not raw:
+        return ""
+    latin = normalize_title_for_dedup(raw)
+    if len(latin) >= 12:
+        return f"latin:{latin}"
+    collapsed = re.sub(r"\s+", " ", raw.lower()).strip()
+    if len(collapsed) >= 8:
+        return f"raw:{collapsed}"
+    return ""
+
+
+def pre_deduplicate_same_language(articles: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], int]:
+    """Collapse exact URL and obvious same-language duplicate titles BEFORE capping/translation."""
+    ranked = [dict(a) for a in articles if isinstance(a, dict)]
+    ranked.sort(
+        key=lambda a: (
+            _source_priority(a),
+            int(a.get("published_epoch") or 0),
+        ),
+        reverse=True,
+    )
+    by_url: dict[str, dict[str, Any]] = {}
+    by_lang_title: dict[tuple[str, str], dict[str, Any]] = {}
+    kept: list[dict[str, Any]] = []
+    removed = 0
+
+    for item in ranked:
+        canon_url = canonicalize_url(item.get("url"))
+        lang = str(item.get("lang") or source_meta(str(item.get("source") or ""), canon_url).get("lang") or "en").lower()
+        fp = _article_title_fingerprint(item)
+        anchor = by_url.get(canon_url) if canon_url else None
+        if anchor is None and fp:
+            anchor = by_lang_title.get((lang, fp))
+        if anchor is not None:
+            _merge_duplicate_anchor(anchor, item)
+            removed += 1
+            continue
+        kept.append(item)
+        if canon_url:
+            by_url[canon_url] = item
+        if fp:
+            by_lang_title[(lang, fp)] = item
+
+    return kept, removed
+
+
+def _article_matches_category(article: dict[str, Any], target_category: str) -> bool:
+    target = str(target_category or "").strip().lower()
+    if not target:
+        return False
+    cat = str(article.get("category") or "").strip().lower()
+    extra_cats = {
+        str(c).strip().lower()
+        for c in (article.get("categories") if isinstance(article.get("categories"), list) else [])
+        if c
+    }
+    if cat == target or target in extra_cats:
+        return True
+    if target == "light_novel" and (cat == "novel" or "novel" in extra_cats):
+        meta_cats = {
+            str(c).lower()
+            for c in (source_meta(str(article.get("source") or ""), str(article.get("url") or "")).get("categories") or [])
+        }
+        return "light_novel" in meta_cats
+    return False
+
+
+def _source_cap_for(source_name: str, max_per_source: int, source_caps: dict[str, int]) -> int:
+    key = canonical_source_name(source_name).lower()
+    raw_key = str(source_name or "").strip().lower()
+    if raw_key in source_caps:
+        return max(0, int(source_caps[raw_key]))
+    if key in source_caps:
+        return max(0, int(source_caps[key]))
+    return max(0, int(max_per_source))
+
+
+def select_balanced_articles(
+    articles: list[dict[str, Any]],
+    max_articles: int = MAX_ARTICLES,
+    *,
+    max_per_source: int = DEFAULT_MAX_PER_SOURCE,
+    source_caps: dict[str, int] | None = None,
+    category_floors: dict[str, int] | None = None,
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """Select up to max_articles enforcing category floors and per-source caps by priority."""
+    caps = {k.lower(): int(v) for k, v in (HIGH_VOLUME_SOURCE_CAPS if source_caps is None else source_caps).items()}
+    floors = DEFAULT_CATEGORY_FLOORS if category_floors is None else category_floors
+
+    ordered = sorted(
+        filter_and_bound_feed_articles(articles),
+        key=lambda a: (_source_priority(a), int(a.get("published_epoch") or 0)),
+        reverse=True,
+    )
+    selected: list[dict[str, Any]] = []
+    selected_ids: set[int] = set()
+    per_source_counts: dict[str, int] = {}
+
+    def _try_add(item: dict[str, Any]) -> bool:
+        if len(selected) >= max_articles:
+            return False
+        obj_id = id(item)
+        if obj_id in selected_ids:
+            return False
+        src = str(item.get("source") or "Unknown source")
+        src_key = canonical_source_name(src).lower()
+        cap = _source_cap_for(src, max_per_source, caps)
+        if per_source_counts.get(src_key, 0) >= cap:
+            return False
+        selected.append(item)
+        selected_ids.add(obj_id)
+        per_source_counts[src_key] = per_source_counts.get(src_key, 0) + 1
+        return True
+
+    # Phase 1: protect minority categories before global fill.
+    for cat, quota in floors.items():
+        if len(selected) >= max_articles:
+            break
+        needed = max(0, int(quota))
+        if not needed:
+            continue
+        added = 0
+        for item in ordered:
+            if added >= needed or len(selected) >= max_articles:
+                break
+            if _article_matches_category(item, cat) and _try_add(item):
+                added += 1
+
+    # Phase 2: fill remaining capacity by priority, then recency, obeying per-source caps.
+    for item in ordered:
+        if len(selected) >= max_articles:
+            break
+        _try_add(item)
+
+    overflow = [item for item in ordered if id(item) not in selected_ids]
+    selected.sort(key=lambda a: int(a.get("published_epoch") or 0), reverse=True)
+    return selected, overflow
+
+
+def run_selection_and_translation_pipeline(
+    all_articles: list[dict[str, Any]],
+    *,
+    groq_api_key: str = "",
+    poster_cache: dict[str, Any] | None = None,
+    max_articles: int = MAX_ARTICLES,
+    max_translations: int = MAX_DELTA_TRANSLATIONS,
+    max_per_source: int = DEFAULT_MAX_PER_SOURCE,
+    source_caps: dict[str, int] | None = None,
+    category_floors: dict[str, int] | None = None,
+    merged_by_id: dict[str, dict[str, Any]] | None = None,
+) -> tuple[list[dict[str, Any]], dict[str, int]]:
+    """Pre-dedup -> balanced cap/floors -> translate -> enrich -> cross-lang dedup -> backfill."""
+    pre_deduped, pre_dedup_removed = pre_deduplicate_same_language(all_articles)
+    if pre_dedup_removed:
+        logger.info("Pre-translation same-language/URL dedup removed %d duplicates", pre_dedup_removed)
+
+    selected, overflow = select_balanced_articles(
+        pre_deduped,
+        max_articles=max_articles,
+        max_per_source=max_per_source,
+        source_caps=source_caps,
+        category_floors=category_floors,
+    )
+
+    translated_count = translate_articles(
+        selected,
+        groq_api_key=groq_api_key,
+        max_translations=max_translations,
+    )
+    for art in selected:
+        for field in ("title_ar", "summary_ar"):
+            if art.get(field):
+                art[field] = sanitize_translated_text(art[field])
+
+    cache = poster_cache if poster_cache is not None else {}
+    items_needing_metadata = sorted(
+        [
+            a for a in selected
+            if not isinstance(a.get("work_info"), dict) or _needs_poster_enrichment(a.get("image"))
+        ],
+        key=lambda a: a.get("published_epoch", 0),
+        reverse=True,
+    )
+    missing_cover_assignments = resolve_official_metadata(cache, items_needing_metadata)
+    selected_by_id = {a.get("id"): a for a in selected if a.get("id")}
+    for article_id, cover_url in missing_cover_assignments.items():
+        if article_id in selected_by_id:
+            selected_by_id[article_id]["image"] = cover_url
+        if merged_by_id is not None and article_id in merged_by_id:
+            merged_by_id[article_id]["image"] = cover_url
+    if missing_cover_assignments:
+        logger.info("Enriched %d missing/placeholder posters via AniList/MAL/Jikan", len(missing_cover_assignments))
+
+    selected, final_dedup = deduplicate_articles(selected)
+    if final_dedup:
+        logger.info("Post-enrichment event dedup merged %d cross-source duplicates", final_dedup)
+
+    backfilled_count = 0
+    if final_dedup > 0 and len(selected) < max_articles and overflow:
+        caps = {k.lower(): int(v) for k, v in (HIGH_VOLUME_SOURCE_CAPS if source_caps is None else source_caps).items()}
+        existing_ids = {a.get("id") for a in selected if a.get("id")}
+        existing_urls = {canonicalize_url(a.get("url")) for a in selected if a.get("url")}
+        per_source_counts: dict[str, int] = {}
+        for art in selected:
+            src_key = canonical_source_name(str(art.get("source") or "Unknown source")).lower()
+            per_source_counts[src_key] = per_source_counts.get(src_key, 0) + 1
+        backfill: list[dict[str, Any]] = []
+        slots = max_articles - len(selected)
+        for item in overflow:
+            if len(backfill) >= slots:
+                break
+            if item.get("id") in existing_ids or canonicalize_url(item.get("url")) in existing_urls:
+                continue
+            src = str(item.get("source") or "Unknown source")
+            src_key = canonical_source_name(src).lower()
+            cap = _source_cap_for(src, max_per_source, caps)
+            if per_source_counts.get(src_key, 0) >= cap:
+                continue
+            backfill.append(item)
+            per_source_counts[src_key] = per_source_counts.get(src_key, 0) + 1
+        if backfill:
+            remaining_budget = max(0, max_translations - translated_count)
+            if remaining_budget > 0:
+                translated_count += translate_articles(
+                    backfill,
+                    groq_api_key=groq_api_key,
+                    max_translations=remaining_budget,
+                )
+            for art in backfill:
+                for field in ("title_ar", "summary_ar"):
+                    if art.get(field):
+                        art[field] = sanitize_translated_text(art[field])
+            selected.extend(backfill)
+            selected, extra_dedup = deduplicate_articles(selected)
+            final_dedup += extra_dedup
+            backfilled_count = len(backfill)
+
+    selected = sorted(selected, key=lambda a: int(a.get("published_epoch") or 0), reverse=True)[:max_articles]
+    return selected, {
+        "pre_dedup_removed": pre_dedup_removed,
+        "translated_count": translated_count,
+        "final_dedup_removed": final_dedup,
+        "backfilled_count": backfilled_count,
+    }
+
+
 def main() -> None:
     groq_api_key = os.environ.get("GROQ_API_KEY", "").strip()
     if not groq_api_key:
@@ -2690,6 +4079,10 @@ def main() -> None:
     existing_list = fix_google_images(existing_list)
 
     for art in existing_list:
+        meta = source_meta(str(art.get("source") or ""), str(art.get("url") or ""))
+        art.setdefault("priority", int(meta.get("priority", 50)))
+        art.setdefault("content_kind", meta.get("content_kind", "news"))
+        art.setdefault("first_seen_at", art.get("published_at"))
         t_orig = art.get("title_original") or art.get("title") or ""
         s_orig = art.get("summary_original") or art.get("summary") or ""
         cat = art.get("category", "general")
@@ -2707,43 +4100,54 @@ def main() -> None:
             anilist_is_adult=bool(art.get("isNSFW") or art.get("is_adult")),
         )
 
-    existing_list, existing_dedup = deduplicate_articles(existing_list)
-    if existing_dedup:
-        logger.info("Cleaned %d existing cross-source duplicates", existing_dedup)
-
     merged_by_id = {a["id"]: a for a in existing_list}
     poster_cache = load_poster_cache()
 
     with _build_og_session() as og_session:
         raw_candidates = fetch_all_feeds_concurrently()
+        decoded_google_urls = decode_google_news_candidates(raw_candidates, max_items=12)
+        if decoded_google_urls:
+            logger.info("Decoded %d opaque Google News URLs for canonical matching", decoded_google_urls)
         # Drop expired (>72h) items early before near-duplicate matching and OG fetching
         raw_candidates = purge_old_articles(raw_candidates, MAX_ARTICLE_AGE_SECONDS)
 
-        existing_norm_titles = [
-            normalize_title_for_dedup(art.get("title_original") or art.get("title") or "")
-            for art in merged_by_id.values()
-            if (art.get("title_original") or art.get("title"))
-        ]
+        # Exact URL duplicates are collapsed by the ranked, priority-aware engine.
+        # Similar titles are never discarded before work metadata and structured events exist.
+        raw_candidates, raw_url_merges = deduplicate_articles(raw_candidates)
+        if raw_url_merges:
+            logger.info("Collapsed %d exact-URL feed duplicates before enrichment", raw_url_merges)
 
         new_items: list[dict[str, Any]] = []
-        dedup_skipped = 0
         for item in raw_candidates:
             article_id = item["id"]
             if article_id in merged_by_id:
+                existing = merged_by_id[article_id]
+                if int(item.get("priority") or 0) > int(existing.get("priority") or source_meta(existing.get("source", "")).get("priority", 50)):
+                    first_seen = existing.get("first_seen_at") or existing.get("published_at")
+                    preserved_image = existing.get("image")
+                    merged_cats: list[str] = []
+                    for raw_cat in (
+                        item.get("category"),
+                        *(item.get("categories") if isinstance(item.get("categories"), list) else []),
+                        existing.get("category"),
+                        *(existing.get("categories") if isinstance(existing.get("categories"), list) else []),
+                    ):
+                        cat_val = str(raw_cat or "").strip().lower()
+                        if cat_val and cat_val not in merged_cats:
+                            merged_cats.append(cat_val)
+                    merged_by_id[article_id] = {**existing, **item, "first_seen_at": first_seen}
+                    if merged_cats:
+                        merged_by_id[article_id]["categories"] = merged_cats
+                    if not is_valid_image_url(merged_by_id[article_id].get("image")) and is_valid_image_url(preserved_image):
+                        merged_by_id[article_id]["image"] = preserved_image
+                else:
+                    _merge_duplicate_anchor(existing, item)
                 continue
-            if is_duplicate_story(item["title_original"], existing_norm_titles):
-                dedup_skipped += 1
-                continue
-            existing_norm_titles.append(normalize_title_for_dedup(item["title_original"]))
             new_items.append(item)
-
-        if dedup_skipped:
-            logger.info("Skipped %d cross-source near-duplicate stories", dedup_skipped)
 
         items_needing_og = [
             item for item in new_items
-            if not item.get("image_candidate")
-            or _is_generic_or_missing_summary(item.get("summary_original"), item.get("title_original", ""))
+            if _is_generic_or_missing_summary(item.get("summary_original"), item.get("title_original", ""))
         ]
         if items_needing_og:
             with ThreadPoolExecutor(max_workers=MAX_WORKERS) as og_executor:
@@ -2752,10 +4156,8 @@ def main() -> None:
                         fetch_og_metadata,
                         og_session,
                         item["url"],
-                        need_image=not item.get("image_candidate"),
-                        need_description=_is_generic_or_missing_summary(
-                            item.get("summary_original"), item.get("title_original", "")
-                        ),
+                        need_image=False,
+                        need_description=True,
                     ): item
                     for item in items_needing_og
                 }
@@ -2776,10 +4178,13 @@ def main() -> None:
         for item in new_items:
             article_id = item["id"]
             image_url = item.pop("image_candidate", None)
+            if not is_valid_image_url(image_url):
+                image_url = None
 
             if _works_db is not None and (not image_url or not item.get("work_info")):
                 _ep = "manga" if item.get("category") in ("manga", "manhwa", "novel") else "anime"
-                _hw = _works_db.match_title_in_text(_ep, item.get("title_original", ""))
+                is_grouped_story = bool(re.search(r"\s(?:\+|&|\band\b|/|;|,|\|)\s", item.get("title_original", ""), re.I))
+                _hw = None if is_grouped_story else _works_db.match_title_in_text(_ep, item.get("title_original", ""))
                 if _hw:
                     if not image_url and _hw.get("image"):
                         image_url = _hw["image"]
@@ -2793,12 +4198,6 @@ def main() -> None:
                 )
                 if series_key in poster_cache and not _needs_poster_enrichment(poster_cache[series_key]):
                     image_url = poster_cache[series_key]
-
-            if not image_url:
-                image_url = CATEGORY_PLACEHOLDERS.get(
-                    item["category"],
-                    CATEGORY_PLACEHOLDERS["anime"],
-                )
 
             merged_by_id[article_id] = {
                 "id": article_id,
@@ -2819,6 +4218,11 @@ def main() -> None:
                 "isNSFW": item.get("isNSFW", False),
                 "is_adult": item.get("is_adult", item.get("isNSFW", False)),
                 "work_info": item.get("work_info"),
+                "priority": int(item.get("priority", 50)),
+                "lang": item.get("lang", "en"),
+                "content_kind": item.get("content_kind", "news"),
+                "also_covered_by": item.get("also_covered_by") or [],
+                "first_seen_at": item.get("first_seen_at") or item.get("published_at"),
             }
             new_count += 1
 
@@ -2831,31 +4235,15 @@ def main() -> None:
 
     all_articles = list(merged_by_id.values())
     all_articles.sort(key=lambda a: a.get("published_epoch", 0), reverse=True)
-    all_articles, final_dedup = deduplicate_articles(all_articles)
-    if final_dedup:
-        logger.info("Final deduplication pass removed %d cross-source duplicates", final_dedup)
-    sorted_articles = all_articles[:MAX_ARTICLES]
-
-    translated_count = translate_articles(
-        sorted_articles,
+    sorted_articles, pipeline_stats = run_selection_and_translation_pipeline(
+        all_articles,
         groq_api_key=groq_api_key,
+        poster_cache=poster_cache,
+        max_articles=MAX_ARTICLES,
         max_translations=MAX_DELTA_TRANSLATIONS,
+        merged_by_id=merged_by_id,
     )
-
-    items_needing_metadata = sorted(
-        [
-            a for a in sorted_articles
-            if not isinstance(a.get("work_info"), dict) or _needs_poster_enrichment(a.get("image"))
-        ],
-        key=lambda a: a.get("published_epoch", 0),
-        reverse=True,
-    )
-    missing_cover_assignments = resolve_official_metadata(poster_cache, items_needing_metadata)
-    for article_id, cover_url in missing_cover_assignments.items():
-        if article_id in merged_by_id:
-            merged_by_id[article_id]["image"] = cover_url
-    if missing_cover_assignments:
-        logger.info("Enriched %d missing/placeholder posters via AniList/Jikan", len(missing_cover_assignments))
+    translated_count = pipeline_stats["translated_count"]
 
     save_poster_cache(poster_cache)
 
@@ -2863,7 +4251,54 @@ def main() -> None:
 
     translate_work_descriptions(sorted_articles, groq_api_key=groq_api_key)
 
+    # Final image order: RSS candidate -> verified official cover -> bounded OG fallback -> placeholder.
+    metadata_state = load_metadata_cache()
+    image_checked, image_failed, image_deferred = verify_article_images(
+        sorted_articles, metadata_state, max_requests=48
+    )
+
+    placeholders = {str(value).strip().lower() for value in CATEGORY_PLACEHOLDERS.values() if value}
+    cover_candidates = []
+    for article in sorted_articles:
+        current_image = str(article.get("image") or "").strip().lower()
+        if current_image and current_image not in placeholders:
+            continue
+        work_info = article.get("work_info") if isinstance(article.get("work_info"), dict) else {}
+        official_cover = work_info.get("cover_image")
+        if is_valid_image_url(official_cover) and str(official_cover).strip().lower() not in placeholders:
+            article["image"] = official_cover
+            cover_candidates.append(article)
+
+    cover_checked, cover_failed, cover_deferred = verify_article_images(
+        cover_candidates, metadata_state, max_requests=16
+    )
+    image_checked += cover_checked
+    image_failed += cover_failed
+    image_deferred += cover_deferred
+
+    images_before_og = {article.get("id"): article.get("image") for article in sorted_articles}
+    og_fallback_count = apply_og_image_fallback(sorted_articles, metadata_state)
+    if og_fallback_count:
+        logger.info("OG image fallback supplied %d images (bounded to 10/run)", og_fallback_count)
+    og_candidates = [
+        article for article in sorted_articles
+        if article.get("image") and article.get("image") != images_before_og.get(article.get("id"))
+    ]
+    og_checked, og_failed, og_deferred = verify_article_images(
+        og_candidates, metadata_state, max_requests=10
+    )
+    image_checked += og_checked
+    image_failed += og_failed
+    image_deferred += og_deferred
+
+    logger.info(
+        "Image verification: %d checked, %d replaced, %d deferred by per-run caps.",
+        image_checked, image_failed, image_deferred,
+    )
+    save_metadata_cache(metadata_state)
     for art in sorted_articles:
+        if not is_valid_image_url(art.get("image")):
+            art["image"] = CATEGORY_PLACEHOLDERS.get(art.get("category"), CATEGORY_PLACEHOLDERS["anime"])
         art.pop("anilist_genres", None)
         art.pop("canonical_title", None)
 

@@ -1,0 +1,213 @@
+{
+  "version": 1,
+  "sources": {
+    "Comic Natalie": {
+      "source_url": "https://natalie.mu/comic",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798404298,
+      "expires_at": 1798490698,
+      "manual_selector_verification": true
+    },
+    "LN-News": {
+      "source_url": "https://ln-news.com",
+      "status": "found",
+      "feed_url": "https://ln-news.com/feed",
+      "checked_at": 1798404298,
+      "expires_at": 1799009098,
+      "manual_selector_verification": false
+    },
+    "Anime! Anime!": {
+      "source_url": "https://animeanime.jp",
+      "status": "found",
+      "feed_url": "https://animeanime.jp/rss20/index.rdf",
+      "checked_at": 1798404298,
+      "expires_at": 1799009098,
+      "manual_selector_verification": false
+    },
+    "PR Times": {
+      "source_url": "https://prtimes.jp",
+      "status": "found",
+      "feed_url": "https://prtimes.jp/index.rdf",
+      "checked_at": 1798404298,
+      "expires_at": 1799009098,
+      "manual_selector_verification": false
+    },
+    "Crunchyroll News AR": {
+      "source_url": "https://www.crunchyroll.com/ar/news",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798404298,
+      "expires_at": 1798490698,
+      "manual_selector_verification": true
+    },
+    "Crunchyroll News EN": {
+      "source_url": "https://www.crunchyroll.com/news",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798404298,
+      "expires_at": 1798490698,
+      "manual_selector_verification": true
+    },
+    "Oricon News": {
+      "source_url": "https://www.oricon.co.jp",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798404298,
+      "expires_at": 1798490698,
+      "manual_selector_verification": true
+    },
+    "ANN - K-Comics": {
+      "source_url": "https://www.animenewsnetwork.com/views/?topic=korean",
+      "status": "found",
+      "feed_url": "https://www.animenewsnetwork.com/views/rss.xml?topic=korean",
+      "checked_at": 1798404298,
+      "expires_at": 1799009098,
+      "manual_selector_verification": false
+    },
+    "MANTANWEB": {
+      "source_url": "https://mantan-web.jp",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798404298,
+      "expires_at": 1798490698,
+      "manual_selector_verification": true
+    },
+    "Anime Corner - Donghua": {
+      "source_url": "https://animecorner.me/category/news/donghua-news",
+      "status": "found",
+      "feed_url": "https://animecorner.me/category/news/donghua-news/feed/",
+      "checked_at": 1798404298,
+      "expires_at": 1799009098,
+      "manual_selector_verification": false
+    },
+    "Seven Seas Entertainment": {
+      "source_url": "https://sevenseasentertainment.com/news",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798404298,
+      "expires_at": 1798490698,
+      "manual_selector_verification": true
+    },
+    "J-Novel Club": {
+      "source_url": "https://j-novel.club",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798404298,
+      "expires_at": 1798490698,
+      "manual_selector_verification": true
+    },
+    "Kodansha": {
+      "source_url": "https://kodansha.us",
+      "status": "found",
+      "feed_url": "https://kodansha.us/feed/",
+      "checked_at": 1798404298,
+      "expires_at": 1799009098,
+      "manual_selector_verification": false
+    },
+    "VIZ Media Blog": {
+      "source_url": "https://www.viz.com/blog",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798404298,
+      "expires_at": 1798490698,
+      "manual_selector_verification": true
+    },
+    "My Donghua Review": {
+      "source_url": "https://mydonghuareview.com",
+      "status": "found",
+      "feed_url": "https://mydonghuareview.com/feed/",
+      "checked_at": 1798404298,
+      "expires_at": 1799009098,
+      "manual_selector_verification": false
+    },
+    "ChapterBrief": {
+      "source_url": "https://chapterbrief.net",
+      "status": "found",
+      "feed_url": "https://www.chapterbrief.net/rss.xml",
+      "checked_at": 1798404298,
+      "expires_at": 1799009098,
+      "manual_selector_verification": false
+    },
+    "LiveChart.me": {
+      "source_url": "https://www.livechart.me",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798404298,
+      "expires_at": 1798490698,
+      "manual_selector_verification": true
+    },
+    "WEBTOON": {
+      "source_url": "https://www.webtoons.com",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798404298,
+      "expires_at": 1798490698,
+      "manual_selector_verification": true
+    },
+    "Yu Alexius": {
+      "source_url": "https://yualexius.com",
+      "status": "found",
+      "feed_url": "https://yualexius.com/feed",
+      "checked_at": 1798404298,
+      "expires_at": 1799009098,
+      "manual_selector_verification": false
+    },
+    "Otaku USA Magazine": {
+      "source_url": "https://otakuusamagazine.com",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798404298,
+      "expires_at": 1798490698,
+      "manual_selector_verification": true
+    },
+    "IGN Middle East": {
+      "source_url": "https://me.ign.com/ar/anime-2",
+      "status": "found",
+      "feed_url": "https://me.ign.com/ar/anime-2.xml",
+      "checked_at": 1798404298,
+      "expires_at": 1799009098,
+      "manual_selector_verification": false
+    },
+    "Reddit r/Donghua": {
+      "source_url": "https://www.reddit.com/r/Donghua",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798404298,
+      "expires_at": 1798490698,
+      "manual_selector_verification": true
+    },
+    "Reddit r/LightNovels": {
+      "source_url": "https://www.reddit.com/r/LightNovels",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798404298,
+      "expires_at": 1798490698,
+      "manual_selector_verification": true
+    },
+    "Anime Trending": {
+      "source_url": "https://www.animetrending.com",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798404298,
+      "expires_at": 1798490698,
+      "manual_selector_verification": true
+    },
+    "Novel Updates": {
+      "source_url": "https://www.novelupdates.com",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798404298,
+      "expires_at": 1798490698,
+      "manual_selector_verification": true
+    },
+    "RanobeDB": {
+      "source_url": "https://ranobedb.org",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798404298,
+      "expires_at": 1798490698,
+      "manual_selector_verification": true
+    }
+  }
+}

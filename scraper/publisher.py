@@ -38,6 +38,13 @@ except ImportError:
         TITLE_SIMILARITY_THRESHOLD,
     )
 
+try:
+    from scraper.event_extractor import classify_pair, extract_event
+    from scraper.source_registry import PREFER_NATIVE_EN_COPY, source_meta
+except ImportError:
+    from event_extractor import classify_pair, extract_event
+    from source_registry import PREFER_NATIVE_EN_COPY, source_meta
+
 logger = logging.getLogger("anime_news_fetcher")
 
 _MONTH_PATTERN = re.compile(r"^\d{4}-\d{2}$")
@@ -58,54 +65,241 @@ _STOPWORDS = frozenset({
 
 
 def _is_real_image(url: str | None) -> bool:
-    if not url:
+    if not url or not isinstance(url, str):
         return False
-    lower = url.strip().lower()
-    if not lower or lower.startswith("data:image"):
+    from urllib.parse import urlparse
+    value = url.strip()
+    try:
+        parsed = urlparse(value)
+    except ValueError:
         return False
-    return not any(domain in lower for domain in GOOGLE_IMAGE_DOMAINS)
+    if parsed.scheme not in ("http", "https") or not parsed.hostname:
+        return False
+    host = parsed.hostname.lower()
+    if host == "news.google.com" or host.endswith(".news.google.com"):
+        return False
+    if any(domain.lower() in host for domain in GOOGLE_IMAGE_DOMAINS):
+        return False
+    if re.search(r"/(?:favicon|sprite|avatar|icon|logo|thumb|thumbnail)(?:[-_/.]|$)", parsed.path, re.I):
+        return False
+    if re.search(r"(?:width|height|[?&]w|[?&]h)=(?:[0-9]{1,2})(?:&|$)", value, re.I):
+        return False
+    return not value.lower().startswith("data:")
 
 
 def normalize_title_for_dedup(title: str) -> str:
-    """Normalize a headline by stripping source suffixes, quotes, punctuation, and news boilerplate."""
-    text = (title or "").strip()
-    text = _SOURCE_SUFFIX_RE.sub("", text)
-    text = re.sub(r"^(?:new\s+(?:anime|manga|manhwa|donghua|novel)\s+announcement)\s*:\s*", "", text, flags=re.IGNORECASE)
-    text = _BOILERPLATE_RE.sub(" ", text)
-    text = re.sub(r"[^a-z0-9\u0600-\u06ff]+", " ", text.lower())
+    """Normalize original-English title text while retaining season/part identity."""
+    text = (title or "").strip().lower()
+    text = text.translate(str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789"))
+    roman = {"i": "1", "ii": "2", "iii": "3", "iv": "4", "v": "5",
+             "vi": "6", "vii": "7", "viii": "8", "ix": "9", "x": "10"}
+    text = re.sub(
+        r"\b(season|part|cour|s)\s+(i{1,3}|iv|v?i{0,3}|ix|x|\d{1,2})\b",
+        lambda m: f"{m.group(1)} {roman.get(m.group(2), m.group(2))}",
+        text, flags=re.I,
+    )
+    text = re.sub(r"\b(1st|first|2nd|second|3rd|third|4th|fourth|5th|fifth)\s+(season|cour|part)\b",
+                  lambda m: f"{m.group(2)} { {'1st':'1','first':'1','2nd':'2','second':'2','3rd':'3','third':'3','4th':'4','fourth':'4','5th':'5','fifth':'5'}[m.group(1)]}", text)
+    text = re.sub(r"[^a-z0-9]+", " ", text)
     return re.sub(r"\s+", " ", text).strip()
 
 
 def extract_core_tokens(title: str) -> set[str]:
-    """Extract meaningful series tokens from a normalized title."""
     norm = normalize_title_for_dedup(title)
     return {tok for tok in norm.split() if len(tok) >= 2 and tok not in _STOPWORDS}
 
 
 def compute_title_similarity(title_a: str, title_b: str) -> float:
-    """Return semantic similarity [0.0, 1.0] combining normalized SequenceMatcher and token Jaccard."""
-    norm_a = normalize_title_for_dedup(title_a)
-    norm_b = normalize_title_for_dedup(title_b)
-    if not norm_a or not norm_b or len(norm_a) < 6 or len(norm_b) < 6:
+    norm_a, norm_b = normalize_title_for_dedup(title_a), normalize_title_for_dedup(title_b)
+    if not norm_a or not norm_b:
         return 0.0
     seq_ratio = difflib.SequenceMatcher(None, norm_a, norm_b).ratio()
-    tok_a = extract_core_tokens(title_a)
-    tok_b = extract_core_tokens(title_b)
-    if tok_a and tok_b:
-        union = tok_a | tok_b
-        jaccard = len(tok_a & tok_b) / len(union) if union else 0.0
-        return max(seq_ratio, jaccard)
-    return seq_ratio
+    tok_a, tok_b = extract_core_tokens(title_a), extract_core_tokens(title_b)
+    union = tok_a | tok_b
+    jaccard = len(tok_a & tok_b) / len(union) if union else 0.0
+    return max(seq_ratio, jaccard)
 
 
-def _article_quality_score(article: dict[str, Any]) -> tuple[int, int, int, int]:
-    """Score an article so deduplication keeps the item with a valid image and longer summary."""
+_EVENT_PATTERNS = (
+    ("teaser", re.compile(r"\bteasers?\b", re.I)),
+    ("pv", re.compile(r"\bPV\b|promotional video", re.I)),
+    ("main_trailer", re.compile(r"\b(?:main|official|full)?\s*trailers?\b", re.I)),
+    ("op", re.compile(r"\b(?:opening|op)\s*(?:theme|song|sequence|video)?\b", re.I)),
+    ("ed", re.compile(r"\b(?:ending|ed)\s*(?:theme|song|sequence|video)?\b", re.I)),
+    ("release_date", re.compile(r"\b(?:release|premiere|air(?:ing)?|broadcast)\s+date\b|\bpremieres?\s+on\b", re.I)),
+    ("adaptation", re.compile(r"\banime adaptation\b|\badapted into (?:a )?tv anime\b", re.I)),
+    ("renewal", re.compile(r"\b(?:renewed|greenlit|new season confirmed|season \d+ (?:announced|confirmed))\b", re.I)),
+    ("cast", re.compile(r"\b(?:cast|voice cast|voices?|joins? the cast)\b", re.I)),
+    ("visual", re.compile(r"\b(?:key visual|new visual|character visual|poster revealed)\b", re.I)),
+    ("movie", re.compile(r"\b(?:movie|film) announced\b", re.I)),
+)
+def _event_type(article: dict[str, Any]) -> str:
+    text = " ".join(str(article.get(k) or "") for k in ("title_original", "title", "summary_original", "summary"))
+    for event, pattern in _EVENT_PATTERNS:
+        if pattern.search(text):
+            return event
+    return "unspecified"
+
+
+def _work_ids(article: dict[str, Any]) -> set[str]:
+    wi = article.get("work_info")
+    if not isinstance(wi, dict):
+        return set()
+    ids = set()
+    if wi.get("anilist_id"):
+        ids.add("al:" + str(wi["anilist_id"]))
+    if wi.get("mal_id"):
+        ids.add("mal:" + str(wi["mal_id"]))
+    return ids
+
+
+def _work_id(article: dict[str, Any]) -> str:
+    ids = _work_ids(article)
+    return sorted(ids)[0] if ids else ""
+
+
+def _multi_work(article: dict[str, Any]) -> bool:
+    title = str(article.get("title_original") or article.get("title") or "")
+    return bool(re.search(r"\s(?:\+|&|and|/|;|,|\|)\s*", title, re.I))
+
+
+def _event_entities(article: dict[str, Any]) -> set[str]:
+    text = " ".join(str(article.get(k) or "") for k in ("title_original", "title", "summary_original"))
+    wi = article.get("work_info") if isinstance(article.get("work_info"), dict) else {}
+    official_aliases = [
+        wi.get("title_en"), wi.get("title_english"), wi.get("title_romaji"), wi.get("title_native"),
+        *(wi.get("synonyms") or []),
+    ]
+    text += " " + " ".join(str(x) for x in official_aliases if x)
+    entities: set[str] = set()
+    if wi.get("studio_or_author"):
+        entities.add("studio:" + normalize_title_for_dedup(str(wi["studio_or_author"])))
+    for value in re.findall(r"\b(?:19|20)\d{2}\b", text):
+        entities.add("year:" + value)
+    for value in re.findall(
+        r"\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|"
+        r"Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+\d{1,2}(?:,?\s+\d{4})?\b",
+        text, re.I,
+    ):
+        entities.add("date:" + normalize_title_for_dedup(value))
+    for value in re.findall(r"\b(?:season|cour|part)\s+\d{1,2}\b", text, re.I):
+        entities.add("season:" + normalize_title_for_dedup(value))
+    for value in re.findall(r"\b[A-Z][a-z]+(?:\s+[A-Z][a-z]+){0,2}\b", text):
+        if value.lower() not in {"the studio", "new trailer", "key visual"}:
+            entities.add("name:" + normalize_title_for_dedup(value))
+    return entities
+
+
+def _article_quality_score(article: dict[str, Any]) -> tuple[int, int, int, int, int, int]:
     img = article.get("image") or article.get("image_candidate") or ""
     has_img = 1 if _is_real_image(img) else 0
+    wi = article.get("work_info") if isinstance(article.get("work_info"), dict) else {}
+    has_work = 1 if _work_ids(article) else 0
+    work_detail = sum(bool(wi.get(key)) for key in (
+        "title_en", "title_romaji", "title_native", "synonyms", "format",
+        "status", "genres", "studio_or_author", "description", "cover_image",
+    ))
     summary = str(article.get("summary") or article.get("summary_original") or "")
-    has_ar = 1 if re.search(r"[\u0600-\u06ff]", str(article.get("title_ar") or "")) else 0
+    malformed = bool(re.search(r"<[^>]+>|&(?:nbsp|amp|lt|gt);|\ufffd", summary, re.I))
+    summary_score = min(len(summary), 2000) - (250 if malformed else 0)
+    direct = 0 if re.search(r"news\.google\.com|feedproxy|news\.yahoo\.com", str(article.get("url") or ""), re.I) else 1
     epoch, _ = _parse_sort_key(article)
-    return (has_img, len(summary), has_ar, epoch)
+    return has_img, has_work, work_detail, summary_score, direct, epoch
+
+
+UNKNOWN_SOURCE_PRIORITY_CEILING = 50
+
+
+def _source_priority(article: dict[str, Any], *, allow_unregistered_priority: bool = False) -> int:
+    meta = source_meta(str(article.get("source") or ""), str(article.get("url") or ""))
+    is_registered = meta.get("fetch_mode") != "legacy"
+    default_priority = int(meta.get("priority", UNKNOWN_SOURCE_PRIORITY_CEILING))
+    explicit = article.get("priority")
+    override = allow_unregistered_priority or bool(article.get("_allow_unregistered_priority"))
+    try:
+        if explicit is not None:
+            value = int(explicit)
+            if is_registered or override:
+                return value
+            return min(value, default_priority, UNKNOWN_SOURCE_PRIORITY_CEILING)
+    except (TypeError, ValueError, OverflowError):
+        pass
+    return default_priority
+
+
+def _winner_key(article: dict[str, Any]) -> tuple[int, int, int, tuple[int, int, int, int, int, int]]:
+    meta = source_meta(str(article.get("source") or ""), str(article.get("url") or ""))
+    prefer_en = 1 if PREFER_NATIVE_EN_COPY and str(meta.get("lang") or "").lower() == "en" else 0
+    epoch, _ = _parse_sort_key(article)
+    return (_source_priority(article), prefer_en, -epoch, _article_quality_score(article))
+
+
+def _covered_record(article: dict[str, Any]) -> dict[str, Any]:
+    return {
+        "source": str(article.get("source") or ""),
+        "url": canonicalize_url(article.get("url")),
+        "priority": _source_priority(article),
+    }
+
+
+_SPECIALTY_CATEGORIES = frozenset({"manhwa", "donghua", "light_novel", "novel", "manga"})
+
+
+def _union_categories(anchor: dict[str, Any], secondary: dict[str, Any]) -> list[str]:
+    """Preserve specialty category/medium tags across dedup merges."""
+    ordered: list[str] = []
+    seen: set[str] = set()
+    for art in (anchor, secondary):
+        for raw in (art.get("category"), *(art.get("categories") if isinstance(art.get("categories"), list) else [])):
+            val = str(raw or "").strip().lower()
+            if val and val not in seen:
+                seen.add(val)
+                ordered.append(val)
+    return ordered
+
+
+def _merge_duplicate_anchor(anchor: dict[str, Any], secondary: dict[str, Any]) -> None:
+    """Keep the ranked anchor fields while preserving useful secondary metadata."""
+    merged_cats = _union_categories(anchor, secondary)
+    if merged_cats:
+        anchor["categories"] = merged_cats
+        anchor_cat = str(anchor.get("category") or "").strip().lower()
+        secondary_cat = str(secondary.get("category") or "").strip().lower()
+        if (not anchor_cat or anchor_cat == "general") and secondary_cat in _SPECIALTY_CATEGORIES:
+            anchor["category"] = secondary_cat
+    covered = anchor.get("also_covered_by")
+    covered_rows = list(covered) if isinstance(covered, list) else []
+    for row in (secondary.get("also_covered_by") or []) if isinstance(secondary.get("also_covered_by"), list) else []:
+        if isinstance(row, dict) and row not in covered_rows:
+            covered_rows.append(row)
+    row = _covered_record(secondary)
+    if row.get("source") or row.get("url"):
+        if row not in covered_rows:
+            covered_rows.append(row)
+    anchor["also_covered_by"] = covered_rows[-30:]
+    anchor_source = str(anchor.get("source") or "").lower()
+    secondary_source = str(secondary.get("source") or "").lower()
+    # Preserve the official Arabic Crunchyroll copy for Arabic fields while
+    # retaining the earlier primary record for English/source chronology.
+    secondary_is_cr_ar = "crunchyroll" in secondary_source and (" ar" in secondary_source or secondary_source.endswith(" ar"))
+    anchor_is_cr_ar = "crunchyroll" in anchor_source and (" ar" in anchor_source or anchor_source.endswith(" ar"))
+    secondary_is_cr_en = "crunchyroll" in secondary_source and (" en" in secondary_source or secondary_source.endswith(" en"))
+    if secondary_is_cr_ar and not anchor_is_cr_ar:
+        for key in ("title_ar", "summary_ar"):
+            if secondary.get(key):
+                anchor[key] = secondary[key]
+    if secondary_is_cr_en and anchor_is_cr_ar:
+        for key in ("title", "summary"):
+            if secondary.get(key):
+                anchor[key] = secondary[key]
+    first_seen = [str(x) for x in (anchor.get("first_seen_at"), secondary.get("first_seen_at"), anchor.get("published_at"), secondary.get("published_at")) if x]
+    if first_seen:
+        anchor["first_seen_at"] = min(first_seen)
+    for key in ("image", "image_candidate", "summary_original", "summary", "title_ar", "summary_ar", "work_info"):
+        if anchor.get(key) in (None, "", []) and secondary.get(key) not in (None, "", []):
+            anchor[key] = secondary[key]
+    if not anchor.get("priority"):
+        anchor["priority"] = _source_priority(anchor)
 
 
 def deduplicate_articles(
@@ -113,50 +307,81 @@ def deduplicate_articles(
     threshold: float = TITLE_SIMILARITY_THRESHOLD,
     window_seconds: int = MAX_ARTICLE_AGE_SECONDS,
 ) -> tuple[list[dict[str, Any]], int]:
-    """Remove cross-source semantic duplicates within a 72-hour window, keeping highest quality."""
-    kept: list[dict[str, Any]] = []
-    kept_epochs: list[int] = []
-    kept_titles: list[str] = []
-    removed = 0
+    """Three-zone, anchor-only deduplication. Uncertain matches remain separate cards."""
+    ranked = [dict(article) for article in articles if isinstance(article, dict)]
+    for article in ranked:
+        article["priority"] = _source_priority(article)
+        article.setdefault("content_kind", source_meta(str(article.get("source") or ""), str(article.get("url") or "")).get("content_kind", "news"))
+    ranked.sort(key=_winner_key, reverse=True)
 
-    for art in articles:
-        title = str(art.get("title") or art.get("title_original") or "").strip()
-        epoch, _ = _parse_sort_key(art)
-        if not title:
-            kept.append(art)
-            kept_epochs.append(epoch)
-            kept_titles.append("")
+    anchors: list[dict[str, Any]] = []
+    removed = 0
+    for candidate in ranked:
+        best_anchor: dict[str, Any] | None = None
+        best_result: dict[str, Any] | None = None
+        best_rank: tuple[int, float] | None = None
+        for anchor in anchors:
+            if canonicalize_url(candidate.get("url")) != canonicalize_url(anchor.get("url")):
+                candidate_source = str(candidate.get("source") or "").lower()
+                anchor_source = str(anchor.get("source") or "").lower()
+                if candidate_source.startswith("anilist") or anchor_source.startswith("anilist"):
+                    continue
+                if _multi_work(candidate) or _multi_work(anchor):
+                    continue
+            result = classify_pair(candidate, anchor)
+            decision = result.get("decision")
+            if decision not in ("MERGE", "LINK_RELATED"):
+                continue
+            rank = (2 if decision == "MERGE" else 1, float(result.get("score") or 0.0))
+            if best_rank is None or rank > best_rank:
+                best_rank, best_anchor, best_result = rank, anchor, result
+
+        if best_anchor is None or best_result is None:
+            anchors.append(candidate)
             continue
 
-        dup_idx: int | None = None
-        for idx, existing_title in enumerate(kept_titles):
-            if not existing_title:
-                continue
-            existing_epoch = kept_epochs[idx]
-            if epoch > 0 and existing_epoch > 0 and abs(epoch - existing_epoch) > window_seconds:
-                continue
-            if compute_title_similarity(title, existing_title) >= threshold:
-                dup_idx = idx
-                break
-
-        if dup_idx is None:
-            kept.append(art)
-            kept_epochs.append(epoch)
-            kept_titles.append(title)
-        else:
+        if best_result["decision"] == "MERGE":
+            _merge_duplicate_anchor(best_anchor, candidate)
             removed += 1
-            if _article_quality_score(art) > _article_quality_score(kept[dup_idx]):
-                kept[dup_idx] = art
-                kept_epochs[dup_idx] = epoch
-                kept_titles[dup_idx] = title
+            continue
 
-    return kept, removed
+        anchor_id = str(best_anchor.get("id") or compute_article_id(str(best_anchor.get("url") or "")))
+        candidate["related_story_id"] = anchor_id
+        candidate["dedup_relation"] = "LINK_RELATED"
+        anchors.append(candidate)
 
+    logger.info(
+        "Conservative dedup decisions: anchors=%d merged=%d related=%d",
+        len(anchors), removed,
+        sum(1 for article in anchors if article.get("dedup_relation") == "LINK_RELATED"),
+    )
+    return anchors, removed
 
 def canonicalize_url(url: str | None) -> str:
-    """Return a normalized canonical URL string for deduplication."""
-    return (url or "").strip()
-
+    """Canonicalize HTTP(S) URL and remove common tracking parameters."""
+    from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+    value = (url or "").strip()
+    if not value:
+        return ""
+    try:
+        parts = urlsplit(value)
+        if parts.scheme.lower() not in ("http", "https") or not parts.hostname:
+            return value.rstrip("/")
+        host = parts.hostname.lower()
+        if host.startswith("www."):
+            host = host[4:]
+        if parts.port and parts.port not in (80, 443):
+            host = f"{host}:{parts.port}"
+        path = re.sub(r"/{2,}", "/", parts.path or "/")
+        if path != "/":
+            path = path.rstrip("/")
+        tracking = {"fbclid", "gclid", "gclsrc", "dclid", "mc_cid", "mc_eid", "ref", "ref_src", "source", "campaign", "igshid", "srsltid", "yclid", "msclkid", "vero_id", "mkt_tok"}
+        query = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True)
+                 if not (k.lower().startswith("utm_") or k.lower() in tracking)]
+        query.sort()
+        return urlunsplit(("https", host, path, urlencode(query, doseq=True), ""))
+    except Exception:
+        return value.rstrip("/")
 
 def compute_article_id(url: str) -> str:
     """Return deterministic MD5 ID for a canonical article URL."""
@@ -222,6 +447,13 @@ def to_sharded_article(article: dict[str, Any]) -> dict[str, Any]:
     work_info = article.get("work_info")
     if not isinstance(work_info, dict):
         work_info = None
+    primary_category = str(article.get("category") or "general").strip().lower() or "general"
+    raw_cats = article.get("categories") if isinstance(article.get("categories"), list) else []
+    merged_cats: list[str] = []
+    for raw_cat in (primary_category, *raw_cats):
+        cat_val = str(raw_cat or "").strip().lower()
+        if cat_val and cat_val not in merged_cats:
+            merged_cats.append(cat_val)
 
     return {
         "id": article_id,
@@ -232,11 +464,17 @@ def to_sharded_article(article: dict[str, Any]) -> dict[str, Any]:
         "url": url,
         "image": article.get("image") or "",
         "source": str(article.get("source") or "").strip(),
-        "category": str(article.get("category") or "general").strip(),
+        "category": primary_category,
+        "categories": merged_cats,
         "genres": genres,
         "published_at": str(article.get("published_at") or "").strip(),
         "is_adult": is_adult,
         "work_info": work_info,
+        "priority": int(article.get("priority") or _source_priority(article)),
+        "content_kind": str(article.get("content_kind") or "news"),
+        "related_story_id": article.get("related_story_id"),
+        "also_covered_by": article.get("also_covered_by") if isinstance(article.get("also_covered_by"), list) else [],
+        "first_seen_at": article.get("first_seen_at") or article.get("published_at"),
     }
 
 
@@ -251,6 +489,8 @@ def to_index_record(article: dict[str, Any], month: str) -> dict[str, Any]:
         "genres": sharded["genres"],
         "month": month,
         "published_at": sharded["published_at"],
+        "content_kind": sharded["content_kind"],
+        "related_story_id": sharded["related_story_id"],
     }
 
 
@@ -268,10 +508,7 @@ def _merge_article(existing: dict[str, Any], incoming: dict[str, Any]) -> dict[s
         elif key == "image":
             incoming_img = str(val or "").strip()
             existing_img = str(merged.get("image") or "").strip()
-            if incoming_img and (
-                not existing_img
-                or (existing_img.startswith("data:image") and not incoming_img.startswith("data:image"))
-            ):
+            if incoming_img and _is_real_image(incoming_img) and not _is_real_image(existing_img):
                 merged["image"] = incoming_img
         elif key == "work_info":
             if isinstance(val, dict):
@@ -293,6 +530,18 @@ def _merge_article(existing: dict[str, Any], incoming: dict[str, Any]) -> dict[s
                     merged["work_info"] = val
             elif "work_info" not in merged:
                 merged["work_info"] = None
+        elif key == "categories":
+            if isinstance(val, list):
+                combined_cats: list[str] = []
+                for raw_cat in (
+                    merged.get("category"),
+                    *(merged.get("categories") if isinstance(merged.get("categories"), list) else []),
+                    *val,
+                ):
+                    cat_val = str(raw_cat or "").strip().lower()
+                    if cat_val and cat_val not in combined_cats:
+                        combined_cats.append(cat_val)
+                merged["categories"] = combined_cats
         elif val not in (None, "", []):
             merged[key] = val
     return merged
@@ -467,9 +716,9 @@ def publish_outputs(
         deduped_month, removed_in_month = deduplicate_articles(month_articles)
         if removed_in_month:
             total_shard_dedup += removed_in_month
-            shards[month] = {art["id"]: art for art in deduped_month if art.get("id")}
+            month_articles = sorted(deduped_month, key=_parse_sort_key, reverse=True)
+            shards[month] = {art["id"]: art for art in month_articles if art.get("id")}
             touched_months.add(month)
-            month_articles = deduped_month
 
         shard_path = ARCHIVE_DIR / f"{month}.json"
         if month in touched_months or not shard_path.exists():

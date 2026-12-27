@@ -87,6 +87,16 @@
       categories_aria: 'التصنيفات الرئيسية',
       genres_aria: 'تصفية حسب النوع',
       sources_aria: 'تصفية حسب المصدر',
+      content_kind_aria: 'تصفية حسب نوع المحتوى',
+      all_content_kinds: 'كل أنواع المحتوى',
+      content_news: 'أخبار',
+      content_review: 'مراجعات',
+      content_schedule: 'مواعيد وجداول',
+      content_tracker: 'متابعة الإصدارات',
+      content_merch: 'منتجات وفعاليات',
+      content_ranking: 'تصنيفات وترتيبات',
+      content_discussion: 'نقاشات',
+      related_story_badge: 'خبر مرتبط لنفس العمل',
       all_genres: 'كل التصنيفات',
       all_sources: 'كل المصادر',
       reset_filters: 'إعادة ضبط',
@@ -175,6 +185,16 @@
       categories_aria: 'Primary categories',
       genres_aria: 'Filter by genre',
       sources_aria: 'Filter by source',
+      content_kind_aria: 'Filter by content type',
+      all_content_kinds: 'All Content Types',
+      content_news: 'News',
+      content_review: 'Reviews',
+      content_schedule: 'Schedules',
+      content_tracker: 'Release Trackers',
+      content_merch: 'Merch & Events',
+      content_ranking: 'Rankings',
+      content_discussion: 'Discussions',
+      related_story_badge: 'Related story for this work',
       all_genres: 'All Genres',
       all_sources: 'All Sources',
       reset_filters: 'Reset Filters',
@@ -253,6 +273,7 @@
     themeMode: readStorage(STORAGE_KEYS.theme, 'auto', ['auto', 'dark', 'light']),
     nsfwMode: readStorage(STORAGE_KEYS.nsfw, 'hide', ['hide', 'blur', 'show']),
     category: 'all',
+    contentKind: 'news',
     genre: 'all',
     source: 'all',
     query: '',
@@ -606,6 +627,7 @@
 
   function updateCategoryCounts() {
     populateCategoryOptions();
+    populateContentKindOptions();
   }
 
   function populateCategoryOptions() {
@@ -632,6 +654,25 @@
       const badge = document.getElementById(`otaku-cat-count-${cat}`);
       if (badge) badge.textContent = String(counts[cat]);
     }
+  }
+
+  function populateContentKindOptions() {
+    const kinds = ['news', 'review', 'schedule', 'tracker', 'merch', 'ranking', 'discussion'];
+    const counts = { all: state.articles.length };
+    for (const kind of kinds) counts[kind] = 0;
+    for (const article of state.articles) {
+      const kind = article.content_kind || 'news';
+      if (Object.prototype.hasOwnProperty.call(counts, kind)) counts[kind] += 1;
+    }
+    const allBadge = document.getElementById('otaku-kind-count-all');
+    if (allBadge) allBadge.textContent = String(counts.all);
+    for (const kind of kinds) {
+      const badge = document.getElementById('otaku-kind-count-' + kind);
+      if (badge) badge.textContent = String(counts[kind]);
+    }
+    document.querySelectorAll('[data-sb-content-kind]').forEach((button) => {
+      button.classList.toggle('is-active', button.dataset.sbContentKind === state.contentKind);
+    });
   }
 
   function populateGenreOptions() {
@@ -839,6 +880,9 @@
       if (state.category !== 'all' && article.category !== state.category) {
         return false;
       }
+      if (state.contentKind !== 'all' && (article.content_kind || 'news') !== state.contentKind) {
+        return false;
+      }
       if (state.genre !== 'all') {
         const articleGenres = Array.isArray(article.genres) ? article.genres : [];
         if (!articleGenres.includes(state.genre)) return false;
@@ -855,6 +899,7 @@
 
   function updateResetButtonVisibility() {
     const hasFilters = state.category !== 'all'
+      || state.contentKind !== 'news'
       || state.genre !== 'all'
       || state.source !== 'all'
       || state.query.trim() !== '';
@@ -1094,10 +1139,12 @@
     return '';
   }
 
-  function createNewsCard(article) {
+  function createNewsCard(article, priorityIndex = Number.POSITIVE_INFINITY) {
     const card = document.createElement('article');
     card.className = 'news-card';
     card.dataset.id = article.id;
+    card.dataset.contentKind = article.content_kind || 'news';
+    if (article.related_story_id) card.dataset.relatedStoryId = article.related_story_id;
 
     const isNsfw = isAdultArticle(article);
     if (isNsfw) {
@@ -1112,8 +1159,9 @@
     poster.className = 'card-poster';
 
     const img = document.createElement('img');
-    img.loading = 'lazy';
+    img.loading = priorityIndex < 2 ? 'eager' : 'lazy';
     img.decoding = 'async';
+    img.fetchPriority = priorityIndex === 0 ? 'high' : 'auto';
     img.alt = getArticleTitle(article);
     const safeImageUrl = sanitizeUrl(article.image);
     if (safeImageUrl) {
@@ -1149,7 +1197,24 @@
     timeEl.dateTime = article.published_at || '';
     timeEl.textContent = formatRelativeTime(article.published_at);
 
-    meta.append(catBadge, timeEl);
+    meta.append(catBadge);
+    if ((article.content_kind || 'news') !== 'news') {
+      const kindBadge = document.createElement('span');
+      kindBadge.className = 'card-kind-badge';
+      const kindKey = {
+        review: 'content_review', schedule: 'content_schedule', tracker: 'content_tracker',
+        merch: 'content_merch', ranking: 'content_ranking', discussion: 'content_discussion',
+      }[article.content_kind] || 'content_news';
+      kindBadge.textContent = t(kindKey);
+      meta.appendChild(kindBadge);
+    }
+    if (article.related_story_id) {
+      const relatedBadge = document.createElement('span');
+      relatedBadge.className = 'card-related-story';
+      relatedBadge.textContent = t('related_story_badge');
+      meta.appendChild(relatedBadge);
+    }
+    meta.appendChild(timeEl);
 
     const titleEl = document.createElement('h3');
     titleEl.className = 'card-title';
@@ -1258,9 +1323,9 @@
     dom.newsGrid.hidden = false;
 
     const fragment = document.createDocumentFragment();
-    for (const article of toShow) {
-      fragment.appendChild(createNewsCard(article));
-    }
+    toShow.forEach((article, index) => {
+      fragment.appendChild(createNewsCard(article, index));
+    });
     dom.newsGrid.replaceChildren(fragment);
 
     if (total > state.visibleCount) {
@@ -2344,6 +2409,7 @@
 
   function resetAllFilters() {
     state.category = 'all';
+    state.contentKind = 'news';
     state.genre = 'all';
     state.source = 'all';
     state.query = '';
@@ -2356,6 +2422,7 @@
     if (dom.filterCategory) dom.filterCategory.value = 'all';
     if (dom.filterGenre) dom.filterGenre.value = 'all';
     if (dom.filterSource) dom.filterSource.value = 'all';
+    populateContentKindOptions();
 
     render();
   }
@@ -2409,9 +2476,9 @@
     dom.savedGrid.hidden = false;
 
     const frag = document.createDocumentFragment();
-    for (const article of filtered) {
-      frag.appendChild(createNewsCard(article));
-    }
+    filtered.forEach((article, index) => {
+      frag.appendChild(createNewsCard(article, index));
+    });
     dom.savedGrid.replaceChildren(frag);
   }
 
@@ -3172,6 +3239,18 @@
         if (window.innerWidth < 1024) closeOtakuSidebar();
       });
     });
+
+    otakuSidebar?.querySelectorAll('[data-sb-content-kind]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const kind = btn.dataset.sbContentKind || 'news';
+        state.contentKind = kind;
+        state.visibleCount = PAGE_SIZE;
+        if (state.viewMode === 'saved') closeSavedView();
+        else render();
+        populateContentKindOptions();
+        if (window.innerWidth < 1024) closeOtakuSidebar();
+      });
+    });
   }
 
   async function resolveDeepLinkFromArchive(articleId) {
@@ -3352,10 +3431,15 @@
 })();
 
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => {
+  const registerSw = () => {
     navigator.serviceWorker.register('/sw.js').catch((error) => {
       const reason = error && error.name ? error.name : 'UnknownError';
       console.warn('[PWA] Service worker registration failed:', reason);
     });
-  });
+  };
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', registerSw, { once: true });
+  } else {
+    registerSw();
+  }
 }

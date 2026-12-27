@@ -7,11 +7,13 @@ on:
       - maintenance/phase-4-hardening
       - maintenance/phase-5-a11y-responsive
       - maintenance/phase-6-tests-ci
+      - fix/dedup-workinfo-images
   pull_request:
     branches:
       - main
       - maintenance/phase-4-security
       - maintenance/phase-6-tests-ci
+      - fix/dedup-workinfo-images
 
 permissions:
   contents: read
@@ -38,10 +40,14 @@ jobs:
 
       - name: Run SSRF, redirect, RSS-size and SEO regression tests
         run: |
-          python -m pytest -q tests/test_fetcher_security.py tests/test_seo_pages.py tests/test_firestore_rules.py tests/test_backend.py
+          python -m pytest -q tests/test_fetcher_security.py tests/test_seo_pages.py tests/test_firestore_rules.py tests/test_backend.py tests/test_dedup_precision.py
 
       - name: Validate published data
         run: python tests/validate_data.py
+
+      - name: Live image reachability smoke test (read-only; no publishing)
+        continue-on-error: true
+        run: python tests/live_image_smoke.py
 
       - name: Live RSS smoke test (read-only; no publishing)
         continue-on-error: true

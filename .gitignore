@@ -22,3 +22,6 @@ PROJECT_AUDIT.md
 SECURITY_AUDIT.md
 SEO_AUDIT.md
 TEST_REPORT.md
+
+# Non-public runtime debug outputs
+data/debug/
