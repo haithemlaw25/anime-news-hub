@@ -58,6 +58,7 @@ _ALIASES = {
     "ann manga": "ANN - K-Comics",
     "viz media news": "VIZ Media Blog",
     "kodansha news": "Kodansha",
+    "webtoon news": "WEBTOON",
     "light novel releases": "Reddit r/LightNovels",
     "manhwa community feed": "Reddit r/LightNovels",
     "donghua community feed": "Reddit r/Donghua",
