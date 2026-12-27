@@ -2941,6 +2941,9 @@ def fetch_all_feeds_concurrently() -> list[dict[str, Any]]:
                 _record_source_health(source_name, "disabled_by_registry", 0, "Excluded by ranked source registry policy")
                 continue
             meta = source_meta(source_name, feed_url)
+            if not meta.get("enabled", True) or meta.get("fetch_mode") == "legacy":
+                _record_source_health(source_name, "disabled_unranked_source", 0, "Not in the approved ranked source registry or awaiting manual URL verification")
+                continue
             normalized_url = canonicalize_url(feed_url)
             if normalized_url in seen_urls:
                 continue
