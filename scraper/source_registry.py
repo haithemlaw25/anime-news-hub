@@ -58,12 +58,9 @@ _ALIASES = {
     "ann manga": "ANN - K-Comics",
     "viz media news": "VIZ Media Blog",
     "kodansha news": "Kodansha",
-    "light novel releases": "J-Novel Club",
+    "light novel releases": "Reddit r/LightNovels",
     "manhwa community feed": "Reddit r/LightNovels",
     "donghua community feed": "Reddit r/Donghua",
-    "donghua news": "My Donghua Review",
-    "donghua reviews": "My Donghua Review",
-    "manga bookshelf": "Comic Natalie",
 }
 
 def source_meta(name: str, url: str = "") -> dict[str, Any]:
