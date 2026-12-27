@@ -52,6 +52,7 @@ try:
         normalize_title_for_dedup,
         canonicalize_url,
         publish_outputs,
+        _merge_duplicate_anchor,
     )
     from scraper.translator import translate_articles, translate_work_descriptions
 except ImportError:
@@ -85,6 +86,7 @@ except ImportError:
         normalize_title_for_dedup,
         canonicalize_url,
         publish_outputs,
+        _merge_duplicate_anchor,
     )
     from translator import translate_articles, translate_work_descriptions
 
@@ -3282,7 +3284,7 @@ def main() -> None:
                     if not is_valid_image_url(merged_by_id[article_id].get("image")) and is_valid_image_url(preserved_image):
                         merged_by_id[article_id]["image"] = preserved_image
                 else:
-                    publisher._merge_duplicate_anchor(existing, item)
+                    _merge_duplicate_anchor(existing, item)
                 continue
             new_items.append(item)
 
