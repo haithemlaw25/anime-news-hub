@@ -218,12 +218,10 @@ def _source_priority(article: dict[str, Any]) -> int:
 
 
 def _winner_key(article: dict[str, Any]) -> tuple[int, int, int, tuple[int, int, int, int, int, int]]:
-    source = str(article.get("source") or "").lower()
     meta = source_meta(str(article.get("source") or ""), str(article.get("url") or ""))
-    is_cr_ar = 1 if "crunchyroll" in source and (" ar" in source or source.endswith(" ar")) else 0
     prefer_en = 1 if PREFER_NATIVE_EN_COPY and str(meta.get("lang") or "").lower() == "en" else 0
     epoch, _ = _parse_sort_key(article)
-    return (_source_priority(article), prefer_en, is_cr_ar, -epoch, _article_quality_score(article))
+    return (_source_priority(article), prefer_en, -epoch, _article_quality_score(article))
 
 
 def _covered_record(article: dict[str, Any]) -> dict[str, Any]:
@@ -246,6 +244,16 @@ def _merge_duplicate_anchor(anchor: dict[str, Any], secondary: dict[str, Any]) -
         if row not in covered_rows:
             covered_rows.append(row)
     anchor["also_covered_by"] = covered_rows[-30:]
+    anchor_source = str(anchor.get("source") or "").lower()
+    secondary_source = str(secondary.get("source") or "").lower()
+    # Preserve the official Arabic Crunchyroll copy for Arabic fields while
+    # retaining the earlier primary record for English/source chronology.
+    secondary_is_cr_ar = "crunchyroll" in secondary_source and (" ar" in secondary_source or secondary_source.endswith(" ar"))
+    anchor_is_cr_ar = "crunchyroll" in anchor_source and (" ar" in anchor_source or anchor_source.endswith(" ar"))
+    if secondary_is_cr_ar and not anchor_is_cr_ar:
+        for key in ("title_ar", "summary_ar"):
+            if secondary.get(key):
+                anchor[key] = secondary[key]
     first_seen = [str(x) for x in (anchor.get("first_seen_at"), secondary.get("first_seen_at"), anchor.get("published_at"), secondary.get("published_at")) if x]
     if first_seen:
         anchor["first_seen_at"] = min(first_seen)
