@@ -462,14 +462,6 @@ html[lang="en"] [data-lang-only="ar"] {
   align-items: center;
 }
 
-.filter-select-source {
-  grid-column: 1 / -1;
-}
-
-.filter-controls:has(.reset-btn:not([hidden])) .filter-select-source {
-  grid-column: span 1;
-}
-
 .filter-select-wrap {
   position: relative;
   display: flex;
