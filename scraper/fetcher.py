@@ -175,6 +175,7 @@ def parse_to_utc_epoch(raw_date: str | None, parsed_struct: Any = None) -> tuple
                 dt = dt.astimezone(timezone.utc)
             epoch = int(dt.timestamp())
             if epoch > five_min_future:
+                dt = now
                 epoch = now_epoch
             return epoch, dt.strftime("%Y-%m-%dT%H:%M:%SZ")
         except (ValueError, TypeError, OverflowError):
@@ -185,12 +186,13 @@ def parse_to_utc_epoch(raw_date: str | None, parsed_struct: Any = None) -> tuple
             dt = datetime(*parsed_struct[:6], tzinfo=timezone.utc)
             epoch = int(dt.timestamp())
             if epoch > five_min_future:
+                dt = now
                 epoch = now_epoch
             return epoch, dt.strftime("%Y-%m-%dT%H:%M:%SZ")
         except (TypeError, ValueError):
             pass
 
-    return 0, datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    return 0, ""
 
 
 def is_valid_image_url(candidate: str | None) -> bool:
@@ -2424,6 +2426,8 @@ def parse_rss_content(
             entry.get("published") or entry.get("updated"),
             entry.get("published_parsed") or entry.get("updated_parsed"),
         )
+        if published_epoch <= 0 or not published_at:
+            continue
         image_candidate = extract_entry_image(entry, url)
         youtube_id = extract_youtube_id(url, entry.get("summary") or "", raw_summary)
         is_nsfw = detect_nsfw(title_original, summary_original)
@@ -2713,7 +2717,10 @@ def purge_old_articles(articles: list[dict[str, Any]], max_age_seconds: int) -> 
         epoch = article.get("published_epoch") or 0
         if not epoch and article.get("published_at"):
             epoch, _ = parse_to_utc_epoch(str(article.get("published_at")))
-        if epoch and epoch < cutoff:
+        if not epoch:
+            purged += 1
+            continue
+        if epoch < cutoff:
             purged += 1
             continue
         kept.append(article)
