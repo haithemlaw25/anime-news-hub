@@ -1,5 +1,7 @@
 """Deterministic unit tests for scraper parsing, classification, and publishing."""
 
+from datetime import datetime, timezone
+
 from scraper import fetcher
 from scraper import publisher
 from scraper.classifier import classify_article, detect_nsfw, extract_genres, is_otaku_relevant
@@ -64,6 +66,27 @@ def test_rss_parser_rejects_malformed_document():
 
     with pytest.raises(ValueError, match="Malformed RSS feed"):
         fetcher.parse_rss_content(b"this is not an RSS document", "Broken", "anime")
+
+
+def test_publication_dates_are_consistent_and_undated_articles_are_rejected():
+    now = datetime.now(timezone.utc)
+    epoch, published_at = fetcher.parse_to_utc_epoch("2099-01-01T00:00:00Z")
+    parsed = datetime.fromisoformat(published_at.replace("Z", "+00:00"))
+
+    assert 0 < epoch <= int(now.timestamp()) + 2
+    assert abs(epoch - int(parsed.timestamp())) <= 1
+    assert abs((parsed - now).total_seconds()) <= 2
+    assert fetcher.parse_to_utc_epoch(None) == (0, "")
+    assert fetcher.parse_to_utc_epoch("not-a-valid-publication-date") == (0, "")
+
+    fresh_epoch = int(now.timestamp())
+    kept = fetcher.purge_old_articles([
+        {"id": "fresh", "published_epoch": fresh_epoch},
+        {"id": "undated"},
+        {"id": "malformed", "published_at": "not-a-valid-publication-date"},
+        {"id": "old", "published_epoch": 1},
+    ], max_age_seconds=72 * 3600)
+    assert [article["id"] for article in kept] == ["fresh"]
 
 
 def test_publisher_deduplicates_and_keeps_higher_quality_story():
