@@ -40,7 +40,7 @@ jobs:
 
       - name: Run SSRF, redirect, RSS-size and SEO regression tests
         run: |
-          python -m pytest -q tests/test_fetcher_security.py tests/test_seo_pages.py tests/test_firestore_rules.py tests/test_backend.py
+          python -m pytest -q tests/test_fetcher_security.py tests/test_seo_pages.py tests/test_firestore_rules.py tests/test_backend.py tests/test_dedup_precision.py
 
       - name: Validate published data
         run: python tests/validate_data.py
