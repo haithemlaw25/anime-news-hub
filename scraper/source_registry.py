@@ -66,9 +66,16 @@ _ALIASES = {
     "donghua community feed": "Reddit r/Donghua",
 }
 
+def canonical_source_name(name: str) -> str:
+    """Resolve legacy source aliases to their canonical registry name."""
+    raw = str(name or "").strip()
+    if not raw:
+        return ""
+    return _ALIASES.get(raw.lower(), raw)
+
+
 def source_meta(name: str, url: str = "") -> dict[str, Any]:
-    key = str(name or "").strip().lower()
-    canonical = _ALIASES.get(key, key).lower()
+    canonical = canonical_source_name(name).lower()
     for item in SOURCE_REGISTRY:
         if item["name"].lower() == canonical:
             return dict(item)

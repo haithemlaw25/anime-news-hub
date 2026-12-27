@@ -113,6 +113,7 @@ def test_publisher_deduplicates_and_keeps_higher_quality_story():
         "summary_original": "Frieren Season 2 premiere date in March 2027.",
         "work_info": {"anilist_id": 12345},
         "image": "",
+        "_allow_unregistered_priority": True,
     }
     enriched = {
         **base,
@@ -544,3 +545,338 @@ def test_semantic_dedup_accepts_shared_mal_id_and_rejects_conflicting_dates():
     }
     kept, removed = publisher.deduplicate_articles([first, conflicting_date])
     assert removed == 0 and len(kept) == 2
+
+
+def test_works_db_legacy_normalized_key_dual_lookup_preserves_data(tmp_path, monkeypatch):
+    from scraper import works_db
+
+    db_path = tmp_path / "works_db.json"
+    now = int(time.time())
+    # Exact key shape written by pre-change _norm() (un-negated character class) and old endpoint:mal_id key.
+    legacy_payload = {
+        "version": 1,
+        "works": {
+            "anime:65799": {
+                "updated_at": now,
+                "result": {
+                    "work_info": {
+                        "anilist_id": 221356,
+                        "mal_id": 65799,
+                        "title_en": "Tank Chair Season 2",
+                        "title_native": "TANK CHAIR-戦車椅子- Season 2",
+                    }
+                },
+            }
+        },
+        "aliases": {"anime:-戦車椅子-": "anime:65799"},
+        "misses": {},
+    }
+    db_path.write_text(json.dumps(legacy_payload, ensure_ascii=False), encoding="utf-8")
+    monkeypatch.setattr(works_db, "DB_PATH", db_path)
+    monkeypatch.setattr(works_db, "_STATE", None)
+    monkeypatch.setattr(works_db, "_ALIAS_INDEX", None)
+    monkeypatch.setattr(works_db, "_DIRTY", False)
+
+    assert works_db.get_by_id("anime", 65799)["work_info"]["anilist_id"] == 221356
+    status, cached = works_db.get_by_title("anime", "TANK CHAIR-戦車椅子- Season 2")
+    assert status == "hit"
+    assert cached["work_info"]["mal_id"] == 65799
+
+    # Confirm Arabic normalization works (regression test for double-escaped regex).
+    assert works_db._norm("أنمي   جديد!") == "أنمي جديد"
+
+    # Writing a new work must not drop the legacy work entry or alias key.
+    works_db.put_work(
+        "anime",
+        {"work_info": {"anilist_id": 221356, "mal_id": 65799, "title_en": "Tank Chair Season 2"}},
+        search_title="Tank Chair Season 2",
+    )
+    works_db.save_db()
+    persisted = json.loads(db_path.read_text(encoding="utf-8"))
+    assert "anime:65799" in persisted["works"]
+    assert persisted["aliases"]["anime:-戦車椅子-"] == "anime:65799"
+    assert persisted["aliases"]["anime:tank chair season 2"] == "anilist:221356"
+
+
+def test_fetch_all_feeds_deduplicates_legacy_aliases_and_skips_google_news_mirrors(monkeypatch):
+    from scraper import source_registry
+
+    scheduled_rss = []
+    scheduled_discovery = []
+
+    monkeypatch.setattr(
+        fetcher,
+        "RSS_SOURCES",
+        [
+            ("https://news.google.com/rss/search?q=site:crunchyroll.com/news&hl=en-US", "Crunchyroll News", None, "anime"),
+            ("https://news.google.com/rss/search?q=site:myanimelist.net/news+manga&hl=en-US", "MAL Manga", None, "manga"),
+            ("https://news.google.com/rss/search?q=site:tapas.io&hl=en-US", "Tapas News", None, "manhwa"),
+        ],
+    )
+    monkeypatch.setattr(
+        fetcher,
+        "enabled_verified_sources",
+        lambda: [
+            {
+                "name": "MyAnimeList News",
+                "rss_url": "https://myanimelist.net/rss/news.xml",
+                "categories": ["anime", "manga"],
+                "enabled": True,
+                "fetch_mode": "verified_rss",
+            }
+        ],
+    )
+    monkeypatch.setattr(
+        fetcher,
+        "enabled_discovery_sources",
+        lambda: [
+            {
+                "name": "Crunchyroll News EN",
+                "url": "https://www.crunchyroll.com/news",
+                "categories": ["anime", "donghua"],
+                "enabled": True,
+                "fetch_mode": "discover_rss_or_scrape",
+            },
+            {
+                "name": "Crunchyroll News AR",
+                "url": "https://www.crunchyroll.com/ar/news",
+                "categories": ["anime", "donghua"],
+                "enabled": True,
+                "fetch_mode": "discover_rss_or_scrape",
+            },
+        ],
+    )
+    monkeypatch.setattr(fetcher, "fetch_anilist_announcements", lambda: [])
+
+    def fake_rss(url, name, fallback, category):
+        scheduled_rss.append((name, url))
+        return []
+
+    def fake_discover(source):
+        scheduled_discovery.append(source["name"])
+        return []
+
+    monkeypatch.setattr(fetcher, "fetch_rss_source", fake_rss)
+    monkeypatch.setattr(fetcher, "_fetch_discovered_source", fake_discover)
+
+    fetcher.fetch_all_feeds_concurrently()
+
+    # Legacy Crunchyroll News aliases to Crunchyroll News EN so discovery must NOT schedule it twice.
+    assert "Crunchyroll News EN" not in scheduled_discovery
+    assert "Crunchyroll News AR" in scheduled_discovery
+    assert [name for name, _ in scheduled_rss].count("Crunchyroll News") == 1
+    # Inconsistent legacy Google News mirror for MyAnimeList News is skipped in favor of direct verified RSS.
+    assert ("MyAnimeList News", "https://myanimelist.net/rss/news.xml") in scheduled_rss
+    assert all(name != "MAL Manga" for name, _ in scheduled_rss)
+    # Tapas and disabled sources stay excluded.
+    assert all("tapas" not in name.lower() for name, _ in scheduled_rss)
+    assert source_registry.source_meta("Tapas")["enabled"] is False
+    assert fetcher._SOURCE_HEALTH["MAL Manga"]["status"] == "legacy_google_news_skipped"
+    assert fetcher._SOURCE_HEALTH["Crunchyroll News EN"]["status"] == "duplicate_skipped"
+    assert fetcher._SOURCE_HEALTH["Tapas News"]["status"] == "disabled_by_registry"
+
+
+def test_discovered_feed_cache_hit_expiry_and_corrupt_fallback(tmp_path, monkeypatch):
+    cache_path = tmp_path / "discovered_feeds.json"
+    source = {"name": "Example Site", "url": "https://example.org/news", "categories": ["anime"]}
+    calls = []
+
+    class DummyResp:
+        def __init__(self, status_code, body):
+            self.status_code = status_code
+            self._body = body
+
+        def close(self):
+            pass
+
+    def fake_req(session, url, **kwargs):
+        calls.append(url)
+        if url == "https://example.org/news":
+            html = b'<html><head><link rel="alternate" type="application/rss+xml" href="/feed.xml"></head></html>'
+            return DummyResp(200, html), url
+        return DummyResp(404, b""), url
+
+    monkeypatch.setattr(fetcher, "DISCOVERED_FEEDS_CACHE_PATH", cache_path)
+    monkeypatch.setattr(fetcher, "_request_with_safe_redirects", fake_req)
+    monkeypatch.setattr(fetcher, "_read_limited_response", lambda resp, limit: resp._body)
+    monkeypatch.setattr(fetcher, "_is_safe_http_url", lambda url: url.startswith("https://"))
+
+    # First call probes network and caches found URL.
+    assert fetcher._discover_alternate_feed(source) == "https://example.org/feed.xml"
+    assert len(calls) == 1
+    # Second call hits cache with zero network requests.
+    assert fetcher._discover_alternate_feed(source) == "https://example.org/feed.xml"
+    assert len(calls) == 1
+
+    # Expire cached entry -> must re-probe.
+    data = json.loads(cache_path.read_text(encoding="utf-8"))
+    data["sources"]["Example Site"]["expires_at"] = 1
+    cache_path.write_text(json.dumps(data), encoding="utf-8")
+    assert fetcher._discover_alternate_feed(source) == "https://example.org/feed.xml"
+    assert len(calls) == 2
+
+    # Corrupt cache file -> falls back cleanly without crashing and re-probes.
+    cache_path.write_text("{corrupt json", encoding="utf-8")
+    assert fetcher._discover_alternate_feed(source) == "https://example.org/feed.xml"
+    assert len(calls) == 3
+
+    # Failure / no_feed_discovered caches negative result and returns [].
+    missing = {"name": "No Feed Site", "url": "https://nofeed.example/", "categories": ["anime"]}
+    assert fetcher._fetch_discovered_source(missing) == []
+    assert len(calls) == 4
+    saved = json.loads(cache_path.read_text(encoding="utf-8"))
+    assert saved["sources"]["No Feed Site"]["status"] == "no_feed_discovered"
+    assert saved["sources"]["No Feed Site"]["manual_selector_verification"] is True
+    assert fetcher._discover_alternate_feed(missing) is None
+    assert len(calls) == 4
+
+
+def test_dropped_log_is_outside_public_and_preserves_retention(tmp_path, monkeypatch):
+    from datetime import timedelta
+    from scraper import relevance_filter
+
+    repo_root = relevance_filter.Path(__file__).resolve().parent.parent
+    public_dir = (repo_root / "public").resolve()
+    assert public_dir not in relevance_filter.DEFAULT_DROPPED_LOG.resolve().parents
+    assert "public" not in relevance_filter.DEFAULT_DROPPED_LOG.parts
+
+    target = tmp_path / "data" / "debug" / "dropped_log.json"
+    monkeypatch.setattr(relevance_filter, "DEFAULT_DROPPED_LOG", target)
+    old_ts = (datetime.now(timezone.utc) - timedelta(days=10)).isoformat().replace("+00:00", "Z")
+    target.parent.mkdir(parents=True, exist_ok=True)
+    seed = [{"timestamp": old_ts, "source": "Old", "title": "Expired", "url": "https://old.example", "reject_reason": "x"}]
+    recent_ts = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+    seed.extend(
+        {"timestamp": recent_ts, "source": "Seed", "title": f"Item {i}", "url": f"https://s.example/{i}", "reject_reason": "r"}
+        for i in range(505)
+    )
+    target.write_text(json.dumps(seed), encoding="utf-8")
+
+    relevance_filter._append_drop(
+        {"source": "PR Times", "title_original": "Promo Figure", "url": "https://prtimes.jp/x"},
+        "pure_merch_promo_without_primary_event",
+    )
+    rows = json.loads(target.read_text(encoding="utf-8"))
+    assert len(rows) == 500
+    assert all(r["title"] != "Expired" for r in rows)
+    assert rows[-1]["source"] == "PR Times"
+    assert not (public_dir / "data" / "dropped_log.json").exists()
+
+
+def test_pipeline_ordering_caps_jp_flood_protects_minorities_and_avoids_duplicate_translation(monkeypatch):
+    base_epoch = int(time.time()) - 3600
+    articles = []
+    # Flood of high-priority JP news + exact same-language duplicates.
+    for i in range(40):
+        articles.append({
+            "id": f"pr-{i}",
+            "url": f"https://prtimes.jp/item/{i}",
+            "source": "PR Times",
+            "category": "anime",
+            "lang": "ja",
+            "priority": 94,
+            "published_epoch": base_epoch + i,
+            "published_at": "2026-12-27T18:00:00Z",
+            "title_original": f"PR Times Unique Anime News Item {i}",
+            "summary_original": "Announcement details.",
+        })
+        if i < 10:
+            articles.append({
+                "id": f"pr-dup-{i}",
+                "url": f"https://prtimes.jp/mirror/{i}",
+                "source": "PR Times",
+                "category": "anime",
+                "lang": "ja",
+                "priority": 94,
+                "published_epoch": base_epoch + i,
+                "published_at": "2026-12-27T18:00:00Z",
+                "title_original": f"PR Times Unique Anime News Item {i}",
+                "summary_original": "Duplicate copy.",
+            })
+    for src, pri in (("Oricon News", 92), ("MANTANWEB", 91)):
+        for i in range(30):
+            articles.append({
+                "id": f"{src}-{i}",
+                "url": f"https://{src.lower().replace(' ', '')}.jp/{i}",
+                "source": src,
+                "category": "anime",
+                "lang": "ja",
+                "priority": pri,
+                "published_epoch": base_epoch + i,
+                "published_at": "2026-12-27T18:00:00Z",
+                "title_original": f"{src} Anime News Story {i}",
+                "summary_original": "Details.",
+            })
+    # Minority categories with lower priority.
+    for cat, src in (("manhwa", "ChapterBrief"), ("donghua", "My Donghua Review"), ("novel", "LN-News")):
+        for i in range(5):
+            articles.append({
+                "id": f"{cat}-{i}",
+                "url": f"https://{cat}.example/{i}",
+                "source": src,
+                "category": cat,
+                "lang": "en" if cat != "novel" else "ja",
+                "priority": 60,
+                "published_epoch": base_epoch - 1000 + i,
+                "published_at": "2026-12-27T15:00:00Z",
+                "title_original": f"Minority {cat} Update Number {i}",
+                "summary_original": "Important update.",
+            })
+
+    translated_ids = []
+
+    def fake_translate(items, groq_api_key="", max_translations=40):
+        translated_ids.extend(a["id"] for a in items)
+        return len(items)
+
+    monkeypatch.setattr(fetcher, "translate_articles", fake_translate)
+    monkeypatch.setattr(fetcher, "resolve_official_metadata", lambda cache, items: {})
+    monkeypatch.setattr(fetcher, "deduplicate_articles", lambda items: (items, 0))
+
+    result, stats = fetcher.run_selection_and_translation_pipeline(
+        articles,
+        max_articles=30,
+        max_translations=40,
+        max_per_source=10,
+        source_caps={"pr times": 5, "oricon news": 5, "mantanweb": 5},
+        category_floors={"manhwa": 5, "donghua": 5, "light_novel": 5, "novel": 5},
+    )
+
+    assert len(result) == 30
+    assert stats["pre_dedup_removed"] == 10
+    assert all(not tid.startswith("pr-dup-") for tid in translated_ids)
+    assert len(translated_ids) == len(set(translated_ids))
+    assert sum(1 for a in result if a["source"] == "PR Times") <= 5
+    assert sum(1 for a in result if a["source"] == "Oricon News") <= 5
+    assert sum(1 for a in result if a["source"] == "MANTANWEB") <= 5
+    assert sum(1 for a in result if a["category"] == "manhwa") == 5
+    assert sum(1 for a in result if a["category"] == "donghua") == 5
+    assert sum(1 for a in result if a["category"] == "novel") == 5
+
+
+def test_unregistered_source_priority_is_clamped_to_ceiling():
+    spoofed = {
+        "id": "spoof-1",
+        "url": "https://unknown-blog.example/post",
+        "source": "Totally Unknown Blog",
+        "priority": 100,
+        "title_original": "Spoofed Story With High Priority",
+        "summary_original": "Claims priority 100.",
+        "published_epoch": int(time.time()) - 60,
+        "published_at": "2026-12-27T19:00:00Z",
+    }
+    assert publisher._source_priority(spoofed) == 50
+    kept, _ = publisher.deduplicate_articles([spoofed])
+    assert kept[0]["priority"] == 50
+
+    registered = {
+        "id": "reg-1",
+        "url": "https://natalie.mu/comic/news/123456",
+        "source": "Comic Natalie",
+        "priority": 100,
+        "title_original": "Comic Natalie Official Story",
+        "summary_original": "Official report.",
+        "published_epoch": int(time.time()) - 60,
+        "published_at": "2026-12-27T19:00:00Z",
+    }
+    assert publisher._source_priority(registered) == 100

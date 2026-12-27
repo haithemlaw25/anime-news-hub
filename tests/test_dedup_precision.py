@@ -242,14 +242,17 @@ def test_anchor_only_comparison_prevents_transitive_merge():
         "Example Anime Season 2 Trailer", work_id=110, priority=100, hours_ago=10, source="Anchor A",
         summary="The production committee confirms a planned premiere in 2027.",
     )
+    a["_allow_unregistered_priority"] = True
     b = _article(
         "Example Anime Season 2 Trailer", work_id=110, priority=90, hours_ago=8, source="Secondary B",
         summary="A trailer has been released for the upcoming second season.",
     )
+    b["_allow_unregistered_priority"] = True
     c = _article(
         "Example Anime Season 2 Trailer", work_id=110, priority=80, hours_ago=6, source="Candidate C",
         summary="The production committee confirms a planned premiere in 2028.",
     )
+    c["_allow_unregistered_priority"] = True
     ab = classify_pair(b, a)
     bc = classify_pair(c, b)
     ac = classify_pair(c, a)

@@ -20,8 +20,16 @@ _ALIAS_INDEX: dict[str, set[str]] | None = None
 def _norm(text: str | None) -> str:
     if text is None:
         return ""
-    s = re.sub(r"[^a-z0-9\\u0600-\\u06ff]+", " ", str(text).lower()).strip()
-    return re.sub(r"\\s+", " ", s)
+    s = re.sub(r"[^a-z0-9\u0600-\u06ff]+", " ", str(text).lower()).strip()
+    return re.sub(r"\s+", " ", s)
+
+
+def _legacy_norm(text: str | None) -> str:
+    """Pre-change normalization kept read-only for dual-lookup of legacy alias keys."""
+    if text is None:
+        return ""
+    s = re.sub(r"[a-z0-9\u0600-\u06ff]+", " ", str(text).lower()).strip()
+    return re.sub(r"\s+", " ", s)
 
 
 def _empty_db() -> dict[str, Any]:
@@ -104,20 +112,31 @@ def get_by_id(endpoint: str, mal_id: int) -> dict[str, Any] | None:
 
 def get_by_title(endpoint: str, search_title: str) -> tuple[str, dict[str, Any] | None]:
     nt = _norm(search_title)
-    if not nt:
+    legacy_nt = _legacy_norm(search_title)
+    if not nt and not legacy_nt:
         return "none", None
-    key = f"{endpoint}:{nt}"
     db = load_db()
-    miss_ts = _safe_timestamp(db["misses"].get(key))
-    if miss_ts and 0 <= time.time() - miss_ts < TTL_MISS:
-        return "miss", None
-    work_key = db["aliases"].get(key)
-    if isinstance(work_key, str):
-        entry = db["works"].get(work_key)
-        if isinstance(entry, dict) and _is_fresh(entry):
-            result = entry.get("result")
-            if isinstance(result, dict):
-                return "hit", result
+    if nt:
+        key = f"{endpoint}:{nt}"
+        miss_ts = _safe_timestamp(db["misses"].get(key))
+        if miss_ts and 0 <= time.time() - miss_ts < TTL_MISS:
+            return "miss", None
+        work_key = db["aliases"].get(key)
+        if isinstance(work_key, str):
+            entry = db["works"].get(work_key)
+            if isinstance(entry, dict) and _is_fresh(entry):
+                result = entry.get("result")
+                if isinstance(result, dict):
+                    return "hit", result
+    if legacy_nt and re.search(r"\w", legacy_nt):
+        legacy_key = f"{endpoint}:{legacy_nt}"
+        work_key = db["aliases"].get(legacy_key)
+        if isinstance(work_key, str):
+            entry = db["works"].get(work_key)
+            if isinstance(entry, dict) and _is_fresh(entry):
+                result = entry.get("result")
+                if isinstance(result, dict):
+                    return "hit", result
     return "none", None
 
 

@@ -11,7 +11,7 @@ from typing import Any
 
 from scraper.event_extractor import extract_event
 
-DEFAULT_DROPPED_LOG = Path(__file__).resolve().parent.parent / "public" / "data" / "dropped_log.json"
+DEFAULT_DROPPED_LOG = Path(__file__).resolve().parent.parent / "data" / "debug" / "dropped_log.json"
 POSITIVE_TERMS = (
     "anime", "manga", "manhwa", "webtoon", "donghua", "light novel", "web novel",
     "anime adaptation", "key visual", "licensed", "アニメ", "漫画", "マンガ", "コミック",

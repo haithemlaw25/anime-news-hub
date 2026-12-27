@@ -207,14 +207,24 @@ def _article_quality_score(article: dict[str, Any]) -> tuple[int, int, int, int,
     return has_img, has_work, work_detail, summary_score, direct, epoch
 
 
-def _source_priority(article: dict[str, Any]) -> int:
+UNKNOWN_SOURCE_PRIORITY_CEILING = 50
+
+
+def _source_priority(article: dict[str, Any], *, allow_unregistered_priority: bool = False) -> int:
+    meta = source_meta(str(article.get("source") or ""), str(article.get("url") or ""))
+    is_registered = meta.get("fetch_mode") != "legacy"
+    default_priority = int(meta.get("priority", UNKNOWN_SOURCE_PRIORITY_CEILING))
     explicit = article.get("priority")
+    override = allow_unregistered_priority or bool(article.get("_allow_unregistered_priority"))
     try:
         if explicit is not None:
-            return int(explicit)
+            value = int(explicit)
+            if is_registered or override:
+                return value
+            return min(value, default_priority, UNKNOWN_SOURCE_PRIORITY_CEILING)
     except (TypeError, ValueError, OverflowError):
         pass
-    return int(source_meta(str(article.get("source") or ""), str(article.get("url") or "")).get("priority", 50))
+    return default_priority
 
 
 def _winner_key(article: dict[str, Any]) -> tuple[int, int, int, tuple[int, int, int, int, int, int]]:

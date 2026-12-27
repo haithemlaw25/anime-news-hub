@@ -11,6 +11,7 @@ import time
 import warnings
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
+from pathlib import Path
 from typing import Any
 from urllib.parse import urljoin, urlparse
 
@@ -46,13 +47,14 @@ try:
         TITLE_SIMILARITY_THRESHOLD,
     )
     from scraper.publisher import (
+        _merge_duplicate_anchor,
+        _source_priority,
+        canonicalize_url,
         compute_article_id,
         deduplicate_articles,
         load_legacy_news_articles,
         normalize_title_for_dedup,
-        canonicalize_url,
         publish_outputs,
-        _merge_duplicate_anchor,
     )
     from scraper.translator import translate_articles, translate_work_descriptions
 except ImportError:
@@ -80,22 +82,35 @@ except ImportError:
         TITLE_SIMILARITY_THRESHOLD,
     )
     from publisher import (
+        _merge_duplicate_anchor,
+        _source_priority,
+        canonicalize_url,
         compute_article_id,
         deduplicate_articles,
         load_legacy_news_articles,
         normalize_title_for_dedup,
-        canonicalize_url,
         publish_outputs,
-        _merge_duplicate_anchor,
     )
     from translator import translate_articles, translate_work_descriptions
 
 # Ignore BeautifulSoup warning about markup
 try:
-    from scraper.source_registry import SOURCE_REGISTRY, enabled_discovery_sources, enabled_verified_sources, source_meta
+    from scraper.source_registry import (
+        SOURCE_REGISTRY,
+        canonical_source_name,
+        enabled_discovery_sources,
+        enabled_verified_sources,
+        source_meta,
+    )
     from scraper.relevance_filter import evaluate_relevance
 except ImportError:
-    from source_registry import SOURCE_REGISTRY, enabled_discovery_sources, enabled_verified_sources, source_meta
+    from source_registry import (
+        SOURCE_REGISTRY,
+        canonical_source_name,
+        enabled_discovery_sources,
+        enabled_verified_sources,
+        source_meta,
+    )
     from relevance_filter import evaluate_relevance
 
 warnings.filterwarnings("ignore", category=MarkupResemblesLocatorWarning)
@@ -2839,39 +2854,160 @@ def fetch_anilist_announcements() -> list[dict[str, Any]]:
     return articles
 
 
-def _discover_alternate_feed(source: dict[str, Any]) -> str | None:
-    """Discover only declared RSS/Atom alternates; never guess /feed or scrape article pages."""
+DISCOVERED_FEEDS_CACHE_PATH = (
+    Path(__file__).resolve().parent.parent / "data" / "cache" / "discovered_feeds.json"
+)
+DISCOVERED_FEED_FOUND_TTL_SECONDS = 7 * 86400
+DISCOVERED_FEED_FAILED_TTL_SECONDS = 24 * 3600
+_DISCOVERED_FEEDS_LOCK = threading.Lock()
+
+DEFAULT_MAX_PER_SOURCE = 25
+HIGH_VOLUME_SOURCE_CAPS: dict[str, int] = {
+    "pr times": 15,
+    "oricon news": 15,
+    "mantanweb": 15,
+}
+DEFAULT_CATEGORY_FLOORS: dict[str, int] = {
+    "manhwa": 20,
+    "donghua": 20,
+    "light_novel": 15,
+    "novel": 15,
+}
+
+
+def load_discovered_feeds_cache(path: Path | None = None) -> dict[str, Any]:
+    """Load the non-public discovered-feed manifest safely; corrupt files reset cleanly."""
+    target = path or DISCOVERED_FEEDS_CACHE_PATH
+    empty = {"version": 1, "sources": {}}
+    if not target.exists():
+        return empty
+    try:
+        loaded = json.loads(target.read_text(encoding="utf-8"))
+        if isinstance(loaded, dict) and isinstance(loaded.get("sources"), dict):
+            return {
+                "version": int(loaded.get("version") or 1),
+                "sources": {
+                    str(k): v for k, v in loaded["sources"].items() if isinstance(v, dict)
+                },
+            }
+    except (OSError, UnicodeError, json.JSONDecodeError, TypeError, ValueError):
+        logger.warning("Discovered feeds cache at %s is corrupt; resetting cleanly", target)
+    return empty
+
+
+def save_discovered_feeds_cache(cache: dict[str, Any], path: Path | None = None) -> None:
+    """Persist the discovered-feed manifest atomically outside public/."""
+    target = path or DISCOVERED_FEEDS_CACHE_PATH
+    target.parent.mkdir(parents=True, exist_ok=True)
+    tmp = target.with_suffix(".json.tmp")
+    payload = {
+        "version": 1,
+        "sources": cache.get("sources") if isinstance(cache.get("sources"), dict) else {},
+    }
+    try:
+        tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        os.replace(tmp, target)
+    finally:
+        if tmp.exists():
+            try:
+                tmp.unlink()
+            except OSError:
+                pass
+
+
+def _is_google_news_url(url: str) -> bool:
+    try:
+        host = (urlparse(str(url or "")).hostname or "").lower()
+    except ValueError:
+        return False
+    return host == "news.google.com" or host.endswith(".news.google.com")
+
+
+def _discover_alternate_feed(
+    source: dict[str, Any],
+    *,
+    cache_path: Path | None = None,
+    found_ttl_seconds: int = DISCOVERED_FEED_FOUND_TTL_SECONDS,
+    failed_ttl_seconds: int = DISCOVERED_FEED_FAILED_TTL_SECONDS,
+    force_refresh: bool = False,
+) -> str | None:
+    """Discover only declared RSS/Atom alternates with TTL caching; never scrape article pages."""
     root = str(source.get("url") or "").strip()
     if not root:
         return None
+    name = str(source.get("name") or root).strip()
+    target_cache = cache_path or DISCOVERED_FEEDS_CACHE_PATH
+    now = int(time.time())
+
+    if not force_refresh:
+        with _DISCOVERED_FEEDS_LOCK:
+            cache = load_discovered_feeds_cache(target_cache)
+            entry = cache["sources"].get(name)
+            if isinstance(entry, dict) and str(entry.get("source_url") or "").strip() == root:
+                try:
+                    expires_at = int(entry.get("expires_at") or 0)
+                except (TypeError, ValueError, OverflowError):
+                    expires_at = 0
+                if expires_at > now:
+                    status = str(entry.get("status") or "")
+                    cached_feed = str(entry.get("feed_url") or "").strip()
+                    if status == "found" and cached_feed and _is_safe_http_url(cached_feed):
+                        return cached_feed
+                    if status == "no_feed_discovered":
+                        return None
+
+    discovered: str | None = None
     response = None
     try:
         with _build_session() as session:
             response, final_url = _request_with_safe_redirects(
                 session, root, headers=HEADERS, timeout=(2.5, 4.0), max_redirects=3
             )
-            if response is None or response.status_code >= 400:
-                return None
-            body = _read_limited_response(response, 256 * 1024)
-        soup = BeautifulSoup(body, "html.parser")
-        for link in soup.find_all("link"):
-            rel = link.get("rel") or []
-            rel_values = [str(x).lower() for x in (rel if isinstance(rel, list) else [rel])]
-            mime = str(link.get("type") or "").lower()
-            href = str(link.get("href") or "").strip()
-            if "alternate" not in rel_values or not href:
-                continue
-            if mime not in ("application/rss+xml", "application/atom+xml", "application/xml", "text/xml"):
-                continue
-            candidate = urljoin(final_url, href)
-            if _is_safe_http_url(candidate):
-                return candidate
+            if response is not None and response.status_code < 400:
+                body = _read_limited_response(response, 256 * 1024)
+                soup = BeautifulSoup(body, "html.parser")
+                for link in soup.find_all("link"):
+                    rel = link.get("rel") or []
+                    rel_values = [str(x).lower() for x in (rel if isinstance(rel, list) else [rel])]
+                    mime = str(link.get("type") or "").lower()
+                    href = str(link.get("href") or "").strip()
+                    if "alternate" not in rel_values or not href:
+                        continue
+                    if mime not in ("application/rss+xml", "application/atom+xml", "application/xml", "text/xml"):
+                        continue
+                    candidate = urljoin(final_url, href)
+                    if _is_safe_http_url(candidate):
+                        discovered = candidate
+                        break
     except Exception as exc:
-        logger.info("RSS discovery failed for %s: %s", source.get("name"), type(exc).__name__)
+        logger.info("RSS discovery failed for %s: %s", name, type(exc).__name__)
     finally:
         if response is not None:
             response.close()
-    return None
+
+    with _DISCOVERED_FEEDS_LOCK:
+        cache = load_discovered_feeds_cache(target_cache)
+        if discovered:
+            cache["sources"][name] = {
+                "source_url": root,
+                "status": "found",
+                "feed_url": discovered,
+                "checked_at": now,
+                "expires_at": now + max(1, int(found_ttl_seconds)),
+                "manual_selector_verification": False,
+            }
+        else:
+            cache["sources"][name] = {
+                "source_url": root,
+                "status": "no_feed_discovered",
+                "feed_url": None,
+                "checked_at": now,
+                "expires_at": now + max(1, int(failed_ttl_seconds)),
+                "manual_selector_verification": True,
+            }
+        save_discovered_feeds_cache(cache, target_cache)
+
+    return discovered
 
 
 def _fetch_discovered_source(source: dict[str, Any]) -> list[dict[str, Any]]:
@@ -2945,26 +3081,70 @@ def fetch_all_feeds_concurrently() -> list[dict[str, Any]]:
                 _record_source_health(source_name, "disabled_unranked_source", 0, "Not in the approved ranked source registry or awaiting manual URL verification")
                 continue
             normalized_url = canonicalize_url(feed_url)
-            if normalized_url in seen_urls:
+            canon_name = canonical_source_name(source_name).lower()
+            meta_name = str(meta.get("name") or canon_name).strip().lower()
+            meta_rss = canonicalize_url(str(meta.get("rss_url") or ""))
+            # Prefer verified direct RSS URLs over inconsistent legacy Google News search mirrors.
+            if (
+                meta.get("fetch_mode") == "verified_rss"
+                and meta_rss
+                and not _is_google_news_url(meta_rss)
+                and _is_google_news_url(normalized_url)
+            ):
+                _record_source_health(
+                    source_name,
+                    "legacy_google_news_skipped",
+                    0,
+                    f"Skipped Google News mirror in favor of verified RSS for {meta.get('name') or source_name}",
+                )
+                continue
+            if (
+                low in scheduled_names
+                or canon_name in scheduled_names
+                or meta_name in scheduled_names
+                or normalized_url in seen_urls
+            ):
+                _record_source_health(
+                    source_name,
+                    "duplicate_skipped",
+                    0,
+                    f"Already scheduled via {meta.get('name') or source_name}",
+                )
                 continue
             seen_urls.add(normalized_url)
-            scheduled_names.add(source_name.lower())
+            scheduled_names.update({low, canon_name, meta_name})
             future = executor.submit(fetch_rss_source, feed_url, source_name, fallback_url, category)
             futures[future] = source_name
 
         for source in enabled_verified_sources():
             name = source["name"]
             url = source["rss_url"]
-            if name.lower() in scheduled_names or canonicalize_url(url) in seen_urls:
+            low = name.lower()
+            canon_name = canonical_source_name(name).lower()
+            normalized_url = canonicalize_url(url)
+            if low in scheduled_names or canon_name in scheduled_names or normalized_url in seen_urls:
+                _record_source_health(name, "duplicate_skipped", 0, "Already scheduled by alias or URL")
                 continue
-            seen_urls.add(canonicalize_url(url))
+            seen_urls.add(normalized_url)
+            scheduled_names.update({low, canon_name})
             future = executor.submit(fetch_rss_source, url, name, None, next(iter(source.get("categories") or ["anime"])))
             futures[future] = name
 
         for source in enabled_discovery_sources():
             name = source["name"]
-            if name.lower() in scheduled_names and source.get("monitor_only"):
+            low = name.lower()
+            canon_name = canonical_source_name(name).lower()
+            normalized_url = canonicalize_url(str(source.get("url") or ""))
+            if (
+                low in scheduled_names
+                or canon_name in scheduled_names
+                or (normalized_url and normalized_url in seen_urls)
+            ):
+                _record_source_health(name, "duplicate_skipped", 0, "Already scheduled by alias or URL")
                 continue
+            if normalized_url:
+                seen_urls.add(normalized_url)
+            scheduled_names.update({low, canon_name})
             future = executor.submit(_fetch_discovered_source, source)
             futures[future] = name
 
@@ -3279,6 +3459,250 @@ def apply_og_image_fallback(
     )
 
 
+def _article_title_fingerprint(article: dict[str, Any]) -> str:
+    """Fast deterministic same-language fingerprint for obvious duplicate collapse."""
+    raw = str(article.get("title_original") or article.get("title") or "").strip()
+    if not raw:
+        return ""
+    latin = normalize_title_for_dedup(raw)
+    if len(latin) >= 12:
+        return f"latin:{latin}"
+    collapsed = re.sub(r"\s+", " ", raw.lower()).strip()
+    if len(collapsed) >= 8:
+        return f"raw:{collapsed}"
+    return ""
+
+
+def pre_deduplicate_same_language(articles: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], int]:
+    """Collapse exact URL and obvious same-language duplicate titles BEFORE capping/translation."""
+    ranked = [dict(a) for a in articles if isinstance(a, dict)]
+    ranked.sort(
+        key=lambda a: (
+            _source_priority(a),
+            int(a.get("published_epoch") or 0),
+        ),
+        reverse=True,
+    )
+    by_url: dict[str, dict[str, Any]] = {}
+    by_lang_title: dict[tuple[str, str], dict[str, Any]] = {}
+    kept: list[dict[str, Any]] = []
+    removed = 0
+
+    for item in ranked:
+        canon_url = canonicalize_url(item.get("url"))
+        lang = str(item.get("lang") or source_meta(str(item.get("source") or ""), canon_url).get("lang") or "en").lower()
+        fp = _article_title_fingerprint(item)
+        anchor = by_url.get(canon_url) if canon_url else None
+        if anchor is None and fp:
+            anchor = by_lang_title.get((lang, fp))
+        if anchor is not None:
+            _merge_duplicate_anchor(anchor, item)
+            removed += 1
+            continue
+        kept.append(item)
+        if canon_url:
+            by_url[canon_url] = item
+        if fp:
+            by_lang_title[(lang, fp)] = item
+
+    return kept, removed
+
+
+def _article_matches_category(article: dict[str, Any], target_category: str) -> bool:
+    target = str(target_category or "").strip().lower()
+    if not target:
+        return False
+    cat = str(article.get("category") or "").strip().lower()
+    if cat == target:
+        return True
+    if target == "light_novel" and cat == "novel":
+        meta_cats = {
+            str(c).lower()
+            for c in (source_meta(str(article.get("source") or ""), str(article.get("url") or "")).get("categories") or [])
+        }
+        return "light_novel" in meta_cats
+    return False
+
+
+def _source_cap_for(source_name: str, max_per_source: int, source_caps: dict[str, int]) -> int:
+    key = canonical_source_name(source_name).lower()
+    raw_key = str(source_name or "").strip().lower()
+    if raw_key in source_caps:
+        return max(0, int(source_caps[raw_key]))
+    if key in source_caps:
+        return max(0, int(source_caps[key]))
+    return max(0, int(max_per_source))
+
+
+def select_balanced_articles(
+    articles: list[dict[str, Any]],
+    max_articles: int = MAX_ARTICLES,
+    *,
+    max_per_source: int = DEFAULT_MAX_PER_SOURCE,
+    source_caps: dict[str, int] | None = None,
+    category_floors: dict[str, int] | None = None,
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """Select up to max_articles enforcing category floors and per-source caps by priority."""
+    caps = {k.lower(): int(v) for k, v in (HIGH_VOLUME_SOURCE_CAPS if source_caps is None else source_caps).items()}
+    floors = DEFAULT_CATEGORY_FLOORS if category_floors is None else category_floors
+
+    ordered = sorted(
+        articles,
+        key=lambda a: (_source_priority(a), int(a.get("published_epoch") or 0)),
+        reverse=True,
+    )
+    selected: list[dict[str, Any]] = []
+    selected_ids: set[int] = set()
+    per_source_counts: dict[str, int] = {}
+
+    def _try_add(item: dict[str, Any]) -> bool:
+        if len(selected) >= max_articles:
+            return False
+        obj_id = id(item)
+        if obj_id in selected_ids:
+            return False
+        src = str(item.get("source") or "Unknown source")
+        src_key = canonical_source_name(src).lower()
+        cap = _source_cap_for(src, max_per_source, caps)
+        if per_source_counts.get(src_key, 0) >= cap:
+            return False
+        selected.append(item)
+        selected_ids.add(obj_id)
+        per_source_counts[src_key] = per_source_counts.get(src_key, 0) + 1
+        return True
+
+    # Phase 1: protect minority categories before global fill.
+    for cat, quota in floors.items():
+        if len(selected) >= max_articles:
+            break
+        needed = max(0, int(quota))
+        if not needed:
+            continue
+        added = 0
+        for item in ordered:
+            if added >= needed or len(selected) >= max_articles:
+                break
+            if _article_matches_category(item, cat) and _try_add(item):
+                added += 1
+
+    # Phase 2: fill remaining capacity by priority, then recency, obeying per-source caps.
+    for item in ordered:
+        if len(selected) >= max_articles:
+            break
+        _try_add(item)
+
+    overflow = [item for item in ordered if id(item) not in selected_ids]
+    selected.sort(key=lambda a: int(a.get("published_epoch") or 0), reverse=True)
+    return selected, overflow
+
+
+def run_selection_and_translation_pipeline(
+    all_articles: list[dict[str, Any]],
+    *,
+    groq_api_key: str = "",
+    poster_cache: dict[str, Any] | None = None,
+    max_articles: int = MAX_ARTICLES,
+    max_translations: int = MAX_DELTA_TRANSLATIONS,
+    max_per_source: int = DEFAULT_MAX_PER_SOURCE,
+    source_caps: dict[str, int] | None = None,
+    category_floors: dict[str, int] | None = None,
+    merged_by_id: dict[str, dict[str, Any]] | None = None,
+) -> tuple[list[dict[str, Any]], dict[str, int]]:
+    """Pre-dedup -> balanced cap/floors -> translate -> enrich -> cross-lang dedup -> backfill."""
+    pre_deduped, pre_dedup_removed = pre_deduplicate_same_language(all_articles)
+    if pre_dedup_removed:
+        logger.info("Pre-translation same-language/URL dedup removed %d duplicates", pre_dedup_removed)
+
+    selected, overflow = select_balanced_articles(
+        pre_deduped,
+        max_articles=max_articles,
+        max_per_source=max_per_source,
+        source_caps=source_caps,
+        category_floors=category_floors,
+    )
+
+    translated_count = translate_articles(
+        selected,
+        groq_api_key=groq_api_key,
+        max_translations=max_translations,
+    )
+    for art in selected:
+        for field in ("title_ar", "summary_ar"):
+            if art.get(field):
+                art[field] = sanitize_translated_text(art[field])
+
+    cache = poster_cache if poster_cache is not None else {}
+    items_needing_metadata = sorted(
+        [
+            a for a in selected
+            if not isinstance(a.get("work_info"), dict) or _needs_poster_enrichment(a.get("image"))
+        ],
+        key=lambda a: a.get("published_epoch", 0),
+        reverse=True,
+    )
+    missing_cover_assignments = resolve_official_metadata(cache, items_needing_metadata)
+    selected_by_id = {a.get("id"): a for a in selected if a.get("id")}
+    for article_id, cover_url in missing_cover_assignments.items():
+        if article_id in selected_by_id:
+            selected_by_id[article_id]["image"] = cover_url
+        if merged_by_id is not None and article_id in merged_by_id:
+            merged_by_id[article_id]["image"] = cover_url
+    if missing_cover_assignments:
+        logger.info("Enriched %d missing/placeholder posters via AniList/MAL/Jikan", len(missing_cover_assignments))
+
+    selected, final_dedup = deduplicate_articles(selected)
+    if final_dedup:
+        logger.info("Post-enrichment event dedup merged %d cross-source duplicates", final_dedup)
+
+    backfilled_count = 0
+    if final_dedup > 0 and len(selected) < max_articles and overflow:
+        caps = {k.lower(): int(v) for k, v in (HIGH_VOLUME_SOURCE_CAPS if source_caps is None else source_caps).items()}
+        existing_ids = {a.get("id") for a in selected if a.get("id")}
+        existing_urls = {canonicalize_url(a.get("url")) for a in selected if a.get("url")}
+        per_source_counts: dict[str, int] = {}
+        for art in selected:
+            src_key = canonical_source_name(str(art.get("source") or "Unknown source")).lower()
+            per_source_counts[src_key] = per_source_counts.get(src_key, 0) + 1
+        backfill: list[dict[str, Any]] = []
+        slots = max_articles - len(selected)
+        for item in overflow:
+            if len(backfill) >= slots:
+                break
+            if item.get("id") in existing_ids or canonicalize_url(item.get("url")) in existing_urls:
+                continue
+            src = str(item.get("source") or "Unknown source")
+            src_key = canonical_source_name(src).lower()
+            cap = _source_cap_for(src, max_per_source, caps)
+            if per_source_counts.get(src_key, 0) >= cap:
+                continue
+            backfill.append(item)
+            per_source_counts[src_key] = per_source_counts.get(src_key, 0) + 1
+        if backfill:
+            remaining_budget = max(0, max_translations - translated_count)
+            if remaining_budget > 0:
+                translated_count += translate_articles(
+                    backfill,
+                    groq_api_key=groq_api_key,
+                    max_translations=remaining_budget,
+                )
+            for art in backfill:
+                for field in ("title_ar", "summary_ar"):
+                    if art.get(field):
+                        art[field] = sanitize_translated_text(art[field])
+            selected.extend(backfill)
+            selected, extra_dedup = deduplicate_articles(selected)
+            final_dedup += extra_dedup
+            backfilled_count = len(backfill)
+
+    selected = sorted(selected, key=lambda a: int(a.get("published_epoch") or 0), reverse=True)[:max_articles]
+    return selected, {
+        "pre_dedup_removed": pre_dedup_removed,
+        "translated_count": translated_count,
+        "final_dedup_removed": final_dedup,
+        "backfilled_count": backfilled_count,
+    }
+
+
 def main() -> None:
     groq_api_key = os.environ.get("GROQ_API_KEY", "").strip()
     if not groq_api_key:
@@ -3435,38 +3859,15 @@ def main() -> None:
 
     all_articles = list(merged_by_id.values())
     all_articles.sort(key=lambda a: a.get("published_epoch", 0), reverse=True)
-    # Cross-source semantic dedup is deliberately deferred until work_info enrichment below.
-    sorted_articles = all_articles[:MAX_ARTICLES]
-
-    translated_count = translate_articles(
-        sorted_articles,
+    sorted_articles, pipeline_stats = run_selection_and_translation_pipeline(
+        all_articles,
         groq_api_key=groq_api_key,
+        poster_cache=poster_cache,
+        max_articles=MAX_ARTICLES,
         max_translations=MAX_DELTA_TRANSLATIONS,
+        merged_by_id=merged_by_id,
     )
-    for art in sorted_articles:
-        for field in ("title_ar", "summary_ar"):
-            if art.get(field):
-                art[field] = sanitize_translated_text(art[field])
-
-    items_needing_metadata = sorted(
-        [
-            a for a in sorted_articles
-            if not isinstance(a.get("work_info"), dict) or _needs_poster_enrichment(a.get("image"))
-        ],
-        key=lambda a: a.get("published_epoch", 0),
-        reverse=True,
-    )
-    missing_cover_assignments = resolve_official_metadata(poster_cache, items_needing_metadata)
-    for article_id, cover_url in missing_cover_assignments.items():
-        if article_id in merged_by_id:
-            merged_by_id[article_id]["image"] = cover_url
-    if missing_cover_assignments:
-        logger.info("Enriched %d missing/placeholder posters via AniList/MAL/Jikan", len(missing_cover_assignments))
-
-    sorted_articles, final_dedup = deduplicate_articles(sorted_articles)
-    sorted_articles.sort(key=lambda a: a.get("published_epoch", 0), reverse=True)
-    if final_dedup:
-        logger.info("Post-enrichment event dedup merged %d cross-source duplicates", final_dedup)
+    translated_count = pipeline_stats["translated_count"]
 
     save_poster_cache(poster_cache)
 
