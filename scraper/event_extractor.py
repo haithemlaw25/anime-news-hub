@@ -281,29 +281,56 @@ def _canonical(article_or_url: Any) -> str:
     except Exception:
         return str(url or "").split("#", 1)[0].rstrip("/")
 
-def hard_veto(candidate: dict[str, Any], anchor: dict[str, Any]) -> list[str]:
-    c, a = extract_event(candidate), extract_event(anchor)
+def _prepare_article(article: dict[str, Any]) -> dict[str, Any]:
+    """Precompute expensive regex/hash/URL fields once per article for fast dedup."""
+    event = extract_event(article)
+    summary = str(article.get("summary_original") or article.get("summary") or "")
+    title = str(article.get("title_original") or article.get("title") or "")
+    aliases = event.get("aliases") or []
+    masked_self = mask_work_title(title, aliases) if aliases else title
+    return {
+        "event": event,
+        "text_lower": _article_text(article).lower(),
+        "epoch": _epoch(article),
+        "work_ids": _work_ids(article),
+        "canonical_url": _canonical(article),
+        "simhash": _simhash(summary),
+        "title": title,
+        "aliases": aliases,
+        "self_masked_tokens": meaningful_tokens(masked_self),
+    }
+
+
+def _hard_veto_prepared(
+    candidate: dict[str, Any],
+    anchor: dict[str, Any],
+    pc: dict[str, Any],
+    pa: dict[str, Any],
+) -> list[str]:
+    c, a = pc["event"], pa["event"]
     reasons: list[str] = []
     for key in set(c["slots"]) & set(a["slots"]):
         if c["slots"][key] != a["slots"][key]:
             reasons.append("slot_conflict:" + key)
-    if _work_ids(candidate) and _work_ids(anchor) and not _same_work(candidate, anchor):
+    c_ids, a_ids = pc["work_ids"], pa["work_ids"]
+    same_work = bool(c_ids and a_ids and c_ids.intersection(a_ids))
+    if c_ids and a_ids and not same_work:
         reasons.append("work_id_conflict")
     cm, am = set(c["subject_medium"]), set(a["subject_medium"])
     bridge = "adaptation" in (set(c["event_types"]) | set(a["event_types"])) and (len(cm) > 1 or len(am) > 1)
     if cm and am and not cm.intersection(am) and not bridge:
         reasons.append("medium_conflict")
     ce, ae = set(c["event_types"]), set(a["event_types"])
+    c_ep, a_ep = pc["epoch"], pa["epoch"]
     if ce and ae and not ce.intersection(ae):
-        within_24h = bool(_epoch(candidate) and _epoch(anchor) and abs(_epoch(candidate) - _epoch(anchor)) <= 24 * 3600)
-        same_work = _same_work(candidate, anchor)
+        within_24h = bool(c_ep and a_ep and abs(c_ep - a_ep) <= 24 * 3600)
         no_slot_conflict = not any(x.startswith("slot_conflict:") for x in reasons)
         launch_bundle = ce | ae
         if not (within_24h and same_work and no_slot_conflict and launch_bundle.issubset(_COMPATIBLE_BUNDLE)):
             reasons.append("event_type_conflict")
     c_pv, a_pv = c["slots"].get("pv_num"), a["slots"].get("pv_num")
-    delta = _epoch(candidate) - _epoch(anchor)
-    c_text, a_text = _article_text(candidate).lower(), _article_text(anchor).lower()
+    delta = c_ep - a_ep
+    c_text, a_text = pc["text_lower"], pa["text_lower"]
     if (("teaser" in c["update_markers"] and "main trailer" in a_text) or
             ("teaser" in a["update_markers"] and "main trailer" in c_text)):
         reasons.append("trailer_stage_conflict")
@@ -311,13 +338,28 @@ def hard_veto(candidate: dict[str, Any], anchor: dict[str, Any]) -> list[str]:
         reasons.append("follow_up_after_12h")
     return reasons
 
-def classify_pair(candidate: dict[str, Any], anchor: dict[str, Any]) -> dict[str, Any]:
+
+def hard_veto(candidate: dict[str, Any], anchor: dict[str, Any]) -> list[str]:
+    return _hard_veto_prepared(candidate, anchor, _prepare_article(candidate), _prepare_article(anchor))
+
+
+def classify_pair(
+    candidate: dict[str, Any],
+    anchor: dict[str, Any],
+    *,
+    prepared_candidate: dict[str, Any] | None = None,
+    prepared_anchor: dict[str, Any] | None = None,
+) -> dict[str, Any]:
     """Classify a candidate against one winning anchor only; never follows secondary links."""
-    c, a = extract_event(candidate), extract_event(anchor)
-    vetoes = hard_veto(candidate, anchor)
-    delta = abs(_epoch(candidate) - _epoch(anchor)) if _epoch(candidate) and _epoch(anchor) else 0
-    same_work = _same_work(candidate, anchor)
-    same_url = bool(_canonical(candidate) and _canonical(candidate) == _canonical(anchor))
+    pc = prepared_candidate if prepared_candidate is not None else _prepare_article(candidate)
+    pa = prepared_anchor if prepared_anchor is not None else _prepare_article(anchor)
+    c, a = pc["event"], pa["event"]
+    vetoes = _hard_veto_prepared(candidate, anchor, pc, pa)
+    c_ep, a_ep = pc["epoch"], pa["epoch"]
+    delta = abs(c_ep - a_ep) if c_ep and a_ep else 0
+    c_ids, a_ids = pc["work_ids"], pa["work_ids"]
+    same_work = bool(c_ids and a_ids and c_ids.intersection(a_ids))
+    same_url = bool(pc["canonical_url"] and pc["canonical_url"] == pa["canonical_url"])
     if vetoes:
         return {"decision": "SEPARATE", "score": 0.0, "vetoes": vetoes, "masked_candidate": [], "masked_anchor": []}
     if same_url:
@@ -329,13 +371,16 @@ def classify_pair(candidate: dict[str, Any], anchor: dict[str, Any]) -> dict[str
         return {"decision": "SEPARATE", "score": 0.0, "vetoes": ["time_window"], "masked_candidate": [], "masked_anchor": []}
     if same_language and delta and delta > 48 * 3600:
         return {"decision": "SEPARATE", "score": 0.0, "vetoes": ["same_language_time_window"], "masked_candidate": [], "masked_anchor": []}
-    c_summary = str(candidate.get("summary_original") or candidate.get("summary") or "")
-    a_summary = str(anchor.get("summary_original") or anchor.get("summary") or "")
     if same_language:
-        cs, ass = _simhash(c_summary), _simhash(a_summary)
+        cs, ass = pc["simhash"], pa["simhash"]
         if cs is not None and ass is not None and _hamming(cs, ass) <= 3:
             return {"decision": "MERGE", "score": 1.0, "vetoes": [], "reason": "summary_simhash", "masked_candidate": [], "masked_anchor": []}
-    ct, at = _masked_titles(candidate, anchor)
+    if pc["aliases"] == pa["aliases"] or (not pa["aliases"] and not pc["aliases"]):
+        ct, at = pc["self_masked_tokens"], pa["self_masked_tokens"]
+    else:
+        combined_aliases = list(dict.fromkeys(pc["aliases"] + pa["aliases"]))
+        ct = meaningful_tokens(mask_work_title(pc["title"], combined_aliases))
+        at = meaningful_tokens(mask_work_title(pa["title"], combined_aliases))
     score = _composite(ct, at)
     shared_events = set(c["event_types"]) & set(a["event_types"])
     shared_slots = {

@@ -104,9 +104,12 @@ OPENROUTER_FALLBACK_MODELS: list[str] = [
 ]
 
 COOLDOWN_SECONDS = 60.0
+RATE_LIMIT_COOLDOWN_SECONDS = 600.0
 TRANSLATION_REQUEST_TIMEOUT = min(15, GROQ_BATCH_TIMEOUT)
+GEMINI_REQUEST_TIMEOUT = min(10, GROQ_BATCH_TIMEOUT)
 TRANSLATION_CONNECT_TIMEOUT = 5
 TRANSLATION_HTTP_TIMEOUT: tuple[float, float] = (TRANSLATION_CONNECT_TIMEOUT, TRANSLATION_REQUEST_TIMEOUT)
+GEMINI_HTTP_TIMEOUT: tuple[float, float] = (4.0, GEMINI_REQUEST_TIMEOUT)
 FALLBACK_REQUEST_TIMEOUT = min(10, REQUEST_TIMEOUT)
 FALLBACK_HTTP_TIMEOUT: tuple[float, float] = (4.0, FALLBACK_REQUEST_TIMEOUT)
 DISCOVERY_HTTP_TIMEOUT: tuple[float, float] = (4.0, min(10, REQUEST_TIMEOUT))
@@ -115,6 +118,7 @@ PROVIDER_PRIORITY = ("groq", "gemini")
 model_cooldowns: dict[str, float] = {}
 _provider_failures: dict[str, int] = {}
 _provider_tripped: set[str] = set()
+_discovered_providers_cache: dict[tuple[str, str], list[tuple[str, str, list[str]]]] = {}
 _cooldown_lock = threading.Lock()
 
 _ARABIC_CHAR_RE = re.compile(r"[\u0600-\u06ff]")
@@ -187,11 +191,12 @@ def record_provider_success(provider: str) -> None:
 
 
 def reset_provider_circuit_breakers() -> None:
-    """Reset per-run provider circuit breakers and model cooldowns (useful for tests)."""
+    """Reset per-run provider circuit breakers, cooldowns, and model discovery cache."""
     with _cooldown_lock:
         _provider_failures.clear()
         _provider_tripped.clear()
         model_cooldowns.clear()
+        _discovered_providers_cache.clear()
 
 
 def compute_translation_cache_key(url_or_id: str) -> str:
@@ -560,7 +565,7 @@ def _call_gemini_batch(api_key: str, model_id: str, prompt: str) -> str:
                 "responseMimeType": "application/json",
             },
         },
-        timeout=TRANSLATION_HTTP_TIMEOUT,
+        timeout=GEMINI_HTTP_TIMEOUT,
     )
     if resp.status_code == 429 or 500 <= resp.status_code < 600:
         raise requests.HTTPError(f"HTTP {resp.status_code}", response=resp)
@@ -679,7 +684,11 @@ def _translate_batch_with_failover(
                 if status in (400, 404):
                     mark_model_cooldown(provider, model_id, duration=COOLDOWN_SECONDS * 5)
                     logger.warning("Model-specific HTTP %s on %s:%s; skipping model only", status, provider, model_id)
-                elif status == 429 or (status is not None and 500 <= status < 600):
+                elif status == 429:
+                    mark_model_cooldown(provider, model_id, duration=RATE_LIMIT_COOLDOWN_SECONDS)
+                    record_provider_failure(provider)
+                    logger.warning("HTTP error on %s:%s (%s); failing over", provider, model_id, exc)
+                elif status is not None and 500 <= status < 600:
                     mark_model_cooldown(provider, model_id)
                     record_provider_failure(provider)
                     logger.warning("HTTP error on %s:%s (%s); failing over", provider, model_id, exc)
@@ -857,20 +866,27 @@ def _apply_batch_results(
 
 
 def _discover_active_providers(groq_api_key: str | None = None) -> list[tuple[str, str, list[str]]]:
-    """Discover live models once per run for each configured AI provider."""
-    providers: list[tuple[str, str, list[str]]] = []
+    """Discover live models once per run (cached across all translation phases)."""
     gemini_key = (os.environ.get("GEMINI_API_KEY") or "").strip()
     groq_key = (groq_api_key or os.environ.get("GROQ_API_KEY") or "").strip()
-    openrouter_key = (os.environ.get("OPENROUTER_API_KEY") or "").strip()
+    cache_key = (groq_key, gemini_key)
+    with _cooldown_lock:
+        cached = _discovered_providers_cache.get(cache_key)
+        if cached is not None:
+            return list(cached)
 
-    if groq_key:
+    providers: list[tuple[str, str, list[str]]] = []
+    if groq_key and not is_provider_tripped("groq"):
         models = discover_groq_models(groq_key)
         if models:
             providers.append(("groq", groq_key, models))
-    if gemini_key:
+    if gemini_key and not is_provider_tripped("gemini"):
         models = discover_gemini_models(gemini_key)
         if models:
             providers.append(("gemini", gemini_key, models))
+
+    with _cooldown_lock:
+        _discovered_providers_cache[cache_key] = list(providers)
     return providers
 
 
@@ -1135,7 +1151,10 @@ def _translate_desc_batch_with_failover(
                 if status in (400, 404):
                     mark_model_cooldown(provider, model_id, duration=COOLDOWN_SECONDS * 5)
                     logger.warning("Model-specific HTTP %s on %s:%s (desc); skipping model only", status, provider, model_id)
-                elif status == 429 or (status is not None and 500 <= status < 600):
+                elif status == 429:
+                    mark_model_cooldown(provider, model_id, duration=RATE_LIMIT_COOLDOWN_SECONDS)
+                    record_provider_failure(provider)
+                elif status is not None and 500 <= status < 600:
                     mark_model_cooldown(provider, model_id)
                     record_provider_failure(provider)
                 else:

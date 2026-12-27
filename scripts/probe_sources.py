@@ -300,7 +300,12 @@ def _format_table(rows: list[dict[str, Any]]) -> str:
     return "\n".join([header_line, sep_line, *body_lines])
 
 
-def _write_verified_manifest(rows: list[dict[str, Any]], cache_path: Path | None = None) -> Path:
+def _write_verified_manifest(
+    rows: list[dict[str, Any]],
+    cache_path: Path | None = None,
+    *,
+    include_failures: bool = False,
+) -> Path:
     target = cache_path or fetcher.DISCOVERED_FEEDS_CACHE_PATH
     now = int(time.time())
     cache = fetcher.load_discovered_feeds_cache(target)
@@ -318,7 +323,7 @@ def _write_verified_manifest(rows: list[dict[str, Any]], cache_path: Path | None
                 "expires_at": now + fetcher.DISCOVERED_FEED_FOUND_TTL_SECONDS,
                 "manual_selector_verification": False,
             }
-        else:
+        elif include_failures:
             cache["sources"][row["source"]] = {
                 "source_url": row["source_url"],
                 "status": "no_feed_discovered",

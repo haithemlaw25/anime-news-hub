@@ -39,10 +39,10 @@ except ImportError:
     )
 
 try:
-    from scraper.event_extractor import classify_pair, extract_event
+    from scraper.event_extractor import _prepare_article, classify_pair, extract_event
     from scraper.source_registry import PREFER_NATIVE_EN_COPY, source_meta
 except ImportError:
-    from event_extractor import classify_pair, extract_event
+    from event_extractor import _prepare_article, classify_pair, extract_event
     from source_registry import PREFER_NATIVE_EN_COPY, source_meta
 
 logger = logging.getLogger("anime_news_fetcher")
@@ -315,20 +315,44 @@ def deduplicate_articles(
     ranked.sort(key=_winner_key, reverse=True)
 
     anchors: list[dict[str, Any]] = []
+    prepared_anchors: list[dict[str, Any]] = []
+    anchor_indices_by_url: dict[str, list[int]] = {}
+    anchor_indices_by_work: dict[str, list[int]] = {}
     removed = 0
     for candidate in ranked:
+        pc = _prepare_article(candidate)
+        cand_url = pc["canonical_url"]
+        cand_source = str(candidate.get("source") or "").lower()
+        cand_is_anilist = cand_source.startswith("anilist")
+        cand_multi = _multi_work(candidate)
+        cand_ep = pc["epoch"]
+        cand_work_ids = pc["work_ids"]
+
+        # Candidate filtering preserves exact semantics while avoiding O(N^2) regex work on large shards.
+        if not cand_is_anilist and not cand_multi:
+            check_indices = range(len(anchors))
+        else:
+            check_indices = anchor_indices_by_url.get(cand_url, [])
+
         best_anchor: dict[str, Any] | None = None
         best_result: dict[str, Any] | None = None
         best_rank: tuple[int, float] | None = None
-        for anchor in anchors:
-            if canonicalize_url(candidate.get("url")) != canonicalize_url(anchor.get("url")):
-                candidate_source = str(candidate.get("source") or "").lower()
-                anchor_source = str(anchor.get("source") or "").lower()
-                if candidate_source.startswith("anilist") or anchor_source.startswith("anilist"):
+        for idx in check_indices:
+            anchor = anchors[idx]
+            pa = prepared_anchors[idx]
+            same_url = bool(cand_url and cand_url == pa["canonical_url"])
+            if not same_url:
+                if cand_is_anilist or str(anchor.get("source") or "").lower().startswith("anilist"):
                     continue
-                if _multi_work(candidate) or _multi_work(anchor):
+                if cand_multi or _multi_work(anchor):
                     continue
-            result = classify_pair(candidate, anchor)
+                a_ep = pa["epoch"]
+                delta = abs(cand_ep - a_ep) if cand_ep and a_ep else 0
+                if delta > 7 * 86400:
+                    continue
+                if delta > 72 * 3600 and not (cand_work_ids and cand_work_ids.intersection(pa["work_ids"])):
+                    continue
+            result = classify_pair(candidate, anchor, prepared_candidate=pc, prepared_anchor=pa)
             decision = result.get("decision")
             if decision not in ("MERGE", "LINK_RELATED"):
                 continue
@@ -337,7 +361,13 @@ def deduplicate_articles(
                 best_rank, best_anchor, best_result = rank, anchor, result
 
         if best_anchor is None or best_result is None:
+            new_idx = len(anchors)
             anchors.append(candidate)
+            prepared_anchors.append(pc)
+            if cand_url:
+                anchor_indices_by_url.setdefault(cand_url, []).append(new_idx)
+            for wid in cand_work_ids:
+                anchor_indices_by_work.setdefault(wid, []).append(new_idx)
             continue
 
         if best_result["decision"] == "MERGE":
@@ -348,7 +378,13 @@ def deduplicate_articles(
         anchor_id = str(best_anchor.get("id") or compute_article_id(str(best_anchor.get("url") or "")))
         candidate["related_story_id"] = anchor_id
         candidate["dedup_relation"] = "LINK_RELATED"
+        new_idx = len(anchors)
         anchors.append(candidate)
+        prepared_anchors.append(pc)
+        if cand_url:
+            anchor_indices_by_url.setdefault(cand_url, []).append(new_idx)
+        for wid in cand_work_ids:
+            anchor_indices_by_work.setdefault(wid, []).append(new_idx)
 
     logger.info(
         "Conservative dedup decisions: anchors=%d merged=%d related=%d",
@@ -708,12 +744,18 @@ def publish_outputs(
     all_index_records: list[tuple[tuple[int, str], dict[str, Any]]] = []
     total_shard_dedup = 0
     for month in sorted(shards.keys(), reverse=True):
+        import time as _time
+        t_month = _time.monotonic()
         month_articles = sorted(
             shards[month].values(),
             key=_parse_sort_key,
             reverse=True,
         )
         deduped_month, removed_in_month = deduplicate_articles(month_articles)
+        logger.info(
+            "Archive shard %s: %d -> %d articles (removed=%d) in %.2fs",
+            month, len(month_articles), len(deduped_month), removed_in_month, _time.monotonic() - t_month,
+        )
         if removed_in_month:
             total_shard_dedup += removed_in_month
             month_articles = sorted(deduped_month, key=_parse_sort_key, reverse=True)
