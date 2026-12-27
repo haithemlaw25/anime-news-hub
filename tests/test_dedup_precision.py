@@ -188,6 +188,55 @@ def test_mixed_promo_and_major_announcement_is_allowed():
     assert kind == "news"
 
 
+def test_reddit_flair_gate_allows_news_and_rejects_discussion_without_tier12_link(tmp_path):
+    meta = source_meta("Reddit r/Donghua")
+    approved = {
+        "source": "Reddit r/Donghua",
+        "title_original": "[News] New Donghua Trailer Announced",
+        "summary_original": "Official trailer details.",
+        "tags": ["News"],
+        "url": "https://www.reddit.com/r/Donghua/comments/123/news/",
+    }
+    allowed, _, _ = evaluate_relevance(approved, source_meta=meta, known_work=False, dropped_log_path=tmp_path / "drops.json")
+    assert allowed is True
+
+    discussion = {
+        "source": "Reddit r/Donghua",
+        "title_original": "[Discussion] Which Donghua should I watch?",
+        "summary_original": "Let's discuss recommendations.",
+        "tags": ["Discussion"],
+        "url": "https://www.reddit.com/r/Donghua/comments/124/discussion/",
+    }
+    allowed, _, reason = evaluate_relevance(
+        discussion, source_meta=meta, known_work=False, dropped_log_path=tmp_path / "drops.json",
+    )
+    assert allowed is False
+    assert reason == "reddit_denied_flair_without_tier12_link"
+
+    linked = dict(discussion)
+    linked["links"] = ["https://www.animenewsnetwork.com/news/official-donghua-announcement"]
+    allowed, _, _ = evaluate_relevance(linked, source_meta=meta, known_work=False, dropped_log_path=tmp_path / "drops.json")
+    assert allowed is True
+
+
+def test_reviews_trackers_rankings_and_merch_are_isolated_not_silently_dropped(tmp_path):
+    review = {"source": "ANN - Reviews", "title_original": "A Quiet Film Review", "url": "https://example.com/review"}
+    allowed, kind, _ = evaluate_relevance(review, source_meta=source_meta("ANN - Reviews"), known_work=False, dropped_log_path=tmp_path / "drops.json")
+    assert allowed and kind == "review"
+
+    tracker = {"source": "MangaUpdates", "title_original": "Release tracker entry", "url": "https://example.com/tracker"}
+    allowed, kind, _ = evaluate_relevance(tracker, source_meta=source_meta("MangaUpdates"), known_work=False, dropped_log_path=tmp_path / "drops.json")
+    assert allowed and kind == "tracker"
+
+    ranking = {"source": "Oricon News", "title_original": "Anime sales ranking updated", "url": "https://oricon.co.jp/example"}
+    allowed, kind, _ = evaluate_relevance(ranking, source_meta=source_meta("Oricon News"), known_work=False, dropped_log_path=tmp_path / "drops.json")
+    assert allowed and kind == "ranking"
+
+    merch = {"source": "Tokyo Otaku Mode", "title_original": "Frieren Scale Figure Pre-Order Opens", "url": "https://otakumode.com/example"}
+    allowed, kind, _ = evaluate_relevance(merch, source_meta=source_meta("Tokyo Otaku Mode"), known_work=False, dropped_log_path=tmp_path / "drops.json")
+    assert allowed and kind == "merch"
+
+
 def test_anchor_only_comparison_prevents_transitive_merge():
     a = _article(
         "Example Anime Season 2 Trailer", work_id=110, priority=100, hours_ago=10, source="Anchor A",
@@ -247,3 +296,8 @@ def test_ranked_registry_has_explicit_priorities_and_disabled_sources_stay_disab
     assert source_meta("Crunchyroll News AR")["priority"] == 93
     assert source_meta("Tapas")["enabled"] is False
     assert source_meta("TrueGaming Boards")["enabled"] is False
+    assert source_meta("Reddit r/Donghua")["enabled"] is True
+    assert source_meta("Reddit r/Donghua")["reddit"] is True
+    assert source_meta("Reddit r/LightNovels")["fetch_mode"] == "discover_rss_or_scrape"
+    assert source_meta("Anime Trending")["monitor_only"] is True
+    assert source_meta("MangaUpdates")["content_kind"] == "tracker"
