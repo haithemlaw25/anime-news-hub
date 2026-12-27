@@ -2890,6 +2890,37 @@ def _fetch_discovered_source(source: dict[str, Any]) -> list[dict[str, Any]]:
     return items
 
 
+def decode_google_news_candidates(articles: list[dict[str, Any]], max_items: int = 12) -> int:
+    """Optional bounded Google News redirect decoder; failures preserve the original RSS URL."""
+    pending = [
+        article for article in articles
+        if isinstance(article, dict)
+        and re.search(r"^https?://news\.google\.com/rss/articles/", str(article.get("url") or ""), re.I)
+        and not article.get("resolved_url")
+    ][:max(0, min(24, int(max_items)))]
+    if not pending:
+        return 0
+    try:
+        from googlenewsdecoder import new_decoderv1
+    except Exception:
+        return 0
+    decoded_count = 0
+    for article in pending:
+        try:
+            result = new_decoderv1(str(article.get("url") or ""), interval=0.1)
+            decoded = None
+            if isinstance(result, dict) and result.get("status"):
+                decoded = result.get("decoded_url") or result.get("url")
+            elif isinstance(result, str):
+                decoded = result
+            if decoded and _is_safe_http_url(str(decoded)):
+                article["resolved_url"] = canonicalize_url(str(decoded))
+                decoded_count += 1
+        except Exception as exc:
+            logger.debug("Google News redirect decode skipped: %s", type(exc).__name__)
+    return decoded_count
+
+
 def fetch_all_feeds_concurrently() -> list[dict[str, Any]]:
     raw_candidates: list[dict[str, Any]] = []
     source_counts: dict[str, int] = {}
@@ -3283,6 +3314,9 @@ def main() -> None:
 
     with _build_og_session() as og_session:
         raw_candidates = fetch_all_feeds_concurrently()
+        decoded_google_urls = decode_google_news_candidates(raw_candidates, max_items=12)
+        if decoded_google_urls:
+            logger.info("Decoded %d opaque Google News URLs for canonical matching", decoded_google_urls)
         # Drop expired (>72h) items early before near-duplicate matching and OG fetching
         raw_candidates = purge_old_articles(raw_candidates, MAX_ARTICLE_AGE_SECONDS)
 
