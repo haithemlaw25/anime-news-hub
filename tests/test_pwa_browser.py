@@ -359,12 +359,12 @@ def test_accessibility_keyboard_names_and_responsive_layout():
             "() => document.querySelectorAll('#news-grid .news-card').length > 0",
             timeout=20_000,
         )
-        content_kind_filter = page.locator("#filter-content-kind")
-        assert content_kind_filter.count() == 1
-        assert content_kind_filter.input_value() == "news"
-        assert content_kind_filter.locator("option[value='review']").count() == 1
-        content_kind_filter.select_option("all")
-        content_kind_filter.select_option("news")
+        assert page.locator('[data-sb-content-kind="review"]').count() == 1
+        assert page.locator('[data-sb-content-kind="news"]').count() == 1
+        page.evaluate("() => document.querySelector('[data-sb-content-kind=review]').click()")
+        assert "is-active" in (page.locator('[data-sb-content-kind="review"]').get_attribute("class") or "")
+        page.evaluate("() => document.querySelector('[data-sb-content-kind=news]').click()")
+        assert "is-active" in (page.locator('[data-sb-content-kind="news"]').get_attribute("class") or "")
 
         audit = page.evaluate("""() => {
           const inputs = [...document.querySelectorAll('input:not([type="hidden"]), select, textarea')]
