@@ -448,6 +448,41 @@ def test_works_db_persists_positive_alias_and_negative_cooldown(tmp_path, monkey
     assert works_db.match_title_in_text("anilist:anime", "News: Clockwork Bloom trailer") is not None
 
 
+def test_works_db_recovers_from_malformed_cache_values(tmp_path, monkeypatch):
+    from scraper import works_db
+
+    db_path = tmp_path / "works_db.json"
+    db_path.write_text(
+        json.dumps({"works": [], "aliases": "broken", "misses": None}),
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(works_db, "DB_PATH", db_path)
+    monkeypatch.setattr(works_db, "_STATE", None)
+    monkeypatch.setattr(works_db, "_ALIAS_INDEX", None)
+    monkeypatch.setattr(works_db, "_DIRTY", False)
+
+    state = works_db.load_db()
+    assert state == works_db._empty_db()
+    assert works_db.get_by_id("anilist:anime", "not-an-id") is None
+
+    works_db.put_work(
+        "anilist:anime",
+        {"work_info": {"anilist_id": 88101, "synonyms": "Single Alias"}},
+        search_title="Single Alias",
+    )
+    works_db.save_db()
+    status, cached = works_db.get_by_title("anilist:anime", "Single Alias")
+    assert status == "hit"
+    assert cached["work_info"]["anilist_id"] == 88101
+    assert "anilist:anime:s" not in works_db.load_db()["aliases"]
+
+    entry = works_db.load_db()["works"]["anilist:88101"]
+    entry["updated_at"] = "not-a-timestamp"
+    assert not works_db._is_fresh(entry)
+    entry["updated_at"] = int(time.time()) + 3600
+    assert not works_db._is_fresh(entry)
+
+
 def test_future_fictional_work_dedup_uses_work_id_and_event():
     shared = {
         "published_at": "2026-12-22T10:00:00Z", "published_epoch": 1797933600,
