@@ -2833,24 +2833,50 @@ def load_existing_articles() -> tuple[list[dict[str, Any]], dict[str, dict[str, 
 
 
 def purge_old_articles(articles: list[dict[str, Any]], max_age_seconds: int) -> list[dict[str, Any]]:
-    """Remove articles older than max_age_seconds."""
-    now_epoch = int(datetime.now(timezone.utc).timestamp())
+    """Drop stale/undated records and normalize malformed or future timestamp fields."""
+    now = datetime.now(timezone.utc)
+    now_epoch = int(now.timestamp())
     cutoff = now_epoch - max_age_seconds
     kept = []
     purged = 0
     for article in articles:
-        epoch = article.get("published_epoch") or 0
-        if not epoch and article.get("published_at"):
-            epoch, _ = parse_to_utc_epoch(str(article.get("published_at")))
-        if not epoch:
+        raw_epoch = article.get("published_epoch")
+        try:
+            epoch = int(float(raw_epoch)) if raw_epoch not in (None, "") else 0
+        except (TypeError, ValueError, OverflowError):
+            epoch = 0
+
+        raw_date = str(article.get("published_at") or "").strip()
+        normalized_date = ""
+        if raw_date:
+            parsed_epoch, normalized_date = parse_to_utc_epoch(raw_date)
+            if parsed_epoch > 0:
+                epoch = parsed_epoch
+            elif epoch <= 0:
+                epoch = 0
+
+        if epoch <= 0:
             purged += 1
             continue
+
+        if epoch > now_epoch + 300:
+            epoch = now_epoch
+            normalized_date = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+        elif not normalized_date:
+            normalized_date = datetime.fromtimestamp(epoch, tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
         if epoch < cutoff:
             purged += 1
             continue
+
+        if article.get("published_epoch") != epoch or article.get("published_at") != normalized_date:
+            article = dict(article)
+            article["published_epoch"] = epoch
+            article["published_at"] = normalized_date
         kept.append(article)
+
     if purged:
-        logger.info("Purged %d articles older than %d hours", purged, max_age_seconds // 3600)
+        logger.info("Purged %d stale or invalid-date articles (age limit %d hours)", purged, max_age_seconds // 3600)
     return kept
 
 
