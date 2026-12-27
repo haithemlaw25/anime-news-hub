@@ -2981,9 +2981,10 @@ def fetch_anilist_announcements() -> list[dict[str, Any]]:
     return articles
 
 
-DISCOVERED_FEEDS_CACHE_PATH = (
+_REPO_DISCOVERED_FEEDS_CACHE_PATH = (
     Path(__file__).resolve().parent.parent / "data" / "cache" / "discovered_feeds.json"
-)
+).resolve()
+DISCOVERED_FEEDS_CACHE_PATH = _REPO_DISCOVERED_FEEDS_CACHE_PATH
 DISCOVERED_FEED_FOUND_TTL_SECONDS = 7 * 86400
 DISCOVERED_FEED_FAILED_TTL_SECONDS = 24 * 3600
 _DISCOVERED_FEEDS_LOCK = threading.Lock()
@@ -3023,13 +3024,27 @@ def load_discovered_feeds_cache(path: Path | None = None) -> dict[str, Any]:
 
 
 def save_discovered_feeds_cache(cache: dict[str, Any], path: Path | None = None) -> None:
-    """Persist the discovered-feed manifest atomically outside public/."""
+    """Persist the discovered-feed manifest atomically outside public/.
+
+    Never persist negative ``no_feed_discovered`` entries into the git-tracked
+    repository manifest so scheduled runs cannot re-dirty CI.
+    """
     target = path or DISCOVERED_FEEDS_CACHE_PATH
     target.parent.mkdir(parents=True, exist_ok=True)
     tmp = target.with_suffix(".json.tmp")
+    raw_sources = cache.get("sources") if isinstance(cache.get("sources"), dict) else {}
+    try:
+        is_repo_manifest = target.resolve() == _REPO_DISCOVERED_FEEDS_CACHE_PATH
+    except OSError:
+        is_repo_manifest = False
+    sources = (
+        {k: v for k, v in raw_sources.items() if isinstance(v, dict) and v.get("status") == "found"}
+        if is_repo_manifest
+        else raw_sources
+    )
     payload = {
         "version": 1,
-        "sources": cache.get("sources") if isinstance(cache.get("sources"), dict) else {},
+        "sources": sources,
     }
     try:
         tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
