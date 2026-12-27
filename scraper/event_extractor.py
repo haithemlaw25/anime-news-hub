@@ -273,7 +273,10 @@ def _canonical(article_or_url: Any) -> str:
     else:
         url = article_or_url or ""
     try:
-        from scraper.publisher import canonicalize_url
+        try:
+            from scraper.publisher import canonicalize_url
+        except ImportError:
+            from publisher import canonicalize_url
         return canonicalize_url(str(url))
     except Exception:
         return str(url or "").split("#", 1)[0].rstrip("/")
