@@ -448,6 +448,9 @@ def test_works_db_persists_positive_alias_and_negative_cooldown(tmp_path, monkey
     status, cached = works_db.get_by_title("anilist:anime", "An Uncatalogued Work")
     assert status == "miss" and cached is None
     assert works_db.match_title_in_text("anilist:anime", "News: Clockwork Bloom trailer") is not None
+    cached_entry = works_db.load_db()["works"]["anilist:77001"]
+    cached_entry["updated_at"] = 1
+    assert works_db.match_title_in_text("anilist:anime", "News: Clockwork Bloom trailer") is None
 
 
 def test_works_db_recovers_from_malformed_cache_values(tmp_path, monkeypatch):
