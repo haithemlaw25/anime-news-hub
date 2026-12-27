@@ -1007,3 +1007,111 @@ def test_request_with_safe_redirects_enforces_deadline(monkeypatch):
     session = fetcher._build_session(max_retries=0)
     with __import__("pytest").raises(requests.Timeout, match="deadline"):
         fetcher._request_with_safe_redirects(session, "https://example.com/", deadline=time.monotonic() - 1.0)
+
+
+def test_dedup_merge_unions_specialty_categories_from_secondary_source():
+    now_iso = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+    now_ep = int(time.time())
+    general = {
+        "id": "gen-1",
+        "url": "https://www.animenewsnetwork.com/news/2026-12-27/solo-example/.123",
+        "source": "Anime News Network - News",
+        "priority": 96,
+        "lang": "en",
+        "category": "anime",
+        "title_original": "Crimson Tower Key Visual Revealed",
+        "summary_original": "Crimson Tower reveals a new key visual ahead of premiere.",
+        "published_at": now_iso,
+        "published_epoch": now_ep,
+        "work_info": {"anilist_id": 555001},
+    }
+    specialty = {
+        **general,
+        "id": "spec-1",
+        "url": "https://www.animenewsnetwork.com/views/korean/crimson-tower/.456",
+        "source": "ANN - K-Comics",
+        "priority": 91,
+        "category": "manhwa",
+    }
+    kept, removed = publisher.deduplicate_articles([specialty, general])
+    assert removed == 1
+    assert len(kept) == 1
+    winner = kept[0]
+    assert winner["source"] == "Anime News Network - News"
+    assert winner["category"] == "anime"
+    assert "anime" in winner["categories"] and "manhwa" in winner["categories"]
+    sharded = publisher.to_sharded_article(winner)
+    assert "manhwa" in sharded["categories"]
+    assert fetcher._article_matches_category(winner, "manhwa") is True
+
+    # Also test donghua specialty preserved under Anime Corner
+    ac_gen = {
+        **general,
+        "id": "ac-1",
+        "url": "https://animecorner.me/cloud-chronicles-trailer/",
+        "source": "Anime Corner",
+        "priority": 89,
+        "category": "anime",
+        "title_original": "Cloud Chronicles Official Trailer Released",
+        "summary_original": "Cloud Chronicles releases a new official trailer.",
+        "work_info": {"anilist_id": 555002},
+    }
+    ac_donghua = {
+        **ac_gen,
+        "id": "ac-d-1",
+        "url": "https://animecorner.me/donghua/cloud-chronicles-trailer/",
+        "source": "Anime Corner - Donghua",
+        "priority": 88,
+        "category": "donghua",
+    }
+    kept2, removed2 = publisher.deduplicate_articles([ac_donghua, ac_gen])
+    assert removed2 == 1
+    assert "donghua" in kept2[0]["categories"]
+    assert fetcher._article_matches_category(kept2[0], "donghua") is True
+
+    # Also verify general -> specialty promotion when winner category is "general".
+    generic = {**general, "id": "generic-1", "category": "general", "categories": ["general"]}
+    ln_sec = {**specialty, "id": "ln-1", "source": "LN-News", "priority": 98, "category": "light_novel"}
+    # Give generic higher priority via registered source or merge directly:
+    publisher._merge_duplicate_anchor(generic, ln_sec)
+    assert generic["category"] == "light_novel"
+    assert "light_novel" in generic["categories"]
+
+
+def test_honeys_anime_disabled_due_to_expired_tls():
+    from scraper import source_registry
+    meta = source_registry.source_meta("Honey's Anime")
+    assert meta["enabled"] is False
+    assert "Honey's Anime" not in {s["name"] for s in source_registry.enabled_verified_sources()}
+
+
+def test_mangaupdates_api_entries_are_tagged_tracker(monkeypatch):
+    class FakeResp:
+        status_code = 200
+        def json(self):
+            return {
+                "results": [{
+                    "record": {
+                        "title": "Example Manhwa Tracker Entry",
+                        "url": "https://www.mangaupdates.com/series/abc123/example",
+                        "last_updated": {"as_rfc3339": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")},
+                        "description": "Tracker test record.",
+                        "type": "Manhwa",
+                        "image": {"url": {"original": ""}},
+                        "bayesian_rating": 7.8,
+                    }
+                }]
+            }
+        def close(self):
+            pass
+
+    class FakeSession:
+        def __enter__(self): return self
+        def __exit__(self, *args): pass
+        def post(self, *args, **kwargs): return FakeResp()
+
+    monkeypatch.setattr(fetcher, "_build_session", lambda max_retries=0: FakeSession())
+    items = fetcher._fetch_mangaupdates_api({"name": "MangaUpdates", "priority": 55, "lang": "en"})
+    assert len(items) == 1
+    assert items[0]["content_kind"] == "tracker"
+    assert items[0]["category"] == "manhwa"

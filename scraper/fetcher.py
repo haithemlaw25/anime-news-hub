@@ -507,6 +507,7 @@ def _request_with_safe_redirects(
 
 HTML_HEAD_DISCOVERY_MAX_BYTES = 256 * 1024
 FEED_RECENCY_WINDOW_SECONDS = 30 * 86400
+SLOW_CADENCE_RECENCY_SECONDS = 45 * 86400
 
 
 def _read_html_head(response: requests.Response, max_bytes: int = HTML_HEAD_DISCOVERY_MAX_BYTES) -> bytes:
@@ -3252,7 +3253,7 @@ def parse_novelbrief_list(html_bytes: bytes, source_name: str = "NovelBrief", ba
             "score": None,
             "isNSFW": detect_nsfw(title, summary),
         })
-    return filter_and_bound_feed_articles(items)
+    return filter_and_bound_feed_articles(items, max_age_seconds=SLOW_CADENCE_RECENCY_SECONDS)
 
 
 def _fetch_mangaupdates_api(source: dict[str, Any]) -> list[dict[str, Any]]:
@@ -3871,9 +3872,14 @@ def _article_matches_category(article: dict[str, Any], target_category: str) -> 
     if not target:
         return False
     cat = str(article.get("category") or "").strip().lower()
-    if cat == target:
+    extra_cats = {
+        str(c).strip().lower()
+        for c in (article.get("categories") if isinstance(article.get("categories"), list) else [])
+        if c
+    }
+    if cat == target or target in extra_cats:
         return True
-    if target == "light_novel" and cat == "novel":
+    if target == "light_novel" and (cat == "novel" or "novel" in extra_cats):
         meta_cats = {
             str(c).lower()
             for c in (source_meta(str(article.get("source") or ""), str(article.get("url") or "")).get("categories") or [])
@@ -4119,7 +4125,19 @@ def main() -> None:
                 if int(item.get("priority") or 0) > int(existing.get("priority") or source_meta(existing.get("source", "")).get("priority", 50)):
                     first_seen = existing.get("first_seen_at") or existing.get("published_at")
                     preserved_image = existing.get("image")
+                    merged_cats: list[str] = []
+                    for raw_cat in (
+                        item.get("category"),
+                        *(item.get("categories") if isinstance(item.get("categories"), list) else []),
+                        existing.get("category"),
+                        *(existing.get("categories") if isinstance(existing.get("categories"), list) else []),
+                    ):
+                        cat_val = str(raw_cat or "").strip().lower()
+                        if cat_val and cat_val not in merged_cats:
+                            merged_cats.append(cat_val)
                     merged_by_id[article_id] = {**existing, **item, "first_seen_at": first_seen}
+                    if merged_cats:
+                        merged_by_id[article_id]["categories"] = merged_cats
                     if not is_valid_image_url(merged_by_id[article_id].get("image")) and is_valid_image_url(preserved_image):
                         merged_by_id[article_id]["image"] = preserved_image
                 else:

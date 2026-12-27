@@ -242,8 +242,31 @@ def _covered_record(article: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+_SPECIALTY_CATEGORIES = frozenset({"manhwa", "donghua", "light_novel", "novel", "manga"})
+
+
+def _union_categories(anchor: dict[str, Any], secondary: dict[str, Any]) -> list[str]:
+    """Preserve specialty category/medium tags across dedup merges."""
+    ordered: list[str] = []
+    seen: set[str] = set()
+    for art in (anchor, secondary):
+        for raw in (art.get("category"), *(art.get("categories") if isinstance(art.get("categories"), list) else [])):
+            val = str(raw or "").strip().lower()
+            if val and val not in seen:
+                seen.add(val)
+                ordered.append(val)
+    return ordered
+
+
 def _merge_duplicate_anchor(anchor: dict[str, Any], secondary: dict[str, Any]) -> None:
     """Keep the ranked anchor fields while preserving useful secondary metadata."""
+    merged_cats = _union_categories(anchor, secondary)
+    if merged_cats:
+        anchor["categories"] = merged_cats
+        anchor_cat = str(anchor.get("category") or "").strip().lower()
+        secondary_cat = str(secondary.get("category") or "").strip().lower()
+        if (not anchor_cat or anchor_cat == "general") and secondary_cat in _SPECIALTY_CATEGORIES:
+            anchor["category"] = secondary_cat
     covered = anchor.get("also_covered_by")
     covered_rows = list(covered) if isinstance(covered, list) else []
     for row in (secondary.get("also_covered_by") or []) if isinstance(secondary.get("also_covered_by"), list) else []:
@@ -424,6 +447,13 @@ def to_sharded_article(article: dict[str, Any]) -> dict[str, Any]:
     work_info = article.get("work_info")
     if not isinstance(work_info, dict):
         work_info = None
+    primary_category = str(article.get("category") or "general").strip().lower() or "general"
+    raw_cats = article.get("categories") if isinstance(article.get("categories"), list) else []
+    merged_cats: list[str] = []
+    for raw_cat in (primary_category, *raw_cats):
+        cat_val = str(raw_cat or "").strip().lower()
+        if cat_val and cat_val not in merged_cats:
+            merged_cats.append(cat_val)
 
     return {
         "id": article_id,
@@ -434,7 +464,8 @@ def to_sharded_article(article: dict[str, Any]) -> dict[str, Any]:
         "url": url,
         "image": article.get("image") or "",
         "source": str(article.get("source") or "").strip(),
-        "category": str(article.get("category") or "general").strip(),
+        "category": primary_category,
+        "categories": merged_cats,
         "genres": genres,
         "published_at": str(article.get("published_at") or "").strip(),
         "is_adult": is_adult,
@@ -499,6 +530,18 @@ def _merge_article(existing: dict[str, Any], incoming: dict[str, Any]) -> dict[s
                     merged["work_info"] = val
             elif "work_info" not in merged:
                 merged["work_info"] = None
+        elif key == "categories":
+            if isinstance(val, list):
+                combined_cats: list[str] = []
+                for raw_cat in (
+                    merged.get("category"),
+                    *(merged.get("categories") if isinstance(merged.get("categories"), list) else []),
+                    *val,
+                ):
+                    cat_val = str(raw_cat or "").strip().lower()
+                    if cat_val and cat_val not in combined_cats:
+                        combined_cats.append(cat_val)
+                merged["categories"] = combined_cats
         elif val not in (None, "", []):
             merged[key] = val
     return merged

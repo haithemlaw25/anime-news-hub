@@ -40,7 +40,8 @@ SOURCE_REGISTRY: list[dict[str, Any]] = [
     {"name":"Otaku USA Magazine","priority":68,"lang":"en","content_kind":"news","categories":["anime","manga"],"fetch_mode":"discover_rss_or_scrape","url":"https://otakuusamagazine.com","enabled":True},
     {"name":"IGN Middle East","priority":67,"lang":"ar","content_kind":"news","categories":["anime"],"fetch_mode":"discover_rss_or_scrape","url":"https://me.ign.com/ar/anime-2","enabled":True},
     {"name":"Animehunch","priority":66,"lang":"en","content_kind":"news","categories":["anime","manga"],"fetch_mode":"verified_rss","rss_url":"https://animehunch.com/feed","enabled":True},
-    {"name":"Honey's Anime","priority":63,"lang":"en","content_kind":"news","categories":["anime"],"fetch_mode":"verified_rss","rss_url":"https://honeysanime.com/feed","enabled":True},
+    # Honey's Anime disabled temporarily: ssl_expired as of Dec 2026 (do not bypass TLS verification).
+    {"name":"Honey's Anime","priority":63,"lang":"en","content_kind":"news","categories":["anime"],"fetch_mode":"verified_rss","rss_url":"https://honeysanime.com/feed","enabled":False},
     {"name":"Reddit r/Donghua","priority":62,"lang":"en","content_kind":"news","categories":["donghua"],"fetch_mode":"discover_rss_or_scrape","url":"https://www.reddit.com/r/Donghua","enabled":True,"reddit":True},
     {"name":"Reddit r/LightNovels","priority":61,"lang":"en","content_kind":"news","categories":["light_novel"],"fetch_mode":"discover_rss_or_scrape","url":"https://www.reddit.com/r/LightNovels","enabled":True,"reddit":True},
     {"name":"Anime Trending","priority":58,"lang":"en","content_kind":"news","categories":["anime"],"fetch_mode":"discover_rss_or_scrape","url":"https://www.animetrending.com","enabled":True,"monitor_only":True},
