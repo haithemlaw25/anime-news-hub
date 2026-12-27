@@ -120,7 +120,11 @@ def test_publisher_deduplicates_and_keeps_higher_quality_story():
     }
     kept, removed = publisher.deduplicate_articles([base, enriched], threshold=0.8)
     assert removed == 1
-    assert kept == [enriched]
+    assert len(kept) == 1
+    assert kept[0]["image"] == enriched["image"]
+    assert kept[0]["summary"] == enriched["summary"]
+    assert kept[0]["priority"] == 100
+    assert kept[0]["also_covered_by"]
 
 
 def test_publisher_shard_schema_is_stable_and_normalizes_optional_fields():
@@ -146,7 +150,8 @@ def test_publisher_shard_schema_is_stable_and_normalizes_optional_fields():
     index = publisher.to_index_record(article, "2026-12")
     assert index["month"] == "2026-12"
     assert set(index) == {
-        "id", "title", "title_ar", "category", "genres", "month", "published_at"
+        "id", "title", "title_ar", "category", "genres", "month", "published_at",
+        "content_kind", "related_story_id",
     }
 
 
