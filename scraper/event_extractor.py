@@ -267,10 +267,14 @@ def _epoch(article: dict[str, Any]) -> int:
     except (TypeError, ValueError, OverflowError):
         return 0
 
-def _canonical(url: str) -> str:
+def _canonical(article_or_url: Any) -> str:
+    if isinstance(article_or_url, dict):
+        url = article_or_url.get("resolved_url") or article_or_url.get("url") or ""
+    else:
+        url = article_or_url or ""
     try:
         from scraper.publisher import canonicalize_url
-        return canonicalize_url(str(article.get("resolved_url") or url))
+        return canonicalize_url(str(url))
     except Exception:
         return str(url or "").split("#", 1)[0].rstrip("/")
 
@@ -310,7 +314,7 @@ def classify_pair(candidate: dict[str, Any], anchor: dict[str, Any]) -> dict[str
     vetoes = hard_veto(candidate, anchor)
     delta = abs(_epoch(candidate) - _epoch(anchor)) if _epoch(candidate) and _epoch(anchor) else 0
     same_work = _same_work(candidate, anchor)
-    same_url = bool(_canonical(candidate.get("url", "")) and _canonical(candidate.get("url", "")) == _canonical(anchor.get("url", "")))
+    same_url = bool(_canonical(candidate) and _canonical(candidate) == _canonical(anchor))
     if vetoes:
         return {"decision": "SEPARATE", "score": 0.0, "vetoes": vetoes, "masked_candidate": [], "masked_anchor": []}
     if same_url:
