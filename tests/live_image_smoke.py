@@ -1,15 +1,19 @@
 """Read-only live probe of a small sample of published image URLs."""
 
 import json
+import sys
 from pathlib import Path
 from urllib.parse import urlparse
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 
 from scraper.fetcher import is_valid_image_url, verify_image_url
 
 
 def main() -> None:
     payload = json.loads(
-        (Path(__file__).resolve().parents[1] / "public" / "data" / "latest.json").read_text(encoding="utf-8")
+        (ROOT / "public" / "data" / "latest.json").read_text(encoding="utf-8")
     )
     candidates = []
     seen = set()
