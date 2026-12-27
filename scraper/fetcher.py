@@ -114,11 +114,17 @@ def _record_source_health(
     status: str,
     item_count: int = 0,
     detail: str | None = None,
+    latency_ms: int | None = None,
 ) -> None:
-    """Record the latest source outcome for an accurate per-run reliability report."""
+    """Record source rank, latency, content type and per-run reliability outcome."""
+    meta = source_meta(source_name)
     record = {
         "status": status,
         "items": max(0, int(item_count)),
+        "priority": int(meta.get("priority", 50)),
+        "lang": str(meta.get("lang") or "en"),
+        "content_kind": str(meta.get("content_kind") or "news"),
+        "latency_ms": max(0, int(latency_ms)) if latency_ms is not None else None,
         "detail": str(detail or "")[:240],
     }
     with _SOURCE_HEALTH_LOCK:
@@ -2688,13 +2694,16 @@ def fetch_rss_source(
     fallback_url: str | None = None,
     category: str = "anime",
 ) -> list[dict[str, Any]]:
+    started_at = time.monotonic()
+    def elapsed_ms() -> int:
+        return int((time.monotonic() - started_at) * 1000)
     with _build_session() as session:
         primary_error = ""
         primary_status = "failed"
         try:
             articles = _parse_rss_url(session, feed_url, source_name, category)
             if articles:
-                _record_source_health(source_name, "ok", len(articles), "primary")
+                _record_source_health(source_name, "ok", len(articles), "primary", elapsed_ms())
                 logger.info("Source [%s]: fetched %d items", source_name, len(articles))
                 return articles
             primary_status = "empty"
@@ -2708,17 +2717,17 @@ def fetch_rss_source(
             try:
                 articles = _parse_rss_url(session, fallback_url, source_name, category)
                 if articles:
-                    _record_source_health(source_name, "fallback_ok", len(articles), primary_error)
+                    _record_source_health(source_name, "fallback_ok", len(articles), primary_error, elapsed_ms())
                     logger.info("Source [%s] (fallback): fetched %d items", source_name, len(articles))
                     return articles
-                _record_source_health(source_name, "empty", 0, f"Primary: {primary_error}; fallback returned 0 valid entries")
+                _record_source_health(source_name, "empty", 0, f"Primary: {primary_error}; fallback returned 0 valid entries", elapsed_ms())
                 logger.warning("Fallback returned 0 valid entries for %s (%s)", source_name, fallback_url)
             except Exception as fb_exc:
                 detail = f"Primary: {primary_error}; fallback: {type(fb_exc).__name__}: {fb_exc}"
-                _record_source_health(source_name, "failed", 0, detail)
+                _record_source_health(source_name, "failed", 0, detail, elapsed_ms())
                 logger.warning("Fallback failed for %s (%s): %s", source_name, fallback_url, fb_exc)
         else:
-            _record_source_health(source_name, primary_status, 0, primary_error)
+            _record_source_health(source_name, primary_status, 0, primary_error, elapsed_ms())
     return []
 
 
@@ -2955,6 +2964,17 @@ def fetch_all_feeds_concurrently() -> list[dict[str, Any]]:
                 logger.warning("Worker error/timeout for %s: %s (skipping gracefully)", source_name, exc)
 
     total_sources = len(futures)
+    with _SOURCE_HEALTH_LOCK:
+        health_snapshot = dict(_SOURCE_HEALTH)
+    for source_name, health in sorted(
+        health_snapshot.items(),
+        key=lambda pair: (-int(pair[1].get("priority", 0)), pair[0].lower()),
+    ):
+        logger.info(
+            "SOURCE_HEALTH name=%s priority=%s status=%s latency_ms=%s items=%s lang=%s kind=%s detail=%s",
+            source_name, health.get("priority"), health.get("status"), health.get("latency_ms"),
+            health.get("items"), health.get("lang"), health.get("content_kind"), health.get("detail"),
+        )
     logger.info(
         "Per-source fetched summary (%d total items across %d active sources): %s",
         len(raw_candidates), len(source_counts),
