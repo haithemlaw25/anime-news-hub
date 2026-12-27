@@ -311,6 +311,40 @@ def test_image_validation_cover_priority_og_fallback_and_translation_sanitizer(m
     assert attempts == ["https://publisher.example/dead"]
 
 
+def test_remote_image_probe_requires_raster_signature_and_caches_results(monkeypatch):
+    assert fetcher._has_raster_image_signature(b"\x89PNG\r\n\x1a\n" + b"0" * 24)
+    assert fetcher._has_raster_image_signature(b"\xff\xd8\xff" + b"0" * 29)
+    assert fetcher._has_raster_image_signature(b"RIFF" + b"0" * 4 + b"WEBP" + b"0" * 20)
+    assert not fetcher._has_raster_image_signature(b"<html>not an image</html>")
+
+    good = "https://cdn.example.test/good.png"
+    broken = "https://cdn.example.test/broken.png"
+    checked_urls = []
+
+    def fake_verify(url):
+        checked_urls.append(url)
+        return url == good
+
+    monkeypatch.setattr(fetcher, "verify_image_url", fake_verify)
+    articles = [
+        {"id": "good", "category": "anime", "image": good},
+        {"id": "broken", "category": "anime", "image": broken},
+    ]
+    cache = {}
+    checked, failed, deferred = fetcher.verify_article_images(articles, cache, max_requests=5)
+
+    assert (checked, failed, deferred) == (2, 1, 0)
+    assert articles[0]["image"] == good
+    assert articles[1]["image"] == fetcher.CATEGORY_PLACEHOLDERS["anime"]
+    assert set(checked_urls) == {good, broken}
+
+    cached_broken = [{"id": "broken-again", "category": "anime", "image": broken}]
+    checked, failed, deferred = fetcher.verify_article_images(cached_broken, cache, max_requests=5)
+    assert (checked, failed, deferred) == (0, 1, 0)
+    assert cached_broken[0]["image"] == fetcher.CATEGORY_PLACEHOLDERS["anime"]
+    assert len(checked_urls) == 2
+
+
 def test_works_db_persists_positive_alias_and_negative_cooldown(tmp_path, monkeypatch):
     from scraper import works_db
     monkeypatch.setattr(works_db, "DB_PATH", tmp_path / "works_db.json")
