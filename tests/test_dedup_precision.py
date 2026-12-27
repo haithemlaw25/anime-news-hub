@@ -110,6 +110,28 @@ def test_true_japanese_english_duplicate_merges_to_higher_priority():
     assert any(x["source"] == "Anime News Network - News" for x in kept[0]["also_covered_by"])
 
 
+def test_crunchyroll_tie_keeps_earlier_primary_and_official_arabic_fields():
+    en = _article(
+        "Example Series Season 2 Anime Adaptation Announced",
+        work_id=109, priority=93, hours_ago=12, source="Crunchyroll News EN",
+    )
+    en["title_ar"] = "إعلان اقتباس الموسم الثاني من السلسلة"
+    en["summary_ar"] = "ملخص مترجم آلياً"
+    ar = _article(
+        "Example Series Season 2 Anime Adaptation Announced",
+        work_id=109, priority=93, hours_ago=4, source="Crunchyroll News AR", lang="ar",
+    )
+    ar["title_ar"] = "كرانشي رول: الإعلان العربي الرسمي عن الموسم الثاني"
+    ar["summary_ar"] = "النص العربي الأصلي من كرانشي رول"
+    kept, removed = publisher.deduplicate_articles([ar, en])
+    assert removed == 1
+    assert len(kept) == 1
+    assert kept[0]["source"] == "Crunchyroll News EN"
+    assert kept[0]["title_ar"] == ar["title_ar"]
+    assert kept[0]["summary_ar"] == ar["summary_ar"]
+    assert any(x["source"] == "Crunchyroll News AR" for x in kept[0]["also_covered_by"])
+
+
 def test_compatible_launch_bundle_with_same_work_and_year_can_merge():
     a = _article(
         "Example Anime Releases New Trailer and Reveals Summer 2027 Premiere",
