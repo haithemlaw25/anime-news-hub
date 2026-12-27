@@ -590,9 +590,9 @@ def fetch_og_image(session: requests.Session, article_url: str) -> str | None:
 
 def _has_raster_image_signature(content: bytes) -> bool:
     """Check common raster image signatures without downloading the whole image."""
-    if content.startswith(b"\\x89PNG\\r\\n\\x1a\\n"):
+    if content.startswith(b"\x89PNG\r\n\x1a\n"):
         return True
-    if content.startswith(b"\\xff\\xd8\\xff"):
+    if content.startswith(b"\xff\xd8\xff"):
         return True
     if content[:6] in (b"GIF87a", b"GIF89a"):
         return True
@@ -661,7 +661,11 @@ def verify_article_images(
 
         key = hashlib.sha256(image_url.encode("utf-8")).hexdigest()
         cached = entries.get(key)
-        if isinstance(cached, dict) and int(cached.get("expires_at") or 0) > now:
+        try:
+            cache_expires = int(cached.get("expires_at") or 0) if isinstance(cached, dict) else 0
+        except (TypeError, ValueError, OverflowError):
+            cache_expires = 0
+        if isinstance(cached, dict) and cache_expires > now:
             if cached.get("ok") is False:
                 article["image"] = CATEGORY_PLACEHOLDERS.get(article.get("category"), CATEGORY_PLACEHOLDERS["anime"])
                 failed += 1
@@ -699,7 +703,9 @@ def verify_article_images(
     if len(entries) > 5000:
         entries = {
             key: value for key, value in entries.items()
-            if isinstance(value, dict) and int(value.get("expires_at") or 0) > now
+            if isinstance(value, dict)
+            and str(value.get("expires_at") or "").isdigit()
+            and int(value.get("expires_at") or 0) > now
         }
         cache["image_validation_cache"] = entries
 
