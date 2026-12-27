@@ -1,5 +1,7 @@
 """Deterministic unit tests for scraper parsing, classification, and publishing."""
 
+import json
+import time
 from datetime import datetime, timezone
 
 from scraper import fetcher
