@@ -2652,6 +2652,7 @@ def parse_rss_content(
     if parsed.bozo and not parsed.entries:
         raise ValueError(f"Malformed RSS feed: {parsed.bozo_exception}")
 
+    quarantined_counts: dict[str, int] = {}
     for entry in parsed.entries:
         url = (entry.get("link") or "").strip()
         title_original = clean_text(entry.get("title") or "")
@@ -2695,7 +2696,8 @@ def parse_rss_content(
         }
         allowed, content_kind, relevance_reason = evaluate_relevance(relevance_article, source_meta=meta)
         if not allowed:
-            logger.info("Quarantined item from %s: %s", source_name, relevance_reason)
+            quarantined_counts[relevance_reason] = quarantined_counts.get(relevance_reason, 0) + 1
+            logger.debug("Quarantined item from %s: %s", source_name, relevance_reason)
             continue
 
         published_epoch, published_at = parse_to_utc_epoch(
@@ -2739,6 +2741,14 @@ def parse_rss_content(
             "score": None,
             "isNSFW": is_nsfw,
         })
+    if quarantined_counts:
+        summary = ", ".join(f"{reason}={count}" for reason, count in sorted(quarantined_counts.items()))
+        logger.info(
+            "Quarantined %d item(s) from %s (%s)",
+            sum(quarantined_counts.values()),
+            source_name,
+            summary,
+        )
     return articles
 
 
@@ -3374,6 +3384,7 @@ def _fetch_discovered_source(source: dict[str, Any]) -> list[dict[str, Any]]:
     category = next(iter(source.get("categories") or ["anime"]), "anime")
     items = fetch_rss_source(feed_url, name, None, category)
     if name == "Anime Corner - Donghua" and items:
+        raw_count = len(items)
         items = [
             it for it in items
             if any(
@@ -3381,6 +3392,10 @@ def _fetch_discovered_source(source: dict[str, Any]) -> list[dict[str, Any]]:
                 for kw in DONGHUA_KEYWORDS
             )
         ]
+        if not items:
+            _record_source_health(name, "empty", 0, f"Filtered {raw_count} feed items; 0 matched Donghua keywords")
+        else:
+            _record_source_health(name, "ok", len(items), f"Matched {len(items)}/{raw_count} Donghua items")
     items = filter_and_bound_feed_articles(items)
     for item in items:
         item["priority"] = int(source.get("priority", item.get("priority", 50)))
@@ -4300,7 +4315,10 @@ def main() -> None:
         "Image verification: %d checked, %d replaced, %d deferred by per-run caps.",
         image_checked, image_failed, image_deferred,
     )
+    t_stage = time.monotonic()
+    logger.info("Post-verification stage: saving metadata cache...")
     save_metadata_cache(metadata_state)
+    logger.info("Post-verification stage: metadata cache saved in %.2fs", time.monotonic() - t_stage)
     for art in sorted_articles:
         if not is_valid_image_url(art.get("image")):
             art["image"] = CATEGORY_PLACEHOLDERS.get(art.get("category"), CATEGORY_PLACEHOLDERS["anime"])
@@ -4311,10 +4329,13 @@ def main() -> None:
     archive_seed = list(raw_legacy_articles) + list(sorted_articles)
     sorted_articles = purge_old_articles(sorted_articles, MAX_ARTICLE_AGE_SECONDS)
 
+    t_pub = time.monotonic()
+    logger.info("Post-verification stage: publishing outputs (active=%d, archive_seed=%d)...", len(sorted_articles), len(archive_seed))
     stats = publish_outputs(
         sorted_articles,
         legacy_seed_articles=archive_seed,
     )
+    logger.info("Post-verification stage: publish_outputs completed in %.2fs", time.monotonic() - t_pub)
 
     top_24 = sorted_articles[:24]
     arabic_top_24 = sum(

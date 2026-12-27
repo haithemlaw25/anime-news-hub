@@ -80,11 +80,12 @@ def source_meta(name: str, url: str = "") -> dict[str, Any]:
     for item in SOURCE_REGISTRY:
         if item["name"].lower() == canonical:
             return dict(item)
-    host = str(url or "").lower()
-    for item in SOURCE_REGISTRY:
-        item_url = str(item.get("rss_url") or item.get("url") or "").lower()
-        if item_url and (item_url in host or host in item_url):
-            return dict(item)
+    host = str(url or "").strip().lower()
+    if host:
+        for item in SOURCE_REGISTRY:
+            item_url = str(item.get("rss_url") or item.get("url") or "").strip().lower()
+            if item_url and (item_url in host or host in item_url):
+                return dict(item)
     return {"name": name or "Unknown source", "priority": 50, "lang": "en", "content_kind": "news", "categories": [], "fetch_mode": "legacy", "enabled": True}
 
 def enabled_discovery_sources() -> list[dict[str, Any]]:

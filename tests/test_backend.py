@@ -1171,3 +1171,76 @@ assert callable(relevance_filter.evaluate_relevance)
         timeout=30,
     )
     assert res_rf.returncode == 0, f"stdout={res_rf.stdout}\nstderr={res_rf.stderr}"
+
+
+def test_source_meta_empty_url_does_not_match_comic_natalie():
+    from scraper import source_registry
+    meta = source_registry.source_meta("Tapas News", "")
+    assert meta["name"] == "Tapas News"
+    assert meta["priority"] == 50
+    assert meta["fetch_mode"] == "legacy"
+    meta2 = source_registry.source_meta("Manga Bookshelf")
+    assert meta2["name"] == "Manga Bookshelf"
+    assert meta2["priority"] == 50
+
+
+def test_translator_reuses_discovered_providers_and_long_429_cooldown(monkeypatch):
+    from scraper import translator
+
+    translator.reset_provider_circuit_breakers()
+    groq_calls = []
+    gemini_calls = []
+    monkeypatch.setenv("GEMINI_API_KEY", "test-gemini-key")
+    monkeypatch.setattr(translator, "discover_groq_models", lambda k: groq_calls.append(k) or ["qwen/qwen3-32b"])
+    monkeypatch.setattr(translator, "discover_gemini_models", lambda k: gemini_calls.append(k) or ["gemini-2.5-flash"])
+
+    p1 = translator._discover_active_providers(groq_api_key="test-groq-key")
+    p2 = translator._discover_active_providers(groq_api_key="test-groq-key")
+    assert p1 == p2
+    assert len(groq_calls) == 1
+    assert len(gemini_calls) == 1
+
+    translator.mark_model_cooldown("groq", "qwen/qwen3-32b", duration=translator.RATE_LIMIT_COOLDOWN_SECONDS)
+    assert translator.RATE_LIMIT_COOLDOWN_SECONDS >= 300.0
+    assert translator.is_model_in_cooldown("groq", "qwen/qwen3-32b") is True
+    translator.reset_provider_circuit_breakers()
+
+
+def test_discovered_feeds_manifest_in_repo_has_no_negative_cache_entries():
+    from pathlib import Path
+    manifest = Path(__file__).resolve().parent.parent / "data" / "cache" / "discovered_feeds.json"
+    if manifest.exists():
+        data = json.loads(manifest.read_text(encoding="utf-8"))
+        negatives = [k for k, v in (data.get("sources") or {}).items() if v.get("status") != "found"]
+        assert negatives == [], f"Found committed negative cache entries: {negatives}"
+
+
+def test_quarantine_logging_summarizes_per_source():
+    import logging
+
+    records = []
+
+    class _Capture(logging.Handler):
+        def emit(self, record):
+            records.append(record)
+
+    target_logger = logging.getLogger("anime_news_fetcher")
+    handler = _Capture(level=logging.INFO)
+    target_logger.addHandler(handler)
+    old_level = target_logger.level
+    target_logger.setLevel(logging.INFO)
+    try:
+        now_iso = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+        items = "\n".join(
+            f"<item><title>Office Chair #{i}</title><link>https://prtimes.jp/p/{i}</link><description>Furniture.</description><pubDate>{now_iso}</pubDate></item>"
+            for i in range(10)
+        )
+        xml = f'<?xml version="1.0"?><rss version="2.0"><channel><title>PR</title>{items}</channel></rss>'.encode("utf-8")
+        parsed = fetcher.parse_rss_content(xml, "PR Times", "anime")
+    finally:
+        target_logger.removeHandler(handler)
+        target_logger.setLevel(old_level)
+    assert parsed == []
+    info_msgs = [r.getMessage() for r in records if r.levelno == logging.INFO and "Quarantined" in r.getMessage()]
+    assert len(info_msgs) == 1
+    assert "Quarantined 10 item(s) from PR Times" in info_msgs[0]
