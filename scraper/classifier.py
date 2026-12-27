@@ -7,8 +7,11 @@ try:
     from scraper.config import (
         ANILIST_GENRE_MAP,
         ANIME_KEYWORDS,
+        CANONICAL_DEMOGRAPHICS,
         CANONICAL_GENRES,
         CATEGORIES,
+        DEMOGRAPHIC_KEYWORDS,
+        DEMOGRAPHIC_MAP,
         DONGHUA_KEYWORDS,
         GENRE_KEYWORDS,
         MANGA_KEYWORDS,
@@ -22,8 +25,11 @@ except ImportError:
     from config import (
         ANILIST_GENRE_MAP,
         ANIME_KEYWORDS,
+        CANONICAL_DEMOGRAPHICS,
         CANONICAL_GENRES,
         CATEGORIES,
+        DEMOGRAPHIC_KEYWORDS,
+        DEMOGRAPHIC_MAP,
         DONGHUA_KEYWORDS,
         GENRE_KEYWORDS,
         MANGA_KEYWORDS,
@@ -183,5 +189,41 @@ def extract_genres(
 
     if not selected:
         _add_genre(_CATEGORY_DEFAULT_GENRE.get(category, "Drama"))
+
+    return selected
+
+
+def extract_demographics(
+    title: str,
+    summary: str,
+    raw_demographics: Iterable[str] | None = None,
+    tags: Iterable[str] | None = None,
+) -> list[str]:
+    """Extract canonical demographics (Shounen, Shoujo, Seinen, Josei) from metadata and conservative keywords."""
+    selected: list[str] = []
+    seen: set[str] = set()
+
+    def _add_demo(demo: str) -> None:
+        if demo in CANONICAL_DEMOGRAPHICS and demo not in seen:
+            seen.add(demo)
+            selected.append(demo)
+
+    for source in (raw_demographics, tags):
+        if not source:
+            continue
+        for raw_val in source:
+            mapped = DEMOGRAPHIC_MAP.get(str(raw_val).strip().lower())
+            if mapped:
+                _add_demo(mapped)
+
+    if title or summary or tags:
+        tag_text = " ".join(str(t) for t in tags) if tags else ""
+        combined = f"{title} {summary} {tag_text}".lower()
+        for demo in CANONICAL_DEMOGRAPHICS:
+            if demo in seen:
+                continue
+            keywords = DEMOGRAPHIC_KEYWORDS.get(demo, ())
+            if any(_keyword_matches(kw, combined) for kw in keywords):
+                _add_demo(demo)
 
     return selected

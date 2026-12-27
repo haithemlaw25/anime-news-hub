@@ -59,7 +59,53 @@ CANONICAL_GENRES: tuple[str, ...] = (
     "Psychological",
     "Sports",
     "Isekai",
+    "Mahou Shoujo",
+    "Mecha",
+    "Music",
+    "Thriller",
 )
+
+CANONICAL_DEMOGRAPHICS: tuple[str, ...] = (
+    "Shounen",
+    "Shoujo",
+    "Seinen",
+    "Josei",
+)
+
+DEMOGRAPHIC_MAP: dict[str, str] = {
+    "shounen": "Shounen",
+    "shonen": "Shounen",
+    "shoujo": "Shoujo",
+    "shojo": "Shoujo",
+    "seinen": "Seinen",
+    "josei": "Josei",
+}
+
+DEMOGRAPHIC_KEYWORDS: dict[str, tuple[str, ...]] = {
+    "Shounen": (
+        "shounen", "shonen", "shonen jump", "weekly shonen", "black clover",
+        "blue box", "kagurabachi", "sakamoto days", "dandadan", "jujutsu kaisen",
+        "demon slayer", "my hero academia", "chainsaw man", "one piece",
+        "bleach", "naruto", "dragon ball", "hunter x hunter", "dr. stone",
+        "شونين",
+    ),
+    "Shoujo": (
+        "shoujo", "shojo", "fruits basket", "kimi ni todoke", "skip beat",
+        "cardcaptor sakura", "sailor moon", "ouran high school",
+        "شوجو",
+    ),
+    "Seinen": (
+        "seinen", "berserk", "vinland saga", "vagabond", "kingdom",
+        "dorohedoro", "golden kamuy", "made in abyss", "kaguya-sama",
+        "oshi no ko", "tokyo ghoul", "bocchi the rock", "frieren",
+        "سينين",
+    ),
+    "Josei": (
+        "josei", "chihayafuru", "nodame cantabile", "paradise kiss",
+        "honey and clover", "kuragehime", "princess jellyfish",
+        "جوسي",
+    ),
+}
 
 ANILIST_GENRE_MAP: dict[str, str] = {
     "action": "Action",
@@ -69,17 +115,18 @@ ANILIST_GENRE_MAP: dict[str, str] = {
     "drama": "Drama",
     "adventure": "Adventure",
     "sci-fi": "Sci-Fi",
-    "mecha": "Sci-Fi",
+    "mecha": "Mecha",
     "comedy": "Comedy",
     "horror": "Horror",
     "slice of life": "Slice of Life",
     "supernatural": "Supernatural",
     "psychological": "Psychological",
-    "thriller": "Psychological",
+    "thriller": "Thriller",
     "sports": "Sports",
     "isekai": "Isekai",
-    "mahou shoujo": "Fantasy",
-    "music": "Slice of Life",
+    "mahou shoujo": "Mahou Shoujo",
+    "magical girl": "Mahou Shoujo",
+    "music": "Music",
 }
 
 GENRE_KEYWORDS: dict[str, tuple[str, ...]] = {
@@ -156,6 +203,27 @@ GENRE_KEYWORDS: dict[str, tuple[str, ...]] = {
         "transported to another world", "villainess", "overpowered", "cheat skill",
         "slime", "mushoku", "konosuba", "overlord", "solo leveling",
         "إيسيكاي", "عالم آخر", "تجسيد", "تناسخ",
+    ),
+    "Mahou Shoujo": (
+        "mahou shoujo", "magical girl", "magical girls", "precure", "pretty cure",
+        "sailor moon", "madoka magica", "cardcaptor sakura",
+        "فتيات سحريات", "فتاة سحرية",
+    ),
+    "Mecha": (
+        "mecha", "gundam", "mobile suit", "evangelion", "code geass",
+        "macross", "gurren lagann", "giant robot",
+        "ميكا",
+    ),
+    "Music": (
+        "music video", "music project", "anime music", "theme song",
+        "opening theme", "ending theme", "soundtrack", "original soundtrack",
+        "ost", "tribute album", "concert", "idol group",
+        "موسيقى", "أغنية الشارة", "مقطع موسيقي",
+    ),
+    "Thriller": (
+        "thriller", "psychological thriller", "survival game", "mind game",
+        "suspense", "cat-and-mouse",
+        "إثارة", "تشويق",
     ),
 }
 

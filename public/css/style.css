@@ -2467,6 +2467,10 @@ html[dir="ltr"] .otaku-sidebar {
   color: var(--text-primary);
 }
 
+.otaku-sub-link.is-empty {
+  opacity: 0.52;
+}
+
 .otaku-sub-count {
   font-size: 0.75rem;
   color: var(--text-muted);

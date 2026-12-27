@@ -1215,6 +1215,60 @@ def test_discovered_feeds_manifest_in_repo_has_no_negative_cache_entries():
         assert negatives == [], f"Found committed negative cache entries: {negatives}"
 
 
+def test_genre_and_demographic_extraction_and_feed_preservation():
+    from scraper.classifier import extract_demographics, extract_genres
+    from scraper import publisher
+
+    # The 4 previously collapsed AniList genres must now stay distinct (and come first)
+    assert extract_genres("New Mecha Series", "Mobile Suit Gundam trailer", anilist_genres=["Mecha"])[0] == "Mecha"
+    assert extract_genres("Magic Show", "Magical girl returns", anilist_genres=["Mahou Shoujo"])[0] == "Mahou Shoujo"
+    assert extract_genres("Album News", "Opening theme song revealed", anilist_genres=["Music"])[0] == "Music"
+    assert extract_genres("Dark Show", "Psychological thriller survival game", anilist_genres=["Thriller"])[0] == "Thriller"
+
+    # Conservative keyword fallbacks work without AniList metadata
+    assert "Mecha" in extract_genres("Mobile Suit Gundam RG XARX-ZERO Premieres April 2027", "")
+    assert "Music" in extract_genres('Voice Actor Hina Aoki Drops New Music Video "Arena A5"', "")
+    assert "Mahou Shoujo" in extract_genres("New Precure magical girl anime announced", "")
+    assert "Thriller" in extract_genres("New psychological thriller survival game anime", "")
+
+    # Demographics extraction from tags/synonyms and works
+    assert "Shounen" in extract_demographics("Black Clover Final Season Announced", "")
+    assert "Shounen" in extract_demographics("Blue Box Anime Gets 3rd Season", "")
+    assert "Shounen" in extract_demographics("New series", "", raw_demographics=["Shonen"])
+    assert "Shoujo" in extract_demographics("New series", "", raw_demographics=["Shojo"])
+    assert "Seinen" in extract_demographics("Vagabond Manga Return", "")
+    assert "Josei" in extract_demographics("Chihayafuru Finale", "")
+
+    # publisher.to_sharded_article preserves compact demographics from article or work_info
+    art = {
+        "url": "https://example.test/gundam-demo",
+        "title": "Mobile Suit Gundam RG XARX-ZERO",
+        "summary": "Mecha anime trailer",
+        "source": "Example",
+        "category": "anime",
+        "published_at": "2026-12-22T12:00:00Z",
+        "genres": ["Mecha", "Action"],
+        "work_info": {"genres": ["Mecha"], "demographics": ["Shounen"]},
+    }
+    record = publisher.to_sharded_article(art)
+    assert record["genres"] == ["Mecha", "Action"]
+    assert record["demographics"] == ["Shounen"]
+
+    # Articles without demographics stay compact (no empty demographics key added)
+    plain = {
+        "url": "https://example.test/plain",
+        "title": "Plain Anime Story",
+        "summary": "Story details",
+        "source": "Example",
+        "category": "anime",
+        "published_at": "2026-12-22T12:00:00Z",
+        "genres": ["Action"],
+        "work_info": None,
+    }
+    plain_record = publisher.to_sharded_article(plain)
+    assert "demographics" not in plain_record
+
+
 def test_quarantine_logging_summarizes_per_source():
     import logging
 

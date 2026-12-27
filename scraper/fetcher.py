@@ -31,6 +31,7 @@ try:
     from scraper.classifier import (
         classify_article,
         detect_nsfw,
+        extract_demographics,
         extract_genres,
         is_otaku_relevant,
     )
@@ -67,6 +68,7 @@ except ImportError:
     from classifier import (
         classify_article,
         detect_nsfw,
+        extract_demographics,
         extract_genres,
         is_otaku_relevant,
     )
@@ -924,6 +926,7 @@ _ANILIST_MEDIA_FIELDS = """
   coverImage { extraLarge large }
   bannerImage
   genres
+  tags { name rank isMediaSpoiler }
   isAdult
   trailer { id site }
   studios(isMain: true) { nodes { name } }
@@ -1228,6 +1231,16 @@ def _build_work_info_from_anilist(media: dict[str, Any]) -> dict[str, Any]:
     cover_img = cover_obj.get("extraLarge") or cover_obj.get("large") or media.get("bannerImage")
     cover_img = cover_img if is_valid_image_url(cover_img) else None
     raw_genres = [str(g).strip() for g in (media.get("genres") or []) if g]
+    raw_tags = media.get("tags") or []
+    raw_demographics = extract_demographics(
+        "",
+        "",
+        raw_demographics=[
+            str(t.get("name")).strip()
+            for t in raw_tags
+            if isinstance(t, dict) and t.get("name") and not t.get("isMediaSpoiler")
+        ],
+    )
     is_adult = bool(media.get("isAdult", False)) or any(
         g.lower() in _ADULT_GENRE_NAMES for g in raw_genres
     )
@@ -1269,6 +1282,7 @@ def _build_work_info_from_anilist(media: dict[str, Any]) -> dict[str, Any]:
         "studio_or_author": _extract_studio_or_author(media),
         "cover_image": cover_img,
         "genres": raw_genres,
+        **({"demographics": raw_demographics} if raw_demographics else {}),
         "is_adult": is_adult,
         "anilist_url": site_url,
         "mal_url": mal_url,
@@ -1286,6 +1300,15 @@ def _build_work_info_from_jikan(item: dict[str, Any], endpoint: str) -> dict[str
         for g in (item.get(key) or [])
         if isinstance(g, dict) and g.get("name")
     ]
+    raw_demographics = extract_demographics(
+        "",
+        "",
+        raw_demographics=[
+            str(g.get("name")).strip()
+            for g in (item.get("demographics") or [])
+            if isinstance(g, dict) and g.get("name")
+        ],
+    )
     rating = str(item.get("rating") or "").lower()
     is_adult = (
         bool(item.get("explicit_genres"))
@@ -1327,6 +1350,7 @@ def _build_work_info_from_jikan(item: dict[str, Any], endpoint: str) -> dict[str
         "studio_or_author": studio_or_author,
         "cover_image": cover_img,
         "genres": raw_genres,
+        **({"demographics": raw_demographics} if raw_demographics else {}),
         "is_adult": is_adult,
         "anilist_url": None,
         "mal_url": mal_url,
@@ -2598,6 +2622,10 @@ def resolve_official_metadata(cached_posters: dict[str, str], items: list[dict[s
 
         if meta:
             item["work_info"] = meta.get("work_info")
+            wi_demos = (meta.get("work_info") or {}).get("demographics") if isinstance(meta.get("work_info"), dict) else None
+            demos = extract_demographics(title, summary, raw_demographics=wi_demos)
+            if demos:
+                item["demographics"] = demos
             if meta.get("genres"):
                 item["anilist_genres"] = meta["genres"]
                 item["genres"] = extract_genres(
@@ -4113,6 +4141,11 @@ def main() -> None:
             anilist_genres=art.get("genres") if art.get("source", "").startswith("AniList") else None,
             category=cat,
         )
+        wi_demos = (art.get("work_info") or {}).get("demographics") if isinstance(art.get("work_info"), dict) else None
+        raw_demos = [*(art.get("demographics") or []), *(wi_demos or [])]
+        demos = extract_demographics(t_orig, s_orig, raw_demographics=raw_demos)
+        if demos:
+            art["demographics"] = demos
         art["isNSFW"] = detect_nsfw(
             t_orig,
             s_orig,

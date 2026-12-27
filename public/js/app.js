@@ -46,6 +46,77 @@
     'Josei': { ar: 'جوسي', en: 'Josei' },
   };
 
+  const FILTER_SYNONYMS = {
+    'mahou shoujo': 'Mahou Shoujo',
+    'mahou shojo': 'Mahou Shoujo',
+    'magical girl': 'Mahou Shoujo',
+    'magical girls': 'Mahou Shoujo',
+    'mecha': 'Mecha',
+    'music': 'Music',
+    'thriller': 'Thriller',
+    'shounen': 'Shounen',
+    'shonen': 'Shounen',
+    'shoujo': 'Shoujo',
+    'shojo': 'Shoujo',
+    'seinen': 'Seinen',
+    'josei': 'Josei',
+    'sci fi': 'Sci-Fi',
+    'sci-fi': 'Sci-Fi',
+    'slice of life': 'Slice of Life',
+  };
+
+  const GENRE_FALLBACK_PATTERNS = {
+    'Mahou Shoujo': /\b(?:mahou\s+shoujo|magical\s+girls?|precure|pretty\s+cure|sailor\s+moon|madoka\s+magica|cardcaptor\s+sakura)\b|فتيات\s*سحريات|فتاة\s*سحرية/i,
+    'Mecha': /\b(?:mecha|gundam|mobile\s+suit|evangelion|code\s+geass|macross|gurren\s+lagann|giant\s+robot)\b|ميكا/i,
+    'Music': /\b(?:music\s+video|music\s+project|anime\s+music|theme\s+song|opening\s+theme|ending\s+theme|soundtrack|original\s+soundtrack|tribute\s+album|concert|idol\s+group)\b|موسيقى|مقطع\s*موسيقي|أغنية\s*الشارة/i,
+    'Thriller': /\b(?:thriller|psychological\s+thriller|survival\s+game|mind\s+game|cat-and-mouse)\b|إثارة|تشويق/i,
+    'Shounen': /\b(?:shounen|shonen|shonen\s+jump|weekly\s+shonen|black\s+clover|blue\s+box|kagurabachi|sakamoto\s+days|dandadan|jujutsu\s+kaisen|demon\s+slayer|my\s+hero\s+academia|chainsaw\s+man|one\s+piece|bleach|naruto|dragon\s+ball|hunter\s+x\s+hunter|dr\.?\s*stone)\b|شونين/i,
+    'Shoujo': /\b(?:shoujo|shojo|fruits\s+basket|kimi\s+ni\s+todoke|skip\s+beat|cardcaptor\s+sakura|sailor\s+moon|ouran\s+high\s+school)\b|شوجو/i,
+    'Seinen': /\b(?:seinen|berserk|vinland\s+saga|vagabond|kingdom|dorohedoro|golden\s+kamuy|made\s+in\s+abyss|kaguya-sama|oshi\s+no\s+ko|tokyo\s+ghoul|bocchi\s+the\s+rock|frieren)\b|سينين/i,
+    'Josei': /\b(?:josei|chihayafuru|nodame\s+cantabile|paradise\s+kiss|honey\s+and\s+clover|kuragehime|princess\s+jellyfish)\b|جوسي/i,
+  };
+
+  function normalizeFilterToken(value) {
+    const raw = String(value || '').trim().toLowerCase().replace(/[_]+/g, ' ').replace(/\s+/g, ' ');
+    return FILTER_SYNONYMS[raw] || raw;
+  }
+
+  function articleMatchesGenreFilter(article, targetFilter) {
+    if (!article || !targetFilter || targetFilter === 'all') return true;
+    const targetLower = String(targetFilter).trim().toLowerCase();
+    const targetCanon = FILTER_SYNONYMS[targetLower] || targetFilter;
+    const wi = article.work_info && typeof article.work_info === 'object' ? article.work_info : null;
+    const candidates = [
+      ...(Array.isArray(article.genres) ? article.genres : []),
+      ...(Array.isArray(article.demographics) ? article.demographics : []),
+      ...(Array.isArray(article.tags) ? article.tags : []),
+      ...(Array.isArray(wi?.genres) ? wi.genres : []),
+      ...(Array.isArray(wi?.demographics) ? wi.demographics : []),
+      ...(Array.isArray(wi?.tags) ? wi.tags : []),
+    ];
+    for (const c of candidates) {
+      const label = typeof c === 'object' && c ? (c.name || '') : c;
+      if (!label) continue;
+      const norm = normalizeFilterToken(label);
+      if (norm === targetCanon || String(label).trim().toLowerCase() === targetLower) {
+        return true;
+      }
+    }
+    const fallbackRe = GENRE_FALLBACK_PATTERNS[targetCanon];
+    if (fallbackRe) {
+      const text = [
+        article.title,
+        article.summary,
+        article.title_ar,
+        article.summary_ar,
+        wi?.title_en,
+        wi?.title_romaji,
+      ].filter(Boolean).join(' ');
+      if (fallbackRe.test(text)) return true;
+    }
+    return false;
+  }
+
   const WORK_STATUS_LABELS = {
     RELEASING: { ar: 'يُعرض حالياً', en: 'Releasing' },
     FINISHED: { ar: 'مكتمل', en: 'Finished' },
@@ -677,6 +748,18 @@
 
   function populateGenreOptions() {
     if (!dom.filterGenre) return;
+    const genreCounts = new Map();
+    const visibleArticles = state.articles.filter(
+      (a) => a && (state.nsfwMode !== 'hide' || !isAdultArticle(a))
+    );
+    for (const genre of Object.keys(GENRE_LABELS)) {
+      let count = 0;
+      for (const a of visibleArticles) {
+        if (articleMatchesGenreFilter(a, genre)) count += 1;
+      }
+      genreCounts.set(genre, count);
+    }
+
     const frag = document.createDocumentFragment();
 
     const allOpt = document.createElement('option');
@@ -685,9 +768,11 @@
     frag.appendChild(allOpt);
 
     for (const genre of Object.keys(GENRE_LABELS)) {
+      const count = genreCounts.get(genre) || 0;
       const opt = document.createElement('option');
       opt.value = genre;
-      opt.textContent = getGenreLabel(genre);
+      opt.textContent = `${getGenreLabel(genre)} (${count})`;
+      if (count === 0) opt.dataset.empty = 'true';
       frag.appendChild(opt);
     }
 
@@ -696,15 +781,23 @@
     const sbGenres = document.getElementById('otakuSubGenres');
     if (sbGenres) {
       const sbFrag = document.createDocumentFragment();
-      const makeGenreBtn = (val, label) => {
+      const makeGenreBtn = (val, label, count) => {
         const li = document.createElement('li');
         const btn = document.createElement('button');
         btn.type = 'button';
-        btn.className = 'otaku-sub-link' + (state.genre === val ? ' is-active' : '');
+        btn.className = 'otaku-sub-link'
+          + (state.genre === val ? ' is-active' : '')
+          + (typeof count === 'number' && count === 0 ? ' is-empty' : '');
         btn.dataset.sbGenre = val;
         const nameSpan = document.createElement('span');
         nameSpan.textContent = label;
         btn.appendChild(nameSpan);
+        if (typeof count === 'number') {
+          const cSpan = document.createElement('span');
+          cSpan.className = 'otaku-sub-count';
+          cSpan.textContent = String(count);
+          btn.appendChild(cSpan);
+        }
         btn.addEventListener('click', () => {
           state.genre = val;
           state.visibleCount = PAGE_SIZE;
@@ -721,7 +814,7 @@
       };
       sbFrag.appendChild(makeGenreBtn('all', t('all_genres')));
       for (const genre of Object.keys(GENRE_LABELS)) {
-        sbFrag.appendChild(makeGenreBtn(genre, getGenreLabel(genre)));
+        sbFrag.appendChild(makeGenreBtn(genre, getGenreLabel(genre), genreCounts.get(genre) || 0));
       }
       sbGenres.replaceChildren(sbFrag);
     }
@@ -883,9 +976,8 @@
       if (state.contentKind !== 'all' && (article.content_kind || 'news') !== state.contentKind) {
         return false;
       }
-      if (state.genre !== 'all') {
-        const articleGenres = Array.isArray(article.genres) ? article.genres : [];
-        if (!articleGenres.includes(state.genre)) return false;
+      if (state.genre !== 'all' && !articleMatchesGenreFilter(article, state.genre)) {
+        return false;
       }
       if (state.source !== 'all' && article.source !== state.source) {
         return false;
@@ -2383,6 +2475,7 @@
 
     if (added) {
       updateCategoryCounts();
+      populateGenreOptions();
       populateSourceOptions();
       updateStatsUI();
       render();
@@ -2856,7 +2949,8 @@
 
       if (anySuccess) {
         updateCategoryCounts();
-        populateSourceOptions();
+        populateGenreOptions();
+      populateSourceOptions();
         updateLastUpdatedUI();
         updateStatsUI();
         if (state.viewMode === 'saved') {
@@ -3024,7 +3118,8 @@
         state.nsfwMode = nextNsfw;
         writeStorage(STORAGE_KEYS.nsfw, nextNsfw);
         applyNsfw();
-        populateSourceOptions();
+        populateGenreOptions();
+      populateSourceOptions();
         state.visibleCount = PAGE_SIZE;
         render();
         if (state.viewMode === 'saved') {
@@ -3299,7 +3394,8 @@
         }
         mergeArticles(latestData.articles);
         updateCategoryCounts();
-        populateSourceOptions();
+        populateGenreOptions();
+      populateSourceOptions();
         updateLastUpdatedUI();
         updateStatsUI();
         render();
@@ -3322,6 +3418,7 @@
 
       const changed = mergeArticles(feedData.articles);
       updateCategoryCounts();
+      populateGenreOptions();
       populateSourceOptions();
       updateLastUpdatedUI();
       updateStatsUI();
