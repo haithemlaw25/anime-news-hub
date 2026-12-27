@@ -588,6 +588,125 @@ def fetch_og_image(session: requests.Session, article_url: str) -> str | None:
     return img_out
 
 
+def _has_raster_image_signature(content: bytes) -> bool:
+    """Check common raster image signatures without downloading the whole image."""
+    if content.startswith(b"\\x89PNG\\r\\n\\x1a\\n"):
+        return True
+    if content.startswith(b"\\xff\\xd8\\xff"):
+        return True
+    if content[:6] in (b"GIF87a", b"GIF89a"):
+        return True
+    if len(content) >= 12 and content[:4] == b"RIFF" and content[8:12] == b"WEBP":
+        return True
+    if len(content) >= 12 and content[4:8] == b"ftyp" and content[8:12] in (b"avif", b"avis"):
+        return True
+    return content.startswith(b"BM")
+
+
+def verify_image_url(image_url: str) -> bool:
+    """Verify a remote image with an SSRF-safe bounded GET and a raster signature check."""
+    if not is_valid_image_url(image_url):
+        return False
+    response = None
+    try:
+        with _build_og_session() as session:
+            response, final_url = _request_with_safe_redirects(
+                session,
+                image_url,
+                headers={**HEADERS, "Range": "bytes=0-31"},
+                timeout=(2.5, 3.0),
+                max_redirects=3,
+            )
+            if response is None or response.status_code not in (200, 206):
+                return False
+            if not is_valid_image_url(final_url):
+                return False
+            content_type = str(response.headers.get("Content-Type") or "").split(";", 1)[0].strip().lower()
+            if not content_type.startswith("image/"):
+                return False
+            first_chunk = next(response.iter_content(chunk_size=32), b"")
+            return _has_raster_image_signature(first_chunk)
+    except Exception as exc:
+        logger.debug("Image probe failed for %s: %s", image_url, exc)
+        return False
+    finally:
+        if response is not None:
+            response.close()
+
+
+def verify_article_images(
+    articles: list[dict[str, Any]],
+    cache: dict[str, Any],
+    max_requests: int = 48,
+) -> tuple[int, int, int]:
+    """Probe a bounded number of unique article images and cache positive/negative results."""
+    entries = cache.setdefault("image_validation_cache", {})
+    if not isinstance(entries, dict):
+        entries = {}
+        cache["image_validation_cache"] = entries
+
+    now = int(time.time())
+    placeholders = {str(value).strip().lower() for value in CATEGORY_PLACEHOLDERS.values() if value}
+    pending: dict[str, tuple[str, list[dict[str, Any]]]] = {}
+    failed = 0
+
+    for article in articles:
+        image_url = str(article.get("image") or "").strip()
+        if not image_url or image_url.lower() in placeholders:
+            continue
+        if not is_valid_image_url(image_url):
+            article["image"] = CATEGORY_PLACEHOLDERS.get(article.get("category"), CATEGORY_PLACEHOLDERS["anime"])
+            failed += 1
+            continue
+
+        key = hashlib.sha256(image_url.encode("utf-8")).hexdigest()
+        cached = entries.get(key)
+        if isinstance(cached, dict) and int(cached.get("expires_at") or 0) > now:
+            if cached.get("ok") is False:
+                article["image"] = CATEGORY_PLACEHOLDERS.get(article.get("category"), CATEGORY_PLACEHOLDERS["anime"])
+                failed += 1
+            continue
+        if key not in pending:
+            pending[key] = (image_url, [])
+        pending[key][1].append(article)
+
+    batch = list(pending.items())[:max(0, int(max_requests))]
+    checked = 0
+    if batch:
+        with ThreadPoolExecutor(max_workers=min(6, len(batch))) as executor:
+            futures = {
+                executor.submit(verify_image_url, image_url): (key, image_url, related_articles)
+                for key, (image_url, related_articles) in batch
+            }
+            for future in as_completed(futures):
+                key, image_url, related_articles = futures[future]
+                try:
+                    valid = bool(future.result())
+                except Exception:
+                    valid = False
+                checked += 1
+                entries[key] = {
+                    "ok": valid,
+                    "expires_at": now + (30 * 86400 if valid else 6 * 3600),
+                }
+                if not valid:
+                    failed += len(related_articles)
+                    for article in related_articles:
+                        article["image"] = CATEGORY_PLACEHOLDERS.get(
+                            article.get("category"), CATEGORY_PLACEHOLDERS["anime"]
+                        )
+
+    if len(entries) > 5000:
+        entries = {
+            key: value for key, value in entries.items()
+            if isinstance(value, dict) and int(value.get("expires_at") or 0) > now
+        }
+        cache["image_validation_cache"] = entries
+
+    deferred = max(0, len(pending) - checked)
+    return checked, failed, deferred
+
+
 def extract_youtube_id(*texts: str) -> str | None:
     for text in texts:
         if not text:
@@ -3114,6 +3233,13 @@ def main() -> None:
     og_fallback_count = apply_og_image_fallback(sorted_articles, metadata_state)
     if og_fallback_count:
         logger.info("OG image fallback supplied %d images (bounded to 10/run)", og_fallback_count)
+    image_checked, image_failed, image_deferred = verify_article_images(
+        sorted_articles, metadata_state, max_requests=48
+    )
+    logger.info(
+        "Image verification: %d checked, %d replaced, %d deferred by per-run cap.",
+        image_checked, image_failed, image_deferred,
+    )
     save_metadata_cache(metadata_state)
     for art in sorted_articles:
         if not is_valid_image_url(art.get("image")):
