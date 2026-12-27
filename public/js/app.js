@@ -96,6 +96,7 @@
       content_merch: 'منتجات وفعاليات',
       content_ranking: 'تصنيفات وترتيبات',
       content_discussion: 'نقاشات',
+      related_story_badge: 'خبر مرتبط لنفس العمل',
       all_genres: 'كل التصنيفات',
       all_sources: 'كل المصادر',
       reset_filters: 'إعادة ضبط',
@@ -193,6 +194,7 @@
       content_merch: 'Merch & Events',
       content_ranking: 'Rankings',
       content_discussion: 'Discussions',
+      related_story_badge: 'Related story for this work',
       all_genres: 'All Genres',
       all_sources: 'All Sources',
       reset_filters: 'Reset Filters',
@@ -1152,6 +1154,8 @@
     const card = document.createElement('article');
     card.className = 'news-card';
     card.dataset.id = article.id;
+    card.dataset.contentKind = article.content_kind || 'news';
+    if (article.related_story_id) card.dataset.relatedStoryId = article.related_story_id;
 
     const isNsfw = isAdultArticle(article);
     if (isNsfw) {
@@ -1204,7 +1208,24 @@
     timeEl.dateTime = article.published_at || '';
     timeEl.textContent = formatRelativeTime(article.published_at);
 
-    meta.append(catBadge, timeEl);
+    meta.append(catBadge);
+    if ((article.content_kind || 'news') !== 'news') {
+      const kindBadge = document.createElement('span');
+      kindBadge.className = 'card-kind-badge';
+      const kindKey = {
+        review: 'content_review', schedule: 'content_schedule', tracker: 'content_tracker',
+        merch: 'content_merch', ranking: 'content_ranking', discussion: 'content_discussion',
+      }[article.content_kind] || 'content_news';
+      kindBadge.textContent = t(kindKey);
+      meta.appendChild(kindBadge);
+    }
+    if (article.related_story_id) {
+      const relatedBadge = document.createElement('span');
+      relatedBadge.className = 'card-related-story';
+      relatedBadge.textContent = t('related_story_badge');
+      meta.appendChild(relatedBadge);
+    }
+    meta.appendChild(timeEl);
 
     const titleEl = document.createElement('h3');
     titleEl.className = 'card-title';
