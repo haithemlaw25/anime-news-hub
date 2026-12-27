@@ -3,6 +3,8 @@ from __future__ import annotations
 
 from typing import Any
 
+PREFER_NATIVE_EN_COPY = False
+
 SOURCE_REGISTRY: list[dict[str, Any]] = [
     {"name":"Comic Natalie","priority":100,"lang":"ja","content_kind":"news","categories":["anime","manga"],"fetch_mode":"discover_rss_or_scrape","url":"https://natalie.mu/comic","enabled":True},
     {"name":"LN-News","priority":98,"lang":"ja","content_kind":"news","categories":["light_novel"],"fetch_mode":"discover_rss_or_scrape","url":"https://ln-news.com","enabled":True},
