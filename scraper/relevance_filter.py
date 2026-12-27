@@ -141,7 +141,7 @@ def evaluate_relevance(
     has_merch = any(term in text for term in MERCH_TERMS)
     has_primary_event = bool(events & {"adaptation", "new_season", "release_date", "delay", "ending", "trailer", "license", "chapter_vol"})
     # Pure retail promotions are quarantined from the breaking-news feed and audited.
-    if has_merch and not has_primary_event:
+    if has_merch and not has_primary_event and (meta.get("relevance_gate") or meta.get("reddit")):
         reason = "pure_merch_promo_without_primary_event"
         _append_drop(article, reason, dropped_log_path)
         return False, "merch", reason
@@ -162,6 +162,14 @@ def evaluate_relevance(
 
     if content_kind in {"review", "schedule", "tracker", "ranking"}:
         return True, content_kind, "isolated_content_kind"
+    if content_kind == "merch" and not (meta.get("relevance_gate") or meta.get("reddit")):
+        return True, "merch", "isolated_merch_content"
+    try:
+        priority = int(meta.get("priority", 0))
+    except (TypeError, ValueError):
+        priority = 0
+    if priority >= 80 and not (meta.get("relevance_gate") or meta.get("reddit")):
+        return True, content_kind, "trusted_editorial_source"
 
     if _known_work(article, known_work):
         return True, "news" if has_primary_event else content_kind, "known_work_allowlist"
