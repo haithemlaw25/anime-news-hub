@@ -38,6 +38,13 @@ except ImportError:
         TITLE_SIMILARITY_THRESHOLD,
     )
 
+try:
+    from scraper.event_extractor import classify_pair, extract_event
+    from scraper.source_registry import source_meta
+except ImportError:
+    from event_extractor import classify_pair, extract_event
+    from source_registry import source_meta
+
 logger = logging.getLogger("anime_news_fetcher")
 
 _MONTH_PATTERN = re.compile(r"^\d{4}-\d{2}$")
@@ -200,74 +207,100 @@ def _article_quality_score(article: dict[str, Any]) -> tuple[int, int, int, int,
     return has_img, has_work, work_detail, summary_score, direct, epoch
 
 
+def _source_priority(article: dict[str, Any]) -> int:
+    explicit = article.get("priority")
+    try:
+        if explicit is not None:
+            return int(explicit)
+    except (TypeError, ValueError, OverflowError):
+        pass
+    return int(source_meta(str(article.get("source") or ""), str(article.get("url") or "")).get("priority", 50))
+
+
+def _winner_key(article: dict[str, Any]) -> tuple[int, int, int, tuple[int, int, int, int, int, int]]:
+    source = str(article.get("source") or "").lower()
+    is_cr_ar = 1 if "crunchyroll" in source and (" ar" in source or source.endswith(" ar")) else 0
+    epoch, _ = _parse_sort_key(article)
+    return (_source_priority(article), is_cr_ar, -epoch, _article_quality_score(article))
+
+
+def _covered_record(article: dict[str, Any]) -> dict[str, Any]:
+    return {
+        "source": str(article.get("source") or ""),
+        "url": canonicalize_url(article.get("url")),
+        "priority": _source_priority(article),
+    }
+
+
+def _merge_duplicate_anchor(anchor: dict[str, Any], secondary: dict[str, Any]) -> None:
+    """Keep the ranked anchor fields while preserving useful secondary metadata."""
+    covered = anchor.get("also_covered_by")
+    covered_rows = list(covered) if isinstance(covered, list) else []
+    for row in (secondary.get("also_covered_by") or []) if isinstance(secondary.get("also_covered_by"), list) else []:
+        if isinstance(row, dict) and row not in covered_rows:
+            covered_rows.append(row)
+    row = _covered_record(secondary)
+    if row.get("source") or row.get("url"):
+        if row not in covered_rows:
+            covered_rows.append(row)
+    anchor["also_covered_by"] = covered_rows[-30:]
+    first_seen = [str(x) for x in (anchor.get("first_seen_at"), secondary.get("first_seen_at"), anchor.get("published_at"), secondary.get("published_at")) if x]
+    if first_seen:
+        anchor["first_seen_at"] = min(first_seen)
+    for key in ("image", "image_candidate", "summary_original", "summary", "title_ar", "summary_ar", "work_info"):
+        if anchor.get(key) in (None, "", []) and secondary.get(key) not in (None, "", []):
+            anchor[key] = secondary[key]
+    if not anchor.get("priority"):
+        anchor["priority"] = _source_priority(anchor)
+
+
 def deduplicate_articles(
     articles: list[dict[str, Any]],
     threshold: float = TITLE_SIMILARITY_THRESHOLD,
     window_seconds: int = MAX_ARTICLE_AGE_SECONDS,
 ) -> tuple[list[dict[str, Any]], int]:
-    """Two-pass dedup: exact canonical URL always; semantic only after verified work IDs exist."""
-    kept: list[dict[str, Any]] = []
-    url_index: dict[str, int] = {}
-    work_event_index: dict[tuple[str, str], list[int]] = {}
+    """Three-zone, anchor-only deduplication. Uncertain matches remain separate cards."""
+    ranked = [dict(article) for article in articles if isinstance(article, dict)]
+    for article in ranked:
+        article["priority"] = _source_priority(article)
+        article.setdefault("content_kind", source_meta(str(article.get("source") or ""), str(article.get("url") or "")).get("content_kind", "news"))
+    ranked.sort(key=_winner_key, reverse=True)
+
+    anchors: list[dict[str, Any]] = []
     removed = 0
-    for art in articles:
-        title = str(art.get("title_original") or art.get("title") or "")
-        url = canonicalize_url(art.get("url"))
-        epoch, _ = _parse_sort_key(art)
-        candidate_ids = _work_ids(art)
-        candidate_id = _work_id(art)
-        source = str(art.get("source") or "")
-        auto_release = source.lower().startswith("anilist")
-        dup_idx: int | None = url_index.get(url) if url else None
+    for candidate in ranked:
+        best_anchor: dict[str, Any] | None = None
+        best_result: dict[str, Any] | None = None
+        best_rank: tuple[int, float] | None = None
+        for anchor in anchors:
+            result = classify_pair(candidate, anchor)
+            decision = result.get("decision")
+            if decision not in ("MERGE", "LINK_RELATED"):
+                continue
+            rank = (2 if decision == "MERGE" else 1, float(result.get("score") or 0.0))
+            if best_rank is None or rank > best_rank:
+                best_rank, best_anchor, best_result = rank, anchor, result
 
-        if dup_idx is None and candidate_ids and not auto_release and not _multi_work(art) and _event_type(art) != "unspecified":
-            entities = _event_entities(art)
-            candidate_indexes = set()
-            for work_id in candidate_ids:
-                candidate_indexes.update(work_event_index.get((work_id, _event_type(art)), []))
-            for idx in sorted(candidate_indexes):
-                existing = kept[idx]
-                if _multi_work(existing) or str(existing.get("source") or "").lower().startswith("anilist"):
-                    continue
-                old_epoch, _ = _parse_sort_key(existing)
-                if epoch > 0 and old_epoch > 0 and abs(epoch - old_epoch) > window_seconds:
-                    continue
-                old_entities = _event_entities(existing)
-                if not entities or not old_entities or not entities.intersection(old_entities):
-                    continue
-                conflict = False
-                for prefix in ("date:", "year:", "season:"):
-                    left = {x for x in entities if x.startswith(prefix)}
-                    right = {x for x in old_entities if x.startswith(prefix)}
-                    if left and right and not left.intersection(right):
-                        conflict = True
-                        break
-                if conflict:
-                    continue
-                dup_idx = idx
-                break
-
-        if dup_idx is None:
-            idx = len(kept)
-            kept.append(art)
-            if url:
-                url_index[url] = idx
-            if candidate_ids and not auto_release and not _multi_work(art) and _event_type(art) != "unspecified":
-                for work_id in candidate_ids:
-                    work_event_index.setdefault((work_id, _event_type(art)), []).append(idx)
+        if best_anchor is None or best_result is None:
+            anchors.append(candidate)
             continue
 
-        removed += 1
-        if _article_quality_score(art) > _article_quality_score(kept[dup_idx]):
-            old = kept[dup_idx]
-            kept[dup_idx] = art
-            old_url = canonicalize_url(old.get("url"))
-            if old_url:
-                url_index.pop(old_url, None)
-            if url:
-                url_index[url] = dup_idx
-    return kept, removed
+        if best_result["decision"] == "MERGE":
+            _merge_duplicate_anchor(best_anchor, candidate)
+            removed += 1
+            continue
 
+        anchor_id = str(best_anchor.get("id") or compute_article_id(str(best_anchor.get("url") or "")))
+        candidate["related_story_id"] = anchor_id
+        candidate["dedup_relation"] = "LINK_RELATED"
+        anchors.append(candidate)
+
+    logger.info(
+        "Conservative dedup decisions: anchors=%d merged=%d related=%d",
+        len(anchors), removed,
+        sum(1 for article in anchors if article.get("dedup_relation") == "LINK_RELATED"),
+    )
+    return anchors, removed
 
 def canonicalize_url(url: str | None) -> str:
     """Canonicalize HTTP(S) URL and remove common tracking parameters."""
@@ -372,6 +405,11 @@ def to_sharded_article(article: dict[str, Any]) -> dict[str, Any]:
         "published_at": str(article.get("published_at") or "").strip(),
         "is_adult": is_adult,
         "work_info": work_info,
+        "priority": int(article.get("priority") or _source_priority(article)),
+        "content_kind": str(article.get("content_kind") or "news"),
+        "related_story_id": article.get("related_story_id"),
+        "also_covered_by": article.get("also_covered_by") if isinstance(article.get("also_covered_by"), list) else [],
+        "first_seen_at": article.get("first_seen_at") or article.get("published_at"),
     }
 
 
@@ -386,6 +424,8 @@ def to_index_record(article: dict[str, Any], month: str) -> dict[str, Any]:
         "genres": sharded["genres"],
         "month": month,
         "published_at": sharded["published_at"],
+        "content_kind": sharded["content_kind"],
+        "related_story_id": sharded["related_story_id"],
     }
 
 
