@@ -6,6 +6,7 @@ import json
 import logging
 import os
 import re
+import sys
 import threading
 import time
 import warnings
@@ -21,6 +22,10 @@ from bs4 import BeautifulSoup, MarkupResemblesLocatorWarning
 from dateutil import parser as date_parser
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
+
+_REPO_ROOT = str(Path(__file__).resolve().parent.parent)
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
 
 try:
     from scraper.classifier import (
@@ -1923,10 +1928,10 @@ def _fetch_mal_v2_search(search_title: str, endpoint: str) -> dict[str, Any] | N
 
 
 try:
-    import works_db as _works_db
+    from scraper import works_db as _works_db
 except ImportError:
     try:
-        from scraper import works_db as _works_db
+        import works_db as _works_db
     except ImportError:
         _works_db = None
 

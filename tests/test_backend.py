@@ -1115,3 +1115,59 @@ def test_mangaupdates_api_entries_are_tagged_tracker(monkeypatch):
     assert len(items) == 1
     assert items[0]["content_kind"] == "tracker"
     assert items[0]["category"] == "manhwa"
+
+
+def test_fetcher_and_relevance_filter_import_when_scraper_is_sys_path_zero():
+    import os
+    import subprocess
+    import sys
+    from pathlib import Path
+
+    repo_root = Path(__file__).resolve().parent.parent
+    scraper_dir = repo_root / "scraper"
+    env = {k: v for k, v in os.environ.items() if k != "PYTHONPATH"}
+
+    # Simulate `python scraper/fetcher.py` (sys.path[0] == scraper/, repo root absent, main() not called).
+    probe = f"""
+import importlib.util, sys
+repo = {str(repo_root)!r}
+scraper = {str(scraper_dir)!r}
+sys.path = [p for p in sys.path if p not in (repo, "")]
+sys.path.insert(0, scraper)
+spec = importlib.util.spec_from_file_location("fetcher_direct", scraper + "/fetcher.py")
+mod = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(mod)
+assert callable(mod.evaluate_relevance)
+assert mod._works_db is not None
+assert mod._works_db.__name__ == "scraper.works_db"
+"""
+    res = subprocess.run(
+        [sys.executable, "-I", "-c", probe],
+        cwd=str(scraper_dir),
+        env=env,
+        capture_output=True,
+        text=True,
+        timeout=30,
+    )
+    assert res.returncode == 0, f"stdout={res.stdout}\nstderr={res.stderr}"
+
+    # Also verify standalone import of relevance_filter with only scraper/ on sys.path.
+    rf_probe = f"""
+import sys
+repo = {str(repo_root)!r}
+scraper = {str(scraper_dir)!r}
+sys.path = [p for p in sys.path if p not in (repo, "")]
+sys.path.insert(0, scraper)
+import relevance_filter
+assert callable(relevance_filter.extract_event)
+assert callable(relevance_filter.evaluate_relevance)
+"""
+    res_rf = subprocess.run(
+        [sys.executable, "-I", "-c", rf_probe],
+        cwd=str(scraper_dir),
+        env=env,
+        capture_output=True,
+        text=True,
+        timeout=30,
+    )
+    assert res_rf.returncode == 0, f"stdout={res_rf.stdout}\nstderr={res_rf.stderr}"

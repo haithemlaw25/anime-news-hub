@@ -9,7 +9,10 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
-from scraper.event_extractor import extract_event
+try:
+    from scraper.event_extractor import extract_event
+except ImportError:
+    from event_extractor import extract_event
 
 DEFAULT_DROPPED_LOG = Path(__file__).resolve().parent.parent / "data" / "debug" / "dropped_log.json"
 POSITIVE_TERMS = (
@@ -46,7 +49,10 @@ def _known_work(article: dict[str, Any], explicit: bool | None = None) -> bool:
     if len(title.strip()) < 4:
         return False
     try:
-        from scraper.works_db import match_title_in_text
+        try:
+            from scraper.works_db import match_title_in_text
+        except ImportError:
+            from works_db import match_title_in_text
         for endpoint in ("anime", "manga", "novel"):
             if match_title_in_text(endpoint, title):
                 return True
