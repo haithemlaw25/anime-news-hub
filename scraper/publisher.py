@@ -650,9 +650,9 @@ def publish_outputs(
         deduped_month, removed_in_month = deduplicate_articles(month_articles)
         if removed_in_month:
             total_shard_dedup += removed_in_month
-            shards[month] = {art["id"]: art for art in deduped_month if art.get("id")}
+            month_articles = sorted(deduped_month, key=_parse_sort_key, reverse=True)
+            shards[month] = {art["id"]: art for art in month_articles if art.get("id")}
             touched_months.add(month)
-            month_articles = deduped_month
 
         shard_path = ARCHIVE_DIR / f"{month}.json"
         if month in touched_months or not shard_path.exists():
