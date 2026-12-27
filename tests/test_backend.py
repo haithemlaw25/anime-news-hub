@@ -102,6 +102,8 @@ def test_publication_dates_are_consistent_and_undated_articles_are_rejected():
 
 def test_publisher_deduplicates_and_keeps_higher_quality_story():
     base = {
+        "url": "https://source-a.example/frieren-season-2",
+        "source": "Source A",
         "title": "Frieren Season 2 release date announced",
         "title_original": "Frieren Season 2 release date announced",
         "published_at": "2026-12-22T12:00:00Z",
