@@ -82,11 +82,20 @@ def test_publication_dates_are_consistent_and_undated_articles_are_rejected():
     fresh_epoch = int(now.timestamp())
     kept = fetcher.purge_old_articles([
         {"id": "fresh", "published_epoch": fresh_epoch},
+        {"id": "numeric-string", "published_epoch": str(fresh_epoch)},
+        {"id": "future-epoch", "published_epoch": fresh_epoch + 3600},
+        {"id": "not-a-number", "published_epoch": "NaN"},
         {"id": "undated"},
         {"id": "malformed", "published_at": "not-a-valid-publication-date"},
         {"id": "old", "published_epoch": 1},
     ], max_age_seconds=72 * 3600)
-    assert [article["id"] for article in kept] == ["fresh"]
+    assert [article["id"] for article in kept] == ["fresh", "numeric-string", "future-epoch"]
+    assert isinstance(kept[1]["published_epoch"], int)
+    assert kept[2]["published_epoch"] <= int(datetime.now(timezone.utc).timestamp()) + 2
+    assert abs(
+        kept[2]["published_epoch"]
+        - int(datetime.fromisoformat(kept[2]["published_at"].replace("Z", "+00:00")).timestamp())
+    ) <= 1
 
 
 def test_publisher_deduplicates_and_keeps_higher_quality_story():
