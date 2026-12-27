@@ -262,7 +262,7 @@ def _epoch(article: dict[str, Any]) -> int:
 def _canonical(url: str) -> str:
     try:
         from scraper.publisher import canonicalize_url
-        return canonicalize_url(url)
+        return canonicalize_url(str(article.get("resolved_url") or url))
     except Exception:
         return str(url or "").split("#", 1)[0].rstrip("/")
 
