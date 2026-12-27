@@ -40,10 +40,10 @@ except ImportError:
 
 try:
     from scraper.event_extractor import classify_pair, extract_event
-    from scraper.source_registry import source_meta
+    from scraper.source_registry import PREFER_NATIVE_EN_COPY, source_meta
 except ImportError:
     from event_extractor import classify_pair, extract_event
-    from source_registry import source_meta
+    from source_registry import PREFER_NATIVE_EN_COPY, source_meta
 
 logger = logging.getLogger("anime_news_fetcher")
 
@@ -219,9 +219,11 @@ def _source_priority(article: dict[str, Any]) -> int:
 
 def _winner_key(article: dict[str, Any]) -> tuple[int, int, int, tuple[int, int, int, int, int, int]]:
     source = str(article.get("source") or "").lower()
+    meta = source_meta(str(article.get("source") or ""), str(article.get("url") or ""))
     is_cr_ar = 1 if "crunchyroll" in source and (" ar" in source or source.endswith(" ar")) else 0
+    prefer_en = 1 if PREFER_NATIVE_EN_COPY and str(meta.get("lang") or "").lower() == "en" else 0
     epoch, _ = _parse_sort_key(article)
-    return (_source_priority(article), is_cr_ar, -epoch, _article_quality_score(article))
+    return (_source_priority(article), prefer_en, is_cr_ar, -epoch, _article_quality_score(article))
 
 
 def _covered_record(article: dict[str, Any]) -> dict[str, Any]:
