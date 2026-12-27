@@ -2963,7 +2963,7 @@ def fetch_all_feeds_concurrently() -> list[dict[str, Any]]:
 
         for source in enabled_discovery_sources():
             name = source["name"]
-            if name.lower() in scheduled_names:
+            if name.lower() in scheduled_names and source.get("monitor_only"):
                 continue
             future = executor.submit(_fetch_discovered_source, source)
             futures[future] = name
