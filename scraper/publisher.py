@@ -250,8 +250,13 @@ def _merge_duplicate_anchor(anchor: dict[str, Any], secondary: dict[str, Any]) -
     # retaining the earlier primary record for English/source chronology.
     secondary_is_cr_ar = "crunchyroll" in secondary_source and (" ar" in secondary_source or secondary_source.endswith(" ar"))
     anchor_is_cr_ar = "crunchyroll" in anchor_source and (" ar" in anchor_source or anchor_source.endswith(" ar"))
+    secondary_is_cr_en = "crunchyroll" in secondary_source and (" en" in secondary_source or secondary_source.endswith(" en"))
     if secondary_is_cr_ar and not anchor_is_cr_ar:
         for key in ("title_ar", "summary_ar"):
+            if secondary.get(key):
+                anchor[key] = secondary[key]
+    if secondary_is_cr_en and anchor_is_cr_ar:
+        for key in ("title", "summary"):
             if secondary.get(key):
                 anchor[key] = secondary[key]
     first_seen = [str(x) for x in (anchor.get("first_seen_at"), secondary.get("first_seen_at"), anchor.get("published_at"), secondary.get("published_at")) if x]
