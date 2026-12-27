@@ -273,6 +273,13 @@ def deduplicate_articles(
         best_result: dict[str, Any] | None = None
         best_rank: tuple[int, float] | None = None
         for anchor in anchors:
+            if canonicalize_url(candidate.get("url")) != canonicalize_url(anchor.get("url")):
+                candidate_source = str(candidate.get("source") or "").lower()
+                anchor_source = str(anchor.get("source") or "").lower()
+                if candidate_source.startswith("anilist") or anchor_source.startswith("anilist"):
+                    continue
+                if _multi_work(candidate) or _multi_work(anchor):
+                    continue
             result = classify_pair(candidate, anchor)
             decision = result.get("decision")
             if decision not in ("MERGE", "LINK_RELATED"):
