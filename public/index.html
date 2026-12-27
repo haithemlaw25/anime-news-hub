@@ -329,7 +329,7 @@
   </aside>
 
 
-  <!-- Unified 3-Dropdown Filter Bar -->
+  <!-- Unified content/category/genre/source filter bar -->
   <section class="filter-bar" id="filter-bar" aria-label="تصفية الأخبار" data-i18n-aria="filters_aria">
     <div class="container">
       <div class="filter-controls">
@@ -342,6 +342,22 @@
             <option value="manhwa">مانهوا (0)</option>
             <option value="donghua">دونغهوا (0)</option>
             <option value="novel">روايات (0)</option>
+          </select>
+          <svg class="icon filter-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"/>
+          </svg>
+        </div>
+
+        <div class="filter-select-wrap">
+          <label for="filter-content-kind" class="visually-hidden" data-i18n="content_kind_aria">تصفية حسب نوع المحتوى</label>
+          <select id="filter-content-kind" class="filter-select" aria-label="تصفية حسب نوع المحتوى" data-i18n-aria="content_kind_aria">
+            <option value="news">أخبار</option>
+            <option value="review">مراجعات</option>
+            <option value="schedule">مواعيد وجداول</option>
+            <option value="tracker">متابعة الإصدارات</option>
+            <option value="merch">منتجات وفعاليات</option>
+            <option value="ranking">تصنيفات وترتيبات</option>
+            <option value="discussion">نقاشات</option>
           </select>
           <svg class="icon filter-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="m6 9 6 6 6-6"/>
