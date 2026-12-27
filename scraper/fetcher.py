@@ -96,6 +96,25 @@ logging.basicConfig(
     format="%(asctime)s [%(levelname)s] %(message)s",
 )
 logger = logging.getLogger("anime_news_fetcher")
+_SOURCE_HEALTH: dict[str, dict[str, Any]] = {}
+_SOURCE_HEALTH_LOCK = threading.Lock()
+
+
+def _record_source_health(
+    source_name: str,
+    status: str,
+    item_count: int = 0,
+    detail: str | None = None,
+) -> None:
+    """Record the latest source outcome for an accurate per-run reliability report."""
+    record = {
+        "status": status,
+        "items": max(0, int(item_count)),
+        "detail": str(detail or "")[:240],
+    }
+    with _SOURCE_HEALTH_LOCK:
+        _SOURCE_HEALTH[source_name] = record
+
 
 YOUTUBE_ID_PATTERN = re.compile(
     r"(?:youtube\.com/(?:watch\?v=|embed/)|youtu\.be/)([A-Za-z0-9_-]{11})"
@@ -2644,21 +2663,36 @@ def fetch_rss_source(
     category: str = "anime",
 ) -> list[dict[str, Any]]:
     with _build_session() as session:
+        primary_error = ""
+        primary_status = "failed"
         try:
             articles = _parse_rss_url(session, feed_url, source_name, category)
             if articles:
+                _record_source_health(source_name, "ok", len(articles), "primary")
                 logger.info("Source [%s]: fetched %d items", source_name, len(articles))
                 return articles
-            raise ValueError("Feed returned 0 entries")
+            primary_status = "empty"
+            primary_error = "Feed returned 0 valid entries"
         except Exception as exc:
+            primary_status = "failed"
+            primary_error = f"{type(exc).__name__}: {exc}"
             logger.warning("Primary feed failed for %s (%s): %s", source_name, feed_url, exc)
-            if fallback_url:
-                try:
-                    articles = _parse_rss_url(session, fallback_url, source_name, category)
+
+        if fallback_url:
+            try:
+                articles = _parse_rss_url(session, fallback_url, source_name, category)
+                if articles:
+                    _record_source_health(source_name, "fallback_ok", len(articles), primary_error)
                     logger.info("Source [%s] (fallback): fetched %d items", source_name, len(articles))
                     return articles
-                except Exception as fb_exc:
-                    logger.warning("Fallback failed for %s (%s): %s", source_name, fallback_url, fb_exc)
+                _record_source_health(source_name, "empty", 0, f"Primary: {primary_error}; fallback returned 0 valid entries")
+                logger.warning("Fallback returned 0 valid entries for %s (%s)", source_name, fallback_url)
+            except Exception as fb_exc:
+                detail = f"Primary: {primary_error}; fallback: {type(fb_exc).__name__}: {fb_exc}"
+                _record_source_health(source_name, "failed", 0, detail)
+                logger.warning("Fallback failed for %s (%s): %s", source_name, fallback_url, fb_exc)
+        else:
+            _record_source_health(source_name, primary_status, 0, primary_error)
     return []
 
 
@@ -2763,7 +2797,9 @@ def fetch_anilist_announcements() -> list[dict[str, Any]]:
                 })
                 group_count += 1
             logger.info("Source [%s]: fetched %d items", source_label, group_count)
+        _record_source_health("AniList GraphQL", "ok" if articles else "empty", len(articles))
     except Exception as exc:
+        _record_source_health("AniList GraphQL", "failed", 0, f"{type(exc).__name__}: {exc}")
         logger.error("Failed to fetch AniList announcements: %s", exc)
     return articles
 
@@ -2772,8 +2808,11 @@ def fetch_all_feeds_concurrently() -> list[dict[str, Any]]:
     raw_candidates: list[dict[str, Any]] = []
     source_counts: dict[str, int] = {}
     ok_sources: list[str] = []
+    fallback_sources: list[str] = []
     empty_sources: list[str] = []
     failed_sources: list[str] = []
+    with _SOURCE_HEALTH_LOCK:
+        _SOURCE_HEALTH.clear()
 
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
         futures = {}
@@ -2789,8 +2828,14 @@ def fetch_all_feeds_concurrently() -> list[dict[str, Any]]:
             try:
                 result = future.result(timeout=REQUEST_TIMEOUT * 3)
                 raw_candidates.extend(result)
+                health = _SOURCE_HEALTH.get(source_name, {})
+                status = health.get("status", "ok" if result else "empty")
                 if result:
                     ok_sources.append(f"{source_name}({len(result)})")
+                    if status == "fallback_ok":
+                        fallback_sources.append(source_name)
+                elif status == "failed":
+                    failed_sources.append(source_name)
                 else:
                     empty_sources.append(source_name)
                 for item in result:
@@ -2814,6 +2859,8 @@ def fetch_all_feeds_concurrently() -> list[dict[str, Any]]:
         len(empty_sources),
         len(failed_sources),
     )
+    if fallback_sources:
+        logger.warning("Sources using fallback feeds (%d): %s", len(fallback_sources), ", ".join(sorted(fallback_sources)))
     if empty_sources:
         logger.warning("Empty sources (%d): %s", len(empty_sources), ", ".join(sorted(empty_sources)))
     if failed_sources:
