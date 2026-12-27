@@ -328,6 +328,47 @@ def test_remote_image_probe_requires_raster_signature_and_caches_results(monkeyp
 
     good = "https://cdn.example.test/good.png"
     broken = "https://cdn.example.test/broken.png"
+
+    class FakeResponse:
+        status_code = 206
+        headers = {"Content-Type": "image/png; charset=binary"}
+
+        def __init__(self, body):
+            self.body = body
+            self.closed = False
+
+        def iter_content(self, chunk_size):
+            assert chunk_size == 32
+            yield self.body
+
+        def close(self):
+            self.closed = True
+
+    class FakeSession:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *_args):
+            return False
+
+    response = FakeResponse(b"\x89PNG\r\n\x1a\n" + b"0" * 24)
+    monkeypatch.setattr(fetcher, "_build_og_session", FakeSession)
+    monkeypatch.setattr(
+        fetcher, "_request_with_safe_redirects",
+        lambda *_args, **_kwargs: (response, good),
+    )
+    assert fetcher.verify_image_url(good)
+    assert response.closed
+
+    invalid_response = FakeResponse(b"<html>not an image</html>")
+    invalid_response.headers = {"Content-Type": "text/html"}
+    monkeypatch.setattr(
+        fetcher, "_request_with_safe_redirects",
+        lambda *_args, **_kwargs: (invalid_response, good),
+    )
+    assert not fetcher.verify_image_url(good)
+    assert invalid_response.closed
+
     checked_urls = []
 
     def fake_verify(url):
