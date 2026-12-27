@@ -87,6 +87,15 @@
       categories_aria: 'التصنيفات الرئيسية',
       genres_aria: 'تصفية حسب النوع',
       sources_aria: 'تصفية حسب المصدر',
+      content_kind_aria: 'تصفية حسب نوع المحتوى',
+      all_content_kinds: 'كل أنواع المحتوى',
+      content_news: 'أخبار',
+      content_review: 'مراجعات',
+      content_schedule: 'مواعيد وجداول',
+      content_tracker: 'متابعة الإصدارات',
+      content_merch: 'منتجات وفعاليات',
+      content_ranking: 'تصنيفات وترتيبات',
+      content_discussion: 'نقاشات',
       all_genres: 'كل التصنيفات',
       all_sources: 'كل المصادر',
       reset_filters: 'إعادة ضبط',
@@ -175,6 +184,15 @@
       categories_aria: 'Primary categories',
       genres_aria: 'Filter by genre',
       sources_aria: 'Filter by source',
+      content_kind_aria: 'Filter by content type',
+      all_content_kinds: 'All Content Types',
+      content_news: 'News',
+      content_review: 'Reviews',
+      content_schedule: 'Schedules',
+      content_tracker: 'Release Trackers',
+      content_merch: 'Merch & Events',
+      content_ranking: 'Rankings',
+      content_discussion: 'Discussions',
       all_genres: 'All Genres',
       all_sources: 'All Sources',
       reset_filters: 'Reset Filters',
@@ -253,6 +271,7 @@
     themeMode: readStorage(STORAGE_KEYS.theme, 'auto', ['auto', 'dark', 'light']),
     nsfwMode: readStorage(STORAGE_KEYS.nsfw, 'hide', ['hide', 'blur', 'show']),
     category: 'all',
+    contentKind: 'news',
     genre: 'all',
     source: 'all',
     query: '',
@@ -352,6 +371,7 @@
     dom.feedSyncState = document.getElementById('feed-sync-state');
 
     dom.filterCategory = document.getElementById('filter-category');
+    dom.filterContentKind = document.getElementById('filter-content-kind');
     dom.filterGenre = document.getElementById('filter-genre');
     dom.filterSource = document.getElementById('filter-source');
     dom.resetFilters = document.getElementById('reset-filters');
@@ -606,6 +626,7 @@
 
   function updateCategoryCounts() {
     populateCategoryOptions();
+    populateContentKindOptions();
   }
 
   function populateCategoryOptions() {
@@ -632,6 +653,35 @@
       const badge = document.getElementById(`otaku-cat-count-${cat}`);
       if (badge) badge.textContent = String(counts[cat]);
     }
+  }
+
+  function populateContentKindOptions() {
+    if (!dom.filterContentKind) return;
+    const kinds = ['news', 'review', 'schedule', 'tracker', 'merch', 'ranking', 'discussion'];
+    const counts = { all: state.articles.length };
+    for (const kind of kinds) counts[kind] = 0;
+    for (const article of state.articles) {
+      const kind = article.content_kind || 'news';
+      if (Object.prototype.hasOwnProperty.call(counts, kind)) counts[kind] += 1;
+    }
+    const labels = {
+      news: 'content_news', review: 'content_review', schedule: 'content_schedule',
+      tracker: 'content_tracker', merch: 'content_merch', ranking: 'content_ranking',
+      discussion: 'content_discussion',
+    };
+    const frag = document.createDocumentFragment();
+    const allOpt = document.createElement('option');
+    allOpt.value = 'all';
+    allOpt.textContent = t('all_content_kinds') + ' (' + counts.all + ')';
+    frag.appendChild(allOpt);
+    for (const kind of kinds) {
+      const opt = document.createElement('option');
+      opt.value = kind;
+      opt.textContent = t(labels[kind]) + ' (' + counts[kind] + ')';
+      frag.appendChild(opt);
+    }
+    dom.filterContentKind.replaceChildren(frag);
+    dom.filterContentKind.value = ['all', ...kinds].includes(state.contentKind) ? state.contentKind : 'news';
   }
 
   function populateGenreOptions() {
@@ -839,6 +889,9 @@
       if (state.category !== 'all' && article.category !== state.category) {
         return false;
       }
+      if (state.contentKind !== 'all' && (article.content_kind || 'news') !== state.contentKind) {
+        return false;
+      }
       if (state.genre !== 'all') {
         const articleGenres = Array.isArray(article.genres) ? article.genres : [];
         if (!articleGenres.includes(state.genre)) return false;
@@ -855,6 +908,7 @@
 
   function updateResetButtonVisibility() {
     const hasFilters = state.category !== 'all'
+      || state.contentKind !== 'news'
       || state.genre !== 'all'
       || state.source !== 'all'
       || state.query.trim() !== '';
@@ -2345,6 +2399,7 @@
 
   function resetAllFilters() {
     state.category = 'all';
+    state.contentKind = 'news';
     state.genre = 'all';
     state.source = 'all';
     state.query = '';
@@ -2355,6 +2410,7 @@
     dom.archiveBanner.hidden = true;
 
     if (dom.filterCategory) dom.filterCategory.value = 'all';
+    if (dom.filterContentKind) dom.filterContentKind.value = 'news';
     if (dom.filterGenre) dom.filterGenre.value = 'all';
     if (dom.filterSource) dom.filterSource.value = 'all';
 
@@ -2979,6 +3035,12 @@
     // 3-Dropdown Filter Controls
     dom.filterCategory.addEventListener('change', (e) => {
       state.category = e.target.value || 'all';
+      state.visibleCount = PAGE_SIZE;
+      render();
+    });
+
+    dom.filterContentKind.addEventListener('change', (e) => {
+      state.contentKind = e.target.value || 'news';
       state.visibleCount = PAGE_SIZE;
       render();
     });
