@@ -80,6 +80,86 @@
       "checked_at": 1798404298,
       "expires_at": 1799009098,
       "manual_selector_verification": false
+    },
+    "Crunchyroll News AR": {
+      "source_url": "https://www.crunchyroll.com/ar/news",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798409847,
+      "expires_at": 1798496247,
+      "manual_selector_verification": true
+    },
+    "Oricon News": {
+      "source_url": "https://www.oricon.co.jp",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798409847,
+      "expires_at": 1798496247,
+      "manual_selector_verification": true
+    },
+    "Comic Natalie": {
+      "source_url": "https://natalie.mu/comic",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798409847,
+      "expires_at": 1798496247,
+      "manual_selector_verification": true
+    },
+    "MANTANWEB": {
+      "source_url": "https://mantan-web.jp",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798409847,
+      "expires_at": 1798496247,
+      "manual_selector_verification": true
+    },
+    "LiveChart.me": {
+      "source_url": "https://www.livechart.me",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798409848,
+      "expires_at": 1798496248,
+      "manual_selector_verification": true
+    },
+    "Otaku USA Magazine": {
+      "source_url": "https://otakuusamagazine.com",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798409848,
+      "expires_at": 1798496248,
+      "manual_selector_verification": true
+    },
+    "Reddit r/LightNovels": {
+      "source_url": "https://www.reddit.com/r/LightNovels",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798409849,
+      "expires_at": 1798496249,
+      "manual_selector_verification": true
+    },
+    "Reddit r/Donghua": {
+      "source_url": "https://www.reddit.com/r/Donghua",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798409849,
+      "expires_at": 1798496249,
+      "manual_selector_verification": true
+    },
+    "Novel Updates": {
+      "source_url": "https://www.novelupdates.com",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798409849,
+      "expires_at": 1798496249,
+      "manual_selector_verification": true
+    },
+    "RanobeDB": {
+      "source_url": "https://ranobedb.org",
+      "status": "no_feed_discovered",
+      "feed_url": null,
+      "checked_at": 1798409849,
+      "expires_at": 1798496249,
+      "manual_selector_verification": true
     }
   }
 }
