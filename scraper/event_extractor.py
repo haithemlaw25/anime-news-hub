@@ -77,6 +77,23 @@ def _work_id(article: dict[str, Any]) -> str | None:
         return "mal:" + str(info["mal_id"])
     return str(article.get("work_id") or "").strip() or None
 
+def _work_ids(article: dict[str, Any]) -> set[str]:
+    info = _work_info(article)
+    ids = set()
+    if info.get("anilist_id"):
+        ids.add("al:" + str(info["anilist_id"]))
+    if info.get("mal_id"):
+        ids.add("mal:" + str(info["mal_id"]))
+    if article.get("work_id"):
+        ids.add(str(article["work_id"]).strip())
+    return ids
+
+def _same_work(candidate: dict[str, Any], anchor: dict[str, Any]) -> bool:
+    c_ids, a_ids = _work_ids(candidate), _work_ids(anchor)
+    if c_ids and a_ids:
+        return bool(c_ids.intersection(a_ids))
+    return bool(_work_id(candidate) and _work_id(candidate) == _work_id(anchor))
+
 def _aliases(article: dict[str, Any]) -> list[str]:
     info = _work_info(article)
     values = [
@@ -143,6 +160,16 @@ def extract_event(article: dict[str, Any]) -> dict[str, Any]:
     year = _YEAR_RE.search(normalized_digits)
     if year:
         slots["target_year"] = int(year.group(1))
+    month_map = {
+        "january": 1, "february": 2, "march": 3, "april": 4, "may": 5, "june": 6,
+        "july": 7, "august": 8, "september": 9, "october": 10, "november": 11, "december": 12,
+    }
+    month_day = re.search(r"\b(january|february|march|april|may|june|july|august|september|october|november|december)\s+(\d{1,2}),?\s+(20\d{2})\b", normalized_digits, re.I)
+    jp_day = re.search(r"(20\d{2})年\s*(\d{1,2})月\s*(\d{1,2})日", normalized_digits)
+    if month_day:
+        slots["target_date"] = f"{int(month_day.group(3)):04d}-{month_map[month_day.group(1).lower()]:02d}-{int(month_day.group(2)):02d}"
+    elif jp_day:
+        slots["target_date"] = f"{int(jp_day.group(1)):04d}-{int(jp_day.group(2)):02d}-{int(jp_day.group(3)):02d}"
     season_match = re.search(r"\b(spring|summer|fall|autumn|winter)\b|春|夏|秋|冬|الربيع|الصيف|الخريف|الشتاء", text, re.I)
     if season_match:
         slots["target_season"] = _SEASON_NAME.get(season_match.group(0).lower(), _SEASON_NAME.get(season_match.group(0)))
@@ -243,7 +270,7 @@ def hard_veto(candidate: dict[str, Any], anchor: dict[str, Any]) -> list[str]:
     for key in set(c["slots"]) & set(a["slots"]):
         if c["slots"][key] != a["slots"][key]:
             reasons.append("slot_conflict:" + key)
-    if c["work_id"] and a["work_id"] and c["work_id"] != a["work_id"]:
+    if _work_ids(candidate) and _work_ids(anchor) and not _same_work(candidate, anchor):
         reasons.append("work_id_conflict")
     cm, am = set(c["subject_medium"]), set(a["subject_medium"])
     bridge = "adaptation" in (set(c["event_types"]) | set(a["event_types"])) and (len(cm) > 1 or len(am) > 1)
@@ -252,7 +279,7 @@ def hard_veto(candidate: dict[str, Any], anchor: dict[str, Any]) -> list[str]:
     ce, ae = set(c["event_types"]), set(a["event_types"])
     if ce and ae and not ce.intersection(ae):
         within_24h = bool(_epoch(candidate) and _epoch(anchor) and abs(_epoch(candidate) - _epoch(anchor)) <= 24 * 3600)
-        same_work = bool(c["work_id"] and c["work_id"] == a["work_id"])
+        same_work = _same_work(candidate, anchor)
         no_slot_conflict = not any(x.startswith("slot_conflict:") for x in reasons)
         launch_bundle = ce | ae
         if not (within_24h and same_work and no_slot_conflict and launch_bundle.issubset(_COMPATIBLE_BUNDLE)):
@@ -268,7 +295,7 @@ def classify_pair(candidate: dict[str, Any], anchor: dict[str, Any]) -> dict[str
     c, a = extract_event(candidate), extract_event(anchor)
     vetoes = hard_veto(candidate, anchor)
     delta = abs(_epoch(candidate) - _epoch(anchor)) if _epoch(candidate) and _epoch(anchor) else 0
-    same_work = bool(c["work_id"] and c["work_id"] == a["work_id"])
+    same_work = _same_work(candidate, anchor)
     same_url = bool(_canonical(candidate.get("url", "")) and _canonical(candidate.get("url", "")) == _canonical(anchor.get("url", "")))
     if vetoes:
         return {"decision": "SEPARATE", "score": 0.0, "vetoes": vetoes, "masked_candidate": [], "masked_anchor": []}
@@ -303,7 +330,7 @@ def classify_pair(candidate: dict[str, Any], anchor: dict[str, Any]) -> dict[str
         return {"decision": "MERGE", "score": max(score, 0.85), "vetoes": [], "reason": "cross_language_structured", "masked_candidate": ct, "masked_anchor": at}
     if same_work and delta <= 24 * 3600:
         union = set(c["event_types"]) | set(a["event_types"])
-        if union and union.issubset(_COMPATIBLE_BUNDLE) and shared_slots:
+        if union and union.issubset(_COMPATIBLE_BUNDLE):
             return {"decision": "MERGE", "score": max(score, 0.85), "vetoes": [], "reason": "compatible_launch_bundle", "masked_candidate": ct, "masked_anchor": at}
     if len(ct) >= 2 and len(at) >= 2 and score >= 0.85:
         return {"decision": "MERGE", "score": score, "vetoes": [], "reason": "masked_title_similarity", "masked_candidate": ct, "masked_anchor": at}
