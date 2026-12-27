@@ -1094,7 +1094,7 @@
     return '';
   }
 
-  function createNewsCard(article) {
+  function createNewsCard(article, priorityIndex = Number.POSITIVE_INFINITY) {
     const card = document.createElement('article');
     card.className = 'news-card';
     card.dataset.id = article.id;
@@ -1112,8 +1112,9 @@
     poster.className = 'card-poster';
 
     const img = document.createElement('img');
-    img.loading = 'lazy';
+    img.loading = priorityIndex < 2 ? 'eager' : 'lazy';
     img.decoding = 'async';
+    img.fetchPriority = priorityIndex === 0 ? 'high' : 'auto';
     img.alt = getArticleTitle(article);
     const safeImageUrl = sanitizeUrl(article.image);
     if (safeImageUrl) {
@@ -1258,9 +1259,9 @@
     dom.newsGrid.hidden = false;
 
     const fragment = document.createDocumentFragment();
-    for (const article of toShow) {
-      fragment.appendChild(createNewsCard(article));
-    }
+    toShow.forEach((article, index) => {
+      fragment.appendChild(createNewsCard(article, index));
+    });
     dom.newsGrid.replaceChildren(fragment);
 
     if (total > state.visibleCount) {
@@ -2409,9 +2410,9 @@
     dom.savedGrid.hidden = false;
 
     const frag = document.createDocumentFragment();
-    for (const article of filtered) {
-      frag.appendChild(createNewsCard(article));
-    }
+    filtered.forEach((article, index) => {
+      frag.appendChild(createNewsCard(article, index));
+    });
     dom.savedGrid.replaceChildren(frag);
   }
 
