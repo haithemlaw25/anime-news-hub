@@ -880,3 +880,130 @@ def test_unregistered_source_priority_is_clamped_to_ceiling():
         "published_at": "2026-12-27T19:00:00Z",
     }
     assert publisher._source_priority(registered) == 100
+
+
+def test_read_html_head_stops_at_head_close_on_heavy_page():
+    class ChunkedResp:
+        def __init__(self, chunks):
+            self._chunks = chunks
+            self.consumed = 0
+
+        def iter_content(self, chunk_size=16384):
+            for ch in self._chunks:
+                self.consumed += 1
+                yield ch
+
+    resp = ChunkedResp([
+        b'<html><head><link rel="alternate" type="application/rss+xml" href="/feed.xml"></head>',
+        b"<body>" + b"x" * (400 * 1024) + b"</body></html>",
+        b"extra-never-read",
+    ])
+    head = fetcher._read_html_head(resp, max_bytes=256 * 1024)
+    assert b"/feed.xml" in head
+    assert resp.consumed == 1
+
+
+def test_candidate_feed_urls_adds_locale_fallback_for_root_relative_href():
+    cands = fetcher._candidate_feed_urls("https://me.ign.com/ar/anime-2", "/anime-2.xml")
+    assert cands == [
+        "https://me.ign.com/anime-2.xml",
+        "https://me.ign.com/ar/anime-2.xml",
+    ]
+    assert fetcher._candidate_feed_urls("https://example.com/news", "/feed.xml") == [
+        "https://example.com/feed.xml"
+    ]
+
+
+def test_pr_times_rdf_rss1_parses_and_filters_corporate_noise_before_cap():
+    now_iso = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+    corporate_items = "\n".join(
+        f"""
+        <item rdf:about="https://prtimes.jp/main/html/rd/p/000{i}.html">
+          <title>New Office Chair Launch #{i}</title>
+          <link>https://prtimes.jp/main/html/rd/p/000{i}.html</link>
+          <description>Ergonomic furniture retail announcement number {i}.</description>
+          <dc:date>{now_iso}</dc:date>
+        </item>"""
+        for i in range(25)
+    )
+    anime_item = f"""
+        <item rdf:about="https://prtimes.jp/main/html/rd/p/99999.html">
+          <title>新作TVアニメ「星屑の庭」第2期制作決定＆PV公開</title>
+          <link>https://prtimes.jp/main/html/rd/p/99999.html</link>
+          <description>TVアニメ第2期の制作決定と最新キービジュアルを公開。</description>
+          <dc:date>{now_iso}</dc:date>
+        </item>"""
+    rdf_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
+    <rdf:RDF
+      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+      xmlns="http://purl.org/rss/1.0/"
+      xmlns:dc="http://purl.org/dc/elements/1.1/">
+      <channel rdf:about="https://prtimes.jp/">
+        <title>PR TIMES</title>
+        <link>https://prtimes.jp/</link>
+        <description>PR TIMES feed</description>
+      </channel>
+      {corporate_items}
+      {anime_item}
+    </rdf:RDF>""".encode("utf-8")
+
+    parsed = fetcher.parse_rss_content(rdf_xml, "PR Times", "anime")
+    assert len(parsed) == 1
+    item = parsed[0]
+    assert "星屑の庭" in item["title_original"]
+    assert item["url"] == "https://prtimes.jp/main/html/rd/p/99999.html"
+    assert item["summary_original"]
+    assert item["published_epoch"] > 0 and item["published_at"]
+
+
+def test_filter_and_bound_feed_articles_drops_old_archive_entries_newest_first():
+    now_epoch = int(time.time())
+    articles = [
+        {"id": "old", "published_epoch": now_epoch - 60 * 86400, "title_original": "Old archive item"},
+        {"id": "mid", "published_epoch": now_epoch - 5 * 86400, "title_original": "Recent item"},
+        {"id": "new", "published_epoch": now_epoch - 3600, "title_original": "Newest item"},
+    ]
+    bounded = fetcher.filter_and_bound_feed_articles(articles, max_age_seconds=30 * 86400, now_epoch=now_epoch)
+    assert [a["id"] for a in bounded] == ["new", "mid"]
+
+
+def test_targeted_list_parsers_and_layout_changed_degradation():
+    today_label = datetime.now(timezone.utc).strftime("%b %d, %Y")
+    yen_html = f"""
+    <html><body>
+      <div class="feat-news-inner-txt">
+        <p class="paragraph">Posted {today_label} by Editor</p>
+        <h3>Exciting New Light Novel License</h3>
+        <p class="paragraph">A brand-new fantasy light novel series is coming next year.</p>
+        <a class="view-link" href="/news/exciting-new-license">Read more</a>
+      </div>
+    </body></html>""".encode("utf-8")
+    yen_items = fetcher.parse_yen_press_list(yen_html, "Yen Press", "https://yenpress.com/news", category="novel")
+    assert len(yen_items) == 1
+    assert yen_items[0]["title_original"] == "Exciting New Light Novel License"
+    assert yen_items[0]["url"] == "https://yenpress.com/news/exciting-new-license"
+    assert fetcher.parse_yen_press_list(b"<html><body><div>changed</div></body></html>", "Yen Press", "https://yenpress.com/news") == []
+
+    today_iso = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+    nb_html = f"""
+    <html><body>
+      <article class="nb3-row">
+        <a class="nb3-thumb" href="/blog/new-novel-vol-8" aria-label="New Novel Vol. 8 Announced">
+          <img src="/images/hero.webp" alt="Hero">
+        </a>
+        <time datetime="{today_iso}">Today</time>
+        <p>Volume 8 concludes the main story arc.</p>
+      </article>
+    </body></html>""".encode("utf-8")
+    nb_items = fetcher.parse_novelbrief_list(nb_html)
+    assert len(nb_items) == 1
+    assert nb_items[0]["title_original"] == "New Novel Vol. 8 Announced"
+    assert fetcher.parse_novelbrief_list(b"<html><body><p>changed</p></body></html>") == []
+
+
+def test_request_with_safe_redirects_enforces_deadline(monkeypatch):
+    import requests
+    monkeypatch.setattr(fetcher, "_is_public_http_url", lambda url: True)
+    session = fetcher._build_session(max_retries=0)
+    with __import__("pytest").raises(requests.Timeout, match="deadline"):
+        fetcher._request_with_safe_redirects(session, "https://example.com/", deadline=time.monotonic() - 1.0)

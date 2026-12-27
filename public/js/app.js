@@ -3431,10 +3431,15 @@
 })();
 
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => {
+  const registerSw = () => {
     navigator.serviceWorker.register('/sw.js').catch((error) => {
       const reason = error && error.name ? error.name : 'UnknownError';
       console.warn('[PWA] Service worker registration failed:', reason);
     });
-  });
+  };
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', registerSw, { once: true });
+  } else {
+    registerSw();
+  }
 }

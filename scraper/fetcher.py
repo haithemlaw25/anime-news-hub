@@ -31,6 +31,7 @@ try:
     )
     from scraper.config import (
         CATEGORY_PLACEHOLDERS,
+        DONGHUA_KEYWORDS,
         FEED_JSON_PATH,
         GOOGLE_IMAGE_DOMAINS,
         HEADERS,
@@ -66,6 +67,7 @@ except ImportError:
     )
     from config import (
         CATEGORY_PLACEHOLDERS,
+        DONGHUA_KEYWORDS,
         FEED_JSON_PATH,
         GOOGLE_IMAGE_DOMAINS,
         HEADERS,
@@ -162,13 +164,15 @@ _TRACKER_URL_TOKENS = (
 )
 
 
-def _build_session() -> requests.Session:
-    """Create a requests Session with browser-like headers and retry backoff."""
+def _build_session(max_retries: int = 1, backoff_factor: float = 0.25) -> requests.Session:
+    """Create a requests Session with bounded retries so dead hosts cannot stall CI."""
     session = requests.Session()
     session.headers.update(HEADERS)
     retry = Retry(
-        total=2,
-        backoff_factor=0.5,
+        total=max(0, int(max_retries)),
+        connect=max(0, int(max_retries)),
+        read=max(0, int(max_retries)),
+        backoff_factor=max(0.0, float(backoff_factor)),
         status_forcelist=[429, 500, 502, 503, 504],
         allowed_methods=["GET", "POST"],
         raise_on_status=False,
@@ -450,8 +454,9 @@ def _request_with_safe_redirects(
     url: str,
     *,
     headers: dict[str, str] | None = None,
-    timeout: int | tuple[float, float] = REQUEST_TIMEOUT,
+    timeout: int | float | tuple[float, float] = REQUEST_TIMEOUT,
     max_redirects: int = MAX_HTTP_REDIRECTS,
+    deadline: float | None = None,
 ) -> tuple[requests.Response | None, str]:
     """GET a public HTTP(S) URL, validating every hop and closing redirect responses."""
     current_url = url
@@ -459,12 +464,22 @@ def _request_with_safe_redirects(
     while True:
         if not _is_public_http_url(current_url):
             return None, current_url
+        req_timeout = timeout
+        if deadline is not None:
+            remaining = deadline - time.monotonic()
+            if remaining <= 0.1:
+                raise requests.Timeout(f"Per-source deadline exceeded for {current_url}")
+            if isinstance(timeout, tuple) and len(timeout) == 2:
+                req_timeout = (min(float(timeout[0]), remaining), min(float(timeout[1]), remaining))
+            else:
+                tval = float(timeout)
+                req_timeout = (min(tval, remaining), min(tval, remaining))
         response = None
         try:
             response = session.get(
                 current_url,
                 headers=headers,
-                timeout=timeout,
+                timeout=req_timeout,
                 stream=True,
                 allow_redirects=False,
             )
@@ -488,6 +503,74 @@ def _request_with_safe_redirects(
                 response.close()
         current_url = next_url
         redirects += 1
+
+
+HTML_HEAD_DISCOVERY_MAX_BYTES = 256 * 1024
+FEED_RECENCY_WINDOW_SECONDS = 30 * 86400
+
+
+def _read_html_head(response: requests.Response, max_bytes: int = HTML_HEAD_DISCOVERY_MAX_BYTES) -> bytes:
+    """Stream HTML bytes and stop as soon as </head> is seen or max_bytes is reached."""
+    if not hasattr(response, "iter_content"):
+        return _read_limited_response(response, max_bytes)
+    chunks: list[bytes] = []
+    total = 0
+    tail = b""
+    for chunk in response.iter_content(chunk_size=16 * 1024):
+        if not chunk:
+            continue
+        remaining = max_bytes - total
+        if remaining <= 0:
+            break
+        piece = chunk[:remaining]
+        chunks.append(piece)
+        total += len(piece)
+        window = (tail + piece).lower()
+        end_idx = window.find(b"</head>")
+        if end_idx != -1:
+            break
+        tail = window[-16:]
+    return b"".join(chunks)
+
+
+def _candidate_feed_urls(final_url: str, href: str) -> list[str]:
+    """Resolve an alternate feed href, plus a locale-prefixed fallback when omitted (e.g. IGN /ar/)."""
+    raw_href = str(href or "").strip()
+    if not raw_href:
+        return []
+    candidates: list[str] = []
+    primary = urljoin(final_url, raw_href)
+    if _is_safe_http_url(primary):
+        candidates.append(primary)
+    if raw_href.startswith("/") and not raw_href.startswith("//"):
+        parsed_page = urlparse(final_url)
+        segments = [seg for seg in (parsed_page.path or "").split("/") if seg]
+        if segments and re.fullmatch(r"[a-z]{2}(?:-[a-z]{2})?", segments[0], re.I):
+            locale = segments[0]
+            if not raw_href.lower().startswith(f"/{locale.lower()}/"):
+                localized = f"{parsed_page.scheme}://{parsed_page.netloc}/{locale}{raw_href}"
+                if _is_safe_http_url(localized) and localized not in candidates:
+                    candidates.append(localized)
+    return candidates
+
+
+def filter_and_bound_feed_articles(
+    articles: list[dict[str, Any]],
+    *,
+    max_age_seconds: int = FEED_RECENCY_WINDOW_SECONDS,
+    now_epoch: int | None = None,
+) -> list[dict[str, Any]]:
+    """Sort feed entries newest-first and drop stale archive items before caps/dedup."""
+    ordered = sorted(
+        (a for a in articles if isinstance(a, dict)),
+        key=lambda a: int(a.get("published_epoch") or 0),
+        reverse=True,
+    )
+    if max_age_seconds <= 0:
+        return ordered
+    ref_epoch = int(time.time()) if now_epoch is None else int(now_epoch)
+    cutoff = ref_epoch - int(max_age_seconds)
+    return [a for a in ordered if int(a.get("published_epoch") or 0) >= cutoff]
 
 
 def _read_limited_response(response: requests.Response, max_bytes: int) -> bytes:
@@ -2923,6 +3006,27 @@ def _is_google_news_url(url: str) -> bool:
     return host == "news.google.com" or host.endswith(".news.google.com")
 
 
+# Live-verified official XML/API endpoints for sources whose HTML omits <link rel="alternate">.
+VERIFIED_FALLBACK_FEEDS: dict[str, str] = {
+    "LN-News": "https://ln-news.com/feed",
+    "Anime! Anime!": "https://animeanime.jp/rss20/index.rdf",
+    "PR Times": "https://prtimes.jp/index.rdf",
+    "Kodansha": "https://kodansha.us/feed/",
+    "My Donghua Review": "https://mydonghuareview.com/feed/",
+    "ChapterBrief": "https://www.chapterbrief.net/rss.xml",
+    "Yu Alexius": "https://yualexius.com/feed",
+    "IGN Middle East": "https://me.ign.com/ar/anime-2.xml",
+    "ANN - K-Comics": "https://www.animenewsnetwork.com/views/rss.xml?topic=korean",
+    "Anime Corner - Donghua": "https://animecorner.me/category/news/donghua-news/feed/",
+}
+MANGAUPDATES_API_URL = "https://api.mangaupdates.com/v1/series/search"
+TARGETED_LIST_SOURCES: dict[str, str] = {
+    "Yen Press": "https://yenpress.com/news",
+    "Ize Press": "https://yenpress.com/imprint/ize",
+    "NovelBrief": "https://novelbrief.com/blog/category/news",
+}
+
+
 def _discover_alternate_feed(
     source: dict[str, Any],
     *,
@@ -2931,7 +3035,7 @@ def _discover_alternate_feed(
     failed_ttl_seconds: int = DISCOVERED_FEED_FAILED_TTL_SECONDS,
     force_refresh: bool = False,
 ) -> str | None:
-    """Discover only declared RSS/Atom alternates with TTL caching; never scrape article pages."""
+    """Discover declared RSS/Atom/RDF alternates (with locale fallback) + TTL manifest cache."""
     root = str(source.get("url") or "").strip()
     if not root:
         return None
@@ -2958,14 +3062,18 @@ def _discover_alternate_feed(
 
     discovered: str | None = None
     response = None
+    deadline = time.monotonic() + 10.0
     try:
-        with _build_session() as session:
+        with _build_session(max_retries=0) as session:
             response, final_url = _request_with_safe_redirects(
-                session, root, headers=HEADERS, timeout=(2.5, 4.0), max_redirects=3
+                session, root, headers=HEADERS, timeout=(3.0, 4.5), max_redirects=3, deadline=deadline
             )
             if response is not None and response.status_code < 400:
-                body = _read_limited_response(response, 256 * 1024)
+                body = _read_html_head(response, HTML_HEAD_DISCOVERY_MAX_BYTES)
+                response.close()
+                response = None
                 soup = BeautifulSoup(body, "html.parser")
+                candidates: list[str] = []
                 for link in soup.find_all("link"):
                     rel = link.get("rel") or []
                     rel_values = [str(x).lower() for x in (rel if isinstance(rel, list) else [rel])]
@@ -2975,15 +3083,37 @@ def _discover_alternate_feed(
                         continue
                     if mime not in ("application/rss+xml", "application/atom+xml", "application/xml", "text/xml"):
                         continue
-                    candidate = urljoin(final_url, href)
-                    if _is_safe_http_url(candidate):
-                        discovered = candidate
-                        break
+                    for cand in _candidate_feed_urls(final_url, href):
+                        if cand not in candidates:
+                            candidates.append(cand)
+                if len(candidates) == 1:
+                    discovered = candidates[0]
+                elif candidates:
+                    # Multiple candidates (e.g. root-relative href missing /ar/ locale): pick first HTTP 200 XML.
+                    for cand in candidates:
+                        check_resp = None
+                        try:
+                            check_resp, _ = _request_with_safe_redirects(
+                                session, cand, headers=HEADERS, timeout=(2.5, 3.5), max_redirects=3, deadline=deadline
+                            )
+                            if check_resp is not None and check_resp.status_code < 400:
+                                discovered = cand
+                                break
+                        except Exception:
+                            continue
+                        finally:
+                            if check_resp is not None:
+                                check_resp.close()
+                    if not discovered:
+                        discovered = candidates[0]
     except Exception as exc:
         logger.info("RSS discovery failed for %s: %s", name, type(exc).__name__)
     finally:
         if response is not None:
             response.close()
+
+    if not discovered and name in VERIFIED_FALLBACK_FEEDS:
+        discovered = VERIFIED_FALLBACK_FEEDS[name]
 
     with _DISCOVERED_FEEDS_LOCK:
         cache = load_discovered_feeds_cache(target_cache)
@@ -3010,14 +3140,242 @@ def _discover_alternate_feed(
     return discovered
 
 
+def parse_yen_press_list(html_bytes: bytes, source_name: str, base_url: str, category: str = "manga") -> list[dict[str, Any]]:
+    """Targeted lightweight list-page parser for Yen Press / Ize Press (no full-article fetches)."""
+    soup = BeautifulSoup(html_bytes, "html.parser")
+    cards = soup.select(".feat-news-inner-txt, .news-list-txt")
+    if not cards:
+        logger.info("Source [%s]: layout_changed (0 Yen/Ize cards matched)", source_name)
+        return []
+    meta = source_meta(source_name, base_url)
+    items: list[dict[str, Any]] = []
+    for card in cards[:20]:
+        title_el = card.select_one("h3, h2")
+        link_el = card.select_one('a[href*="/news/"], a[href*="/titles/"]') or card.find_parent("a", href=True)
+        if not title_el or not link_el or not link_el.get("href"):
+            continue
+        href = urljoin(base_url, str(link_el["href"]).strip())
+        if not _is_safe_http_url(href):
+            continue
+        title = clean_text(title_el.get_text(" ", strip=True))
+        if not title:
+            continue
+        date_text = ""
+        summary = ""
+        for p in card.select("p"):
+            txt = clean_text(p.get_text(" ", strip=True))
+            if txt.lower().startswith("posted ") and not date_text:
+                m = re.search(r"posted\s+([A-Za-z]{3,9}\s+\d{1,2},?\s+\d{4})", txt, re.I)
+                date_text = m.group(1) if m else ""
+            elif txt and len(txt) > len(summary) and not txt.lower().startswith("posted "):
+                summary = clean_summary(txt)
+        epoch, pub_iso = parse_to_utc_epoch(date_text)
+        if epoch <= 0 or not pub_iso:
+            continue
+        img_el = card.find_parent().select_one("img[src]") if card.find_parent() else None
+        img_url = urljoin(base_url, str(img_el["src"]).strip()) if img_el and img_el.get("src") else None
+        if img_url and not is_valid_image_url(img_url):
+            img_url = None
+        canon = canonicalize_url(href)
+        items.append({
+            "id": compute_article_id(canon),
+            "url": canon,
+            "source": source_name,
+            "priority": int(meta.get("priority", 50)),
+            "lang": meta.get("lang", "en"),
+            "content_kind": meta.get("content_kind", "news"),
+            "monitor_only": bool(meta.get("monitor_only")),
+            "category": classify_article(title, summary, default_category=category, source=source_name),
+            "published_at": pub_iso,
+            "published_epoch": epoch,
+            "image_candidate": img_url,
+            "title_original": title,
+            "summary_original": summary,
+            "youtube_id": None,
+            "genres": extract_genres(title, summary, category=category),
+            "score": None,
+            "isNSFW": detect_nsfw(title, summary),
+        })
+    return filter_and_bound_feed_articles(items)
+
+
+def parse_novelbrief_list(html_bytes: bytes, source_name: str = "NovelBrief", base_url: str = "https://novelbrief.com/blog/category/news") -> list[dict[str, Any]]:
+    """Targeted lightweight list-page parser for NovelBrief (no full-article fetches)."""
+    soup = BeautifulSoup(html_bytes, "html.parser")
+    cards = soup.select("article.nb3-row")
+    if not cards:
+        logger.info("Source [%s]: layout_changed (0 article.nb3-row cards matched)", source_name)
+        return []
+    meta = source_meta(source_name, base_url)
+    items: list[dict[str, Any]] = []
+    for card in cards[:20]:
+        link_el = card.select_one('a[href^="/blog/"]')
+        if not link_el or not link_el.get("href"):
+            continue
+        href = urljoin(base_url, str(link_el["href"]).strip())
+        if not _is_safe_http_url(href):
+            continue
+        title = clean_text(str(link_el.get("aria-label") or ""))
+        if not title:
+            heading = card.select_one("h2, h3")
+            title = clean_text(heading.get_text(" ", strip=True)) if heading else ""
+        if not title:
+            continue
+        time_el = card.select_one("time[datetime]")
+        raw_date = str(time_el.get("datetime") or time_el.get_text(" ", strip=True)) if time_el else ""
+        epoch, pub_iso = parse_to_utc_epoch(raw_date)
+        if epoch <= 0 or not pub_iso:
+            continue
+        p_el = card.select_one("p")
+        summary = clean_summary(p_el.get_text(" ", strip=True)) if p_el else ""
+        img_el = card.select_one("img[src]")
+        img_url = urljoin(base_url, str(img_el["src"]).strip()) if img_el and img_el.get("src") else None
+        if img_url and not is_valid_image_url(img_url):
+            img_url = None
+        canon = canonicalize_url(href)
+        items.append({
+            "id": compute_article_id(canon),
+            "url": canon,
+            "source": source_name,
+            "priority": int(meta.get("priority", 75)),
+            "lang": meta.get("lang", "en"),
+            "content_kind": meta.get("content_kind", "news"),
+            "monitor_only": False,
+            "category": classify_article(title, summary, default_category="novel", source=source_name),
+            "published_at": pub_iso,
+            "published_epoch": epoch,
+            "image_candidate": img_url,
+            "title_original": title,
+            "summary_original": summary,
+            "youtube_id": None,
+            "genres": extract_genres(title, summary, category="novel"),
+            "score": None,
+            "isNSFW": detect_nsfw(title, summary),
+        })
+    return filter_and_bound_feed_articles(items)
+
+
+def _fetch_mangaupdates_api(source: dict[str, Any]) -> list[dict[str, Any]]:
+    """Fetch recent tracker additions from MangaUpdates official public API v1."""
+    name = str(source.get("name") or "MangaUpdates")
+    started = time.monotonic()
+    items: list[dict[str, Any]] = []
+    try:
+        with _build_session(max_retries=0) as session:
+            resp = session.post(
+                MANGAUPDATES_API_URL,
+                json={"perpage": 15, "page": 1, "orderby": "date_added"},
+                headers={"User-Agent": "anime-news-hub/2.0 (tracker-sync)"},
+                timeout=(3.5, 5.5),
+            )
+            try:
+                if resp.status_code >= 400:
+                    _record_source_health(name, "failed", 0, f"api_http_{resp.status_code}", int((time.monotonic() - started) * 1000))
+                    return []
+                payload = resp.json()
+            finally:
+                resp.close()
+        for row in (payload.get("results") or [])[:15]:
+            rec = row.get("record") if isinstance(row, dict) else None
+            if not isinstance(rec, dict):
+                continue
+            url = str(rec.get("url") or "").strip()
+            title = clean_text(str(rec.get("title") or ""))
+            if not url or not title or not _is_safe_http_url(url):
+                continue
+            canon = canonicalize_url(url)
+            lu = rec.get("last_updated") if isinstance(rec.get("last_updated"), dict) else {}
+            epoch, pub_iso = parse_to_utc_epoch(lu.get("as_rfc3339"))
+            if epoch <= 0 or not pub_iso:
+                continue
+            summary = clean_summary(str(rec.get("description") or ""))
+            img_obj = rec.get("image") if isinstance(rec.get("image"), dict) else {}
+            img_url = None
+            img_u = img_obj.get("url") if isinstance(img_obj.get("url"), dict) else {}
+            cand = str(img_u.get("original") or img_u.get("thumb") or "").strip()
+            if cand and is_valid_image_url(cand):
+                img_url = cand
+            rec_type = str(rec.get("type") or "").lower()
+            cat = "manhwa" if "manhwa" in rec_type or "korean" in rec_type else "manga"
+            items.append({
+                "id": compute_article_id(canon),
+                "url": canon,
+                "source": name,
+                "priority": int(source.get("priority", 55)),
+                "lang": source.get("lang", "en"),
+                "content_kind": "tracker",
+                "monitor_only": False,
+                "category": cat,
+                "published_at": pub_iso,
+                "published_epoch": epoch,
+                "image_candidate": img_url,
+                "title_original": title,
+                "summary_original": summary,
+                "youtube_id": None,
+                "genres": [],
+                "score": rec.get("bayesian_rating"),
+                "isNSFW": detect_nsfw(title, summary),
+            })
+        items = filter_and_bound_feed_articles(items)
+        _record_source_health(name, "ok" if items else "empty", len(items), "api_v1", int((time.monotonic() - started) * 1000))
+    except Exception as exc:
+        _record_source_health(name, "failed", 0, f"api_err:{type(exc).__name__}", int((time.monotonic() - started) * 1000))
+    return items
+
+
+def _fetch_targeted_list_source(source: dict[str, Any]) -> list[dict[str, Any]]:
+    name = str(source.get("name") or "")
+    url = TARGETED_LIST_SOURCES.get(name) or str(source.get("url") or "")
+    category = next(iter(source.get("categories") or ["manga"]), "manga")
+    started = time.monotonic()
+    response = None
+    try:
+        with _build_session(max_retries=0) as session:
+            response, final_url = _request_with_safe_redirects(
+                session, url, headers=HEADERS, timeout=(3.5, 5.5), max_redirects=3, deadline=started + 10.0
+            )
+            if response is None or response.status_code >= 400:
+                status_code = response.status_code if response is not None else "blocked"
+                _record_source_health(name, "failed", 0, f"list_http_{status_code}", int((time.monotonic() - started) * 1000))
+                return []
+            body = _read_limited_response(response, 512 * 1024)
+        if name in ("Yen Press", "Ize Press"):
+            items = parse_yen_press_list(body, name, final_url, category=category)
+        elif name == "NovelBrief":
+            items = parse_novelbrief_list(body, name, final_url)
+        else:
+            items = []
+        _record_source_health(name, "ok" if items else "layout_changed", len(items), "targeted_list", int((time.monotonic() - started) * 1000))
+        return items
+    except Exception as exc:
+        _record_source_health(name, "failed", 0, f"list_err:{type(exc).__name__}", int((time.monotonic() - started) * 1000))
+        return []
+    finally:
+        if response is not None:
+            response.close()
+
+
 def _fetch_discovered_source(source: dict[str, Any]) -> list[dict[str, Any]]:
     name = str(source.get("name") or "Unknown source")
+    if name == "MangaUpdates":
+        return _fetch_mangaupdates_api(source)
+    if name in TARGETED_LIST_SOURCES:
+        return _fetch_targeted_list_source(source)
     feed_url = _discover_alternate_feed(source)
     if not feed_url:
-        _record_source_health(name, "no_feed_discovered", 0, "No declared RSS/Atom alternate; list-page scraping intentionally disabled")
+        _record_source_health(name, "no_feed_discovered", 0, "No declared RSS/Atom alternate; generic list scraping disabled")
         return []
     category = next(iter(source.get("categories") or ["anime"]), "anime")
     items = fetch_rss_source(feed_url, name, None, category)
+    if name == "Anime Corner - Donghua" and items:
+        items = [
+            it for it in items
+            if any(
+                kw in f"{it.get('title_original', '')} {it.get('summary_original', '')}".lower()
+                for kw in DONGHUA_KEYWORDS
+            )
+        ]
+    items = filter_and_bound_feed_articles(items)
     for item in items:
         item["priority"] = int(source.get("priority", item.get("priority", 50)))
         item["lang"] = source.get("lang", item.get("lang", "en"))
@@ -3547,7 +3905,7 @@ def select_balanced_articles(
     floors = DEFAULT_CATEGORY_FLOORS if category_floors is None else category_floors
 
     ordered = sorted(
-        articles,
+        filter_and_bound_feed_articles(articles),
         key=lambda a: (_source_priority(a), int(a.get("published_epoch") or 0)),
         reverse=True,
     )
