@@ -150,7 +150,7 @@ def match_title_in_text(endpoint: str, headline: str) -> dict[str, Any] | None:
             continue
         work_key = db["aliases"].get(alias_key)
         entry = db["works"].get(work_key) if isinstance(work_key, str) else None
-        if isinstance(entry, dict) and isinstance(entry.get("result"), dict) and len(alias) > best_len:
+        if isinstance(entry, dict) and _is_fresh(entry) and isinstance(entry.get("result"), dict) and len(alias) > best_len:
             best_key, best_len = work_key, len(alias)
     return db["works"][best_key].get("result") if best_key else None
 
