@@ -89,6 +89,13 @@ except ImportError:
     from translator import translate_articles, translate_work_descriptions
 
 # Ignore BeautifulSoup warning about markup
+try:
+    from scraper.source_registry import SOURCE_REGISTRY, enabled_discovery_sources, enabled_verified_sources, source_meta
+    from scraper.relevance_filter import evaluate_relevance
+except ImportError:
+    from source_registry import SOURCE_REGISTRY, enabled_discovery_sources, enabled_verified_sources, source_meta
+    from relevance_filter import evaluate_relevance
+
 warnings.filterwarnings("ignore", category=MarkupResemblesLocatorWarning)
 
 logging.basicConfig(
@@ -2563,7 +2570,20 @@ def parse_rss_content(
         ]
         tag_names = [str(t) for t in tag_names if t]
 
-        if not is_otaku_relevant(title_original, summary_original, tag_names, trusted_source=True):
+        meta = source_meta(source_name)
+        meta["reddit"] = bool(meta.get("reddit") or "community feed" in source_name.lower() or "light novel releases" in source_name.lower())
+        link_values = []
+        for link_item in entry.get("links") or []:
+            if isinstance(link_item, dict) and link_item.get("href"):
+                link_values.append(str(link_item["href"]))
+        relevance_article = {
+            "title_original": title_original, "summary_original": summary_original,
+            "source": source_name, "url": url, "tags": tag_names, "links": link_values,
+            "lang": meta.get("lang", "en"),
+        }
+        allowed, content_kind, relevance_reason = evaluate_relevance(relevance_article, source_meta=meta)
+        if not allowed:
+            logger.info("Quarantined item from %s: %s", source_name, relevance_reason)
             continue
 
         published_epoch, published_at = parse_to_utc_epoch(
@@ -2592,6 +2612,10 @@ def parse_rss_content(
             "id": compute_article_id(url),
             "url": url,
             "source": source_name,
+            "priority": int(meta.get("priority", 50)),
+            "lang": meta.get("lang", "en"),
+            "content_kind": content_kind,
+            "monitor_only": bool(meta.get("monitor_only")),
             "category": detected_category,
             "published_at": published_at,
             "published_epoch": published_epoch,
@@ -2804,6 +2828,57 @@ def fetch_anilist_announcements() -> list[dict[str, Any]]:
     return articles
 
 
+def _discover_alternate_feed(source: dict[str, Any]) -> str | None:
+    """Discover only declared RSS/Atom alternates; never guess /feed or scrape article pages."""
+    root = str(source.get("url") or "").strip()
+    if not root:
+        return None
+    response = None
+    try:
+        with _build_session() as session:
+            response, final_url = _request_with_safe_redirects(
+                session, root, headers=HEADERS, timeout=(2.5, 4.0), max_redirects=3
+            )
+            if response is None or response.status_code >= 400:
+                return None
+            body = _read_limited_response(response, 256 * 1024)
+        soup = BeautifulSoup(body, "html.parser")
+        for link in soup.find_all("link"):
+            rel = link.get("rel") or []
+            rel_values = [str(x).lower() for x in (rel if isinstance(rel, list) else [rel])]
+            mime = str(link.get("type") or "").lower()
+            href = str(link.get("href") or "").strip()
+            if "alternate" not in rel_values or not href:
+                continue
+            if mime not in ("application/rss+xml", "application/atom+xml", "application/xml", "text/xml"):
+                continue
+            candidate = urljoin(final_url, href)
+            if _is_safe_http_url(candidate):
+                return candidate
+    except Exception as exc:
+        logger.info("RSS discovery failed for %s: %s", source.get("name"), type(exc).__name__)
+    finally:
+        if response is not None:
+            response.close()
+    return None
+
+
+def _fetch_discovered_source(source: dict[str, Any]) -> list[dict[str, Any]]:
+    name = str(source.get("name") or "Unknown source")
+    feed_url = _discover_alternate_feed(source)
+    if not feed_url:
+        _record_source_health(name, "no_feed_discovered", 0, "No declared RSS/Atom alternate; list-page scraping intentionally disabled")
+        return []
+    category = next(iter(source.get("categories") or ["anime"]), "anime")
+    items = fetch_rss_source(feed_url, name, None, category)
+    for item in items:
+        item["priority"] = int(source.get("priority", item.get("priority", 50)))
+        item["lang"] = source.get("lang", item.get("lang", "en"))
+        item["content_kind"] = source.get("content_kind", item.get("content_kind", "news"))
+        item["monitor_only"] = bool(source.get("monitor_only"))
+    return items
+
+
 def fetch_all_feeds_concurrently() -> list[dict[str, Any]]:
     raw_candidates: list[dict[str, Any]] = []
     source_counts: dict[str, int] = {}
@@ -2816,9 +2891,37 @@ def fetch_all_feeds_concurrently() -> list[dict[str, Any]]:
 
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
         futures = {}
+        seen_urls: set[str] = set()
+        scheduled_names: set[str] = set()
         for feed_url, source_name, fallback_url, category in RSS_SOURCES:
+            low = source_name.lower()
+            if "tapas" in low or "manhwa community feed" in low:
+                _record_source_health(source_name, "disabled_by_registry", 0, "Excluded by ranked source registry policy")
+                continue
+            meta = source_meta(source_name, feed_url)
+            normalized_url = canonicalize_url(feed_url)
+            if normalized_url in seen_urls:
+                continue
+            seen_urls.add(normalized_url)
+            scheduled_names.add(source_name.lower())
             future = executor.submit(fetch_rss_source, feed_url, source_name, fallback_url, category)
             futures[future] = source_name
+
+        for source in enabled_verified_sources():
+            name = source["name"]
+            url = source["rss_url"]
+            if name.lower() in scheduled_names or canonicalize_url(url) in seen_urls:
+                continue
+            seen_urls.add(canonicalize_url(url))
+            future = executor.submit(fetch_rss_source, url, name, None, next(iter(source.get("categories") or ["anime"])))
+            futures[future] = name
+
+        for source in enabled_discovery_sources():
+            name = source["name"]
+            if name.lower() in scheduled_names:
+                continue
+            future = executor.submit(_fetch_discovered_source, source)
+            futures[future] = name
 
         future = executor.submit(fetch_anilist_announcements)
         futures[future] = "AniList GraphQL"
@@ -2827,14 +2930,18 @@ def fetch_all_feeds_concurrently() -> list[dict[str, Any]]:
             source_name = futures[future]
             try:
                 result = future.result(timeout=REQUEST_TIMEOUT * 3)
-                raw_candidates.extend(result)
                 health = _SOURCE_HEALTH.get(source_name, {})
                 status = health.get("status", "ok" if result else "empty")
+                if any(item.get("monitor_only") for item in result):
+                    monitor_count = sum(1 for item in result if item.get("monitor_only"))
+                    logger.info("Monitor-only source %s observed %d items (not published)", source_name, monitor_count)
+                    result = [item for item in result if not item.get("monitor_only")]
+                raw_candidates.extend(result)
                 if result:
                     ok_sources.append(f"{source_name}({len(result)})")
                     if status == "fallback_ok":
                         fallback_sources.append(source_name)
-                elif status == "failed":
+                elif status in ("failed", "no_feed_discovered"):
                     failed_sources.append(source_name)
                 else:
                     empty_sources.append(source_name)
@@ -2848,23 +2955,19 @@ def fetch_all_feeds_concurrently() -> list[dict[str, Any]]:
     total_sources = len(futures)
     logger.info(
         "Per-source fetched summary (%d total items across %d active sources): %s",
-        len(raw_candidates),
-        len(source_counts),
+        len(raw_candidates), len(source_counts),
         ", ".join(f"{k}={v}" for k, v in sorted(source_counts.items())),
     )
     logger.info(
-        "Source reliability report: total=%d | ok=%d | empty=%d | failed=%d",
-        total_sources,
-        len(ok_sources),
-        len(empty_sources),
-        len(failed_sources),
+        "Source reliability report: total=%d | ok=%d | empty=%d | failed_or_undiscovered=%d",
+        total_sources, len(ok_sources), len(empty_sources), len(failed_sources),
     )
     if fallback_sources:
         logger.warning("Sources using fallback feeds (%d): %s", len(fallback_sources), ", ".join(sorted(fallback_sources)))
     if empty_sources:
         logger.warning("Empty sources (%d): %s", len(empty_sources), ", ".join(sorted(empty_sources)))
     if failed_sources:
-        logger.warning("Failed sources (%d): %s", len(failed_sources), ", ".join(sorted(failed_sources)))
+        logger.warning("Failed/undiscovered sources (%d): %s", len(failed_sources), ", ".join(sorted(failed_sources)))
     return raw_candidates
 
 
@@ -3132,6 +3235,10 @@ def main() -> None:
     existing_list = fix_google_images(existing_list)
 
     for art in existing_list:
+        meta = source_meta(str(art.get("source") or ""), str(art.get("url") or ""))
+        art.setdefault("priority", int(meta.get("priority", 50)))
+        art.setdefault("content_kind", meta.get("content_kind", "news"))
+        art.setdefault("first_seen_at", art.get("published_at"))
         t_orig = art.get("title_original") or art.get("title") or ""
         s_orig = art.get("summary_original") or art.get("summary") or ""
         cat = art.get("category", "general")
@@ -3157,32 +3264,27 @@ def main() -> None:
         # Drop expired (>72h) items early before near-duplicate matching and OG fetching
         raw_candidates = purge_old_articles(raw_candidates, MAX_ARTICLE_AGE_SECONDS)
 
-        existing_norm_titles = {
-            normalize_title_for_dedup(art.get("title_original") or art.get("title") or "")
-            for art in merged_by_id.values()
-            if (art.get("title_original") or art.get("title"))
-        }
-        existing_canonical_urls = {
-            canonicalize_url(art.get("url")) for art in merged_by_id.values() if art.get("url")
-        }
+        # Exact URL duplicates are collapsed by the ranked, priority-aware engine.
+        # Similar titles are never discarded before work metadata and structured events exist.
+        raw_candidates, raw_url_merges = deduplicate_articles(raw_candidates)
+        if raw_url_merges:
+            logger.info("Collapsed %d exact-URL feed duplicates before enrichment", raw_url_merges)
 
         new_items: list[dict[str, Any]] = []
-        dedup_skipped = 0
         for item in raw_candidates:
             article_id = item["id"]
-            canonical_url = canonicalize_url(item.get("url"))
-            if article_id in merged_by_id or (canonical_url and canonical_url in existing_canonical_urls):
+            if article_id in merged_by_id:
+                existing = merged_by_id[article_id]
+                if int(item.get("priority") or 0) > int(existing.get("priority") or source_meta(existing.get("source", "")).get("priority", 50)):
+                    first_seen = existing.get("first_seen_at") or existing.get("published_at")
+                    preserved_image = existing.get("image")
+                    merged_by_id[article_id] = {**existing, **item, "first_seen_at": first_seen}
+                    if not is_valid_image_url(merged_by_id[article_id].get("image")) and is_valid_image_url(preserved_image):
+                        merged_by_id[article_id]["image"] = preserved_image
+                else:
+                    publisher._merge_duplicate_anchor(existing, item)
                 continue
-            if is_duplicate_story(item["title_original"], existing_norm_titles):
-                dedup_skipped += 1
-                continue
-            existing_norm_titles.add(normalize_title_for_dedup(item["title_original"]))
-            if canonical_url:
-                existing_canonical_urls.add(canonical_url)
             new_items.append(item)
-
-        if dedup_skipped:
-            logger.info("Skipped %d cross-source near-duplicate stories", dedup_skipped)
 
         items_needing_og = [
             item for item in new_items
@@ -3257,6 +3359,11 @@ def main() -> None:
                 "isNSFW": item.get("isNSFW", False),
                 "is_adult": item.get("is_adult", item.get("isNSFW", False)),
                 "work_info": item.get("work_info"),
+                "priority": int(item.get("priority", 50)),
+                "lang": item.get("lang", "en"),
+                "content_kind": item.get("content_kind", "news"),
+                "also_covered_by": item.get("also_covered_by") or [],
+                "first_seen_at": item.get("first_seen_at") or item.get("published_at"),
             }
             new_count += 1
 
@@ -3298,8 +3405,9 @@ def main() -> None:
         logger.info("Enriched %d missing/placeholder posters via AniList/MAL/Jikan", len(missing_cover_assignments))
 
     sorted_articles, final_dedup = deduplicate_articles(sorted_articles)
+    sorted_articles.sort(key=lambda a: a.get("published_epoch", 0), reverse=True)
     if final_dedup:
-        logger.info("Post-enrichment semantic dedup removed %d cross-source duplicates", final_dedup)
+        logger.info("Post-enrichment event dedup merged %d cross-source duplicates", final_dedup)
 
     save_poster_cache(poster_cache)
 
