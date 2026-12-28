@@ -116,7 +116,7 @@ def test_pages_csp_and_hsts_headers_have_no_browser_csp_violations():
         assert headers.get("strict-transport-security") == "max-age=31536000"
 
         page.wait_for_function(
-            "() => document.querySelectorAll('#news-grid .news-card').length > 0",
+            "() => document.querySelectorAll('#home-sections .news-card').length === 20",
             timeout=20_000,
         )
         page.wait_for_timeout(500)

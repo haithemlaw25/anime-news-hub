@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'otaku-zone-';
-const CACHE_NAME = 'otaku-zone-v2';
+const CACHE_NAME = 'otaku-zone-v3';
 
 const APP_SHELL = [
   '/',

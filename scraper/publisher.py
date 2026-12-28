@@ -483,6 +483,20 @@ def to_sharded_article(article: dict[str, Any]) -> dict[str, Any]:
     work_info = article.get("work_info")
     if not isinstance(work_info, dict):
         work_info = None
+    raw_demographics = article.get("demographics")
+    if not isinstance(raw_demographics, list):
+        raw_demographics = []
+    wi_demographics = work_info.get("demographics") if isinstance(work_info, dict) else None
+    if isinstance(wi_demographics, list):
+        raw_demographics = [*raw_demographics, *wi_demographics]
+    demographics: list[str] = []
+    seen_demo: set[str] = set()
+    for d in raw_demographics:
+        val = str(d or "").strip()
+        key = val.lower()
+        if val and key not in seen_demo:
+            seen_demo.add(key)
+            demographics.append(val)
     primary_category = str(article.get("category") or "general").strip().lower() or "general"
     raw_cats = article.get("categories") if isinstance(article.get("categories"), list) else []
     merged_cats: list[str] = []
@@ -491,7 +505,7 @@ def to_sharded_article(article: dict[str, Any]) -> dict[str, Any]:
         if cat_val and cat_val not in merged_cats:
             merged_cats.append(cat_val)
 
-    return {
+    record = {
         "id": article_id,
         "title": title,
         "title_ar": title_ar,
@@ -512,6 +526,9 @@ def to_sharded_article(article: dict[str, Any]) -> dict[str, Any]:
         "also_covered_by": article.get("also_covered_by") if isinstance(article.get("also_covered_by"), list) else [],
         "first_seen_at": article.get("first_seen_at") or article.get("published_at"),
     }
+    if demographics:
+        record["demographics"] = demographics
+    return record
 
 
 def to_index_record(article: dict[str, Any], month: str) -> dict[str, Any]:

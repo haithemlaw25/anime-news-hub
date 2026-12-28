@@ -9,7 +9,96 @@
   };
 
   const PAGE_SIZE = 24;
-  const CATEGORIES = ['all', 'anime', 'manga', 'manhwa', 'donghua', 'novel'];
+  const HOME_PREVIEW_COUNT = 4;
+  const HOME_SECTION_ORDER = ['anime', 'manhwa', 'manga', 'donghua', 'novel'];
+  const CATEGORIES = ['all', 'anime', 'manhwa', 'manga', 'donghua', 'novel'];
+  const NOVEL_CATEGORY_ALIASES = new Set(['novel', 'light_novel', 'web_novel']);
+
+  function articleMatchesCategory(article, categorySlug) {
+    if (!categorySlug || categorySlug === 'all') return true;
+    if (!article) return false;
+    const target = String(categorySlug).trim().toLowerCase();
+    const primary = String(article.category || '').trim().toLowerCase();
+    const list = Array.isArray(article.categories)
+      ? article.categories.map((c) => String(c || '').trim().toLowerCase())
+      : [];
+    if (target === 'novel') {
+      return NOVEL_CATEGORY_ALIASES.has(primary) || list.some((c) => NOVEL_CATEGORY_ALIASES.has(c));
+    }
+    return primary === target || list.includes(target);
+  }
+
+  function readCategoryFromUrl() {
+    try {
+      const slug = (new URLSearchParams(window.location.search).get('category') || '').trim().toLowerCase();
+      return HOME_SECTION_ORDER.includes(slug) ? slug : 'all';
+    } catch {
+      return 'all';
+    }
+  }
+
+  function buildCategoryUrl(slug) {
+    const url = new URL(window.location.href);
+    if (!slug || slug === 'all') {
+      url.searchParams.delete('category');
+    } else {
+      url.searchParams.set('category', slug);
+    }
+    return url.pathname + url.search + url.hash;
+  }
+
+  function createCategoryIcon(categorySlug) {
+    const svgNS = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('class', 'icon home-section-svg');
+    svg.setAttribute('width', '20');
+    svg.setAttribute('height', '20');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('fill', 'none');
+    svg.setAttribute('stroke', 'currentColor');
+    svg.setAttribute('stroke-width', '1.85');
+    svg.setAttribute('stroke-linecap', 'round');
+    svg.setAttribute('stroke-linejoin', 'round');
+    svg.setAttribute('aria-hidden', 'true');
+
+    const paths = {
+      anime: ['M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7z', 'm10 9 5 3-5 3V9z'],
+      manhwa: ['M6 3h12a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z', 'M8 7h8', 'M8 11h8', 'M8 15h5'],
+      manga: ['M2 5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v15a2 2 0 0 0-2-2H4a2 2 0 0 1-2-2V5z', 'M22 5a2 2 0 0 0-2-2h-6a2 2 0 0 0-2 2v15a2 2 0 0 1 2-2h6a2 2 0 0 0 2-2V5z'],
+      donghua: ['M12 2 15.09 8.26 22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14 2 9.27l6.91-1.01L12 2z'],
+      novel: ['M4 19.5A2.5 2.5 0 0 1 6.5 17H20', 'M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z'],
+    };
+    const dList = paths[categorySlug] || paths.anime;
+    for (const d of dList) {
+      const p = document.createElementNS(svgNS, 'path');
+      p.setAttribute('d', d);
+      svg.appendChild(p);
+    }
+    return svg;
+  }
+
+  function createArrowIcon(dir) {
+    const svgNS = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('class', 'icon dir-arrow-icon');
+    svg.setAttribute('width', '16');
+    svg.setAttribute('height', '16');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('fill', 'none');
+    svg.setAttribute('stroke', 'currentColor');
+    svg.setAttribute('stroke-width', '2');
+    svg.setAttribute('stroke-linecap', 'round');
+    svg.setAttribute('stroke-linejoin', 'round');
+    svg.setAttribute('aria-hidden', 'true');
+    const p = document.createElementNS(svgNS, 'path');
+    p.setAttribute('d', dir === 'back' ? 'M19 12H5m7 7-7-7 7-7' : 'm9 18 6-6-6-6');
+    svg.appendChild(p);
+    return svg;
+  }
+
+  function isPlainPrimaryClick(event) {
+    return event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey;
+  }
 
   const CATEGORY_LABELS = {
     all: { ar: 'كل الأعمال', en: 'All Works' },
@@ -45,6 +134,77 @@
     'Seinen': { ar: 'سينين', en: 'Seinen' },
     'Josei': { ar: 'جوسي', en: 'Josei' },
   };
+
+  const FILTER_SYNONYMS = {
+    'mahou shoujo': 'Mahou Shoujo',
+    'mahou shojo': 'Mahou Shoujo',
+    'magical girl': 'Mahou Shoujo',
+    'magical girls': 'Mahou Shoujo',
+    'mecha': 'Mecha',
+    'music': 'Music',
+    'thriller': 'Thriller',
+    'shounen': 'Shounen',
+    'shonen': 'Shounen',
+    'shoujo': 'Shoujo',
+    'shojo': 'Shoujo',
+    'seinen': 'Seinen',
+    'josei': 'Josei',
+    'sci fi': 'Sci-Fi',
+    'sci-fi': 'Sci-Fi',
+    'slice of life': 'Slice of Life',
+  };
+
+  const GENRE_FALLBACK_PATTERNS = {
+    'Mahou Shoujo': /\b(?:mahou\s+shoujo|magical\s+girls?|precure|pretty\s+cure|sailor\s+moon|madoka\s+magica|cardcaptor\s+sakura)\b|فتيات\s*سحريات|فتاة\s*سحرية/i,
+    'Mecha': /\b(?:mecha|gundam|mobile\s+suit|evangelion|code\s+geass|macross|gurren\s+lagann|giant\s+robot)\b|ميكا/i,
+    'Music': /\b(?:music\s+video|music\s+project|anime\s+music|theme\s+song|opening\s+theme|ending\s+theme|soundtrack|original\s+soundtrack|tribute\s+album|concert|idol\s+group)\b|موسيقى|مقطع\s*موسيقي|أغنية\s*الشارة/i,
+    'Thriller': /\b(?:thriller|psychological\s+thriller|survival\s+game|mind\s+game|cat-and-mouse)\b|إثارة|تشويق/i,
+    'Shounen': /\b(?:shounen|shonen|shonen\s+jump|weekly\s+shonen|black\s+clover|blue\s+box|kagurabachi|sakamoto\s+days|dandadan|jujutsu\s+kaisen|demon\s+slayer|my\s+hero\s+academia|chainsaw\s+man|one\s+piece|bleach|naruto|dragon\s+ball|hunter\s+x\s+hunter|dr\.?\s*stone)\b|شونين/i,
+    'Shoujo': /\b(?:shoujo|shojo|fruits\s+basket|kimi\s+ni\s+todoke|skip\s+beat|cardcaptor\s+sakura|sailor\s+moon|ouran\s+high\s+school)\b|شوجو/i,
+    'Seinen': /\b(?:seinen|berserk|vinland\s+saga|vagabond|kingdom|dorohedoro|golden\s+kamuy|made\s+in\s+abyss|kaguya-sama|oshi\s+no\s+ko|tokyo\s+ghoul|bocchi\s+the\s+rock|frieren)\b|سينين/i,
+    'Josei': /\b(?:josei|chihayafuru|nodame\s+cantabile|paradise\s+kiss|honey\s+and\s+clover|kuragehime|princess\s+jellyfish)\b|جوسي/i,
+  };
+
+  function normalizeFilterToken(value) {
+    const raw = String(value || '').trim().toLowerCase().replace(/[_]+/g, ' ').replace(/\s+/g, ' ');
+    return FILTER_SYNONYMS[raw] || raw;
+  }
+
+  function articleMatchesGenreFilter(article, targetFilter) {
+    if (!article || !targetFilter || targetFilter === 'all') return true;
+    const targetLower = String(targetFilter).trim().toLowerCase();
+    const targetCanon = FILTER_SYNONYMS[targetLower] || targetFilter;
+    const wi = article.work_info && typeof article.work_info === 'object' ? article.work_info : null;
+    const candidates = [
+      ...(Array.isArray(article.genres) ? article.genres : []),
+      ...(Array.isArray(article.demographics) ? article.demographics : []),
+      ...(Array.isArray(article.tags) ? article.tags : []),
+      ...(Array.isArray(wi?.genres) ? wi.genres : []),
+      ...(Array.isArray(wi?.demographics) ? wi.demographics : []),
+      ...(Array.isArray(wi?.tags) ? wi.tags : []),
+    ];
+    for (const c of candidates) {
+      const label = typeof c === 'object' && c ? (c.name || '') : c;
+      if (!label) continue;
+      const norm = normalizeFilterToken(label);
+      if (norm === targetCanon || String(label).trim().toLowerCase() === targetLower) {
+        return true;
+      }
+    }
+    const fallbackRe = GENRE_FALLBACK_PATTERNS[targetCanon];
+    if (fallbackRe) {
+      const text = [
+        article.title,
+        article.summary,
+        article.title_ar,
+        article.summary_ar,
+        wi?.title_en,
+        wi?.title_romaji,
+      ].filter(Boolean).join(' ');
+      if (fallbackRe.test(text)) return true;
+    }
+    return false;
+  }
 
   const WORK_STATUS_LABELS = {
     RELEASING: { ar: 'يُعرض حالياً', en: 'Releasing' },
@@ -382,6 +542,8 @@
     dom.archiveSearchBtn = document.getElementById('archive-search-btn');
 
     dom.skeletonGrid = document.getElementById('skeleton-grid');
+    dom.homeSections = document.getElementById('home-sections');
+    dom.categoryViewHeader = document.getElementById('category-view-header');
     dom.newsGrid = document.getElementById('news-grid');
     dom.emptyState = document.getElementById('empty-state');
     dom.emptyResetBtn = document.getElementById('empty-reset-btn');
@@ -632,13 +794,13 @@
 
   function populateCategoryOptions() {
     if (!dom.filterCategory) return;
-    const counts = { all: state.articles.length, anime: 0, manga: 0, manhwa: 0, donghua: 0, novel: 0 };
+    const baseArticles = state.articles.filter(
+      (a) => a && (state.nsfwMode !== 'hide' || !isAdultArticle(a))
+    );
+    const counts = { all: baseArticles.length, anime: 0, manga: 0, manhwa: 0, donghua: 0, novel: 0 };
 
-    for (const article of state.articles) {
-      const cat = article.category;
-      if (cat && Object.prototype.hasOwnProperty.call(counts, cat)) {
-        counts[cat] += 1;
-      }
+    for (const cat of HOME_SECTION_ORDER) {
+      counts[cat] = baseArticles.filter((a) => articleMatchesCategory(a, cat)).length;
     }
 
     const frag = document.createDocumentFragment();
@@ -654,6 +816,9 @@
       const badge = document.getElementById(`otaku-cat-count-${cat}`);
       if (badge) badge.textContent = String(counts[cat]);
     }
+    document.querySelectorAll('[data-sb-category]').forEach((el) => {
+      el.classList.toggle('is-active', el.dataset.sbCategory === state.category);
+    });
   }
 
   function populateContentKindOptions() {
@@ -677,6 +842,18 @@
 
   function populateGenreOptions() {
     if (!dom.filterGenre) return;
+    const genreCounts = new Map();
+    const visibleArticles = state.articles.filter(
+      (a) => a && (state.nsfwMode !== 'hide' || !isAdultArticle(a))
+    );
+    for (const genre of Object.keys(GENRE_LABELS)) {
+      let count = 0;
+      for (const a of visibleArticles) {
+        if (articleMatchesGenreFilter(a, genre)) count += 1;
+      }
+      genreCounts.set(genre, count);
+    }
+
     const frag = document.createDocumentFragment();
 
     const allOpt = document.createElement('option');
@@ -685,9 +862,11 @@
     frag.appendChild(allOpt);
 
     for (const genre of Object.keys(GENRE_LABELS)) {
+      const count = genreCounts.get(genre) || 0;
       const opt = document.createElement('option');
       opt.value = genre;
-      opt.textContent = getGenreLabel(genre);
+      opt.textContent = `${getGenreLabel(genre)} (${count})`;
+      if (count === 0) opt.dataset.empty = 'true';
       frag.appendChild(opt);
     }
 
@@ -696,15 +875,23 @@
     const sbGenres = document.getElementById('otakuSubGenres');
     if (sbGenres) {
       const sbFrag = document.createDocumentFragment();
-      const makeGenreBtn = (val, label) => {
+      const makeGenreBtn = (val, label, count) => {
         const li = document.createElement('li');
         const btn = document.createElement('button');
         btn.type = 'button';
-        btn.className = 'otaku-sub-link' + (state.genre === val ? ' is-active' : '');
+        btn.className = 'otaku-sub-link'
+          + (state.genre === val ? ' is-active' : '')
+          + (typeof count === 'number' && count === 0 ? ' is-empty' : '');
         btn.dataset.sbGenre = val;
         const nameSpan = document.createElement('span');
         nameSpan.textContent = label;
         btn.appendChild(nameSpan);
+        if (typeof count === 'number') {
+          const cSpan = document.createElement('span');
+          cSpan.className = 'otaku-sub-count';
+          cSpan.textContent = String(count);
+          btn.appendChild(cSpan);
+        }
         btn.addEventListener('click', () => {
           state.genre = val;
           state.visibleCount = PAGE_SIZE;
@@ -721,7 +908,7 @@
       };
       sbFrag.appendChild(makeGenreBtn('all', t('all_genres')));
       for (const genre of Object.keys(GENRE_LABELS)) {
-        sbFrag.appendChild(makeGenreBtn(genre, getGenreLabel(genre)));
+        sbFrag.appendChild(makeGenreBtn(genre, getGenreLabel(genre), genreCounts.get(genre) || 0));
       }
       sbGenres.replaceChildren(sbFrag);
     }
@@ -877,15 +1064,14 @@
       if (state.nsfwMode === 'hide' && isAdultArticle(article)) {
         return false;
       }
-      if (state.category !== 'all' && article.category !== state.category) {
+      if (state.category !== 'all' && !articleMatchesCategory(article, state.category)) {
         return false;
       }
       if (state.contentKind !== 'all' && (article.content_kind || 'news') !== state.contentKind) {
         return false;
       }
-      if (state.genre !== 'all') {
-        const articleGenres = Array.isArray(article.genres) ? article.genres : [];
-        if (!articleGenres.includes(state.genre)) return false;
+      if (state.genre !== 'all' && !articleMatchesGenreFilter(article, state.genre)) {
+        return false;
       }
       if (state.source !== 'all' && article.source !== state.source) {
         return false;
@@ -1302,14 +1488,171 @@
     return card;
   }
 
+  function isDefaultHomeView() {
+    return state.category === 'all'
+      && state.genre === 'all'
+      && state.source === 'all'
+      && state.query.trim() === '';
+  }
+
+  function navigateToCategory(slug, options = {}) {
+    const next = HOME_SECTION_ORDER.includes(slug) ? slug : 'all';
+    const shouldPush = options.push !== false;
+    state.category = next;
+    state.visibleCount = PAGE_SIZE;
+    if (shouldPush) {
+      const targetUrl = buildCategoryUrl(next);
+      if (targetUrl !== window.location.pathname + window.location.search + window.location.hash) {
+        window.history.pushState({ category: next }, '', targetUrl);
+      }
+    }
+    if (dom.filterCategory) dom.filterCategory.value = next;
+    document.querySelectorAll('[data-sb-category]').forEach((el) => {
+      el.classList.toggle('is-active', el.dataset.sbCategory === next);
+    });
+    if (state.viewMode === 'saved') {
+      closeSavedView();
+    } else {
+      render();
+    }
+    if (options.scroll !== false) {
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+  }
+
+  function renderCategoryViewHeader(total) {
+    if (!dom.categoryViewHeader) return;
+    if (state.category === 'all') {
+      dom.categoryViewHeader.hidden = true;
+      dom.categoryViewHeader.replaceChildren();
+      return;
+    }
+
+    const backLink = document.createElement('a');
+    backLink.href = buildCategoryUrl('all');
+    backLink.className = 'category-back-link';
+    backLink.appendChild(createArrowIcon('back'));
+    const backText = document.createElement('span');
+    backText.textContent = state.lang === 'ar' ? 'الرئيسية' : 'Home';
+    backLink.appendChild(backText);
+    backLink.addEventListener('click', (e) => {
+      if (isPlainPrimaryClick(e)) {
+        e.preventDefault();
+        navigateToCategory('all');
+      }
+    });
+
+    const titleGroup = document.createElement('div');
+    titleGroup.className = 'category-view-title-group';
+    const iconWrap = document.createElement('span');
+    iconWrap.className = 'home-section-icon';
+    iconWrap.appendChild(createCategoryIcon(state.category));
+    const heading = document.createElement('h1');
+    heading.className = 'category-view-title';
+    heading.textContent = getCategoryLabel(state.category);
+    const countBadge = document.createElement('span');
+    countBadge.className = 'home-section-count';
+    countBadge.textContent = String(total);
+    titleGroup.append(iconWrap, heading, countBadge);
+
+    dom.categoryViewHeader.replaceChildren(backLink, titleGroup);
+    dom.categoryViewHeader.hidden = false;
+  }
+
+  function renderHomeSections() {
+    if (!dom.homeSections) return;
+    const baseFiltered = getFilteredArticles();
+    const frag = document.createDocumentFragment();
+    let totalShownSections = 0;
+
+    for (const slug of HOME_SECTION_ORDER) {
+      const catArticles = baseFiltered.filter((a) => articleMatchesCategory(a, slug));
+      totalShownSections += 1;
+
+      const section = document.createElement('section');
+      section.className = 'home-section';
+      section.dataset.homeCategory = slug;
+
+      const header = document.createElement('div');
+      header.className = 'home-section-header';
+
+      const titleGroup = document.createElement('div');
+      titleGroup.className = 'home-section-title-group';
+      const iconWrap = document.createElement('span');
+      iconWrap.className = 'home-section-icon';
+      iconWrap.appendChild(createCategoryIcon(slug));
+      const h2 = document.createElement('h2');
+      h2.className = 'home-section-title';
+      h2.textContent = getCategoryLabel(slug);
+      const countBadge = document.createElement('span');
+      countBadge.className = 'home-section-count';
+      countBadge.textContent = String(catArticles.length);
+      titleGroup.append(iconWrap, h2, countBadge);
+
+      const viewAll = document.createElement('a');
+      viewAll.href = buildCategoryUrl(slug);
+      viewAll.className = 'home-section-view-all';
+      const labelSpan = document.createElement('span');
+      labelSpan.textContent = state.lang === 'ar' ? 'عرض الكل' : 'View All';
+      viewAll.append(labelSpan, createArrowIcon('forward'));
+      viewAll.addEventListener('click', (e) => {
+        if (isPlainPrimaryClick(e)) {
+          e.preventDefault();
+          navigateToCategory(slug);
+        }
+      });
+
+      header.append(titleGroup, viewAll);
+      section.appendChild(header);
+
+      const preview = catArticles.slice(0, HOME_PREVIEW_COUNT);
+      if (preview.length > 0) {
+        const grid = document.createElement('div');
+        grid.className = 'news-grid home-section-grid';
+        preview.forEach((article, idx) => {
+          grid.appendChild(createNewsCard(article, idx));
+        });
+        section.appendChild(grid);
+      } else {
+        const emptyLine = document.createElement('p');
+        emptyLine.className = 'home-section-empty';
+        emptyLine.textContent = state.lang === 'ar'
+          ? 'لا توجد أخبار متاحة في هذا القسم حالياً.'
+          : 'No articles available in this category right now.';
+        section.appendChild(emptyLine);
+      }
+
+      frag.appendChild(section);
+    }
+
+    dom.homeSections.replaceChildren(frag);
+    dom.homeSections.hidden = totalShownSections === 0;
+  }
+
   function render() {
     updateResetButtonVisibility();
 
     const filtered = getFilteredArticles();
     const total = filtered.length;
-    const toShow = filtered.slice(0, state.visibleCount);
 
     dom.skeletonGrid.hidden = true;
+
+    if (isDefaultHomeView() && dom.homeSections) {
+      dom.newsGrid.hidden = true;
+      dom.newsGrid.innerHTML = '';
+      dom.paginationWrap.hidden = true;
+      dom.emptyState.hidden = true;
+      renderCategoryViewHeader(0);
+      renderHomeSections();
+      return;
+    }
+
+    if (dom.homeSections) {
+      dom.homeSections.hidden = true;
+      dom.homeSections.replaceChildren();
+    }
+
+    renderCategoryViewHeader(total);
 
     if (total === 0) {
       dom.newsGrid.hidden = true;
@@ -1319,6 +1662,7 @@
       return;
     }
 
+    const toShow = filtered.slice(0, state.visibleCount);
     dom.emptyState.hidden = true;
     dom.newsGrid.hidden = false;
 
@@ -2383,6 +2727,7 @@
 
     if (added) {
       updateCategoryCounts();
+      populateGenreOptions();
       populateSourceOptions();
       updateStatsUI();
       render();
@@ -2422,6 +2767,11 @@
     if (dom.filterCategory) dom.filterCategory.value = 'all';
     if (dom.filterGenre) dom.filterGenre.value = 'all';
     if (dom.filterSource) dom.filterSource.value = 'all';
+    const cleanUrl = buildCategoryUrl('all');
+    if (cleanUrl !== window.location.pathname + window.location.search + window.location.hash) {
+      window.history.pushState({ category: 'all' }, '', cleanUrl);
+    }
+    populateCategoryOptions();
     populateContentKindOptions();
 
     render();
@@ -2856,7 +3206,8 @@
 
       if (anySuccess) {
         updateCategoryCounts();
-        populateSourceOptions();
+        populateGenreOptions();
+      populateSourceOptions();
         updateLastUpdatedUI();
         updateStatsUI();
         if (state.viewMode === 'saved') {
@@ -3024,7 +3375,9 @@
         state.nsfwMode = nextNsfw;
         writeStorage(STORAGE_KEYS.nsfw, nextNsfw);
         applyNsfw();
-        populateSourceOptions();
+        populateCategoryOptions();
+        populateGenreOptions();
+      populateSourceOptions();
         state.visibleCount = PAGE_SIZE;
         render();
         if (state.viewMode === 'saved') {
@@ -3044,9 +3397,22 @@
 
     // 3-Dropdown Filter Controls
     dom.filterCategory.addEventListener('change', (e) => {
-      state.category = e.target.value || 'all';
-      state.visibleCount = PAGE_SIZE;
-      render();
+      navigateToCategory(e.target.value || 'all');
+    });
+
+    window.addEventListener('popstate', () => {
+      const cat = readCategoryFromUrl();
+      if (cat !== state.category) {
+        state.category = cat;
+        state.visibleCount = PAGE_SIZE;
+        if (dom.filterCategory) dom.filterCategory.value = cat;
+        document.querySelectorAll('[data-sb-category]').forEach((el) => {
+          el.classList.toggle('is-active', el.dataset.sbCategory === cat);
+        });
+        if (state.viewMode === 'saved') closeSavedView();
+        else render();
+        window.scrollTo({ top: 0, behavior: 'auto' });
+      }
     });
 
     dom.filterGenre.addEventListener('change', (e) => {
@@ -3228,14 +3594,7 @@
     otakuSidebar?.querySelectorAll('[data-sb-category]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const cat = btn.dataset.sbCategory || 'all';
-        state.category = cat;
-        state.visibleCount = PAGE_SIZE;
-        if (dom.filterCategory) dom.filterCategory.value = cat;
-        if (state.viewMode === 'saved') closeSavedView();
-        else render();
-        otakuSidebar.querySelectorAll('[data-sb-category]').forEach((el) => {
-          el.classList.toggle('is-active', el.dataset.sbCategory === cat);
-        });
+        navigateToCategory(cat);
         if (window.innerWidth < 1024) closeOtakuSidebar();
       });
     });
@@ -3299,7 +3658,8 @@
         }
         mergeArticles(latestData.articles);
         updateCategoryCounts();
-        populateSourceOptions();
+        populateGenreOptions();
+      populateSourceOptions();
         updateLastUpdatedUI();
         updateStatsUI();
         render();
@@ -3322,6 +3682,7 @@
 
       const changed = mergeArticles(feedData.articles);
       updateCategoryCounts();
+      populateGenreOptions();
       populateSourceOptions();
       updateLastUpdatedUI();
       updateStatsUI();
@@ -3350,6 +3711,7 @@
 
   function init() {
     cacheDom();
+    state.category = readCategoryFromUrl();
     applyTheme();
     applyNsfw();
     applyLanguage();
