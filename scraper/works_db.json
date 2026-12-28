@@ -5904,6 +5904,122 @@
           }
         }
       }
+    },
+    "anilist:46129": {
+      "updated_at": 1798451906,
+      "result": {
+        "work_info": {
+          "anilist_id": 46129,
+          "mal_id": 16129,
+          "title_en": null,
+          "title_romaji": "Charisma",
+          "title_native": "カリスマ",
+          "synonyms": [
+            "Karisuma"
+          ],
+          "banner_image": null,
+          "format": "MANGA",
+          "episodes": null,
+          "chapters": 37,
+          "status": "FINISHED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "Fuyuki Shindou",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx46129-R2H1Xrj1t9XW.jpg",
+          "genres": [
+            "Thriller"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/manga/46129",
+          "mal_url": "https://myanimelist.net/manga/16129",
+          "trailer_url": null,
+          "description": null,
+          "match_confidence": 0.85,
+          "status_verified": true,
+          "trailer_verified": false,
+          "imdb_score": 6.8,
+          "imdb_url": "https://www.imdb.com/title/tt0201517/"
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx46129-R2H1Xrj1t9XW.jpg",
+        "genres": [
+          "Thriller"
+        ],
+        "is_adult": false,
+        "_media_raw": {
+          "id": 46129,
+          "idMal": 16129,
+          "siteUrl": "https://anilist.co/manga/46129",
+          "title": {
+            "english": null,
+            "romaji": "Charisma",
+            "native": "カリスマ"
+          },
+          "synonyms": [
+            "Karisuma"
+          ],
+          "description": "",
+          "format": "MANGA",
+          "episodes": null,
+          "chapters": 37,
+          "status": "FINISHED",
+          "startDate": {
+            "year": 2004,
+            "month": 4,
+            "day": 20
+          },
+          "endDate": {
+            "year": 2005,
+            "month": 12,
+            "day": 20
+          },
+          "nextAiringEpisode": null,
+          "averageScore": null,
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx46129-R2H1Xrj1t9XW.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx46129-R2H1Xrj1t9XW.jpg"
+          },
+          "bannerImage": null,
+          "genres": [
+            "Thriller"
+          ],
+          "isAdult": false,
+          "trailer": null,
+          "studios": {
+            "nodes": []
+          },
+          "staff": {
+            "edges": [
+              {
+                "role": "Original Story",
+                "node": {
+                  "name": {
+                    "full": "Fuyuki Shindou"
+                  }
+                }
+              },
+              {
+                "role": "Art",
+                "node": {
+                  "name": {
+                    "full": "Taisei Nishizaki"
+                  }
+                }
+              },
+              {
+                "role": "Story",
+                "node": {
+                  "name": {
+                    "full": "Tsutomo Yashioji"
+                  }
+                }
+              }
+            ]
+          },
+          "relations": {
+            "edges": []
+          }
+        }
+      }
     }
   },
   "aliases": {
@@ -6020,7 +6136,9 @@
     "anilist:anime:date a live v": "anilist:151380",
     "anilist:anime:v": "anilist:151380",
     "anilist:anime:date a live season 5": "anilist:151380",
-    "anilist:anime:5": "anilist:151380"
+    "anilist:anime:5": "anilist:151380",
+    "anilist:anime:karisuma": "anilist:46129",
+    "anilist:anime:charisma": "anilist:46129"
   },
   "misses": {
     "manga:’": 1797865313,
@@ -6183,6 +6301,67 @@
     "jikan:anime:hj": 1798424119,
     "anilist:anime:web": 1798424120,
     "mal:anime:web": 1798424120,
-    "jikan:anime:web": 1798424120
+    "jikan:anime:web": 1798424120,
+    "anilist:manga:koisuru rabu": 1798451895,
+    "mal:manga:koisuru rabu": 1798451895,
+    "jikan:manga:koisuru rabu": 1798451905,
+    "jikan-id:16129:charisma": 1798451906,
+    "anilist:anime:tv season3": 1798451907,
+    "mal:anime:tv season3": 1798451907,
+    "jikan:anime:tv season3": 1798451907,
+    "anilist:anime:60": 1798451908,
+    "mal:anime:60": 1798451908,
+    "jikan:anime:60": 1798451908,
+    "anilist:anime:2026": 1798451909,
+    "mal:anime:2026": 1798451909,
+    "jikan:anime:2026": 1798451909,
+    "anilist:anime:ai": 1798451909,
+    "mal:anime:ai": 1798451910,
+    "jikan:anime:ai": 1798451910,
+    "anilist:anime:2026 2026 8": 1798451910,
+    "mal:anime:2026 2026 8": 1798451910,
+    "jikan:anime:2026 2026 8": 1798451910,
+    "anilist:anime:lynn": 1798451913,
+    "mal:anime:lynn": 1798451913,
+    "jikan:anime:lynn": 1798451913,
+    "anilist:anime:5 toho": 1798451914,
+    "mal:anime:5 toho": 1798451914,
+    "jikan:anime:5 toho": 1798451914,
+    "anilist:anime:d 3": 1798451915,
+    "mal:anime:d 3": 1798451915,
+    "jikan:anime:d 3": 1798451915,
+    "anilist:anime:riina tada uma musume": 1798451915,
+    "mal:anime:riina tada uma musume": 1798451916,
+    "jikan:anime:voice actor ruriko aoki": 1798451916,
+    "anilist:anime:mf 2026 12 zero 4 4 6": 1798451916,
+    "mal:anime:mf 2026 12 zero 4 4 6": 1798451916,
+    "jikan:anime:mf 2026 12 zero 4 4 6": 1798451916,
+    "anilist:anime:4 f": 1798451917,
+    "mal:anime:4 f": 1798451917,
+    "jikan:anime:4 f": 1798451917,
+    "anilist:manga:where each manhwa anime ends the chapter to read next": 1798451918,
+    "mal:manga:where each manhwa anime ends the chapter to read next": 1798451918,
+    "jikan:manga:where each manhwa anime ends the chapter to read next": 1798451918,
+    "anilist:anime:bushiroad new year presentation 2027 to be streamed live worldwide in multiple languages": 1798451918,
+    "mal:anime:bushiroad new year presentation 2027 to be streamed live worldwide in multiple languages": 1798451918,
+    "jikan:anime:bushiroad new year presentation 2027 to be streamed live worldwide in multiple languages": 1798451918,
+    "anilist:anime:bs11": 1798451919,
+    "mal:anime:bs11": 1798451919,
+    "jikan:anime:bs11": 1798451919,
+    "anilist:anime:2026 12 28 17 30": 1798451920,
+    "mal:anime:2026 12 28 17 30": 1798451920,
+    "jikan:anime:2026 12 28 17 30": 1798451920,
+    "anilist:anime:12 28 3 bs": 1798451921,
+    "mal:anime:12 28 3 bs": 1798451921,
+    "jikan:anime:12 28 3 bs": 1798451921,
+    "anilist:manga:choushoku wa 8 ji no caf de": 1798451921,
+    "mal:manga:choushoku wa 8 ji no caf de": 1798451922,
+    "jikan:manga:choushoku wa 8 ji no caf de": 1798451922,
+    "anilist:manga:move your bookshelf list series to claim on manta": 1798451922,
+    "mal:manga:move your bookshelf list series to claim on manta": 1798451923,
+    "jikan:manga:move your bookshelf list series to claim on manta": 1798451923,
+    "anilist:anime:t wicked atashin": 1798451924,
+    "mal:anime:t wicked atashin": 1798451924,
+    "jikan:anime:merry christmas 2026 from around the anime world part xv": 1798451924
   }
 }

@@ -1,6 +1,1481 @@
 {
-  "last_updated": "2026-12-28T02:15:34Z",
+  "last_updated": "2026-12-28T09:58:59Z",
   "articles": [
+    {
+      "id": "5875e77a924fa779e5eeaf5f556696d4",
+      "url": "https://anilist.co/manga/221725",
+      "source": "Light Novel Releases",
+      "category": "novel",
+      "published_at": "2026-12-28T09:57:33Z",
+      "published_epoch": 1798451853,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221725-xD5EMTvXigzL.png",
+      "title_original": "New Light Novel Release: Dekiai mo Keiyaku no Uchi ni Hairimasu ka?: Fuku Shachou no Amaya ka na Hyouhen",
+      "summary_original": "New Light Novel Release: Dekiai mo Keiyaku no Uchi ni Hairimasu ka?: Fuku Shachou no Amaya ka na Hyouhen has been added to AniList. Check the official work card below for details and synopsis.",
+      "title_ar": "إصدار جديد للروائي الخفيف: Dekiai mo Keiyaku no Uchi ni Hairimasu ka?: Fuku Shachou no Amaya ka na Hyouhen",
+      "summary_ar": "تم إضافة إصدار جديد للروائي الخفيف: Dekiai mo Keiyaku no Uchi ni Hairimasu ka?: Fuku Shachou no Amaya ka na Hyouhen إلى AniList. تحقق من بطاقة العمل الرسمية أدناه للحصول على التفاصيل والملخص.",
+      "youtube_id": null,
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221725,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Dekiai mo Keiyaku no Uchi ni Hairimasu ka?: Fuku Shachou no Amaya ka na Hyouhen",
+        "title_native": "溺愛も契約のうちに入りますか？～副社長の甘やかな豹変～",
+        "synonyms": [
+          "Does Our Contract Marriage Come with Love?"
+        ],
+        "banner_image": null,
+        "format": "NOVEL",
+        "episodes": null,
+        "chapters": null,
+        "status": "FINISHED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Miki Kawano",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221725-xD5EMTvXigzL.png",
+        "genres": [
+          "Romance"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/221725",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null,
+        "match_confidence": 1.0,
+        "status_verified": true,
+        "trailer_verified": false
+      },
+      "priority": 61,
+      "lang": "en",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T09:57:33Z"
+    },
+    {
+      "id": "3c8dcfbd403c528837c0e7e350523f65",
+      "url": "https://anilist.co/manga/221720",
+      "source": "Light Novel Releases",
+      "category": "novel",
+      "published_at": "2026-12-28T09:57:33Z",
+      "published_epoch": 1798451853,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221720-Ewfc58eE912X.jpg",
+      "title_original": "New Light Novel Release: Bokutachi wa Renai ga Dekinai. Hi Renai-kei Kenkyuu-bu no Katsudou Report",
+      "summary_original": "New Light Novel Release: Bokutachi wa Renai ga Dekinai. Hi Renai-kei Kenkyuu-bu no Katsudou Report has been added to AniList. Check the official work card below for details and synopsis.",
+      "title_ar": "إصدار جديد للروائي الخفيف: Bokutachi wa Renai ga Dekinai. Hi Renai-kei Kenkyuu-bu no Katsudou Report",
+      "summary_ar": "تم إضافة إصدار جديد للروائي الخفيف: Bokutachi wa Renai ga Dekinai. Hi Renai-kei Kenkyuu-bu no Katsudou Report إلى AniList. تحقق من بطاقة العمل الرسمية أدناه للحصول على التفاصيل والملخص.",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "score": null,
+      "isNSFW": true,
+      "is_adult": true,
+      "work_info": {
+        "anilist_id": 221720,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Bokutachi wa Renai ga Dekinai. Hi Renai-kei Kenkyuu-bu no Katsudou Report",
+        "title_native": "ぼくたちは恋愛ができない。　非恋愛系研究部の活動レポート",
+        "synonyms": [],
+        "banner_image": null,
+        "format": "NOVEL",
+        "episodes": null,
+        "chapters": null,
+        "status": "NOT_YET_RELEASED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "XPJbox",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221720-Ewfc58eE912X.jpg",
+        "genres": [
+          "Comedy",
+          "Ecchi",
+          "Romance"
+        ],
+        "is_adult": true,
+        "anilist_url": "https://anilist.co/manga/221720",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": "\"I am incapable of falling in love.\" Mizukawa Ryouta, an inconspicuous student, is keenly aware of one thing: he is a total pervert. One day, his secret is discovered by the school idol, Tsukihashi Mio. \"I’m also incapable of romance — I have nothing but...... my raw, carnal desire!\" A shocking confession reveals that they are kindred spirits! Joined by Hibiya Kana — a gyaru who sits next to him — and Tsuchikagura Matsuri, a cool underclassman, the group decides to \"research\" love and desire — all in the name of resolving their own pent-up urges! Thus begins a series of secret, intimate sessions—the launch of the \"Non-Romantic Research Club.\" A cheerful and wholesome activity report...",
+        "match_confidence": 1.0,
+        "status_verified": true,
+        "trailer_verified": false,
+        "description_ar": "\"أنا عاجز عن الوقوع في الحب.\" ميزوكاوا ريوتا، طالب عادي لا يلفت الأنظار، يدرك جيدًا أمرًا واحدًا: إنه منحرف تمامًا. ذات يوم، اكتشفت نجمة المدرسة، ميو تسوكيهاشي، سره. «أنا أيضًا غير قادرة على الرومانسية — ليس لدي سوى...... رغبتي الجسدية الخام!» اعتراف صادم يكشف أنهما روحان متشابهتان! وانضمت إليهما كانا هيبييا — فتاة «غيارو» تجلس بجانبه — وماتسوري توتشيكاغورا، طالبة صغيرة رائعة، وقررت المجموعة «البحث» في الحب والرغبة — كل ذلك بهدف التخلص من رغباتهم المكبوتة! وهكذا تبدأ سلسلة من الجلسات السرية والحميمة — انطلاق «نادي الأبحاث غير الرومانسية». تقرير نشاط مبهج وصحي..."
+      },
+      "priority": 61,
+      "lang": "en",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T09:57:33Z"
+    },
+    {
+      "id": "49f3ae23a1c4142814b4fc792293dbe7",
+      "url": "https://anilist.co/manga/221726",
+      "source": "Light Novel Releases",
+      "category": "novel",
+      "published_at": "2026-12-28T09:57:33Z",
+      "published_epoch": 1798451853,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221726-ndNIf97stacy.jpg",
+      "title_original": "New Light Novel Release: Konyakusha wa Gimai no Hou ga Taisetsu Nanode, Futari ga Kekkon Dekiru You ni Shiteageyou to Omoimasu.",
+      "summary_original": "New Light Novel Release: Konyakusha wa Gimai no Hou ga Taisetsu Nanode, Futari ga Kekkon Dekiru You ni Shiteageyou to Omoimasu. has been added to AniList. Check the official work card below for details and synopsis.",
+      "title_ar": "إصدار جديد للروائي الخفيف: Konyakusha wa Gimai no Hou ga Taisetsu Nanode, Futari ga Kekkon Dekiru You ni Shiteageyou to Omoimasu",
+      "summary_ar": "تم إضافة إصدار جديد للروائي الخفيف: Konyakusha wa Gimai no Hou ga Taisetsu Nanode, Futari ga Kekkon Dekiru You ni Shiteageyou to Omoimasu إلى AniList. تحقق من بطاقة العمل الرسمية أدناه للحصول على التفاصيل والملخص.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221726,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Konyakusha wa Gimai no Hou ga Taisetsu Nanode, Futari ga Kekkon Dekiru You ni Shiteageyou to Omoimasu.",
+        "title_native": "婚約者は義妹の方が大切なので、ふたりが結婚できるようにしてあげようと思います。",
+        "synonyms": [],
+        "banner_image": null,
+        "format": "NOVEL",
+        "episodes": null,
+        "chapters": 5,
+        "status": "FINISHED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Mikoto Sakurai",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221726-ndNIf97stacy.jpg",
+        "genres": [
+          "Fantasy",
+          "Romance"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/221726",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null,
+        "match_confidence": 1.0,
+        "status_verified": true,
+        "trailer_verified": false
+      },
+      "priority": 61,
+      "lang": "en",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T09:57:33Z"
+    },
+    {
+      "id": "5d1f7784cfc61ba4a6950a52ef9554e6",
+      "url": "https://anilist.co/manga/221719",
+      "source": "Light Novel Releases",
+      "category": "novel",
+      "published_at": "2026-12-28T09:57:33Z",
+      "published_epoch": 1798451853,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221719-AxYIDwRKMaDu.jpg",
+      "title_original": "New Light Novel Release: Ao no Hako Epilogue",
+      "summary_original": "New Light Novel Release: Ao no Hako Epilogue has been added to AniList. Check the official work card below for details and synopsis.",
+      "title_ar": "إصدار جديد للروائي الخفيف: Ao no Hako Epilogue",
+      "summary_ar": "تم إضافة إصدار جديد للروائي الخفيف: Ao no Hako Epilogue إلى AniList. تحقق من بطاقة العمل الرسمية أدناه للحصول على التفاصيل والملخص.",
+      "youtube_id": null,
+      "genres": [
+        "Romance",
+        "Slice of Life",
+        "Fantasy",
+        "Adventure"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221719,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Ao no Hako Epilogue",
+        "title_native": "アオのハコ Epilogue",
+        "synonyms": [],
+        "banner_image": null,
+        "format": "NOVEL",
+        "episodes": null,
+        "chapters": 3,
+        "status": "FINISHED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Kouji Miura",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221719-AxYIDwRKMaDu.jpg",
+        "genres": [
+          "Romance",
+          "Slice of Life"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/221719",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null,
+        "match_confidence": 1.0,
+        "status_verified": true,
+        "trailer_verified": false
+      },
+      "priority": 61,
+      "lang": "en",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T09:57:33Z"
+    },
+    {
+      "id": "2600ccd5bac330787420ac0e05b6975c",
+      "url": "https://anilist.co/manga/221707",
+      "source": "AniList Manhwa Releases",
+      "category": "manhwa",
+      "published_at": "2026-12-28T09:57:33Z",
+      "published_epoch": 1798451853,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/banner/221707-kwmmCEz67Zzp.jpg",
+      "title_original": "New Manhwa Announcement: Nunbatui Sichereul Juwotdeoni Michinnomida",
+      "summary_original": "New Manhwa Announcement: Nunbatui Sichereul Juwotdeoni Michinnomida has been added to AniList. Check the official work card below for details and synopsis.",
+      "title_ar": "إعلان مانهو جديد: Nunbatui Sichereul Juwotdeoni Michinnomida",
+      "summary_ar": "تم إضافة إعلان مانهو جديد: Nunbatui Sichereul Juwotdeoni Michinnomida إلى AniList. راجع بطاقة العمل الرسمية أدناه للحصول على التفاصيل والملخص.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 221707,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Nunbatui Sichereul Juwotdeoni Michinnomida",
+        "title_native": "눈밭의 시체를 주웠더니 미친놈이다",
+        "synonyms": [
+          "The Snow-Covered Body I Bring Back Is Crazy"
+        ],
+        "banner_image": "https://s4.anilist.co/file/anilistcdn/media/manga/banner/221707-kwmmCEz67Zzp.jpg",
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": 11,
+        "status": "FINISHED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Sev",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221707-NDbPH76OCdyS.jpg",
+        "genres": [
+          "Fantasy",
+          "Romance"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/221707",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null,
+        "match_confidence": 1.0,
+        "status_verified": true,
+        "trailer_verified": false
+      },
+      "priority": 50,
+      "lang": "en",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T09:57:33Z"
+    },
+    {
+      "id": "142f9e086afd6b7afa29a4e73562601d",
+      "url": "https://anilist.co/manga/221712",
+      "source": "AniList Manhwa Releases",
+      "category": "manhwa",
+      "published_at": "2026-12-28T09:57:33Z",
+      "published_epoch": 1798451853,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221712-GHCXRaDlvJas.png",
+      "title_original": "New Manhwa Announcement: Dangsineun Bakigi Wihae Taeeonan Saram",
+      "summary_original": "New Manhwa Announcement: Dangsineun Bakigi Wihae Taeeonan Saram has been added to AniList. Check the official work card below for details and synopsis.",
+      "title_ar": "إعلان مانهو جديد: Dangsineun Bakigi Wihae Taeeonan Saram",
+      "summary_ar": "تم إضافة إعلان مانهو جديد: Dangsineun Bakigi Wihae Taeeonan Saram إلى AniList. راجع بطاقة العمل الرسمية أدناه للحصول على التفاصيل والملخص.",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": true,
+      "is_adult": true,
+      "work_info": {
+        "anilist_id": 221712,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Dangsineun Bakigi Wihae Taeeonan Saram",
+        "title_native": "당신은 박히기 위해 태어난 사람",
+        "synonyms": [
+          "You Were Born to Be Fucked"
+        ],
+        "banner_image": null,
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": null,
+        "status": "RELEASING",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Bi Kwon",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221712-GHCXRaDlvJas.png",
+        "genres": [
+          "Comedy",
+          "Romance"
+        ],
+        "is_adult": true,
+        "anilist_url": "https://anilist.co/manga/221712",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null,
+        "match_confidence": 1.0,
+        "status_verified": true,
+        "trailer_verified": false
+      },
+      "priority": 50,
+      "lang": "en",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T09:57:33Z"
+    },
+    {
+      "id": "2fd6cfeb1c07667d030aac563a10be67",
+      "url": "https://anilist.co/manga/221708",
+      "source": "AniList Manhwa Releases",
+      "category": "manhwa",
+      "published_at": "2026-12-28T09:57:33Z",
+      "published_epoch": 1798451853,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221708-8Nh0EIvXTE2l.jpg",
+      "title_original": "New Manhwa Announcement: Boksangsa Cheonguge Eoseo Oseyo!",
+      "summary_original": "New Manhwa Announcement: Boksangsa Cheonguge Eoseo Oseyo! has been added to AniList. Check the official work card below for details and synopsis.",
+      "title_ar": "إعلان مانهو جديد: Boksangsa Cheonguge Eoseo Oseyo!",
+      "summary_ar": "تم إضافة إعلان مانهو جديد: Boksangsa Cheonguge Eoseo Oseyo! إلى AniList. راجع بطاقة العمل الرسمية أدناه للحصول على التفاصيل والملخص.",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "score": null,
+      "isNSFW": true,
+      "is_adult": true,
+      "work_info": {
+        "anilist_id": 221708,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Boksangsa Cheonguge Eoseo Oseyo!",
+        "title_native": "복상사 천국에 어서 오세요!",
+        "synonyms": [
+          "Welcome to the Ejaculation Paradise!"
+        ],
+        "banner_image": null,
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": 10,
+        "status": "FINISHED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Ji-Seo",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221708-8Nh0EIvXTE2l.jpg",
+        "genres": [
+          "Comedy",
+          "Drama",
+          "Romance"
+        ],
+        "is_adult": true,
+        "anilist_url": "https://anilist.co/manga/221708",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null,
+        "match_confidence": 1.0,
+        "status_verified": true,
+        "trailer_verified": false
+      },
+      "priority": 50,
+      "lang": "en",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T09:57:33Z"
+    },
+    {
+      "id": "38a714272789b0d85da4137039df309f",
+      "url": "https://anilist.co/manga/221709",
+      "source": "AniList Manhwa Releases",
+      "category": "manhwa",
+      "published_at": "2026-12-28T09:57:33Z",
+      "published_epoch": 1798451853,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221709-fyQ121Oo1OLC.jpg",
+      "title_original": "New Manhwa Announcement: Biseoneun Jeojeul Heullimyeo",
+      "summary_original": "New Manhwa Announcement: Biseoneun Jeojeul Heullimyeo has been added to AniList. Check the official work card below for details and synopsis.",
+      "title_ar": "إعلان مانهو جديد: Biseoneun Jeojeul Heullimyeo",
+      "summary_ar": "تم إضافة إعلان مانهو جديد: Biseoneun Jeojeul Heullimyeo إلى AniList. راجع بطاقة العمل الرسمية أدناه للحصول على التفاصيل والملخص.",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": true,
+      "is_adult": true,
+      "work_info": {
+        "anilist_id": 221709,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Biseoneun Jeojeul Heullimyeo",
+        "title_native": "비서는 젖을 흘리며",
+        "synonyms": [
+          "The Secretary Leaks Milk"
+        ],
+        "banner_image": null,
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": null,
+        "status": "RELEASING",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Soda",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221709-fyQ121Oo1OLC.jpg",
+        "genres": [
+          "Fantasy",
+          "Romance"
+        ],
+        "is_adult": true,
+        "anilist_url": "https://anilist.co/manga/221709",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null,
+        "match_confidence": 1.0,
+        "status_verified": true,
+        "trailer_verified": false
+      },
+      "priority": 50,
+      "lang": "en",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T09:57:33Z"
+    },
+    {
+      "id": "fcde84c27083f28f518ef362d5c87974",
+      "url": "https://anilist.co/manga/221716",
+      "source": "AniList Manhwa Releases",
+      "category": "manhwa",
+      "published_at": "2026-12-28T09:57:33Z",
+      "published_epoch": 1798451853,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221716-JPLYk7U4zjwQ.jpg",
+      "title_original": "New Manhwa Announcement: Saejange Gatyeodo Joeuni",
+      "summary_original": "New Manhwa Announcement: Saejange Gatyeodo Joeuni has been added to AniList. Check the official work card below for details and synopsis.",
+      "title_ar": "إعلان مانهو جديد: Saejange Gatyeodo Joeuni",
+      "summary_ar": "تم إضافة إعلان مانهو جديد: Saejange Gatyeodo Joeuni إلى AniList. راجع بطاقة العمل الرسمية أدناه للحصول على التفاصيل والملخص.",
+      "youtube_id": null,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": true,
+      "is_adult": true,
+      "work_info": {
+        "anilist_id": 221716,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Saejange Gatyeodo Joeuni",
+        "title_native": "새장에 갇혀도 좋으니",
+        "synonyms": [
+          "Even if I'm Trapped in a Birdcage",
+          "I Don't Mind Being Locked in a Cage"
+        ],
+        "banner_image": null,
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": 10,
+        "status": "FINISHED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Hwamyo",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221716-JPLYk7U4zjwQ.jpg",
+        "genres": [
+          "Romance"
+        ],
+        "is_adult": true,
+        "anilist_url": "https://anilist.co/manga/221716",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null,
+        "match_confidence": 1.0,
+        "status_verified": true,
+        "trailer_verified": false
+      },
+      "priority": 50,
+      "lang": "en",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T09:57:33Z"
+    },
+    {
+      "id": "bd99a2a9db7b6c0d026debdaab00241a",
+      "url": "https://anilist.co/manga/221714",
+      "source": "AniList Manhwa Releases",
+      "category": "manhwa",
+      "published_at": "2026-12-28T09:57:33Z",
+      "published_epoch": 1798451853,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221714-8C5D7crXuBKJ.png",
+      "title_original": "New Manhwa Announcement: Ideungbyeong Seonbae",
+      "summary_original": "New Manhwa Announcement: Ideungbyeong Seonbae has been added to AniList. Check the official work card below for details and synopsis.",
+      "title_ar": "إعلان مانهو جديد: Ideungbyeong Seonbae",
+      "summary_ar": "تم إضافة إعلان مانهو جديد: Ideungbyeong Seonbae إلى AniList. راجع بطاقة العمل الرسمية أدناه للحصول على التفاصيل والملخص.",
+      "youtube_id": null,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "score": null,
+      "isNSFW": true,
+      "is_adult": true,
+      "work_info": {
+        "anilist_id": 221714,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Ideungbyeong Seonbae",
+        "title_native": "이등병 선배",
+        "synonyms": [
+          "My Senior Is a Private"
+        ],
+        "banner_image": null,
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": null,
+        "status": "RELEASING",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Mamadeul",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221714-8C5D7crXuBKJ.png",
+        "genres": [
+          "Drama",
+          "Romance"
+        ],
+        "is_adult": true,
+        "anilist_url": "https://anilist.co/manga/221714",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null,
+        "match_confidence": 1.0,
+        "status_verified": true,
+        "trailer_verified": false
+      },
+      "priority": 50,
+      "lang": "en",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T09:57:33Z"
+    },
+    {
+      "id": "fa0b637ea36643adb1bde9d7b9b640c5",
+      "url": "https://anilist.co/manga/221713",
+      "source": "AniList Manhwa Releases",
+      "category": "manhwa",
+      "published_at": "2026-12-28T09:57:33Z",
+      "published_epoch": 1798451853,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221713-lzvFBhCnhcOb.png",
+      "title_original": "New Manhwa Announcement: Millimui Sinbu",
+      "summary_original": "New Manhwa Announcement: Millimui Sinbu has been added to AniList. Check the official work card below for details and synopsis.",
+      "title_ar": "إعلان مانهو جديد: Millimui Sinbu",
+      "summary_ar": "تم إضافة إعلان مانهو جديد: Millimui Sinbu إلى AniList. راجع بطاقة العمل الرسمية أدناه للحصول على التفاصيل والملخص.",
+      "youtube_id": null,
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": true,
+      "is_adult": true,
+      "work_info": {
+        "anilist_id": 221713,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Millimui Sinbu",
+        "title_native": "밀림의 신부",
+        "synonyms": [
+          "The Bride of the Jungle"
+        ],
+        "banner_image": null,
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": 5,
+        "status": "FINISHED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Bamo",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221713-lzvFBhCnhcOb.png",
+        "genres": [
+          "Romance"
+        ],
+        "is_adult": true,
+        "anilist_url": "https://anilist.co/manga/221713",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null,
+        "match_confidence": 1.0,
+        "status_verified": true,
+        "trailer_verified": false
+      },
+      "priority": 50,
+      "lang": "en",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T09:57:33Z"
+    },
+    {
+      "id": "117f19f5f8c26114a252c97c357ba2df",
+      "url": "https://anilist.co/manga/221711",
+      "source": "AniList Manhwa Releases",
+      "category": "manhwa",
+      "published_at": "2026-12-28T09:57:33Z",
+      "published_epoch": 1798451853,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221711-0IVcA8Wektdh.png",
+      "title_original": "New Manhwa Announcement: Gyosunim, Pparadeurilkkayo?",
+      "summary_original": "New Manhwa Announcement: Gyosunim, Pparadeurilkkayo? has been added to AniList. Check the official work card below for details and synopsis.",
+      "title_ar": "إعلان مانهو جديد: Gyosunim, Pparadeurilkkayo?",
+      "summary_ar": "تم إضافة إعلان مانهو جديد: Gyosunim, Pparadeurilkkayo? إلى AniList. راجع بطاقة العمل الرسمية أدناه للحصول على التفاصيل والملخص.",
+      "youtube_id": null,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": true,
+      "is_adult": true,
+      "work_info": {
+        "anilist_id": 221711,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Gyosunim, Pparadeurilkkayo?",
+        "title_native": "교수님, 빨아드릴까요?",
+        "synonyms": [],
+        "banner_image": null,
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": 8,
+        "status": "FINISHED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Mobeomsimin",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221711-0IVcA8Wektdh.png",
+        "genres": [
+          "Comedy",
+          "Romance"
+        ],
+        "is_adult": true,
+        "anilist_url": "https://anilist.co/manga/221711",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null,
+        "match_confidence": 1.0,
+        "status_verified": true,
+        "trailer_verified": false
+      },
+      "priority": 50,
+      "lang": "en",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T09:57:33Z"
+    },
+    {
+      "id": "f99eaadb34e1423ec5d221403849431a",
+      "url": "https://anilist.co/manga/221705",
+      "source": "AniList Manhwa Releases",
+      "category": "manhwa",
+      "published_at": "2026-12-28T09:57:33Z",
+      "published_epoch": 1798451853,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221705-rul0Ibcw126w.jpg",
+      "title_original": "New Manhwa Announcement: Sseuregineun Sseuregitonge",
+      "summary_original": "New Manhwa Announcement: Sseuregineun Sseuregitonge has been added to AniList. Check the official work card below for details and synopsis.",
+      "title_ar": "إعلان مانهو جديد: Sseuregineun Sseuregitonge",
+      "summary_ar": "تم إضافة إعلان مانهو جديد: Sseuregineun Sseuregitonge إلى AniList. تحقق من بطاقة العمل الرسمية أدناه للحصول على التفاصيل والملخص.",
+      "youtube_id": null,
+      "genres": [
+        "Romance"
+      ],
+      "score": null,
+      "isNSFW": true,
+      "is_adult": true,
+      "work_info": {
+        "anilist_id": 221705,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Sseuregineun Sseuregitonge",
+        "title_native": "쓰레기는 쓰레기통에",
+        "synonyms": [],
+        "banner_image": null,
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": 5,
+        "status": "FINISHED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Hoenggyeongmak",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221705-rul0Ibcw126w.jpg",
+        "genres": [
+          "Romance"
+        ],
+        "is_adult": true,
+        "anilist_url": "https://anilist.co/manga/221705",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null,
+        "match_confidence": 1.0,
+        "status_verified": true,
+        "trailer_verified": false
+      },
+      "priority": 50,
+      "lang": "en",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T09:57:33Z"
+    },
+    {
+      "id": "e3bc88205ef2206296c1af269062f259",
+      "url": "https://anilist.co/manga/221706",
+      "source": "AniList Manhwa Releases",
+      "category": "manhwa",
+      "published_at": "2026-12-28T09:57:33Z",
+      "published_epoch": 1798451853,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221706-12yPyTt41v59.jpg",
+      "title_original": "New Manhwa Announcement: Minor League",
+      "summary_original": "New Manhwa Announcement: Minor League has been added to AniList. Check the official work card below for details and synopsis.",
+      "title_ar": "إعلان مانهو جديد: Minor League",
+      "summary_ar": "تم إضافة إعلان مانهو جديد: Minor League إلى AniList. تحقق من بطاقة العمل الرسمية أدناه للحصول على التفاصيل والملخص.",
+      "youtube_id": null,
+      "genres": [
+        "Romance",
+        "Sports",
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": true,
+      "is_adult": true,
+      "work_info": {
+        "anilist_id": 221706,
+        "mal_id": null,
+        "title_en": null,
+        "title_romaji": "Minor League",
+        "title_native": "마이너리그",
+        "synonyms": [],
+        "banner_image": null,
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": 5,
+        "status": "FINISHED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Hoenggyeongmak",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221706-12yPyTt41v59.jpg",
+        "genres": [
+          "Romance"
+        ],
+        "is_adult": true,
+        "anilist_url": "https://anilist.co/manga/221706",
+        "mal_url": null,
+        "trailer_url": null,
+        "description": null,
+        "match_confidence": 1.0,
+        "status_verified": true,
+        "trailer_verified": false
+      },
+      "priority": 50,
+      "lang": "en",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T09:57:33Z"
+    },
+    {
+      "id": "2d2c7b679cf885ffa111fa8fd01b35e4",
+      "url": "https://mangaupdates.com/series/81azdsn/koisuru-rabu",
+      "source": "MangaUpdates",
+      "category": "manga",
+      "published_at": "2026-12-28T09:56:51Z",
+      "published_epoch": 1798451811,
+      "image": "https://cdn.mangaupdates.com/image/i546315.jpg",
+      "title_original": "Koisuru Rabu",
+      "summary_original": "",
+      "title_ar": "كوي سورو لاب",
+      "summary_ar": "",
+      "youtube_id": null,
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "score": 0,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 55,
+      "lang": "en",
+      "content_kind": "tracker",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T09:56:51Z"
+    },
+    {
+      "id": "050c5ef5c679220cba03ce33331c61c5",
+      "url": "https://animeanime.jp/article/2026/12/28/106035.html",
+      "source": "Anime! Anime!",
+      "category": "anime",
+      "published_at": "2026-12-28T09:45:03Z",
+      "published_epoch": 1798451103,
+      "image": "https://animeanime.jp/imgs/rss/974202.jpg",
+      "title_original": "アニメ「カリスマ」放送当日に声優全員集合!! メインPVやYouTube生配信情報お披露目☆",
+      "summary_original": "TVアニメ『カリスマ』より、メインPVが公開。配信情報や、U-NEXTでの先行配信企画、放送当日の生配信情報も明らかになった。",
+      "title_ar": "الأنمي 'كاريزما' يعلن عن جميع الممثلين الصوتيين في يوم البث مع فيديو رئيسي (PV) ومعلومات البث المباشر على يوتيوب",
+      "summary_ar": "تم إصدار فيديو رئيسي (PV) للأنمي 'كاريزما' مع عرض معلومات البث المباشر على يوتيوب. تم الكشف عن جميع الممثلين الصوتيين في يوم البث.",
+      "youtube_id": null,
+      "genres": [
+        "Psychological"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": {
+        "anilist_id": 46129,
+        "mal_id": 16129,
+        "title_en": null,
+        "title_romaji": "Charisma",
+        "title_native": "カリスマ",
+        "synonyms": [
+          "Karisuma"
+        ],
+        "banner_image": null,
+        "format": "MANGA",
+        "episodes": null,
+        "chapters": 37,
+        "status": "FINISHED",
+        "score": null,
+        "anilist_score": null,
+        "studio_or_author": "Fuyuki Shindou",
+        "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx46129-R2H1Xrj1t9XW.jpg",
+        "genres": [
+          "Thriller"
+        ],
+        "is_adult": false,
+        "anilist_url": "https://anilist.co/manga/46129",
+        "mal_url": "https://myanimelist.net/manga/16129",
+        "trailer_url": null,
+        "description": null,
+        "match_confidence": 0.85,
+        "status_verified": true,
+        "trailer_verified": false,
+        "imdb_score": 6.8,
+        "imdb_url": "https://www.imdb.com/title/tt0201517/"
+      },
+      "priority": 95,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T09:45:03Z"
+    },
+    {
+      "id": "ca195752709f31fe60de07001867b135",
+      "url": "https://animeanime.jp/article/2026/12/28/106034.html",
+      "source": "Anime! Anime!",
+      "category": "anime",
+      "published_at": "2026-12-28T09:30:03Z",
+      "published_epoch": 1798450203,
+      "image": "https://animeanime.jp/imgs/rss/974207.jpg",
+      "title_original": "TVアニメ「アオのハコ」Season3制作決定！小林裕介、小原好美が新キャストに「部活の熱が、恋愛の甘酸っぱさがどう変わっていくのか、ぜひ楽しみにしていてください」",
+      "summary_original": "TVアニメ『アオのハコ』より、Season3の制作決定が発表された。あわせて新ビジュアルとPVが公開され、遊佐晴人役に小林裕介、兵藤あかり役に小原好美が決定した。",
+      "title_ar": "تقرر إنتاج الموسم الثالث من المسلسل التلفزيوني المتحرك «Aono Hako»! انضم يوسuke Kobayashi وYoshimi Ohara إلى طاقم الممثلين الجدد: «ترقبوا كيف ستتغير الحماسة تجاه الأنشطة المدرسية وحلاوة ومرارة الحب».",
+      "summary_ar": "تم الإعلان عن قرار إنتاج الموسم الثالث من المسلسل التلفزيوني المتحرك «Aono Hako». كما تم الكشف عن صور ترويجية جديدة ومقطع ترويجي، وتم تحديد يوسكي كوباياشي لتأدية دور هاروتو يوسا، ويوشيمي أوهارا لتأدية دور أكاري هيودو.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 95,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T09:30:03Z"
+    },
+    {
+      "id": "a85b9dabb626557f809eb47166792c3e",
+      "url": "https://animeanime.jp/article/2026/12/28/106033.html",
+      "source": "Anime! Anime!",
+      "category": "anime",
+      "published_at": "2026-12-28T09:15:03Z",
+      "published_epoch": 1798449303,
+      "image": "https://animeanime.jp/imgs/rss/974169.jpg",
+      "title_original": "「ウルトラマン」あの頃のヒーローを背中に…！ 60周年記念で本革リュック登場☆ カラータイマーや怪獣たちをデザイン",
+      "summary_original": "『ウルトラマン』より、シリーズ60周年を記念した防水本革仕様のシティリュックが登場。2026年12月28日17時よりT・S・O・G公式オンラインストアにて予約受付中だ。",
+      "title_ar": "«أولترامان»... مع بطل تلك الأيام على ظهرك...! ظهور حقيبة ظهر من الجلد الطبيعي بمناسبة الذكرى الـ60☆ بتصميمات مستوحاة من «الكاولر تايمر» والوحوش",
+      "summary_ar": "من سلسلة «أولترامان»، تم طرح حقيبة ظهر حضرية مصنوعة من الجلد الطبيعي ومقاومة للماء احتفالاً بالذكرى الستين للسلسلة. وقد بدأ قبول الحجوزات في المتجر الإلكتروني الرسمي لـ T・S・O・G اعتبارًا من الساعة 17:00 يوم 28 ديسمبر 2026.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 95,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T09:15:03Z"
+    },
+    {
+      "id": "f7f9456483678d337c6d833b25688290",
+      "url": "https://animeanime.jp/article/2026/12/28/106032.html",
+      "source": "Anime! Anime!",
+      "category": "anime",
+      "published_at": "2026-12-28T09:05:02Z",
+      "published_epoch": 1798448702,
+      "image": "https://animeanime.jp/imgs/rss/973028.jpg",
+      "title_original": "2026年一番活躍したと思う男性声優は？ 内山昂輝、宮野真守、杉田智和… “推せた”編との意外な共通点も！",
+      "summary_original": "アニメ！アニメ！では年末恒例の【アニメ！アニメ！総選挙】を実施しました。本記事では「2026年一番活躍したと思う男性声優」の結果を発表します。",
+      "title_ar": "من هو الممثل الصوتي الذكر الذي تعتقد أنه كان الأكثر تميزًا في عام 2026؟ أكي ياماياما، مامورو ميانو، توموكازو سوجيتا... وهناك أيضًا قواسم مشتركة غير متوقعة مع فئة «المفضلين»!",
+      "summary_ar": "أجرى موقع «أنيمي! أنيمي!» استطلاع الرأي السنوي المعتاد في نهاية العام، «استطلاع الرأي الشامل لـ أنيمي! أنيمي!». وفي هذا المقال، نعلن نتائج فئة «الممثل الصوتي الذكر الأكثر تميزًا في عام 2026».",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 95,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T09:05:02Z"
+    },
+    {
+      "id": "cf5deccc832201b789b50e3443557bf3",
+      "url": "https://animeanime.jp/article/2026/12/28/106031.html",
+      "source": "Anime! Anime!",
+      "category": "anime",
+      "published_at": "2026-12-28T09:00:04Z",
+      "published_epoch": 1798448404,
+      "image": "https://animeanime.jp/imgs/rss/970787.jpg",
+      "title_original": "推し活グッズの売買は「メルカリ」へ！国内外に広がるアニメ・マンガグッズの流通、AIを利用した転売対策も",
+      "summary_original": "アニメ・マンガを中心に広がる“推し活”。「メルカリ」では、キャラクターグッズやトレーディングカード、ぬいぐるみ関連アイテムなど、さまざまな推し活グッズが活発に取引されている。近年は海外からの需要も高まり、越境取引をも拡大。AIによる不正出品対策など、安心・安全な取引環境づくりも進めるメルカリの取り組みから、推し活とモノの循環の現在を探る。",
+      "title_ar": "توجه إلى «ميروكاري» لبيع وشراء منتجات المعجبين! توزيع منتجات الأنيمي والمانغا التي تنتشر محليًّا ودوليًّا، بالإضافة إلى إجراءات لمكافحة إعادة البيع باستخدام الذكاء الاصطناعي",
+      "summary_ar": "تنتشر ظاهرة «أنشطة دعم الشخصيات المفضلة» التي تركز بشكل أساسي على الأنيمي والمانغا. وعلى منصة «ميروكاري»، تشهد منتجات «أنشطة دعم الشخصيات المفضلة» المتنوعة، مثل سلع الشخصيات والبطاقات التبادلية والمنتجات المتعلقة بالدمى المحشوة، تداولًا نشطًا. وفي السنوات الأخيرة، ازداد الطلب من الخارج أيضًا، مما أدى إلى توسع التجارة عبر الحدود. من خلال مبادرات «ميروكاري» الرامية إلى توفير بيئة تداول آمنة ومأمونة، مثل إجراءات مكافحة العروض غير المشروعة باستخدام الذكاء الاصطناعي، نستكشف الوضع الحالي لـ«أنشطة دعم الشخصيات المفضلة» ودورة تدوير السلع.",
+      "youtube_id": null,
+      "genres": [
+        "Sci-Fi"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 95,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T09:00:04Z"
+    },
+    {
+      "id": "637aa9990cf9abe036a6cc0cbfdda62d",
+      "url": "https://animeanime.jp/article/2026/12/28/106030.html",
+      "source": "Anime! Anime!",
+      "category": "anime",
+      "published_at": "2026-12-28T08:45:03Z",
+      "published_epoch": 1798447503,
+      "image": "https://animeanime.jp/imgs/rss/974279.jpg",
+      "title_original": "2026年最も輝いたアニメは「呪術廻戦」！「日本アニメトレンド大賞2026」全8部門が発表",
+      "summary_original": "国内最大級のアニメアワード「日本アニメトレンド大賞2026」が、新しい未来のテレビ「ABEMA」の「アニメSPECIALチャンネル」にて2026年12月26日19時より無料で生放送された。今年放送・配信されたアニメから、ネットやアニメ業界で話題を集めた作品を表彰する「日本アニメトレンド大賞 授賞式」では、全8部門の大賞作品が発表された。また授賞式には、受賞作品に携わる声優陣や制作スタッフ陣が登場し、受賞の喜びや制作秘話を語った。",
+      "title_ar": "أبرز أنمي لعام 2026 هو «جوجوتسو كايسن»! الإعلان عن الفائزين في جميع الفئات الثماني لـ«جائزة اتجاهات الأنيمي الياباني 2026»",
+      "summary_ar": "تم بث حفل توزيع جوائز «جائزة اتجاهات الأنيمي اليابانية 2026»، التي تُعد من أكبر جوائز الأنيمي على الصعيد المحلي، مجانًا وبشكل مباشر على «قناة أنيمي SPECIAL» التابعة لقناة «ABEMA» التلفزيونية المستقبلية الجديدة، وذلك ابتداءً من الساعة 19:00 يوم 26 ديسمبر 2026. وفي «حفل توزيع جوائز اتجاهات الأنيمي اليابانية 2026»، الذي يكرّم الأعمال التي حظيت باهتمام كبير على الإنترنت وفي أوساط صناعة الأنيمي من بين الأعمال التي بُثت أو نُشرت هذا العام، تم الإعلان عن الفائزين بالجائزة الكبرى في 8 فئات. كما حضر الحفل طاقم الممثلين الصوتيين وفريق الإنتاج المشاركين في الأعمال الفائزة، حيث تحدثوا عن فرحتهم بالفوز وكشفوا عن بعض الأسرار وراء إنتاج هذه الأعمال.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 95,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T08:45:03Z"
+    },
+    {
+      "id": "0c687c4481a822ebc8f394addff946ef",
+      "url": "https://animeanime.jp/article/2026/12/28/106029.html",
+      "source": "Anime! Anime!",
+      "category": "anime",
+      "published_at": "2026-12-28T08:30:04Z",
+      "published_epoch": 1798446604,
+      "image": "https://animeanime.jp/imgs/rss/974159.jpg",
+      "title_original": "【2026年秋アニメ】完走の先にあった景色とは？ ライターが「見届けた！」3作品「ダンデヴァイン」「バーテックスフォース」「ルルットリリィ」",
+      "summary_original": "2026年秋アニメから、個性が際立つ3作をライターがピックアップ。『獣王武神ダンデヴァイン』『バーテックスフォース』『魔法の姉妹ルルットリリィ』を最終回まで見届けたからこそ語れる、魅力や惜しかったところを振り返ります。",
+      "title_ar": "[أنيمي خريف 2026] ما هو المنظر الذي ينتظرنا بعد الوصول إلى النهاية؟ 3 أعمال «شاهدها» الكاتب حتى النهاية: «دانديفاين»، «فيرتكس فورس»، «لوروت ليللي»",
+      "summary_ar": "اختار الكاتب ثلاث مسلسلات أنيمي من خريف عام 2026 تتميز بطابعها الفريد. ونستعرض هنا سحر هذه المسلسلات ونقاط الضعف التي كانت يمكن تجنبها، بناءً على متابعتنا لها حتى الحلقة الأخيرة، وهي: «دانديفاين: ملك الوحوش وإله القتال»، و«فيرتكس فورس»، و«الأختان السحريتان لولوت وليللي».",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 95,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T08:30:04Z"
+    },
+    {
+      "id": "4a74ea733bafe90b4383d3e39a0180d3",
+      "url": "https://ln-news.com/articles/127590",
+      "source": "LN-News",
+      "category": "general",
+      "published_at": "2026-12-28T08:30:00Z",
+      "published_epoch": 1798446600,
+      "image": "https://assets.ln-news.com/images/medias/634a8681a6dd49f7bb282eb76517a95d.jpg",
+      "title_original": "『死に戻りの落ちこぼれ令嬢は冷徹王太子の溺愛（嘘）から逃げられない』のコミカライズ連載が開始",
+      "summary_original": "MFブックス刊『死に戻りの落ちこぼれ令嬢は冷徹王太子の溺愛（嘘）から逃げられ... - ラノベニュースオンライン",
+      "title_ar": "بدء نشر المسلسل المصور لرواية «الابنة المدللة المتخلفة التي تعود من الموت لا تستطيع الهروب من حب (الزائف) للولي العهد البارد»",
+      "summary_ar": "من إصدار MF Books: «الابنة المدللة الفاشلة التي عادت من الموت لا تستطيع الهروب من حب (الزائف) للولي العهد البارد...» - أخبار الروايات الخفيفة أونلاين",
+      "youtube_id": null,
+      "genres": [
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 98,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T08:30:00Z"
+    },
+    {
+      "id": "23a2fc91f74a3cb3ea04aab456f812c0",
+      "url": "https://animeanime.jp/article/2026/12/28/106028.html",
+      "source": "Anime! Anime!",
+      "category": "anime",
+      "published_at": "2026-12-28T08:15:03Z",
+      "published_epoch": 1798445703,
+      "image": "https://animeanime.jp/imgs/rss/973814.jpg",
+      "title_original": "「シティーハンター」大人でアーバンな“夜の新宿”がコンセプト！ 新作アイテムも登場のPOP UP STORE開催【12月28日～】",
+      "summary_original": "マンガ『シティーハンター』のPOP UP STORE「『CITY HUNTER POP UP STORE -Midnight Rendezvous-』in 新宿」が、2026年12月28日から2027年1月12日にかけて東京のハンズ新宿店5階にて開催される。大人でアーバンな「夜の新宿」をコンセプトにした特別企画として展開され、聖地「新宿」でのイベント開催にふさわしい新作アイテムの「プルオーバーパーカー」なども登場する。",
+      "title_ar": "\"سيتي هانتر\": مفهوم \"شينجوكو ليلاً\" الذي يتسم بالرقي والحضرية! افتتاح متجر مؤقت مع طرح منتجات جديدة [ابتداءً من 28 ديسمبر]",
+      "summary_ar": "سيُقام متجر «CITY HUNTER POP UP STORE -Midnight Rendezvous-» في شينجوكو، وهو متجر مؤقت مستوحى من المانغا «سيتي هانتر»، في الطابق الخامس من متجر «هاندز شينجوكو» في طوكيو في الفترة من 28 ديسمبر 2026 إلى 12 يناير 2027. وسيتم تنظيم هذا الحدث كفعالية خاصة تستلهم مفهوم «شينجوكو ليلاً» الذي يتسم بطابع حضري وناضج، كما سيتم طرح منتجات جديدة مثل «السترة ذات القلنسوة» التي تتناسب تمامًا مع إقامة هذا الحدث في «شينجوكو»، التي تُعتبر المكان الأصلي للرواية.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 95,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T08:15:03Z"
+    },
+    {
+      "id": "9edafd737690d23f01eb5b83a238be85",
+      "url": "https://animeanime.jp/article/2026/12/28/106027.html",
+      "source": "Anime! Anime!",
+      "category": "anime",
+      "published_at": "2026-12-28T08:00:03Z",
+      "published_epoch": 1798444803,
+      "image": "https://animeanime.jp/imgs/rss/968569.jpg",
+      "title_original": "「もう…推しです」気づいた時には“沼の底”!? 「薬屋のひとりごと」美青年・陸孫の魅力を紹介",
+      "summary_original": "薬屋のひとりごとで謎多く美麗な陸孫に一目惚れした筆者が、声・容貌・頭の良さを絶賛し、映画での活躍も追いかける推しの魅力を語る。",
+      "title_ar": "\"حسناً... إنه المفضل لديّ\" عندما أدركتُ الأمر، كنتُ قد وصلتُ إلى \"قاع المستنقع\"!? نستعرض سحر الشاب الوسيم \"ريكو\" من مسلسل \"ملاحظات الصيدلي\"",
+      "summary_ar": "تتحدث الكاتبة، التي وقعت في حب «ليو سون» — الشخصية الغامضة والجميلة في مسلسل «ملاحظات صيدلي» — من النظرة الأولى، عن سحر نجمها المفضل، حيث تشيد بصوته ومظهره وذكائه، وتتابع أداءه في الأفلام.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 95,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T08:00:03Z"
+    },
+    {
+      "id": "35a15e536fe3843572eb846046f44c60",
+      "url": "https://animeanime.jp/article/2026/12/28/106026.html",
+      "source": "Anime! Anime!",
+      "category": "anime",
+      "published_at": "2026-12-28T07:50:02Z",
+      "published_epoch": 1798444202,
+      "image": "https://animeanime.jp/imgs/rss/974430.jpg",
+      "title_original": "内田真礼がモフモフのサモエドに囲まれ幸せいっぱい♪ 鬼頭明里は禰豆子の誕生日をお祝い☆Lynnは“推し馬”の勝利に歓喜！【声優たちの日常】",
+      "summary_original": "2026年も残すところあとわずか。Xでは声優たちからも幸せいっぱいな投稿が寄せられている。今回は内田真礼さん、鬼頭明里さん、Lynnさんの年末の投稿をピックアップしてご紹介。",
+      "title_ar": "مايا أوتشيدا تبدو سعيدة للغاية وهي محاطة بكلاب السامويد الناعمة♪ أكاري كيتو تحتفل بعيد ميلاد نيدزوكو☆ لين تبتهج بفوز «حصانها المفضل»! [حياة الممثلين الصوتيين اليومية]",
+      "summary_ar": "لم يتبقَ سوى القليل من عام 2026. وعلى منصة X، تتوالى المنشورات المليئة بالسعادة من الممثلين الصوتيين. وفي هذه المرة، نختار ونقدم لكم منشورات نهاية العام لكل من مايا أوتشيدا، وأكاري كيتو، ولين.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 95,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T07:50:02Z"
+    },
+    {
+      "id": "00eb798db7617a750687b833cfbc02e4",
+      "url": "https://animeanime.jp/article/2026/12/28/106025.html",
+      "source": "Anime! Anime!",
+      "category": "anime",
+      "published_at": "2026-12-28T07:45:03Z",
+      "published_epoch": 1798443903,
+      "image": "https://animeanime.jp/imgs/rss/974203.jpg",
+      "title_original": "高山みなみ＆山口勝平が劇場版「名探偵コナン」5作を選出！「天国へのカウントダウン」などTOHOシネマズで期間限定上映♪",
+      "summary_original": "劇場版『名探偵コナン』の30周年記念作品となる『名探偵コナン ふたりの名探偵（シャーロック）』が、2027年4月16日に公開される。このたび本作と、同じく2027年に30周年を迎えるTOHOシネマズとのコラボ企画として「名探偵コナン×TOHOシネマズ30周年記念 スペシャル・セレクション上映」が実施されることがわかった。高山みなみと山口勝平、TOHOシネマズがセレクトした5作品を期間限定で劇場上映するもので、高山と山口からのコメント、およびコラボレーションムービーも到着した。",
+      "title_ar": "مينامي تاكاياما وكاتسوهيرا ياماجوتشي يختاران 5 أفلام من سلسلة «المحقق كونان» السينمائية! عرض أفلام مثل «العد التنازلي إلى الجنة» لفترة محدودة في دور سينما توهو♪",
+      "summary_ar": "سيُعرض فيلم «المحقق كونان: المحققان الشهيران (شيرلوك)»، الذي يُعدّ العمل التذكاري بمناسبة الذكرى الثلاثين لسلسلة أفلام «المحقق كونان»، في 16 أبريل 2027. وقد تم الإعلان عن تنظيم «عرض خاص مختار بمناسبة الذكرى الثلاثين لـ \"المحقق كونان\" × TOHO Cinemas» كجزء من مشروع تعاوني بين هذا الفيلم وسلسلة دور السينما TOHO Cinemas التي ستحتفل هي الأخرى بمرور 30 عامًا في عام 2027. وسيتم عرض 5 أفلام اختارتها كل من مينامي تاكاياما وكاتسوهيرا ياماغوتشي و«TOHO Cinemas» في دور العرض لفترة محدودة، وقد وصلتنا تعليقات من تاكاياما وياماغوتشي، بالإضافة إلى فيلم تعاوني خاص.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 95,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T07:45:03Z"
+    },
+    {
+      "id": "01f926639776e51e1cf0c8382d8bfc85",
+      "url": "https://animeanime.jp/article/2026/12/28/106024.html",
+      "source": "Anime! Anime!",
+      "category": "anime",
+      "published_at": "2026-12-28T07:30:03Z",
+      "published_epoch": 1798443003,
+      "image": "https://animeanime.jp/imgs/rss/974242.jpg",
+      "title_original": "「頭文字D」ハチロクはいいクルマだから…乗るだけじゃなくて“着る”！ パーカー3種が登場、藤原とうふ店デザインも",
+      "summary_original": "マンガ『頭文字D』とアパレルブランド「ARTIMATION（アーティメーション）」のコラボレーションによるパーカーが登場。主人公・藤原拓海の愛車「AE86（ハチロク）」を主役にしたデザインの全3型が、ノリモノ雑貨ブランド「CAMSHOP.JP（キャムショップ）」のオンラインショップにて予約販売中だ。",
+      "title_ar": "سيارة «Initial D» هاتشيروكو هي سيارة رائعة... لذا لا تكتفِ بقيادتها، بل «ارتدها» أيضًا! ظهور 3 أنواع من السترات ذات القلنسوة، بما في ذلك تصميم من متجر «فوجيوارا توفو»",
+      "summary_ar": "تم طرح سترة بقلنسوة نتيجة تعاون بين المانغا «Initial D» وعلامة الملابس «ARTIMATION (أرتيميشن)». وتتوفر حالياً للطلب المسبق في المتجر الإلكتروني لعلامة «CAMSHOP.JP» المتخصصة في مستلزمات السيارات، ثلاثة موديلات بتصميم يركز على سيارة «AE86» المفضلة لدى بطل القصة تاكومي فوجيوارا.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 95,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T07:30:03Z"
+    },
+    {
+      "id": "7b50a7c3b20cd52a37b84f08d899bd52",
+      "url": "https://animenewsnetwork.com/interest/2026-12-28/voice-actor-ruriko-aoki-announces-marriage/.245291",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-28T07:23:53Z",
+      "published_epoch": 1798442633,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Voice Actor Ruriko Aoki Announces Marriage",
+      "summary_original": "Voice of Idolm@ster Cinderella Girls' Riina Tada & Uma Musume's Air Groove posts letter to her fans & colleagues",
+      "title_ar": "الممثلة الصوتية روريكو آوكي تعلن زواجها",
+      "summary_ar": "«ريينا تادا» من «Voice of Idolm@ster Cinderella Girls» و«إير غروف» من «Uma Musume» تنشران رسالة إلى معجبيهما وزملائهما",
+      "youtube_id": null,
+      "genres": [
+        "Romance"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 96,
+      "lang": "en",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T07:23:53Z"
+    },
+    {
+      "id": "e1db7bd30d897b844071c36d60e6a1a0",
+      "url": "https://ln-news.com/articles/127584",
+      "source": "LN-News",
+      "category": "general",
+      "published_at": "2026-12-28T07:00:00Z",
+      "published_epoch": 1798441200,
+      "image": "https://assets.ln-news.com/images/medias/0092929719774768b525228036f47e28.jpg",
+      "title_original": "MFブックス2026年12月刊行のラインナップをご紹介。『アラフォー賢者の異世界生活日記 ZERO 4』『忘れられ令嬢は気ままに暮らしたい4』など6冊",
+      "summary_original": "2026年12月25日に発売されたMFブックス12月刊行のラインナップ6冊の... - ラノベニュースオンライン",
+      "title_ar": "نقدم لكم قائمة إصدارات دار MF Books المقرر صدورها في ديسمبر 2026. وتشمل 6 كتب منها «يوميات حياة الحكيم في عالم آخر في الأربعينيات من عمره: ZERO 4» و«الابنة المنسية تريد أن تعيش كما تشاء 4» وغيرها.",
+      "summary_ar": "الكتب الستة التي تشكل مجموعة إصدارات شهر ديسمبر من دار MF Books، والتي صدرت في 25 ديسمبر 2026... - أخبار الروايات الخفيفة أونلاين",
+      "youtube_id": null,
+      "genres": [
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 98,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T07:00:00Z"
+    },
+    {
+      "id": "f52a013eaa8b8b28ab52a22b2e7789b4",
+      "url": "https://animeanime.jp/article/2026/12/28/106023.html",
+      "source": "Anime! Anime!",
+      "category": "anime",
+      "published_at": "2026-12-28T05:45:03Z",
+      "published_epoch": 1798436703,
+      "image": "https://animeanime.jp/imgs/rss/974284.jpg",
+      "title_original": "「アイマス」「ウマ娘」声優・青木瑠璃子が結婚を報告！ 三宅麻理恵、中島由貴ら声優仲間からも祝福の声続々♪",
+      "summary_original": "『アイドルマスター シンデレラガールズ』の多田李衣菜役や『ウマ娘 プリティーダービー』のエアグルーヴ役などで知られる声優・青木瑠璃子さんが、2026年12月28日に自身のXを更新。結婚したことを報告した。ファンはもちろん、声優仲間からも祝福の声が寄せられている。",
+      "title_ar": "الممثلة الصوتية في «آي ماس» و«أوما موتو»، روريكو أوكي، تعلن زواجها! تتوالى التهاني من زميلاتها الممثلات الصوتيات مثل ماريي ميياكي ويوكي ناكاجيما ♪",
+      "summary_ar": "قامت الممثلة الصوتية روريكو أوكي، المعروفة بأدوارها مثل دور تادا رينا في مسلسل «آيدول ماستر: سيندريلا غيرلز» ودور إير غروف في مسلسل «أوما موتو: بريتي ديربي»، بتحديث حسابها على X في 28 ديسمبر 2026، حيث أعلنت عن زواجها. وقد توالت التهاني عليها ليس فقط من المعجبين، بل ومن زملائها من الممثلين الصوتيين أيضًا.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 95,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T05:45:03Z"
+    },
+    {
+      "id": "1ac8edb1c908ca11ef0ba03408a78359",
+      "url": "https://ln-news.com/articles/127594",
+      "source": "LN-News",
+      "category": "general",
+      "published_at": "2026-12-28T05:30:00Z",
+      "published_epoch": 1798435800,
+      "image": "https://assets.ln-news.com/images/medias/ce4ab28f00f74ee48669151180c7a76c.jpg",
+      "title_original": "アニメ『とある科学の超電磁砲』第4期のタイトルが『とある科学の超電磁砲F』に決定 最新映像で明かされた物語は「脱獄トライアル」編",
+      "summary_original": "電撃文庫刊『とある魔術の禁書目録』のスピンオフアニメ『とある科学の超電磁砲』... - ラノベニュースオンライン",
+      "title_ar": "تم تحديد عنوان الموسم الرابع من الأنمي «رايفل إلكترومغناطيسي في عالم علم معين» ليكون «رايفل إلكترومغناطيسي في عالم علم معين F»، وقد كشفت أحدث لقطات عن أن القصة ستدور حول قصة «تجربة الهروب من السجن»",
+      "summary_ar": "الأنمي المشتق عن رواية «قائمة الكتب المحظورة في عالم السحر» الصادرة عن دار «دينكي بونكو»، بعنوان «المدفع الكهرومغناطيسي الفائق في عالم العلم»... - أخبار الروايات الخفيفة أونلاين",
+      "youtube_id": null,
+      "genres": [
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 98,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T05:30:00Z"
+    },
+    {
+      "id": "03d2798002022dc605373735ad650f5b",
+      "url": "https://chapterbrief.net/blog/where-manhwa-anime-end",
+      "source": "ChapterBrief",
+      "category": "manhwa",
+      "published_at": "2026-12-28T05:00:00Z",
+      "published_epoch": 1798434000,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
+      "title_original": "Where Each Manhwa Anime Ends: The Chapter to Read Next",
+      "summary_original": "Where each manhwa anime ends and the chapter to read next for 12 series, with English apps and print volumes. As of December 27, 2026.",
+      "title_ar": "أين تنتهي كل مانغا وأنيمي: الفصل الذي يجب قراءته بعد ذلك",
+      "summary_ar": "أين تنتهي كل سلسلة من المانغا والأنيمي، والفصل التالي الذي يجب قراءته لـ 12 سلسلة، مع التطبيقات باللغة الإنجليزية والمجلدات المطبوعة. اعتبارًا من 27 ديسمبر 2026.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 80,
+      "lang": "en",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T05:00:00Z"
+    },
+    {
+      "id": "4d3ef04a3a08964b9c0333794e7686a6",
+      "url": "https://animenewsnetwork.com/press-release/2026-12-27/bushiroad-new-year-presentation-2027-to-be-streamed-live-worldwide-in-multiple-languages/.245289",
+      "source": "ANN - Press Releases",
+      "category": "anime",
+      "published_at": "2026-12-28T04:34:15Z",
+      "published_epoch": 1798432455,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Bushiroad New Year Presentation 2027 to Be Streamed Live Worldwide in Multiple Languages",
+      "summary_original": "Bushiroad Inc. (Head Office: Nakano, Tokyo; President: Yuki Nemoto) is pleased to announce that Bushiroad New Year Presentation 2027, scheduled for Friday,...",
+      "title_ar": "سيتم بث عرض بوشيرود بمناسبة العام الجديد 2027 مباشرةً في جميع أنحاء العالم بعدة لغات",
+      "summary_ar": "يسر شركة «بوشيرود» (المقر الرئيسي: ناكانو، طوكيو؛ الرئيس: يوكي نيموتو) أن تعلن عن «عرض بوشيرود بمناسبة العام الجديد 2027»، المقرر عقده يوم الجمعة،...",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 93,
+      "lang": "en",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T04:34:15Z"
+    },
+    {
+      "id": "5e555dbd0f7841104023cb2734da105c",
+      "url": "https://ln-news.com/articles/127587",
+      "source": "LN-News",
+      "category": "general",
+      "published_at": "2026-12-28T04:00:00Z",
+      "published_epoch": 1798430400,
+      "image": "https://assets.ln-news.com/images/medias/75823b1a44544fc0ae00460fa94815b3.jpg",
+      "title_original": "『劇場版 ソードアート・オンライン -プログレッシブ-』より「星なき夜のアリア」＆「冥き夕闇のスケルツォ」がBS11にて再放送",
+      "summary_original": "電撃文庫発の映画『劇場版 ソードアート・オンライン -プログレッシブ- 星な... - ラノベニュースオンライン",
+      "title_ar": "إعادة بث أغنيتي «أريا في ليلة بلا نجوم» و«سكيرتزو في غسق الظلام» من فيلم «Sword Art Online: Progressive» على قناة BS11",
+      "summary_ar": "الفيلم المستوحى من سلسلة «دينكيكوبونكو» «Sword Art Online: Progressive - النجوم...» - أخبار الروايات الخفيفة أونلاين",
+      "youtube_id": null,
+      "genres": [
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 98,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T04:00:00Z"
+    },
+    {
+      "id": "a47a2229cf25c259942771f496debfb4",
+      "url": "https://animeanime.jp/article/2026/12/28/106022.html",
+      "source": "Anime! Anime!",
+      "category": "anime",
+      "published_at": "2026-12-28T03:45:02Z",
+      "published_epoch": 1798429502,
+      "image": "https://animeanime.jp/imgs/rss/973590.jpg",
+      "title_original": "「ちいかわ」こんがり日焼けした姿がハワイ限定ぬいぐるみに♪ パジャマ姿の総柄生地も登場！",
+      "summary_original": "『ちいかわ』より、ハワイ限定の「日焼けちいかわ ぬいぐるみ」と、アニメのシーチング生地が登場。ぬいぐるみは2027年1月1日より一部のハワイABCストアにて、生地は12月22日より全国の手芸店にて順次発売中だ。",
+      "title_ar": "\"تشييكاوا\" تظهر بشرتها المسمرة في دمية محدودة الإصدار في هاواي♪ كما ظهرت أقمشة بنقوش كاملة بتصميم بيجامة!",
+      "summary_ar": "من سلسلة «تشيكاوا»، تم طرح «دمية تشيكاوا ذات البشرة السمراء» الحصرية في هاواي، بالإضافة إلى قماش الشيتينغ المستوحى من الأنمي. تتوفر الدمية ابتداءً من 1 يناير 2027 في بعض متاجر ABC في هاواي، بينما يُطرح القماش تدريجيًّا في متاجر الحرف اليدوية في جميع أنحاء اليابان ابتداءً من 22 ديسمبر.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 95,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T03:45:02Z"
+    },
+    {
+      "id": "b7f16a5b2c532a7c400cdd46812eb783",
+      "url": "https://animeanime.jp/article/2026/12/28/106021.html",
+      "source": "Anime! Anime!",
+      "category": "anime",
+      "published_at": "2026-12-28T03:15:03Z",
+      "published_epoch": 1798427703,
+      "image": "https://animeanime.jp/imgs/rss/974287.jpg",
+      "title_original": "上田麗奈の涙、佐倉綾音の第一声、小松未可子＆井上麻里奈の最後の掛け合い…2026年、耳から離れないアニメ名シーン【ライター3選③】「レイアース」「タコピー」「呪術廻戦」",
+      "summary_original": "2026年も、声優たちの熱演に心を揺さぶられるアニメが数多く登場した。『タコピーの原罪』上田麗奈の言葉にならない感情を表現した泣きの演技、『魔法騎士レイアース』佐倉綾音の第一声、『呪術廻戦』小松未可子＆井上麻里奈の胸を締めつける掛け合い――。筆者が声優の演技に震えた3つの名シーンを振り返る。",
+      "title_ar": "دموع رينا أويدا، أول كلمات آيا ساكورا، الحوار الأخير بين ميكاكو كوماتسو ومارينا إينوشيتا... عام 2026، مشاهد أنيمي شهيرة لا تغيب عن الأذن [اختيارات الكاتب الثلاثة (3)]: «ري إيرس»، «تاكوبي»، «جوجوتسو كايسن»",
+      "summary_ar": "في عام 2026 أيضًا، ظهرت العديد من أعمال الأنيمي التي هزت مشاعرنا بفضل الأداء الحماسي للممثلين الصوتيين. أداء «الخطيئة الأصلية لتاكوبي» الذي عبرت فيه رينا أويدا عن مشاعر لا يمكن وصفها بالكلمات، والصوت الأول لآيا ساكورا في «فارس السحر راي إيرس»، والحوار المؤثر بين ميكاكو كوماتسو ومارينا إينو في «جوجوتسو كايين»... يستعرض الكاتب ثلاث مشاهد شهيرة أثارت إعجابه بأداء الممثلين الصوتيين.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 95,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T03:15:03Z"
+    },
+    {
+      "id": "60021a7b2754797155d92d0df142af00",
+      "url": "https://animeanime.jp/article/2026/12/28/106020.html",
+      "source": "Anime! Anime!",
+      "category": "anime",
+      "published_at": "2026-12-28T03:11:40Z",
+      "published_epoch": 1798427500,
+      "image": "https://animeanime.jp/imgs/rss/972546.png",
+      "title_original": "「発表！今年イチバン聴いた歌 ～年間ミュージックアワード2026～」タイムテーブル＆歌唱曲・特別企画まとめ【12月28日（月）17時30分より放送】",
+      "summary_original": "2026年12月28日（月）17時30分より放送される『発表！今年イチバン聴いた歌 ～年間ミュージックアワード2026～』のタイムテーブルと、披露される楽曲、特別企画内容が公開された。",
+      "title_ar": "\"الإعلان! الأغنية الأكثر استماعًا هذا العام ~جوائز الموسيقى السنوية 2026~\" جدول البث ومجموعة الأغاني التي سيتم أدائها والفعاليات الخاصة [يُذاع ابتداءً من الساعة 17:30 يوم الاثنين 28 ديسمبر]",
+      "summary_ar": "تم الإعلان عن الجدول الزمني لبرنامج «الإعلان! الأغنية الأكثر استماعًا هذا العام ~جوائز الموسيقى السنوية 2026~»، الذي سيُبث يوم الاثنين 28 ديسمبر 2026 ابتداءً من الساعة 17:30، بالإضافة إلى قائمة الأغاني التي سيتم تقديمها ومحتوى الفقرات الخاصة.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 95,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T03:11:40Z"
+    },
+    {
+      "id": "20995eba08019dafaa82ff3ae1566fdf",
+      "url": "https://animeanime.jp/article/2026/12/28/106019.html",
+      "source": "Anime! Anime!",
+      "category": "anime",
+      "published_at": "2026-12-28T03:00:03Z",
+      "published_epoch": 1798426803,
+      "image": "https://animeanime.jp/imgs/rss/971260.jpg",
+      "title_original": "劇場版「名探偵コナン」黒鉄の魚影、天空の難破船、から紅の恋歌…12月28日から3夜連続放送！【BS日テレ】",
+      "summary_original": "劇場版『名探偵コナン』の30周年記念作品となる第30弾『名探偵コナン ふたりの名探偵（シャーロック）』が、2027年4月16日に公開される。これを記念する冬休み特別企画として、歴代の人気作品がBS日テレで3夜連続放送されることが決定した。12月28日に『名探偵コナン 黒鉄の魚影（サブマリン）』、12月29日に『名探偵コナン 天空の難破船（ロスト・シップ）』、12月30日に『名探偵コナン から紅の恋歌（ラブレター）』を届ける。",
+      "title_ar": "أفلام «المحقق كونان» السينمائية: «ظل السمكة السوداء»، «سفينة حطام السماء»، «أغنية الحب القرمزية»... تُبث لثلاث ليالٍ متتالية ابتداءً من 28 ديسمبر! [BS Nippon TV]",
+      "summary_ar": "سيُعرض الفيلم السينمائي الثلاثون من سلسلة «المحقق كونان»، الذي يُعدّ احتفالاً بالذكرى الثلاثين للسلسلة، بعنوان «المحقق كونان: المحققان العظيمان (شيرلوك)»، في 16 أبريل 2027. واحتفالاً بهذه المناسبة، تقرر بث سلسلة من الأفلام الشهيرة على قناة BS Nippon TV لمدة ثلاث ليالٍ متتالية كجزء من برنامج خاص خلال عطلة الشتاء. سيتم عرض فيلم «المحقق كونان: ظل السمكة السوداء (Submarine)» في 28 ديسمبر، وفيلم «المحقق كونان: سفينة محطمة في السماء (Lost Ship)» في 29 ديسمبر، وفيلم «المحقق كونان: أغنية الحب القرمزية (Love Letter)» في 30 ديسمبر.",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 95,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T03:00:03Z"
+    },
     {
       "id": "c4e04ba5671a49a9b1ae1398da4b67fb",
       "url": "https://anilist.co/manga/221693",
@@ -15,9 +1490,7 @@
       "summary_ar": "تم إضافة 'Musume ni Danzai Sareru Akuyaku Koushaku ni Tensei Shitemashita: Akuyaku Move wo Yameta noni Nazeka Musume ga 'Koori no Reijou' Kasuru Ken' إلى AniList. راجع بطاقة العمل الرسمية أدناه للحصول على التفاصيل والملخص.",
       "youtube_id": null,
       "genres": [
-        "Fantasy",
-        "Action",
-        "Isekai"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": false,
@@ -54,8 +1527,18 @@
       "priority": 61,
       "lang": "en",
       "content_kind": "news",
-      "also_covered_by": [],
-      "first_seen_at": "2026-12-28T02:13:57Z"
+      "also_covered_by": [
+        {
+          "source": "Light Novel Releases",
+          "url": "https://anilist.co/manga/221693",
+          "priority": 61
+        }
+      ],
+      "first_seen_at": "2026-12-28T02:13:57Z",
+      "categories": [
+        "novel"
+      ],
+      "image_candidate": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221693-B1Gq6rbxMpaJ.jpg"
     },
     {
       "id": "e9e56c560eba3aae7cc113e055dcee8a",
@@ -71,9 +1554,7 @@
       "summary_ar": "تم إضافة 'Chikasugiru Notte Hanitora desu ka?' إلى AniList. راجع بطاقة العمل الرسمية أدناه للحصول على التفاصيل والملخص.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
-        "Romance",
-        "Drama"
+        "Fantasy"
       ],
       "score": null,
       "isNSFW": true,
@@ -112,8 +1593,18 @@
       "priority": 61,
       "lang": "en",
       "content_kind": "news",
-      "also_covered_by": [],
-      "first_seen_at": "2026-12-28T02:13:57Z"
+      "also_covered_by": [
+        {
+          "source": "Light Novel Releases",
+          "url": "https://anilist.co/manga/221687",
+          "priority": 61
+        }
+      ],
+      "first_seen_at": "2026-12-28T02:13:57Z",
+      "categories": [
+        "novel"
+      ],
+      "image_candidate": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx221687-2JzCjX8bC1pm.png"
     },
     {
       "id": "0d2d1c82479164a34997001c021750c3",
@@ -128,7 +1619,9 @@
       "title_ar": "\"تشوشوكو\" في مقهى الساعة الثامنة من",
       "summary_ar": "",
       "youtube_id": null,
-      "genres": [],
+      "genres": [
+        "Adventure"
+      ],
       "score": 0,
       "isNSFW": false,
       "is_adult": false,
@@ -136,8 +1629,18 @@
       "priority": 55,
       "lang": "en",
       "content_kind": "tracker",
-      "also_covered_by": [],
-      "first_seen_at": "2026-12-28T02:04:29Z"
+      "also_covered_by": [
+        {
+          "source": "MangaUpdates",
+          "url": "https://mangaupdates.com/series/etk91f7/choushoku-wa-8-ji-no-cafe-de",
+          "priority": 55
+        }
+      ],
+      "first_seen_at": "2026-12-28T02:04:29Z",
+      "categories": [
+        "manga"
+      ],
+      "image_candidate": "https://cdn.mangaupdates.com/image/i546303.jpg"
     },
     {
       "id": "da9b2bee14bdeea64333ee51b03a65e1",
@@ -153,9 +1656,7 @@
       "summary_ar": "\"Jujutsu Kaisen: Gokumonkyo - حامل أكريليك على شكل صندوق\" ظهور منتج مستوحى من \"Gokumonkyo\"، الكائن المسحور من الدرجة الخاصة",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Supernatural",
-        "Fantasy"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -164,8 +1665,18 @@
       "priority": 95,
       "lang": "ja",
       "content_kind": "news",
-      "also_covered_by": [],
-      "first_seen_at": "2026-12-28T02:00:03Z"
+      "also_covered_by": [
+        {
+          "source": "Anime! Anime!",
+          "url": "https://animeanime.jp/article/2026/12/28/106018.html",
+          "priority": 95
+        }
+      ],
+      "first_seen_at": "2026-12-28T02:00:03Z",
+      "categories": [
+        "anime"
+      ],
+      "image_candidate": "https://animeanime.jp/imgs/rss/972962.jpg"
     },
     {
       "id": "f0c60f67f5e20caec0a0a49d3a36ecfa",
@@ -181,9 +1692,7 @@
       "summary_ar": "تُقام فعالية عرض للأنمي '薬屋のひとりごと' في محافظة إيباراكى، في مدينة ميتو وكيو... (موجز).",
       "youtube_id": null,
       "genres": [
-        "Drama",
-        "Fantasy",
-        "Slice of Life"
+        "Drama"
       ],
       "score": null,
       "isNSFW": false,
@@ -192,8 +1701,49 @@
       "priority": 98,
       "lang": "ja",
       "content_kind": "news",
+      "also_covered_by": [
+        {
+          "source": "LN-News",
+          "url": "https://ln-news.com/articles/127574",
+          "priority": 98
+        }
+      ],
+      "first_seen_at": "2026-12-28T02:00:00Z",
+      "categories": [
+        "general"
+      ],
+      "image_candidate": "https://assets.ln-news.com/images/medias/ef0ac5bd02ec45dca0f1f0cc252d0c1f.jpg"
+    },
+    {
+      "id": "330d5415e81bad721dd3e2041f53c81f",
+      "url": "https://animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xv/.245272",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-28T02:00:00Z",
+      "published_epoch": 1798423200,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Merry Christmas 2026 From Around the Anime World, Part XV",
+      "summary_original": "Featuring Death Note, Kuromi, Shoko Nakagawa, Minori Chihara, Rumi Okubo, Sayuri Hara, I Want to Love You Till Your Dying Day, Food for the Soul, My Stepmother and Stepsisters Aren't Wicked, Atashin'chi, Everyday Host, & more!",
+      "title_ar": "عيد الميلاد المجيد 2026 من حول عالم الأنمي، الجزء XV",
+      "summary_ar": "يُقدّم هذا المقال مجموعة من الأعمال والأنشطة المتنوعة في عالم الأنمي، بما في ذلك Death Note، Kuromi، Shoko Nakagawa، Minori Chihara، Rumi Okubo، Sayuri Hara، I Want to Love You Till Your Dying Day، Food for the Soul، My Stepmother and Stepsisters Aren't Wicked، Atashin'chi، Everyday Host، وغيرها.",
+      "youtube_id": null,
+      "genres": [
+        "Slice of Life",
+        "Romance",
+        "Adventure",
+        "Psychological"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 96,
+      "lang": "en",
+      "content_kind": "news",
       "also_covered_by": [],
-      "first_seen_at": "2026-12-28T02:00:00Z"
+      "first_seen_at": "2026-12-28T02:00:00Z",
+      "related_story_id": "53e85d6ef2c0d2ddfb671691ec5cb077",
+      "dedup_relation": "LINK_RELATED"
     },
     {
       "id": "ae862a486b388f132444da921cde06b4",
@@ -218,8 +1768,17 @@
       "priority": 80,
       "lang": "en",
       "content_kind": "news",
-      "also_covered_by": [],
-      "first_seen_at": "2026-12-28T02:00:00Z"
+      "also_covered_by": [
+        {
+          "source": "ChapterBrief",
+          "url": "https://chapterbrief.net/blog/anime-like-eleceed",
+          "priority": 80
+        }
+      ],
+      "first_seen_at": "2026-12-28T02:00:00Z",
+      "categories": [
+        "anime"
+      ]
     },
     {
       "id": "c26609180c8e8e32d34f9543cad4c7ec",
@@ -244,8 +1803,43 @@
       "priority": 80,
       "lang": "en",
       "content_kind": "news",
+      "also_covered_by": [
+        {
+          "source": "ChapterBrief",
+          "url": "https://chapterbrief.net/blog/manta-move-your-bookshelf-list",
+          "priority": 80
+        }
+      ],
+      "first_seen_at": "2026-12-28T02:00:00Z",
+      "categories": [
+        "manhwa"
+      ]
+    },
+    {
+      "id": "aa56d8f7a7c623d8ca6a5e13a46170ea",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV3Yza1oxTWhxN2hNaDVwZEVHMmZFZ3FQRkh6QWZValNCeHVjV2NhZndwbWI5dU03cG9jUVdacjQtb2dMLVVMRXozbjYyamRsLXRfR1JZRWlyNnM3Mk9rYmduaEhlTzhZMXlOMjZoQjlBOVVqRmVpRVNrWkhrMzdNdlZZMjBGMjRnWUxMM25uZ0hUMVozUHJ2MzZ1bzZLN1R2X1psanNOVzNYcFNoVXpjdnQ4dE1BSDg?oc=5",
+      "source": "Crunchyroll News",
+      "category": "manga",
+      "published_at": "2026-12-28T01:53:00Z",
+      "published_epoch": 1798422780,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNjRlM2IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMxMGI5ODEiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMTBiOTgxIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzEwYjk4MSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5HQTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Ace of the Diamond Manga Author Celebrates act II -Second Season- Cour 2 Anime Finale with Special Illustration - Crunchyroll",
+      "summary_original": "Ace of the Diamond Manga Author Celebrates act II -Second Season- Cour 2 Anime Finale with Special Illustration Crunchyroll",
+      "title_ar": "مؤلف مانغا «آيس أوف ذا دايموند» يحتفل بنهاية الأنمي «الفصل الثاني - الموسم الثاني - الجزء الثاني» برسمة خاصة - Crunchyroll",
+      "summary_ar": "مؤلف مانغا «آيس أوف ذا دايموند» يحتفل بنهاية الأنمي «الفصل الثاني - الموسم الثاني - الجزء الثاني» برسمة خاصة على موقع Crunchyroll",
+      "youtube_id": null,
+      "genres": [
+        "Adventure"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 93,
+      "lang": "en",
+      "content_kind": "news",
       "also_covered_by": [],
-      "first_seen_at": "2026-12-28T02:00:00Z"
+      "first_seen_at": "2026-12-28T01:53:00Z"
     },
     {
       "id": "85b12e18b26e52eb7c20450792637adc",
@@ -256,13 +1850,12 @@
       "published_epoch": 1798421397,
       "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx103890-jUpMZluhZceu.png",
       "title_original": "Under Ninja Manga Goes on 3-Month Hiatus to Prepare for Final Arc",
-      "summary_original": "",
+      "summary_original": "Manga returns on March 29",
       "title_ar": "توقف مانجا 'Under Ninja' لمدة ثلاثة أشهر للتحضير للجزء النهائي",
       "summary_ar": "",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Comedy"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -305,8 +1898,22 @@
       "priority": 96,
       "lang": "en",
       "content_kind": "news",
-      "also_covered_by": [],
-      "first_seen_at": "2026-12-28T01:29:57Z"
+      "also_covered_by": [
+        {
+          "source": "ANN Manga",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ1J4MjRlQ28yQi1lSXp2TS14U1g2YUQ0bUljdG5YQm9RWXNjZDRNVGtHOXlkdlVnNVBzM01reUE3eV9EdDZlSE9BTGJ6LWxsNmVLa1Z2TXA2eWhCb0tibVlhZmRBMWtNZHJQQlc3UGkyUm5jMGVJS2dZWVhZTV9LaTFoMEFiLXJ1YXhDeXAwVTM5dm1vT1ZyTVJSYUFkbS1MQi1fSEQ3Snl5Vlk3cVVsZkNjb3Y0ZV9ielRiSnFuWQ?oc=5",
+          "priority": 91
+        },
+        {
+          "source": "Anime News Network",
+          "url": "https://animenewsnetwork.com/news/2026-12-27/under-ninja-manga-goes-on-3-month-hiatus-to-prepare-for-final-arc/.245275",
+          "priority": 96
+        }
+      ],
+      "first_seen_at": "2026-12-28T01:29:57Z",
+      "categories": [
+        "manga"
+      ]
     },
     {
       "id": "462a6996c64a789642174ef73d83db81",
@@ -322,9 +1929,7 @@
       "summary_ar": "يُقدّم فنجان ماج بوتل مع تصميمات مستوحاة من مشاهد مشهورة في سلسلة 'Moomin'، حيث تُظهر رسومات حوار بين Moomin وSnufkin، متوفر بأربع ألوان سموكي باستيل، مع تقنية عزل حراري مزدوجة للحفاظ على درجة الحرارة.",
       "youtube_id": null,
       "genres": [
-        "Fantasy",
-        "Slice of Life",
-        "Adventure"
+        "Action"
       ],
       "score": null,
       "isNSFW": false,
@@ -333,8 +1938,18 @@
       "priority": 95,
       "lang": "ja",
       "content_kind": "news",
-      "also_covered_by": [],
-      "first_seen_at": "2026-12-28T01:00:03Z"
+      "also_covered_by": [
+        {
+          "source": "Anime! Anime!",
+          "url": "https://animeanime.jp/article/2026/12/28/106017.html",
+          "priority": 95
+        }
+      ],
+      "first_seen_at": "2026-12-28T01:00:03Z",
+      "categories": [
+        "anime"
+      ],
+      "image_candidate": "https://animeanime.jp/imgs/rss/973430.jpg"
     },
     {
       "id": "114d2c4772bbf955398c4fef03b490d5",
@@ -350,7 +1965,6 @@
       "summary_ar": "أطلق فريق UNiTiUM، المكوّن من ممثلي الأصوات، فيديو موسيقي لأغنيته الأولى 'IOLITE' على منصة Crunchyroll، مع عرض لقطات من الأداء والتمثيل الصوتي.",
       "youtube_id": null,
       "genres": [
-        "Comedy",
         "Drama"
       ],
       "score": null,
@@ -360,8 +1974,17 @@
       "priority": 93,
       "lang": "en",
       "content_kind": "news",
-      "also_covered_by": [],
-      "first_seen_at": "2026-12-28T00:55:00Z"
+      "also_covered_by": [
+        {
+          "source": "Crunchyroll News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbUJXN2FSOVR6bkpVNG0xYmZpQXNkS3NkZlJob3gwZkVEV1BMdng1RjRZYlhieVBFTHNsYTlfWncxTjVxTUFOcEs0RTltWVMzeHhDLWRVaUtWSTdiNTdjazRNckpCTE9aWWdETmNOMnRFVk5GMmdFN2xTNkFJaHlpZV94eld0N3VhdV8wLUJSOUVLVGtuU29ZaW56UXZYbE52dnpOR2N2U09ZZHBHTXc?oc=5",
+          "priority": 93
+        }
+      ],
+      "first_seen_at": "2026-12-28T00:55:00Z",
+      "categories": [
+        "anime"
+      ]
     },
     {
       "id": "91adb855c5ee98804c6c78e78371f497",
@@ -377,10 +2000,8 @@
       "summary_ar": "\"أحبك يا شو-تشان...\" بعد جلسة دراسة، قبّلت ماهيرو شوهي. كانت تلك آخر لحظة قضياها معًا، ولا تستطيع ماهيرو تقبّل حقيقة أن شوهي قد قُتل. هذه القصة هي أيضًا جزء من «حكايات الرعب في طوكيو»، المجلد الثالث.",
       "youtube_id": null,
       "genres": [
-        "Horror",
-        "Mystery",
-        "Psychological",
-        "Romance"
+        "Romance",
+        "Horror"
       ],
       "score": 0,
       "isNSFW": false,
@@ -389,8 +2010,18 @@
       "priority": 55,
       "lang": "en",
       "content_kind": "tracker",
-      "also_covered_by": [],
-      "first_seen_at": "2026-12-28T00:31:01Z"
+      "also_covered_by": [
+        {
+          "source": "MangaUpdates",
+          "url": "https://mangaupdates.com/series/zhac1av/muku-no-kase",
+          "priority": 55
+        }
+      ],
+      "first_seen_at": "2026-12-28T00:31:01Z",
+      "categories": [
+        "manga"
+      ],
+      "image_candidate": "https://cdn.mangaupdates.com/image/i546300.jpg"
     },
     {
       "id": "e19c439c44a2a351915f33b68e2c775a",
@@ -406,9 +2037,7 @@
       "summary_ar": "يُقدّم سحب على الإنترنت من سلسلة 'Date A Live F Last Date'، مع منتجات أصلية تحمل رسومات جديدة بأسلوب فنانين، تشمل ملابس مستوحاة من الأزياء الراقية للآيدول.",
       "youtube_id": null,
       "genres": [
-        "Romance",
-        "Fantasy",
-        "Action"
+        "Drama"
       ],
       "score": null,
       "isNSFW": true,
@@ -417,8 +2046,18 @@
       "priority": 98,
       "lang": "ja",
       "content_kind": "news",
-      "also_covered_by": [],
-      "first_seen_at": "2026-12-28T00:30:00Z"
+      "also_covered_by": [
+        {
+          "source": "LN-News",
+          "url": "https://ln-news.com/articles/127380",
+          "priority": 98
+        }
+      ],
+      "first_seen_at": "2026-12-28T00:30:00Z",
+      "categories": [
+        "general"
+      ],
+      "image_candidate": "https://assets.ln-news.com/images/medias/3ea659b6f3274586ba937777052802c3.jpg"
     },
     {
       "id": "dd047ba9013bd9b806ef52e4f46bcb4f",
@@ -434,10 +2073,7 @@
       "summary_ar": "تُقدّم مراجعة شاملة لحلقات 1-7 من أنمي 'Spirit Circle'، مع تحليل للأحداث والشخصيات، وتقييم جودة الإنتاج والرسوم المتحركة.",
       "youtube_id": null,
       "genres": [
-        "Action",
-        "Adventure",
-        "Comedy",
-        "Drama"
+        "Supernatural"
       ],
       "score": null,
       "isNSFW": false,
@@ -485,9 +2121,17 @@
           "source": "ANN - Reviews",
           "url": "https://animenewsnetwork.com/review/spirit-circle-episodes-1-7-anime/.245276",
           "priority": 78
+        },
+        {
+          "source": "Anime News Network",
+          "url": "https://animenewsnetwork.com/review/spirit-circle-episodes-1-7-anime/.245276",
+          "priority": 96
         }
       ],
-      "first_seen_at": "2026-12-28T00:30:00Z"
+      "first_seen_at": "2026-12-28T00:30:00Z",
+      "categories": [
+        "anime"
+      ]
     },
     {
       "id": "fc76f13c75584c102d5a143986d0fffc",
@@ -503,8 +2147,6 @@
       "summary_ar": "يُعرض سحب الجوائز في سلسلة 'Date A Live V' مع صور لشخصيات مثل Tokoyami Tohka، Tokizaki Kyousami، وHoshimiya Riko في أزياء 'deby deco'، مع تفاصيل حول الجوائز المتوفرة.",
       "youtube_id": null,
       "genres": [
-        "Romance",
-        "Fantasy",
         "Action"
       ],
       "score": null,
@@ -514,8 +2156,72 @@
       "priority": 95,
       "lang": "ja",
       "content_kind": "news",
+      "also_covered_by": [
+        {
+          "source": "Anime! Anime!",
+          "url": "https://animeanime.jp/article/2026/12/28/106016.html",
+          "priority": 95
+        }
+      ],
+      "first_seen_at": "2026-12-28T00:00:03Z",
+      "categories": [
+        "anime"
+      ],
+      "image_candidate": "https://animeanime.jp/imgs/rss/973839.jpg"
+    },
+    {
+      "id": "b50ff73f49045c02a18607d180a911fc",
+      "url": "https://animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xiii/.245268",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-28T00:00:00Z",
+      "published_epoch": 1798416000,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Merry Christmas 2026 From Around the Anime World, Part XIII",
+      "summary_original": "Featuring JoJo's Bizarre Adventure , Cinnamoroll, Takopi's Original Sin, Square Enix, Kojima Productions, Dara-san of Reiwa, Warner Bros. Japan, Makeine: Too Many Losing Heroines!, Mitsuru Miura, Pac-Man , Spike Chunsoft, & more!",
+      "title_ar": "عيد ميلاد سعيد 2026 من عالم الأنمي، الجزء الثالث عشر",
+      "summary_ar": "يستعرض المقال أحدث أخبار عالم الأنمي في عام 2026، مع تسليط الضوء على شخصيات مثل JoJo's Bizarre Adventure، Cinnamoroll، Takopi's Original Sin، Square Enix، Kojima Productions، وغيرها.",
+      "youtube_id": null,
+      "genres": [
+        "Adventure"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 96,
+      "lang": "en",
+      "content_kind": "news",
       "also_covered_by": [],
-      "first_seen_at": "2026-12-28T00:00:03Z"
+      "first_seen_at": "2026-12-28T00:00:00Z",
+      "related_story_id": "53e85d6ef2c0d2ddfb671691ec5cb077",
+      "dedup_relation": "LINK_RELATED"
+    },
+    {
+      "id": "82cdf0196f96b5a578a957feb5d87ed0",
+      "url": "https://prtimes.jp/main/html/rd/p/000009418.000016756.html",
+      "source": "PR Times",
+      "category": "anime",
+      "published_at": "2026-12-28T00:00:00Z",
+      "published_epoch": 1798416000,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "『ヘタリア World★Stars』20周年イベントBlu-ray BOXの展開図を解禁！",
+      "summary_original": "[株式会社アニメイトホールディングス] [画像1: https://prcdn.freetls.fastly.net/release_image/16756/9418/16756-9418-8333bf57b333ea9a37b86e87c24865ef-3900x2781.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+      "title_ar": "『ヘタリア World★Stars』20周年イベントBlu-ray BOXの展開図を解禁！",
+      "summary_ar": "[株式会社アニメイトホールディングス] [画像1: https://prcdn.freetls.fastly.net/release_image/16756/9418/16756-9418-8333bf57b333ea9a37b86e87c24865ef-3900x2781.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
+      "youtube_id": null,
+      "genres": [
+        "Adventure"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 94,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T00:00:00Z"
     },
     {
       "id": "39b7df26f2efa3fe211a3d5ae19c363e",
@@ -555,6 +2261,58 @@
       "summary_original": "[株式会社CLLENN] [画像1: https://prcdn.freetls.fastly.net/release_image/124378/120/124378-120-226646ca74543c336970202fae6283a9-1200x630.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds...",
       "title_ar": "[CLLENN] نقدم لكم المسلسل الهزلي الجديد الذي سيبدأ في ديسمبر 2026! بدأ توزيعه في جميع المكتبات",
       "summary_ar": "[شركة CLLENN المحدودة] [الصورة 1: https://prcdn.freetls.fastly.net/release_image/124378/120/124378-120-226646ca74543c336970202fae6283a9-1200x630.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds...",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 94,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T00:00:00Z"
+    },
+    {
+      "id": "7879a5cd0b83d4d017eabdb01ab145c5",
+      "url": "https://prtimes.jp/main/html/rd/p/000000042.000119456.html",
+      "source": "PR Times",
+      "category": "anime",
+      "published_at": "2026-12-28T00:00:00Z",
+      "published_epoch": 1798416000,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "オナラで幕末へタイムスリップ！？豪華声優陣による朗読芝居 × ピアノ・フルートの生演奏！音楽朗読劇『時風（じぷぅ）でGO！ ー幕末龍馬編ー』2月13日(土)・14日(日)＠三越劇場にて上演！",
+      "summary_original": "[株式会社Alice] [画像1: https://prcdn.freetls.fastly.net/release_image/119456/42/119456-42-4102056168a9997e5b4850382d5878c1-1920x1080.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "title_ar": "オナラで幕末へタイムスリップ！？豪華声優陣による朗読芝居 × ピアノ・フルートの生演奏！音楽朗読劇『時風（じぷぅ）でGO！ ー幕末龍馬編ー』2月13日(土)・14日(日)＠三越劇場にて上演！",
+      "summary_ar": "[株式会社Alice] [画像1: https://prcdn.freetls.fastly.net/release_image/119456/42/119456-42-4102056168a9997e5b4850382d5878c1-1920x1080.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 94,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T00:00:00Z"
+    },
+    {
+      "id": "385fe523b39dffa5d72b9da20a4e65bf",
+      "url": "https://prtimes.jp/main/html/rd/p/000009083.000001355.html",
+      "source": "PR Times",
+      "category": "anime",
+      "published_at": "2026-12-28T00:00:00Z",
+      "published_epoch": 1798416000,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "【映画】Ado、涙の覚悟を語ったスタジアム公演が〈劇音版〉として2/19（金）より2週間限定上映！予告映像ほか、Ado ＆ まふまふ からのコメントも解禁！",
+      "summary_original": "[株式会社WOWOW] [画像1: https://prcdn.freetls.fastly.net/release_image/1355/9083/1355-9083-a26215563c857f1482cdb6b7d641d442-3900x2194.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
+      "title_ar": "【映画】Ado、涙の覚悟を語ったスタジアム公演が〈劇音版〉として2/19（金）より2週間限定上映！予告映像ほか、Ado ＆ まふまふ からのコメントも解禁！",
+      "summary_ar": "[株式会社WOWOW] [画像1: https://prcdn.freetls.fastly.net/release_image/1355/9083/1355-9083-a26215563c857f1482cdb6b7d641d442-3900x2194.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
       "youtube_id": null,
       "genres": [
         "Action"
@@ -700,6 +2458,32 @@
       "first_seen_at": "2026-12-28T00:00:00Z"
     },
     {
+      "id": "158a2905eaf2ac3483c12169d4e4dc0f",
+      "url": "https://prtimes.jp/main/html/rd/p/000000015.000107948.html",
+      "source": "PR Times",
+      "category": "anime",
+      "published_at": "2026-12-28T00:00:00Z",
+      "published_epoch": 1798416000,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "フィリップス補聴器、プレミアムな小型耳かけ型「ヒアリンク 60 ミニRITE R」発売",
+      "summary_original": "[フィリップス ヒアリングソリューションズ（デマント・ジャパン株式会社）] 世界的な聴覚ヘルスケア企業のデマント（日本法人：デマント・ジャパン株式会社、本社:東京都品川区、代表取締役社長：齋藤 徹）がロイヤル フィリップス社との商標ライセンス契約のもと展開するフィリップス ヒ...",
+      "title_ar": "フィリップス補聴器、プレミアムな小型耳かけ型「ヒアリンク 60 ミニRITE R」発売",
+      "summary_ar": "[フィリップス ヒアリングソリューションズ（デマント・ジャパン株式会社）] 世界的な聴覚ヘルスケア企業のデマント（日本法人：デマント・ジャパン株式会社、本社:東京都品川区、代表取締役社長：齋藤 徹）がロイヤル フィリップス社との商標ライセンス契約のもと展開するフィリップス ヒ...",
+      "youtube_id": null,
+      "genres": [
+        "Action"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 94,
+      "lang": "ja",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-28T00:00:00Z"
+    },
+    {
       "id": "0874904c0867412b652c95712359dc60",
       "url": "https://prtimes.jp/main/html/rd/p/000001202.000001346.html",
       "source": "PR Times",
@@ -816,7 +2600,11 @@
       "title_ar": "بعد أن تجسدتُ من جديد بصفتي «اللورد الصغير المقدر له الهلاك»، سأحقق عودة قوية بفضل معرفتي بالألعاب!",
       "summary_ar": "مسلحًا بثروة من المعرفة المكتسبة ومهارة «تقييم المواهب»، يبدأ لورد صغير ضعيف — محكوم عليه بالفشل منذ بداية اللعبة — صعوده العظيم من القاع! لقد تجسد «كلاو» في عالم لعبة محاكاة استراتيجية كان يلعبها بشغف شديد لدرجة أنه كان ينسى الأكل والنوم. والأسوأ من ذلك، أنه أصبح فجأة أمير ثورستون، أقوى إقطاعية تفتقر إلى المال والقوى البشرية والجنود؟! لكن كلاو يمتلك معرفة كاملة باللعبة تصل إلى أدق الثغرات الخفية، إلى جانب مهارة تسمح له بقراءة أحلام الأبطال وطموحاتهم و«أمنياتهم العزيزة» على الفور! من فارسة جميلة وشجاعة تتمتع بـ«الولاء: 100» إلى فتاة شابة استراتيجية تتمتع بأعلى مستوى من «الذكاء»، سيكتشف كلاو موهبة متميزة تلو الأخرى! في هذا السباق من أجل...",
       "youtube_id": null,
-      "genres": [],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Isekai"
+      ],
       "score": 6.33,
       "isNSFW": false,
       "is_adult": false,
@@ -824,8 +2612,18 @@
       "priority": 55,
       "lang": "en",
       "content_kind": "tracker",
-      "also_covered_by": [],
-      "first_seen_at": "2026-12-27T23:59:02Z"
+      "also_covered_by": [
+        {
+          "source": "MangaUpdates",
+          "url": "https://mangaupdates.com/series/01g5xmo/reincarnated-as-the-guaranteed-doom-minor-lord-i-ll-pull-off-a-massive-comeback-with-my-game-knowledge",
+          "priority": 55
+        }
+      ],
+      "first_seen_at": "2026-12-27T23:59:02Z",
+      "categories": [
+        "manga"
+      ],
+      "image_candidate": "https://cdn.mangaupdates.com/image/i546298.png"
     },
     {
       "id": "8b694a570b0e03cac87c39fc1e4cb9bb",
@@ -850,8 +2648,17 @@
       "priority": 93,
       "lang": "en",
       "content_kind": "news",
-      "also_covered_by": [],
-      "first_seen_at": "2026-12-27T23:55:00Z"
+      "also_covered_by": [
+        {
+          "source": "Crunchyroll News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdEZNTzVOZTAwMVE5cWdtZkhsRzQxVGp6ZS0xb1lsQ1B6RXZWcHNraDZrbXl2ZlFPYXhaRlc4Sm1mSXpXei15SDE5TWZTWmx4UFlUUjRjcFExVHh2LUVXWHBEaDhyWC15eGxLUWdpYVJPQl91VFZXREFBMUJEM2puUnU4bzllcDh2cHdkVGZVbklIQnU2ZEU3X1VWaklSUENuMXln?oc=5",
+          "priority": 93
+        }
+      ],
+      "first_seen_at": "2026-12-27T23:55:00Z",
+      "categories": [
+        "manga"
+      ]
     },
     {
       "id": "130a6644578b73a48d147fac1610a3b9",
@@ -876,8 +2683,18 @@
       "priority": 98,
       "lang": "ja",
       "content_kind": "news",
-      "also_covered_by": [],
-      "first_seen_at": "2026-12-27T23:00:00Z"
+      "also_covered_by": [
+        {
+          "source": "LN-News",
+          "url": "https://ln-news.com/articles/127593",
+          "priority": 98
+        }
+      ],
+      "first_seen_at": "2026-12-27T23:00:00Z",
+      "categories": [
+        "general"
+      ],
+      "image_candidate": "https://assets.ln-news.com/images/medias/a9b6c2a3c0234a759a699ad6837fc518.jpg"
     },
     {
       "id": "1805d698d5ac79e3764cd9083cf07421",
@@ -888,7 +2705,7 @@
       "published_epoch": 1798410603,
       "image": "https://animeanime.jp/imgs/rss/973842.png",
       "title_original": "「死亡遊戯で飯を食う。」幽鬼の大胆ビキニ、水着姿にドキドキ☆ 描き下ろしイラスト使用の「WEBくじ」が発売中♪",
-      "summary_original": "",
+      "summary_original": "『死亡遊戯で飯を食う。』の碧眼の少女・幽鬼が4種類の水着で「WEBくじ」に登場！",
       "title_ar": "\"أكسب رزقي من لعبة الموت.\" بيكيني جريء لـ «يوكي»، وقلبي يخفق بشدة عند رؤية إطلالتها بالمايوه☆ «اليانصيب الإلكتروني» الذي يستخدم رسومات مرسومة خصيصًا لهذا الغرض متوفر الآن♪",
       "summary_ar": "",
       "youtube_id": null,
@@ -902,8 +2719,18 @@
       "priority": 95,
       "lang": "ja",
       "content_kind": "news",
-      "also_covered_by": [],
-      "first_seen_at": "2026-12-27T22:30:03Z"
+      "also_covered_by": [
+        {
+          "source": "Anime! Anime!",
+          "url": "https://animeanime.jp/article/2026/12/28/106015.html",
+          "priority": 95
+        }
+      ],
+      "first_seen_at": "2026-12-27T22:30:03Z",
+      "categories": [
+        "anime"
+      ],
+      "image_candidate": "https://animeanime.jp/imgs/rss/973842.png"
     },
     {
       "id": "54bb476d49171571403b369ce36b67b0",
@@ -3612,117 +5439,45 @@
       "image_candidate": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220183-eIIdVOcBGvNG.jpg"
     },
     {
-      "id": "d95d00a88f5302b55a5b44fac8b948ef",
-      "url": "https://prtimes.jp/main/html/rd/p/000000833.000005738.html",
-      "source": "PR Times",
-      "category": "anime",
-      "published_at": "2026-12-27T22:17:28Z",
-      "published_epoch": 1798409848,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "「CLANNAD」渚の誕生日・12月24日に15杯目を配信！dアニメストア公式YouTube『今日もアニメで飯がうまいっ!!』で、なぜ「CLANNADは人生」と言われているのかをご紹介します。",
-      "summary_original": "[株式会社ドコモ・アニメストア] [画像1: https://prcdn.freetls.fastly.net/release_image/5738/833/5738-833-355ae32e383e152653d2abcf8a488249-1920x1080.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
-      "title_ar": "سيتم بث الحلقة الخامسة عشرة في 24 ديسمبر، وهو عيد ميلاد ناغيسا في مسلسل «CLANNAD»! سنقدم لكم في قناة «d Anime Store» الرسمية على يوتيوب، ضمن برنامج «اليوم أيضًا، الطعام لذيذ مع الأنمي!!»، الأسباب التي تجعل الناس يقولون إن «CLANNAD هي الحياة».",
-      "summary_ar": "[شركة دوكوמו أنيمي ستور المحدودة] [الصورة 1: https://prcdn.freetls.fastly.net/release_image/5738/833/5738-833-355ae32e383e152653d2abcf8a488249-1920x1080.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&am...",
+      "id": "53e85d6ef2c0d2ddfb671691ec5cb077",
+      "url": "https://animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xi/.245265",
+      "source": "Anime News Network",
+      "category": "manga",
+      "published_at": "2026-12-27T22:00:00Z",
+      "published_epoch": 1798408800,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNjRlM2IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMxMGI5ODEiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMTBiOTgxIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzEwYjk4MSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5HQTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Merry Christmas 2026 From Around the Anime World, Part XI",
+      "summary_original": "Featuring Chainsaw Man, Street Fighter 6 , Sonic the Hedgehog , Chiikawa, Haruhi Suzumiya, Nintendo, Kodansha, Space Brothers, Ryu Ga Gotoku Studio, Tezuka Productions, & more!",
+      "title_ar": "عيد ميلاد سعيد 2026 من عالم الأنيمي، الجزء الحادي عشر",
+      "summary_ar": "تضم «Chainsaw Man» و«Street Fighter 6» و«Sonic the Hedgehog» و«Chiikawa» و«Haruhi Suzumiya» و«Nintendo» و«Kodansha» و«Space Brothers» و«Ryu Ga Gotoku Studio» و«Tezuka Productions» وغيرها الكثير!",
       "youtube_id": null,
       "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 94,
-      "lang": "ja",
-      "content_kind": "news",
-      "also_covered_by": [],
-      "first_seen_at": "2026-12-27T22:17:28Z"
-    },
-    {
-      "id": "775329aac596313ecc68d9a89b9296c1",
-      "url": "https://prtimes.jp/main/html/rd/p/000000079.000128741.html",
-      "source": "PR Times",
-      "category": "anime",
-      "published_at": "2026-12-27T22:17:28Z",
-      "published_epoch": 1798409848,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "国産統合型ERP「GRANDIT」が、「ITトレンド 年間ランキング2026」ERP（大規模）部門で第1位を獲得しました",
-      "summary_original": "[インフォコム株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/128741/79/128741-79-175d2603b2c8f5d2ad719b0a5fad257c-1920x1080.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
-      "title_ar": "حصل نظام تخطيط موارد المؤسسات (ERP) المتكامل المحلي «GRANDIT» على المركز الأول في فئة «ERP (كبير الحجم)» ضمن «تصنيف IT Trend السنوي لعام 2026»",
-      "summary_ar": "[شركة إنفوكوم المحدودة] [الصورة 1: https://prcdn.freetls.fastly.net/release_image/128741/79/128741-79-175d2603b2c8f5d2ad719b0a5fad257c-1920x1080.png?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&...",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 94,
-      "lang": "ja",
-      "content_kind": "news",
-      "also_covered_by": [],
-      "first_seen_at": "2026-12-27T22:17:28Z"
-    },
-    {
-      "id": "155e9c482679992512d50783975d85e2",
-      "url": "https://prtimes.jp/main/html/rd/p/000001192.000014531.html",
-      "source": "PR Times",
-      "category": "anime",
-      "published_at": "2026-12-27T22:17:28Z",
-      "published_epoch": 1798409848,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "全エピソード順次無料公開＆アマギフが当たるキャンペーンも！『スマホで異世界の神になる方法』紙コミックス３.巻＆電子コミックス５.巻発売のお知らせ",
-      "summary_original": "[株式会社双葉社] [画像1: https://prcdn.freetls.fastly.net/release_image/14531/1192/14531-1192-61579064be4931c4ecda8f22338335fc-1902x2700.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
-      "title_ar": "إصدار جميع الحلقات مجانًا بالتتابع وحملة للفوز ببطاقات هدايا أمازون! إعلان عن طرح المجلد الثالث من المجلات الورقية والمجلد الخامس من المجلات الإلكترونية لسلسلة «كيف تصبح إلهًا في عالم آخر باستخدام هاتفك الذكي»",
-      "summary_ar": "[شركة Futabasha المحدودة] [الصورة 1: https://prcdn.freetls.fastly.net/release_image/14531/1192/14531-1192-61579064be4931c4ecda8f22338335fc-1902x2700.jpg?width=536&quality=85%2C75&format=jpeg&auto=webp&fit=bound...",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 94,
-      "lang": "ja",
-      "content_kind": "news",
-      "also_covered_by": [],
-      "first_seen_at": "2026-12-27T22:17:28Z"
-    },
-    {
-      "id": "f6bc3f91f289cc12547b12cbee8fe4b5",
-      "url": "https://prtimes.jp/main/html/rd/p/000000243.000021425.html",
-      "source": "PR Times",
-      "category": "anime",
-      "published_at": "2026-12-27T22:17:28Z",
-      "published_epoch": 1798409848,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "【SNSで売上・集客は伸びない】SNS総フォロワー50万人超の令和の虎・榊󠄀原清一が断言！LGF・光聖特別合同SNS勉強会開催レポートにて、AI時代に視聴数61倍を生む一次情報と経営戦略の極意を解説",
-      "summary_original": "[株式会社EMOLVA] SNSマーケティングの総合支援を手がける株式会社EMOLVA（本社：東京都港区、代表取締役：榊󠄀原清一）は、2026年12月7日、広告代理店であるLGFおよび同グループの飲食店を展開する光聖の社員を対象とした特別合同S...",
-      "title_ar": "[وسائل التواصل الاجتماعي لا تزيد المبيعات ولا تجذب العملاء] هذا ما يؤكده «نمر عصر ريووا» كيوئيتشي ساكاكيهارا، الذي يزيد إجمالي متابعيه على وسائل التواصل الاجتماعي عن 500 ألف متابع! في تقرير عن ورشة العمل المشتركة الخاصة التي نظمتها LGF وميتسوشو حول وسائل التواصل الاجتماعي، يشرح أسرار المعلومات الأولية والاستراتيجيات الإدارية التي تضاعف عدد المشاهدات 61 مرة في عصر الذكاء الاصطناعي.",
-      "summary_ar": "[شركة EMOLVA المحدودة] أعلنت شركة EMOLVA المحدودة (المقر الرئيسي: حي ميناتو، طوكيو؛ الرئيس التنفيذي: كيوئيتشي ساكاكيهارا)، التي تقدم خدمات الدعم الشامل في مجال التسويق عبر شبكات التواصل الاجتماعي، في 7 ديسمبر 2026، عن تنظيم دورة تدريبية مشتركة خاصة موجهة لموظفي وكالة الإعلانات LGF وشركة كوشو التابعة للمجموعة والتي تدير سلسلة مطاعم...",
-      "youtube_id": null,
-      "genres": [
+        "Action",
+        "Adventure",
         "Sci-Fi"
       ],
       "score": null,
       "isNSFW": false,
       "is_adult": false,
       "work_info": null,
-      "priority": 94,
-      "lang": "ja",
+      "priority": 96,
+      "lang": "en",
       "content_kind": "news",
       "also_covered_by": [
         {
-          "source": "PR Times",
-          "url": "https://prtimes.jp/main/html/rd/p/000000243.000021425.html",
-          "priority": 94
+          "source": "Anime News Network",
+          "url": "https://animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xii/.245266",
+          "priority": 96
+        },
+        {
+          "source": "Anime News Network",
+          "url": "https://animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xiv/.245271",
+          "priority": 96
         }
       ],
-      "first_seen_at": "2026-12-27T22:17:28Z",
-      "categories": [
-        "anime"
-      ]
+      "first_seen_at": "2026-12-27T22:00:00Z",
+      "related_story_id": "93ab47d31cf4ec6e07859776db15adcb",
+      "dedup_relation": "LINK_RELATED"
     },
     {
       "id": "3708b31ef1ccda08aa2c2abeba2c04ce",
@@ -5091,42 +6846,6 @@
       "image_candidate": "https://cdn.mangaupdates.com/image/i546271.jpg"
     },
     {
-      "id": "3a18f99a34fb01ce66cfa3ce7a27c302",
-      "url": "https://animeanime.jp/article/2026/12/27/106010.html",
-      "source": "Anime! Anime!",
-      "category": "anime",
-      "published_at": "2026-12-27T08:30:03Z",
-      "published_epoch": 1798360203,
-      "image": "https://animeanime.jp/imgs/rss/971787.jpg",
-      "title_original": "伊達にあの世は見てねぇぜ！「幽☆遊☆白書」幽助、和真、飛影、蔵馬たちのWEBくじ第16弾！ 朱雀が初登場、迫力ある新規ビジュアルに注目☆",
-      "summary_original": "浦飯幽助、桑原和真、飛影、蔵馬、妖狐蔵馬、朱雀、陣、鴉、刃霧要の9人が「幽☆遊☆白書WEBくじ第16弾～Reach ＆ Strike～」に登場♪",
-      "title_ar": "伊達にあの世は見てねぇぜ！「幽☆遊☆白書」幽助、和真、飛影、蔵馬たちのWEBくじ第16弾！ 朱雀が初登場、迫力ある新規ビジュアルに注目☆",
-      "summary_ar": "浦飯幽助、桑原和真、飛影、蔵馬、妖狐蔵馬、朱雀、陣、鴉、刃霧要の9人が「幽☆遊☆白書WEBくじ第16弾～Reach ＆ Strike～」に登場♪",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 95,
-      "lang": "ja",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "Anime! Anime!",
-          "url": "https://animeanime.jp/article/2026/12/27/106010.html",
-          "priority": 95
-        }
-      ],
-      "first_seen_at": "2026-12-27T08:30:03Z",
-      "categories": [
-        "anime"
-      ],
-      "image_candidate": "https://animeanime.jp/imgs/rss/971787.jpg"
-    },
-    {
       "id": "ca878c574c249783780276f7facb888c",
       "url": "https://ln-news.com/articles/127552",
       "source": "LN-News",
@@ -5483,114 +7202,6 @@
       ]
     },
     {
-      "id": "3e9f3b2bd7c86d9f97650d06945fad89",
-      "url": "https://animeanime.jp/article/2026/12/27/106009.html",
-      "source": "Anime! Anime!",
-      "category": "anime",
-      "published_at": "2026-12-27T08:00:03Z",
-      "published_epoch": 1798358403,
-      "image": "https://animeanime.jp/imgs/rss/973499.jpg",
-      "title_original": "「ONE PIECE」ルフィ、シャンクス、エネルらとダンク!!「NBA」コラボバスケットボール＆バッグ全3アイテム登場",
-      "summary_original": "『ONE PIECE』より、NBAとのスペシャルコラボアイテムが登場。描き起こしイラストをデザインしたバスケットボールやバッグなど全3アイテムが、2026年12月25日より予約受付を開始した。",
-      "title_ar": "「ONE PIECE」ルフィ、シャンクス、エネルらとダンク!!「NBA」コラボバスケットボール＆バッグ全3アイテム登場",
-      "summary_ar": "『ONE PIECE』より、NBAとのスペシャルコラボアイテムが登場。描き起こしイラストをデザインしたバスケットボールやバッグなど全3アイテムが、2026年12月25日より予約受付を開始した。",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 95,
-      "lang": "ja",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "Anime! Anime!",
-          "url": "https://animeanime.jp/article/2026/12/27/106009.html",
-          "priority": 95
-        }
-      ],
-      "first_seen_at": "2026-12-27T08:00:03Z",
-      "categories": [
-        "anime"
-      ],
-      "image_candidate": "https://animeanime.jp/imgs/rss/973499.jpg"
-    },
-    {
-      "id": "9df416b87d43afaccffe3771a7fff92b",
-      "url": "https://animeanime.jp/article/2026/12/27/106008.html",
-      "source": "Anime! Anime!",
-      "category": "anime",
-      "published_at": "2026-12-27T07:30:03Z",
-      "published_epoch": 1798356603,
-      "image": "https://animeanime.jp/imgs/rss/969518.jpg",
-      "title_original": "「ポケパーク カントー」カントー地方のポケモン大集合☆スペシャルイベント開催♪【12月28日～】",
-      "summary_original": "『ポケパーク カントー』開業1周年を記念したイベント「カントー地方のポケモン大集合！inよみうりランド＆HANA・BIYORI」の開催が決定。12月28日（月）より、「よみうりランド」と新感覚フラワーパーク「HANA・BIYORI」にて行われる。",
-      "title_ar": "「ポケパーク カントー」カントー地方のポケモン大集合☆スペシャルイベント開催♪【12月28日～】",
-      "summary_ar": "『ポケパーク カントー』開業1周年を記念したイベント「カントー地方のポケモン大集合！inよみうりランド＆HANA・BIYORI」の開催が決定。12月28日（月）より、「よみうりランド」と新感覚フラワーパーク「HANA・BIYORI」にて行われる。",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 95,
-      "lang": "ja",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "Anime! Anime!",
-          "url": "https://animeanime.jp/article/2026/12/27/106008.html",
-          "priority": 95
-        }
-      ],
-      "first_seen_at": "2026-12-27T07:30:03Z",
-      "categories": [
-        "anime"
-      ],
-      "image_candidate": "https://animeanime.jp/imgs/rss/969518.jpg"
-    },
-    {
-      "id": "60aa5bb4720d49ac8f348196524898a9",
-      "url": "https://animeanime.jp/article/2026/12/27/106007.html",
-      "source": "Anime! Anime!",
-      "category": "anime",
-      "published_at": "2026-12-27T07:00:03Z",
-      "published_epoch": 1798354803,
-      "image": "https://animeanime.jp/imgs/rss/968662.jpg",
-      "title_original": "腕を見れば「ポムポムプリン」のお顔!! 色味もデザインも愛らしい30周年記念コラボウォッチ登場♪",
-      "summary_original": "2026年に30周年を迎えたサンリオの人気キャラクター「ポムポムプリン」があしらわれた、ウエニ貿易の腕時計ブランド「Angel Heart（エンジェルハート）」によるコラボレーションウォッチが登場。30周年を記念したオリジナルボックスとスリーブも付属するもので、公式オンラインショップにて予約受付中だ。",
-      "title_ar": "腕を見れば「ポムポムプリン」のお顔!! 色味もデザインも愛らしい30周年記念コラボウォッチ登場♪",
-      "summary_ar": "2026年に30周年を迎えたサンリオの人気キャラクター「ポムポムプリン」があしらわれた、ウエニ貿易の腕時計ブランド「Angel Heart（エンジェルハート）」によるコラボレーションウォッチが登場。30周年を記念したオリジナルボックスとスリーブも付属するもので、公式オンラインショップにて予約受付中だ。",
-      "youtube_id": null,
-      "genres": [
-        "Supernatural"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 95,
-      "lang": "ja",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "Anime! Anime!",
-          "url": "https://animeanime.jp/article/2026/12/27/106007.html",
-          "priority": 95
-        }
-      ],
-      "first_seen_at": "2026-12-27T07:00:03Z",
-      "categories": [
-        "anime"
-      ],
-      "image_candidate": "https://animeanime.jp/imgs/rss/968662.jpg"
-    },
-    {
       "id": "177ebcddf67a6d46a98933a28eba116e",
       "url": "https://ln-news.com/articles/127582",
       "source": "LN-News",
@@ -5734,42 +7345,6 @@
       ]
     },
     {
-      "id": "2b10dc6c97381a51d744a0b620f7973a",
-      "url": "https://animeanime.jp/article/2026/12/27/106006.html",
-      "source": "Anime! Anime!",
-      "category": "anime",
-      "published_at": "2026-12-27T04:00:02Z",
-      "published_epoch": 1798344002,
-      "image": "https://animeanime.jp/imgs/rss/969603.jpg",
-      "title_original": "「アナ雪」可愛らしい幼少期をギュギュッと詰め込み♡ 幼いスヴェンやパビーのぬいぐるみキーチェーンなど、ディズニーストア新発売！",
-      "summary_original": "『アナと雪の女王』のアナとエルサの幼少期にフォーカスした新コレクションが登場。2026年12月25日（金）より、ディズニーストア店舗にて発売される。",
-      "title_ar": "「アナ雪」可愛らしい幼少期をギュギュッと詰め込み♡ 幼いスヴェンやパビーのぬいぐるみキーチェーンなど、ディズニーストア新発売！",
-      "summary_ar": "『アナと雪の女王』のアナとエルサの幼少期にフォーカスした新コレクションが登場。2026年12月25日（金）より、ディズニーストア店舗にて発売される。",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 95,
-      "lang": "ja",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "Anime! Anime!",
-          "url": "https://animeanime.jp/article/2026/12/27/106006.html",
-          "priority": 95
-        }
-      ],
-      "first_seen_at": "2026-12-27T04:00:02Z",
-      "categories": [
-        "anime"
-      ],
-      "image_candidate": "https://animeanime.jp/imgs/rss/969603.jpg"
-    },
-    {
       "id": "6ebae7f9d932aa40c0ab93657491bba4",
       "url": "https://ln-news.com/articles/127592",
       "source": "LN-News",
@@ -5806,42 +7381,6 @@
       "image_candidate": "https://assets.ln-news.com/images/medias/8e39e35d940e4c87a18a92c795562920.jpg"
     },
     {
-      "id": "634ed6c8d32c09924e65c54c8021eb86",
-      "url": "https://animeanime.jp/article/2026/12/27/106005.html",
-      "source": "Anime! Anime!",
-      "category": "anime",
-      "published_at": "2026-12-27T03:45:03Z",
-      "published_epoch": 1798343103,
-      "image": "https://animeanime.jp/imgs/rss/973352.jpg",
-      "title_original": "2026年一番“推せた”女性声優は？ 早見沙織、花澤香菜、戸松遥… アニメからゲーム、ミュージカルまで広がる推し活",
-      "summary_original": "アニメ！アニメ！では年末恒例の【アニメ！アニメ！総選挙】を実施しました。本記事では「2026年 一番“推せた”女性声優」の結果を発表します。",
-      "title_ar": "2026年一番“推せた”女性声優は？ 早見沙織、花澤香菜、戸松遥… アニメからゲーム、ミュージカルまで広がる推し活",
-      "summary_ar": "アニメ！アニメ！では年末恒例の【アニメ！アニメ！総選挙】を実施しました。本記事では「2026年 一番“推せた”女性声優」の結果を発表します。",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 95,
-      "lang": "ja",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "Anime! Anime!",
-          "url": "https://animeanime.jp/article/2026/12/27/106005.html",
-          "priority": 95
-        }
-      ],
-      "first_seen_at": "2026-12-27T03:45:03Z",
-      "categories": [
-        "anime"
-      ],
-      "image_candidate": "https://animeanime.jp/imgs/rss/973352.jpg"
-    },
-    {
       "id": "88bb2198eda1cf9833f530798bedfe17",
       "url": "https://mangaupdates.com/series/7oticqk/toilet-no-hanaki-san",
       "source": "MangaUpdates",
@@ -5876,150 +7415,6 @@
         "manga"
       ],
       "image_candidate": "https://cdn.mangaupdates.com/image/i546264.jpg"
-    },
-    {
-      "id": "9d35362e510f89df4ad13541e148b20b",
-      "url": "https://animeanime.jp/article/2026/12/27/106004.html",
-      "source": "Anime! Anime!",
-      "category": "anime",
-      "published_at": "2026-12-27T03:30:03Z",
-      "published_epoch": 1798342203,
-      "image": "https://animeanime.jp/imgs/rss/970541.jpg",
-      "title_original": "2026年一番好きな劇場アニメは？ 3位「コナン ハイウェイの堕天使」、2位「まどマギ〈ワルプルギスの廻天〉」、1位は12年ぶりの新作となったSFアニメ！【2026年アニメ！アニメ！総選挙】",
-      "summary_original": "アニメ！アニメ！では年末恒例のアニメ総選挙を実施。「一番好きな劇場アニメは？」と題したアンケートの結果を発表します！",
-      "title_ar": "2026年一番好きな劇場アニメは？ 3位「コナン ハイウェイの堕天使」、2位「まどマギ〈ワルプルギスの廻天〉」、1位は12年ぶりの新作となったSFアニメ！【2026年アニメ！アニメ！総選挙】",
-      "summary_ar": "アニメ！アニメ！では年末恒例のアニメ総選挙を実施。「一番好きな劇場アニメは？」と題したアンケートの結果を発表します！",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 95,
-      "lang": "ja",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "Anime! Anime!",
-          "url": "https://animeanime.jp/article/2026/12/27/106004.html",
-          "priority": 95
-        }
-      ],
-      "first_seen_at": "2026-12-27T03:30:03Z",
-      "categories": [
-        "anime"
-      ],
-      "image_candidate": "https://animeanime.jp/imgs/rss/970541.jpg"
-    },
-    {
-      "id": "903ec597f58b63cc48bb0aa05505f09e",
-      "url": "https://animeanime.jp/article/2026/12/27/106003.html",
-      "source": "Anime! Anime!",
-      "category": "anime",
-      "published_at": "2026-12-27T03:15:02Z",
-      "published_epoch": 1798341302,
-      "image": "https://animeanime.jp/imgs/rss/968376.jpg",
-      "title_original": "BLドラマ尽くしの2026年、原因は自分にある。、ONE N' ONLY、龍宮城のメンバーも出演――青春から大人の恋までマンガ＆小説原作7作品を振り返る",
-      "summary_original": "2026年もさまざまなBLドラマが画面を彩った。青春のさなかに育まれる恋、長い時間を経て結ばれる想い、そしてだれかと生きることを選ぶ大人たちの物語。それぞれの作品が描き出したのは、ひとつとしておなじではない愛のかたちだ。",
-      "title_ar": "BLドラマ尽くしの2026年、原因は自分にある。、ONE N' ONLY、龍宮城のメンバーも出演――青春から大人の恋までマンガ＆小説原作7作品を振り返る",
-      "summary_ar": "2026年もさまざまなBLドラマが画面を彩った。青春のさなかに育まれる恋、長い時間を経て結ばれる想い、そしてだれかと生きることを選ぶ大人たちの物語。それぞれの作品が描き出したのは、ひとつとしておなじではない愛のかたちだ。",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 95,
-      "lang": "ja",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "Anime! Anime!",
-          "url": "https://animeanime.jp/article/2026/12/27/106003.html",
-          "priority": 95
-        }
-      ],
-      "first_seen_at": "2026-12-27T03:15:02Z",
-      "categories": [
-        "anime"
-      ],
-      "image_candidate": "https://animeanime.jp/imgs/rss/968376.jpg"
-    },
-    {
-      "id": "48cf16eee6c27c28de3cdaf71707d964",
-      "url": "https://animeanime.jp/article/2026/12/27/106002.html",
-      "source": "Anime! Anime!",
-      "category": "anime",
-      "published_at": "2026-12-27T03:00:03Z",
-      "published_epoch": 1798340403,
-      "image": "https://animeanime.jp/imgs/rss/971745.jpg",
-      "title_original": "「名探偵コナン」安室さんが白馬の王子様に…♡ パレードをする怪盗キッドたちのアクスタやチケ風カードなど登場♪",
-      "summary_original": "『名探偵コナン』より、パレードをテーマにしたグッズコレクションが新登場。現在、ゼロジーアクトオンラインストアにて予約受付中だ。",
-      "title_ar": "「名探偵コナン」安室さんが白馬の王子様に…♡ パレードをする怪盗キッドたちのアクスタやチケ風カードなど登場♪",
-      "summary_ar": "『名探偵コナン』より、パレードをテーマにしたグッズコレクションが新登場。現在、ゼロジーアクトオンラインストアにて予約受付中だ。",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 95,
-      "lang": "ja",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "Anime! Anime!",
-          "url": "https://animeanime.jp/article/2026/12/27/106002.html",
-          "priority": 95
-        }
-      ],
-      "first_seen_at": "2026-12-27T03:00:03Z",
-      "categories": [
-        "anime"
-      ],
-      "image_candidate": "https://animeanime.jp/imgs/rss/971745.jpg"
-    },
-    {
-      "id": "8c7445384dbcccc1f9d2477c3814a722",
-      "url": "https://animeanime.jp/article/2026/12/27/106001.html",
-      "source": "Anime! Anime!",
-      "category": "anime",
-      "published_at": "2026-12-27T02:00:03Z",
-      "published_epoch": 1798336803,
-      "image": "https://animeanime.jp/imgs/rss/964592.jpg",
-      "title_original": "「ハイキュー」黒尾や研磨の表情もたまらない！ビスケットにアップリケ刺繍バッジが付いた食玩登場♪",
-      "summary_original": "アニメ『ハイキュー!!』のキャラクターがあしらわれた、アップリケ刺繍のバッジシリーズ「ぬいピン」が付く食玩「ハイキュー!! ぬいピン付きビスケット」が登場。2027年6月より、全国量販店の菓子売場などで発売されることがわかった。",
-      "title_ar": "「ハイキュー」黒尾や研磨の表情もたまらない！ビスケットにアップリケ刺繍バッジが付いた食玩登場♪",
-      "summary_ar": "アニメ『ハイキュー!!』のキャラクターがあしらわれた、アップリケ刺繍のバッジシリーズ「ぬいピン」が付く食玩「ハイキュー!! ぬいピン付きビスケット」が登場。2027年6月より、全国量販店の菓子売場などで発売されることがわかった。",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 95,
-      "lang": "ja",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "Anime! Anime!",
-          "url": "https://animeanime.jp/article/2026/12/27/106001.html",
-          "priority": 95
-        }
-      ],
-      "first_seen_at": "2026-12-27T02:00:03Z",
-      "categories": [
-        "anime"
-      ],
-      "image_candidate": "https://animeanime.jp/imgs/rss/964592.jpg"
     },
     {
       "id": "459558fe3923c4649234bece58526b01",
@@ -6093,42 +7488,6 @@
       ]
     },
     {
-      "id": "737b59049ee94e948605b3fc0ba08aa3",
-      "url": "https://animeanime.jp/article/2026/12/27/106000.html",
-      "source": "Anime! Anime!",
-      "category": "anime",
-      "published_at": "2026-12-27T01:00:03Z",
-      "published_epoch": 1798333203,
-      "image": "https://animeanime.jp/imgs/rss/964571.jpg",
-      "title_original": "「ドラえもん」まるで四次元ポケット!? のび太やドラミちゃんのパケ風ボックスからひみつ道具型のチョコが♪ 「CHOCOBOX（チョコボックス）」シリーズ",
-      "summary_original": "『ドラえもん』キャラクターがあしらわれた、おもちゃばこからフィギュアが出てくる食玩「ドラえもん チョコボックス ボックスフィギュアコレクション」が登場。2027年3月より、全国量販店の菓子売場などで発売されることがわかった。",
-      "title_ar": "「ドラえもん」まるで四次元ポケット!? のび太やドラミちゃんのパケ風ボックスからひみつ道具型のチョコが♪ 「CHOCOBOX（チョコボックス）」シリーズ",
-      "summary_ar": "『ドラえもん』キャラクターがあしらわれた、おもちゃばこからフィギュアが出てくる食玩「ドラえもん チョコボックス ボックスフィギュアコレクション」が登場。2027年3月より、全国量販店の菓子売場などで発売されることがわかった。",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 95,
-      "lang": "ja",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "Anime! Anime!",
-          "url": "https://animeanime.jp/article/2026/12/27/106000.html",
-          "priority": 95
-        }
-      ],
-      "first_seen_at": "2026-12-27T01:00:03Z",
-      "categories": [
-        "anime"
-      ],
-      "image_candidate": "https://animeanime.jp/imgs/rss/964571.jpg"
-    },
-    {
       "id": "b88c95103d4c9040d02ad5fc17d3af5b",
       "url": "https://ln-news.com/articles/127549",
       "source": "LN-News",
@@ -6165,42 +7524,6 @@
       "image_candidate": "https://assets.ln-news.com/images/medias/05709fb04f8340c2b93eb03c7b62c2b7.jpg"
     },
     {
-      "id": "b9ad1b9bea3a24ba953dce777c91eac1",
-      "url": "https://animeanime.jp/article/2026/12/27/105999.html",
-      "source": "Anime! Anime!",
-      "category": "anime",
-      "published_at": "2026-12-27T00:00:03Z",
-      "published_epoch": 1798329603,
-      "image": "https://animeanime.jp/imgs/rss/968194.jpg",
-      "title_original": "「クレヨンしんちゃん」歴代映画33本＆アニメ93話が一挙無料！ 年末年始は野原一家＆かすかべ防衛隊と過ごそう♪【ABEMA】",
-      "summary_original": "『クレヨンしんちゃん』の公式無料チャンネルが、2026年12月27日から2027年1月8日までの期間限定でABEMAに開設されることが決定した。さらに、視聴者参加型の特別企画「みんなで選ぶ！もう一度見たい映画クレヨンしんちゃん作品10選」も実施される。",
-      "title_ar": "「クレヨンしんちゃん」歴代映画33本＆アニメ93話が一挙無料！ 年末年始は野原一家＆かすかべ防衛隊と過ごそう♪【ABEMA】",
-      "summary_ar": "『クレヨンしんちゃん』の公式無料チャンネルが、2026年12月27日から2027年1月8日までの期間限定でABEMAに開設されることが決定した。さらに、視聴者参加型の特別企画「みんなで選ぶ！もう一度見たい映画クレヨンしんちゃん作品10選」も実施される。",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 95,
-      "lang": "ja",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "Anime! Anime!",
-          "url": "https://animeanime.jp/article/2026/12/27/105999.html",
-          "priority": 95
-        }
-      ],
-      "first_seen_at": "2026-12-27T00:00:03Z",
-      "categories": [
-        "anime"
-      ],
-      "image_candidate": "https://animeanime.jp/imgs/rss/968194.jpg"
-    },
-    {
       "id": "94f579ad4b7bb528809ca8ed78713f9e",
       "url": "https://mangaupdates.com/series/awugvxb/kimi-wo-norowaba",
       "source": "MangaUpdates",
@@ -6227,42 +7550,6 @@
       "content_kind": "tracker",
       "also_covered_by": [],
       "first_seen_at": "2026-12-26T23:52:00Z"
-    },
-    {
-      "id": "52508d05f7a5e6e5da9b3dfd744b5a91",
-      "url": "https://animeanime.jp/article/2026/12/27/105998.html",
-      "source": "Anime! Anime!",
-      "category": "anime",
-      "published_at": "2026-12-26T23:30:03Z",
-      "published_epoch": 1798327803,
-      "image": "https://animeanime.jp/imgs/rss/972566.jpg",
-      "title_original": "冬アニメ「スピリットサークル」初回は3時間SP！風太と鉱子の出会いに隠された衝撃の運命とは─ 先行カット公開",
-      "summary_original": "冬アニメ『スピリットサークル』より、2026年12月27日（日）から年末3時間スペシャルとして一挙放送される初回（第1話～第7話）のあらすじと先行場面カットが公開された。",
-      "title_ar": "冬アニメ「スピリットサークル」初回は3時間SP！風太と鉱子の出会いに隠された衝撃の運命とは─ 先行カット公開",
-      "summary_ar": "冬アニメ『スピリットサークル』より、2026年12月27日（日）から年末3時間スペシャルとして一挙放送される初回（第1話～第7話）のあらすじと先行場面カットが公開された。",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 95,
-      "lang": "ja",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "Anime! Anime!",
-          "url": "https://animeanime.jp/article/2026/12/27/105998.html",
-          "priority": 95
-        }
-      ],
-      "first_seen_at": "2026-12-26T23:30:03Z",
-      "categories": [
-        "anime"
-      ],
-      "image_candidate": "https://animeanime.jp/imgs/rss/972566.jpg"
     },
     {
       "id": "4b8609d8acfba51a99800da5314c8e34",
@@ -6335,6 +7622,36 @@
         "general"
       ],
       "image_candidate": "https://assets.ln-news.com/images/medias/f4a2a67cffe54d63a2e64c2dda7d9233.jpg"
+    },
+    {
+      "id": "a70372488e8e021c9093317e9243551f",
+      "url": "https://animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-ix/.245242",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-26T19:30:00Z",
+      "published_epoch": 1798313400,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Merry Christmas 2026 From Around the Anime World, Part IX",
+      "summary_original": "Featuring Dragon Ball, Naruto, Digimon, Danmachi, Mega Man , Yui Ogura, MARRIAGETOXIN, Where is the Elf Teacher's Toilet?, Fatal Fury: City of the Wolves, Hikaru Iida, & more!",
+      "title_ar": "Merry Christmas 2026 From Around the Anime World, Part IX",
+      "summary_ar": "Featuring Dragon Ball, Naruto, Digimon, Danmachi, Mega Man , Yui Ogura, MARRIAGETOXIN, Where is the Elf Teacher's Toilet?, Fatal Fury: City of the Wolves, Hikaru Iida, & more!",
+      "youtube_id": null,
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Adventure"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 96,
+      "lang": "en",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-26T19:30:00Z",
+      "related_story_id": "93ab47d31cf4ec6e07859776db15adcb",
+      "dedup_relation": "LINK_RELATED"
     },
     {
       "id": "5a9346e5dee81797c3946b950bb35a69",
@@ -6454,6 +7771,36 @@
       "categories": [
         "manga"
       ]
+    },
+    {
+      "id": "febf0e90399c6e43037f599e4717ce8e",
+      "url": "https://animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-viii/.245240",
+      "source": "Anime News Network",
+      "category": "anime",
+      "published_at": "2026-12-26T17:00:00Z",
+      "published_epoch": 1798304400,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Merry Christmas 2026 From Around the Anime World, Part VIII",
+      "summary_original": "Featuring My Hero Academia, Fairy Tail, Beastars, Natsume's Book of Friends, Blue Exorcist, Votoms: Die Graue Hexe, Chibi Godzilla Raids Again , Bayonetta ,Visual Arts/Key, NHK, & more!",
+      "title_ar": "Merry Christmas 2026 From Around the Anime World, Part VIII",
+      "summary_ar": "Featuring My Hero Academia, Fairy Tail, Beastars, Natsume's Book of Friends, Blue Exorcist, Votoms: Die Graue Hexe, Chibi Godzilla Raids Again , Bayonetta ,Visual Arts/Key, NHK, & more!",
+      "youtube_id": null,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Supernatural"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 96,
+      "lang": "en",
+      "content_kind": "news",
+      "also_covered_by": [],
+      "first_seen_at": "2026-12-26T17:00:00Z",
+      "related_story_id": "13dcabc0f394bc45648ff650e155c753",
+      "dedup_relation": "LINK_RELATED"
     },
     {
       "id": "7fe2453e9615fa454ccb3feb074ed2cc",
@@ -6644,6 +7991,43 @@
       "categories": [
         "anime"
       ]
+    },
+    {
+      "id": "13dcabc0f394bc45648ff650e155c753",
+      "url": "https://animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-vi/.245235",
+      "source": "Anime News Network",
+      "category": "manga",
+      "published_at": "2026-12-26T14:56:27Z",
+      "published_epoch": 1798296987,
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNjRlM2IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMxMGI5ODEiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMTBiOTgxIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzEwYjk4MSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5HQTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
+      "title_original": "Merry Christmas 2026 From Around the Anime World, Part VI",
+      "summary_original": "Featuring Mamoru Oshii, Chainsaw Man, Frieren , PlayStation, Cardcaptor Sakura, Girls Band Cry, That Time I Got Reincarnated as a Slime, Skip and Loafer, Kodansha, TMS Entertainment, ONE, & more!",
+      "title_ar": "Merry Christmas 2026 From Around the Anime World, Part VI",
+      "summary_ar": "Featuring Mamoru Oshii, Chainsaw Man, Frieren , PlayStation, Cardcaptor Sakura, Girls Band Cry, That Time I Got Reincarnated as a Slime, Skip and Loafer, Kodansha, TMS Entertainment, ONE, & more!",
+      "youtube_id": null,
+      "genres": [
+        "Isekai",
+        "Action",
+        "Fantasy",
+        "Drama"
+      ],
+      "score": null,
+      "isNSFW": false,
+      "is_adult": false,
+      "work_info": null,
+      "priority": 96,
+      "lang": "en",
+      "content_kind": "news",
+      "also_covered_by": [
+        {
+          "source": "Anime News Network",
+          "url": "https://animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-vii/.245239",
+          "priority": 96
+        }
+      ],
+      "first_seen_at": "2026-12-26T14:56:27Z",
+      "related_story_id": "93ab47d31cf4ec6e07859776db15adcb",
+      "dedup_relation": "LINK_RELATED"
     },
     {
       "id": "0f7f12d1f88f28917ebb381c952ed1c6",
@@ -7159,42 +8543,6 @@
       ]
     },
     {
-      "id": "aa9d79bfcd2731d8c5ab243ce4d8c18e",
-      "url": "https://animeanime.jp/article/2026/12/26/105997.html",
-      "source": "Anime! Anime!",
-      "category": "anime",
-      "published_at": "2026-12-26T13:30:03Z",
-      "published_epoch": 1798291803,
-      "image": "https://animeanime.jp/imgs/rss/973890.jpg",
-      "title_original": "「ガンダム」新作、「∀ガンダム」以来27年ぶりにフジテレビ放送へ！27年4月放送開始 中村悠一、佐倉綾音、石川由依が追加キャストに",
-      "summary_original": "TVアニメ『機動戦士ガンダムRG XARX-ZERO（アレックスゼロ）』が2027年4月より、フジテレビにて放送されることがわかった。これにあわせてキャスト情報も公開。中村悠一、佐倉綾音、石川由依の出演が明らかになった。",
-      "title_ar": "「ガンダム」新作、「∀ガンダム」以来27年ぶりにフジテレビ放送へ！27年4月放送開始 中村悠一、佐倉綾音、石川由依が追加キャストに",
-      "summary_ar": "TVアニメ『機動戦士ガンダムRG XARX-ZERO（アレックスゼロ）』が2027年4月より、フジテレビにて放送されることがわかった。これにあわせてキャスト情報も公開。中村悠一、佐倉綾音、石川由依の出演が明らかになった。",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 95,
-      "lang": "ja",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "Anime! Anime!",
-          "url": "https://animeanime.jp/article/2026/12/26/105997.html",
-          "priority": 95
-        }
-      ],
-      "first_seen_at": "2026-12-26T13:30:03Z",
-      "categories": [
-        "anime"
-      ],
-      "image_candidate": "https://animeanime.jp/imgs/rss/973890.jpg"
-    },
-    {
       "id": "1c15c651fc8fe11b642e35536c089a33",
       "url": "https://animecorner.me/gundam-rg-xarx-zero-second-trailer-new-cast",
       "source": "Anime Corner",
@@ -7228,42 +8576,6 @@
       "categories": [
         "anime"
       ]
-    },
-    {
-      "id": "643bc7a3674d4f0e0a2623c48623639f",
-      "url": "https://animeanime.jp/article/2026/12/26/105996.html",
-      "source": "Anime! Anime!",
-      "category": "anime",
-      "published_at": "2026-12-26T13:00:03Z",
-      "published_epoch": 1798290003,
-      "image": "https://animeanime.jp/imgs/rss/973873.jpg",
-      "title_original": "「超かぐや姫！」リアルライブ開催決定！Kアリーナ横浜で2DAYS 「超かぐやメシ！」もアニメ化",
-      "summary_original": "『超かぐや姫！』の最新情報が発表された。2027年9月にKアリーナ横浜でリアルライブを開催することが明らかになり、あわせて『超かぐやメシ！』のアニメ化も決定した。",
-      "title_ar": "「超かぐや姫！」リアルライブ開催決定！Kアリーナ横浜で2DAYS 「超かぐやメシ！」もアニメ化",
-      "summary_ar": "『超かぐや姫！』の最新情報が発表された。2027年9月にKアリーナ横浜でリアルライブを開催することが明らかになり、あわせて『超かぐやメシ！』のアニメ化も決定した。",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 95,
-      "lang": "ja",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "Anime! Anime!",
-          "url": "https://animeanime.jp/article/2026/12/26/105996.html",
-          "priority": 95
-        }
-      ],
-      "first_seen_at": "2026-12-26T13:00:03Z",
-      "categories": [
-        "anime"
-      ],
-      "image_candidate": "https://animeanime.jp/imgs/rss/973873.jpg"
     },
     {
       "id": "517df34fe7198cbe91056236aabcf0f3",
@@ -7514,42 +8826,6 @@
       ]
     },
     {
-      "id": "221cc038a0f664791ba2866aac5eb240",
-      "url": "https://animeanime.jp/article/2026/12/26/105995.html",
-      "source": "Anime! Anime!",
-      "category": "anime",
-      "published_at": "2026-12-26T10:00:03Z",
-      "published_epoch": 1798279203,
-      "image": "https://animeanime.jp/imgs/rss/967384.jpg",
-      "title_original": "見えそうで見えないスカートが絶妙！「鳴潮」リンネーがバイクと一緒に1/7スケールフィギュア化",
-      "summary_original": "『鳴潮』より、「リンネー」の1/7スケール完成品フィギュアが登場。豪華版と通常版の2種類があり、ホビー通販サイト「あみあみ」で予約を受け付けている。",
-      "title_ar": "見えそうで見えないスカートが絶妙！「鳴潮」リンネーがバイクと一緒に1/7スケールフィギュア化",
-      "summary_ar": "『鳴潮』より、「リンネー」の1/7スケール完成品フィギュアが登場。豪華版と通常版の2種類があり、ホビー通販サイト「あみあみ」で予約を受け付けている。",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 95,
-      "lang": "ja",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "Anime! Anime!",
-          "url": "https://animeanime.jp/article/2026/12/26/105995.html",
-          "priority": 95
-        }
-      ],
-      "first_seen_at": "2026-12-26T10:00:03Z",
-      "categories": [
-        "anime"
-      ],
-      "image_candidate": "https://animeanime.jp/imgs/rss/967384.jpg"
-    },
-    {
       "id": "80a5403d323bca86b4ffb8feb1c07511",
       "url": "https://ln-news.com/articles/127581",
       "source": "LN-News",
@@ -7584,42 +8860,6 @@
         "general"
       ],
       "image_candidate": "https://assets.ln-news.com/images/medias/c21d78b5c3914d88814124393607657b.jpg"
-    },
-    {
-      "id": "f81b43a5280289c7daa3502c52a0c4da",
-      "url": "https://animeanime.jp/article/2026/12/26/105994.html",
-      "source": "Anime! Anime!",
-      "category": "anime",
-      "published_at": "2026-12-26T09:30:02Z",
-      "published_epoch": 1798277402,
-      "image": "https://animeanime.jp/imgs/rss/972303.jpg",
-      "title_original": "添い寝ロキシーにドキドキ☆「無職転生」師匠に守ってもらえそうな刺繍パーカーも登場！ シルフィも大胆姿のアクスタに♪【コミケ先行販売】",
-      "summary_original": "アニメ『無職転生III ～異世界行ったら本気だす～』ロキシー アクリルスタンド 添い寝Ver.",
-      "title_ar": "添い寝ロキシーにドキドキ☆「無職転生」師匠に守ってもらえそうな刺繍パーカーも登場！ シルフィも大胆姿のアクスタに♪【コミケ先行販売】",
-      "summary_ar": "アニメ『無職転生III ～異世界行ったら本気だす～』ロキシー アクリルスタンド 添い寝Ver.",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 95,
-      "lang": "ja",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "Anime! Anime!",
-          "url": "https://animeanime.jp/article/2026/12/26/105994.html",
-          "priority": 95
-        }
-      ],
-      "first_seen_at": "2026-12-26T09:30:02Z",
-      "categories": [
-        "anime"
-      ],
-      "image_candidate": "https://animeanime.jp/imgs/rss/972303.jpg"
     },
     {
       "id": "14d70aa9f757d49dd6026900d535a2e8",
@@ -8360,42 +9600,6 @@
       ]
     },
     {
-      "id": "9ee9412350df66fd29c592b251373556",
-      "url": "https://ln-news.com/articles/127547",
-      "source": "LN-News",
-      "category": "general",
-      "published_at": "2026-12-25T21:00:00Z",
-      "published_epoch": 1798232400,
-      "image": "https://assets.ln-news.com/images/medias/72f177454ca64a88b4593b1adbffd432.jpg",
-      "title_original": "『モブは友達が欲しい やり込んだゲームのぼっちキャラに転生したら、なぜか学院で孤高の英雄になってしまった』のコミカライズ連載が開始",
-      "summary_original": "HJ文庫刊『モブは友達が欲しい やり込んだゲームのぼっちキャラに転生したら、... - ラノベニュースオンライン",
-      "title_ar": "『モブは友達が欲しい やり込んだゲームのぼっちキャラに転生したら、なぜか学院で孤高の英雄になってしまった』のコミカライズ連載が開始",
-      "summary_ar": "HJ文庫刊『モブは友達が欲しい やり込んだゲームのぼっちキャラに転生したら、... - ラノベニュースオンライン",
-      "youtube_id": null,
-      "genres": [
-        "Drama"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 98,
-      "lang": "ja",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "LN-News",
-          "url": "https://ln-news.com/articles/127547",
-          "priority": 98
-        }
-      ],
-      "first_seen_at": "2026-12-25T21:00:00Z",
-      "categories": [
-        "general"
-      ],
-      "image_candidate": "https://assets.ln-news.com/images/medias/72f177454ca64a88b4593b1adbffd432.jpg"
-    },
-    {
       "id": "982c4eea2e7ae6f3942a8372635b6901",
       "url": "https://animecorner.me/17-new-anime-to-watch-in-winter-2027",
       "source": "Anime Corner",
@@ -8432,20 +9636,23 @@
       ]
     },
     {
-      "id": "f78441ec2b4e30a1d8a86ede731f2fcd",
-      "url": "https://animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-v/.245228",
+      "id": "93ab47d31cf4ec6e07859776db15adcb",
+      "url": "https://animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-iv/.245227",
       "source": "Anime News Network",
       "category": "anime",
-      "published_at": "2026-12-25T19:00:00Z",
-      "published_epoch": 1798225200,
+      "published_at": "2026-12-25T18:00:00Z",
+      "published_epoch": 1798221600,
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Merry Christmas 2026 From Around the Anime World, Part V",
-      "summary_original": "Featuring Makoto Shinkai, Precure, Cosmic Princess Kaguya!, Starship Troopers, Goodbye, Lara, Mappa, Chibi Maruko-chan, I Made Friends with the Second Prettiest Girl in My Class, Chainsmoker Cat, Now That We Draw, Expelled from Paradise , & more!",
-      "title_ar": "Merry Christmas 2026 From Around the Anime World, Part V",
-      "summary_ar": "Featuring Makoto Shinkai, Precure, Cosmic Princess Kaguya!, Starship Troopers, Goodbye, Lara, Mappa, Chibi Maruko-chan, I Made Friends with the Second Prettiest Girl in My Class, Chainsmoker Cat, Now That We Draw, Expelled from Paradise , & more!",
+      "title_original": "Merry Christmas 2026 From Around the Anime World, Part IV",
+      "summary_original": "Featuring Re:ZERO, Dr. Stone, RuriDragon, Hatsune Miku, Rascal Does Not Dream of Bunny Girl Senpai, Kizuna Ai, Chibi Maruko-chan, Saiki K., Kagami Yoshimizu, Is the order a rabbit?, The Angel Next Door Spoils Me Rotten, & more!",
+      "title_ar": "Merry Christmas 2026 From Around the Anime World, Part IV",
+      "summary_ar": "Featuring Re:ZERO, Dr. Stone, RuriDragon, Hatsune Miku, Rascal Does Not Dream of Bunny Girl Senpai, Kizuna Ai, Chibi Maruko-chan, Saiki K., Kagami Yoshimizu, Is the order a rabbit?, The Angel Next Door Spoils Me Rotten, & more!",
       "youtube_id": null,
       "genres": [
-        "Adventure"
+        "Fantasy",
+        "Adventure",
+        "Sci-Fi",
+        "Supernatural"
       ],
       "score": null,
       "isNSFW": false,
@@ -8461,7 +9668,7 @@
           "priority": 96
         }
       ],
-      "first_seen_at": "2026-12-25T19:00:00Z",
+      "first_seen_at": "2026-12-25T18:00:00Z",
       "categories": [
         "anime"
       ]
@@ -8609,46 +9816,6 @@
       "first_seen_at": "2026-12-25T16:22:03Z",
       "categories": [
         "novel"
-      ]
-    },
-    {
-      "id": "4ce559db15872ae29de36df51ae0f2bb",
-      "url": "https://animenewsnetwork.com/news/2026-12-25/i-lost-my-adventurer-license-anime-new-video-unveils-mono-no-aware-ending-song/.245229",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-25T16:03:48Z",
-      "published_epoch": 1798214628,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "I Lost My Adventurer's License Anime's New Video Unveils Mono no Aware's Ending Song",
-      "summary_original": "Anime premieres on January 7",
-      "title_ar": "I Lost My Adventurer's License Anime's New Video Unveils Mono no Aware's Ending Song",
-      "summary_ar": "",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 96,
-      "lang": "en",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "ANN Manga",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYTlhejNuc3NpcUh5c18zTkhKNVQ5Tm1MMGNiYmFuM0tZaVNNSHpSeUZvaG5MelB6eDROSm1JQzh4Wk1Ib2padUZ2VzRrVGl2N24wVFFoWVJScUdkWWRlZVI2VjRhaGlDOHJxbEVzaFlYNDJudldIbDJjd2wxTXJiV0Yxc29NbXR2c3ZGQWFmWVlfVnhNVWtTNjZsSnU5c3Y0Z1hpUE1UUUdQU1h3TmlPeno1MUxvWk9JcG9nWGROZXlTNi1CQU5VNFNSbmg2M2g0?oc=5",
-          "priority": 91
-        },
-        {
-          "source": "Anime News Network",
-          "url": "https://animenewsnetwork.com/news/2026-12-25/i-lost-my-adventurer-license-anime-new-video-unveils-mono-no-aware-ending-song/.245229",
-          "priority": 96
-        }
-      ],
-      "first_seen_at": "2026-12-25T16:03:48Z",
-      "categories": [
-        "anime"
       ]
     },
     {
@@ -8867,46 +10034,6 @@
       ]
     },
     {
-      "id": "0ebd8272016508871d5903488c4cdcf3",
-      "url": "https://animenewsnetwork.com/news/2026-12-25/firefly-wedding-anime-gets-2nd-season-in-2027/.245204",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-25T15:00:00Z",
-      "published_epoch": 1798210800,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Firefly Wedding Anime Gets 2nd Season in 2027",
-      "summary_original": "Takahiro Kamei returns to direct 2nd season",
-      "title_ar": "Firefly Wedding Anime Gets 2nd Season in 2027",
-      "summary_ar": "",
-      "youtube_id": null,
-      "genres": [
-        "Romance"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 96,
-      "lang": "en",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "ANN Manga",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdXljb3BtUHI4MVMzYVVBVDNYaS1sMGlYazU5d2I2T2pDZ3RPVGs1MXhjMkJveUpZaW42VzJCZTVuQUFsSDFPLTg5UkNHZldfWE9Bb1hxdzlJZm43VUJicGJJZFRKUlBLb1lLNVBkcnBmRS1GdG1OeFdkaXppZm8tT1R5Vy1XZjVkMjZ4OGpXZHM2RnV4U3RocHI0NkJkUFhYNDBjMw?oc=5",
-          "priority": 91
-        },
-        {
-          "source": "Anime News Network",
-          "url": "https://animenewsnetwork.com/news/2026-12-25/firefly-wedding-anime-gets-2nd-season-in-2027/.245204",
-          "priority": 96
-        }
-      ],
-      "first_seen_at": "2026-12-25T15:00:00Z",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
       "id": "5d2e742857ff2eb7da73fb6607c798d3",
       "url": "https://animecorner.me/demon-slayer-celebrates-christmas-2026-with-new-illustration-by-ufotable",
       "source": "Anime Corner",
@@ -8940,41 +10067,6 @@
       "first_seen_at": "2026-12-25T14:24:42Z",
       "categories": [
         "anime"
-      ]
-    },
-    {
-      "id": "85404d8fa36c84917d3dc00c6d57120e",
-      "url": "https://animenewsnetwork.com/seasonal/2027/winter/.244126",
-      "source": "Anime News Network",
-      "category": "manga",
-      "published_at": "2026-12-25T14:00:00Z",
-      "published_epoch": 1798207200,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNjRlM2IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMxMGI5ODEiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMTBiOTgxIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzEwYjk4MSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5HQTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "The Most Anticipated Anime of Winter 2027",
-      "summary_original": "Director Sōta Ueno (SHIBOYUGI) is tackling the classic shojo series Dengeki Daisy , and programming block Noitamina is adding the gorgeously animated Bless to its line-up. Read on below to find out which series to keep an eye out for come January.",
-      "title_ar": "The Most Anticipated Anime of Winter 2027",
-      "summary_ar": "Director Sōta Ueno (SHIBOYUGI) is tackling the classic shojo series Dengeki Daisy , and programming block Noitamina is adding the gorgeously animated Bless to its line-up. Read on below to find out which series to keep an eye out for come January.",
-      "youtube_id": null,
-      "genres": [
-        "Romance"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 96,
-      "lang": "en",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "Anime News Network",
-          "url": "https://animenewsnetwork.com/seasonal/2027/winter/.244126",
-          "priority": 96
-        }
-      ],
-      "first_seen_at": "2026-12-25T14:00:00Z",
-      "categories": [
-        "manga"
       ]
     },
     {
@@ -9119,461 +10211,6 @@
       "first_seen_at": "2026-12-25T11:00:00Z",
       "categories": [
         "manhwa"
-      ]
-    },
-    {
-      "id": "65ccea1b6f44ac026cb4de6b9096ebee",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUjdmd2NiWVc5enAwYjdxVGdaRV8yd2dIX1prX1RkNVFvSUZQekZ5WnRneDg3OEhHUXVrMGlqMDNoRGNNUGh6b2VfRlZYdm5PZFNPS0ZJWEw3b0VLSVNKWXBYN0o4bVBjNUtQeTBaVTNSa2NxZW5ybE5rUDRqTmo4cE1ibzRFX0RDcnNZZk8yVUVSSUk?oc=5",
-      "source": "Crunchyroll News",
-      "category": "anime",
-      "published_at": "2026-12-25T10:50:00Z",
-      "published_epoch": 1798195800,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Promise Me the Spotlight Anime Takes Center Stage in New Trailer - Crunchyroll",
-      "summary_original": "Promise Me the Spotlight Anime Takes Center Stage in New Trailer Crunchyroll",
-      "title_ar": "Promise Me the Spotlight Anime Takes Center Stage in New Trailer - Crunchyroll",
-      "summary_ar": "Promise Me the Spotlight Anime Takes Center Stage in New Trailer Crunchyroll",
-      "youtube_id": null,
-      "genres": [
-        "Drama"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 93,
-      "lang": "en",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "Crunchyroll News",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUjdmd2NiWVc5enAwYjdxVGdaRV8yd2dIX1prX1RkNVFvSUZQekZ5WnRneDg3OEhHUXVrMGlqMDNoRGNNUGh6b2VfRlZYdm5PZFNPS0ZJWEw3b0VLSVNKWXBYN0o4bVBjNUtQeTBaVTNSa2NxZW5ybE5rUDRqTmo4cE1ibzRFX0RDcnNZZk8yVUVSSUk?oc=5",
-          "priority": 93
-        }
-      ],
-      "first_seen_at": "2026-12-25T10:50:00Z",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "acebe23f671e9e8bbc23d28b21f5c99a",
-      "url": "https://ln-news.com/articles/127578",
-      "source": "LN-News",
-      "category": "general",
-      "published_at": "2026-12-25T10:00:00Z",
-      "published_epoch": 1798192800,
-      "image": "https://assets.ln-news.com/images/medias/0d316a21d7e84995b475b7944e2a4b7d.jpg",
-      "title_original": "週末はイベントに行こう！：「『Unnamed Memory』画集発売記念POP UP SHOP」や「TVアニメ『塩対応の佐藤さんが俺にだけ甘い』×ミツバチガーデンカフェ」など",
-      "summary_original": "",
-      "title_ar": "週末はイベントに行こう！：「『Unnamed Memory』画集発売記念POP UP SHOP」や「TVアニメ『塩対応の佐藤さんが俺にだけ甘い』×ミツバチガーデンカフェ」など",
-      "summary_ar": "",
-      "youtube_id": null,
-      "genres": [
-        "Drama"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 98,
-      "lang": "ja",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "LN-News",
-          "url": "https://ln-news.com/articles/127578",
-          "priority": 98
-        }
-      ],
-      "first_seen_at": "2026-12-25T10:00:00Z",
-      "categories": [
-        "general"
-      ],
-      "image_candidate": "https://assets.ln-news.com/images/medias/0d316a21d7e84995b475b7944e2a4b7d.jpg"
-    },
-    {
-      "id": "ba6c97c0b1ad6a3832f651b0291d27ad",
-      "url": "https://animehunch.com/animes-big-3-are-officially-coming-back-to-shonen-jump-in-2027-after-13-years",
-      "source": "Animehunch",
-      "category": "manga",
-      "published_at": "2026-12-25T09:43:16Z",
-      "published_epoch": 1798191796,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNjRlM2IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMxMGI5ODEiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMTBiOTgxIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzEwYjk4MSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5HQTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Anime’s Big 3 Are Officially Coming Back To Shonen Jump In 2027 After 13 Years",
-      "summary_original": "For the first time since Naruto concluded its original serialization in November 2014, the Big Three – One Piece, Naruto, and Bleach – will run simultaneously under Shueisha’s Shonen Jump banner in 2027. Following announcements at Jump Festa 2027 on Dec. 19 and Dec. 20, 2026, Eiichiro Oda’s ongoing One Piece will be joined next ... Read more",
-      "title_ar": "Anime’s Big 3 Are Officially Coming Back To Shonen Jump In 2027 After 13 Years",
-      "summary_ar": "For the first time since Naruto concluded its original serialization in November 2014, the Big Three – One Piece, Naruto, and Bleach – will run simultaneously under Shueisha’s Shonen Jump banner in 2027. Following announcements at Jump Festa 2027 on Dec. 19 and Dec. 20, 2026, Eiichiro Oda’s ongoing One Piece will be joined next ... Read more",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 66,
-      "lang": "en",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "Animehunch",
-          "url": "https://animehunch.com/animes-big-3-are-officially-coming-back-to-shonen-jump-in-2027-after-13-years",
-          "priority": 66
-        }
-      ],
-      "first_seen_at": "2026-12-25T09:43:16Z",
-      "categories": [
-        "manga"
-      ]
-    },
-    {
-      "id": "b163721d665b156b858152bb5da9c900",
-      "url": "https://yualexius.com/2026/12/natsumes-book-of-friends-healing-anime-christmas.html",
-      "source": "Yu Alexius",
-      "category": "anime",
-      "published_at": "2026-12-25T08:44:10Z",
-      "published_epoch": 1798188250,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Natsume’s Book of Friends: The Anime That Heals My Heart and My Favorite Christmas Recommendation",
-      "summary_original": "Some stories entertain us. Others inspire us. And then there are those rare stories that somehow find their way into the deepest corners of our hearts, bringing comfort to wounds we never quite learned how to heal. For me, that story is Natsume’s Book of Friends (Natsume Yuujinchou). As Christmas ... Read More",
-      "title_ar": "Natsume’s Book of Friends: The Anime That Heals My Heart and My Favorite Christmas Recommendation",
-      "summary_ar": "Some stories entertain us. Others inspire us. And then there are those rare stories that somehow find their way into the deepest corners of our hearts, bringing comfort to wounds we never quite learned how to heal. For me, that story is Natsume’s Book of Friends (Natsume Yuujinchou). As Christmas ... Read More",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 71,
-      "lang": "en",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "Yu Alexius",
-          "url": "https://yualexius.com/2026/12/natsumes-book-of-friends-healing-anime-christmas.html",
-          "priority": 71
-        }
-      ],
-      "first_seen_at": "2026-12-25T08:44:10Z",
-      "categories": [
-        "anime"
-      ]
-    },
-    {
-      "id": "54606cea3f687cff4343dcaed55dd87e",
-      "url": "https://ln-news.com/articles/127521",
-      "source": "LN-News",
-      "category": "general",
-      "published_at": "2026-12-25T08:30:00Z",
-      "published_epoch": 1798187400,
-      "image": "https://assets.ln-news.com/images/medias/79882bfe613b49138885960eab9120c8.jpg",
-      "title_original": "『異世界日帰りごはん 料理で王国の胃袋を掴みます！』のコミカライズ連載が開始",
-      "summary_original": "アルファポリス刊『異世界日帰りごはん 料理で王国の胃袋を掴みます！』のコミカ... - ラノベニュースオンライン",
-      "title_ar": "『異世界日帰りごはん 料理で王国の胃袋を掴みます！』のコミカライズ連載が開始",
-      "summary_ar": "アルファポリス刊『異世界日帰りごはん 料理で王国の胃袋を掴みます！』のコミカ... - ラノベニュースオンライン",
-      "youtube_id": null,
-      "genres": [
-        "Drama"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 98,
-      "lang": "ja",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "LN-News",
-          "url": "https://ln-news.com/articles/127521",
-          "priority": 98
-        }
-      ],
-      "first_seen_at": "2026-12-25T08:30:00Z",
-      "categories": [
-        "general"
-      ],
-      "image_candidate": "https://assets.ln-news.com/images/medias/79882bfe613b49138885960eab9120c8.jpg"
-    },
-    {
-      "id": "cb77208863b206e23f85c904b3ee43e6",
-      "url": "https://otakumode.com/news/6b2e0ee320d4070007f0c56f",
-      "source": "Tokyo Otaku Mode",
-      "category": "anime",
-      "published_at": "2026-12-25T07:02:25Z",
-      "published_epoch": 1798182145,
-      "image": "https://resize.cdn.otakumode.com/ex/1200.630/u/8c7892ea05694d96a48d1193a9f043de.jpg",
-      "title_original": "TOM Guide: What are Tegaki Signs",
-      "summary_original": "https://prtimes.jp/main/html/rd/p/000000326.000002857.html Similar to bookstore staff recommendations or handwritten restaurant/cafe signs around the world, many stores in Japan have a lot of signage done by hand. Even with digital tools available, a lot of places still rely on tegaki (手書き・手描き) or handwritten/hand-drawn signs. From local izakayas and cafes to supermarkets and big store chains, these signs are everywhere. These tend to show up as menus on full display or around the store identifying new products, special discounts, and shop recommendations. Although typed and printed signs are very common (and arguably easier to produce), many Japanese consumers have stated that they still prefer handwritten signs over digital ones....",
-      "title_ar": "TOM Guide: What are Tegaki Signs",
-      "summary_ar": "https://prtimes.jp/main/html/rd/p/000000326.000002857.html Similar to bookstore staff recommendations or handwritten restaurant/cafe signs around the world, many stores in Japan have a lot of signage done by hand. Even with digital tools available, a lot of places still rely on tegaki (手書き・手描き) or handwritten/hand-drawn signs. From local izakayas and cafes to supermarkets and big store chains, these signs are everywhere. These tend to show up as menus on full display or around the store identifying new products, special discounts, and shop recommendations. Although typed and printed signs are very common (and arguably easier to produce), many Japanese consumers have stated that they still prefer handwritten signs over digital ones....",
-      "youtube_id": null,
-      "genres": [
-        "Adventure",
-        "Slice of Life"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 74,
-      "lang": "en",
-      "content_kind": "merch",
-      "also_covered_by": [],
-      "first_seen_at": "2026-12-25T07:02:25Z"
-    },
-    {
-      "id": "03791b4b3f767a097f66cffa766b0d5f",
-      "url": "https://ln-news.com/articles/127416",
-      "source": "LN-News",
-      "category": "general",
-      "published_at": "2026-12-25T07:00:00Z",
-      "published_epoch": 1798182000,
-      "image": "https://assets.ln-news.com/images/medias/fb161906cdb342949e6c24dcd8d75e48.jpg",
-      "title_original": "『領地を立て直したい嫌われ者のお色気令嬢は成り上がり貴族に溺愛される』のボイスコミック動画が公開中 Lynnさん＆大塚剛央さんが出演",
-      "summary_original": "PASH！ブックス刊『領地を立て直したい嫌われ者のお色気令嬢は成り上がり貴族... - ラノベニュースオンライン",
-      "title_ar": "『領地を立て直したい嫌われ者のお色気令嬢は成り上がり貴族に溺愛される』のボイスコミック動画が公開中 Lynnさん＆大塚剛央さんが出演",
-      "summary_ar": "PASH！ブックス刊『領地を立て直したい嫌われ者のお色気令嬢は成り上がり貴族... - ラノベニュースオンライン",
-      "youtube_id": null,
-      "genres": [
-        "Drama"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 98,
-      "lang": "ja",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "LN-News",
-          "url": "https://ln-news.com/articles/127416",
-          "priority": 98
-        }
-      ],
-      "first_seen_at": "2026-12-25T07:00:00Z",
-      "categories": [
-        "general"
-      ],
-      "image_candidate": "https://assets.ln-news.com/images/medias/fb161906cdb342949e6c24dcd8d75e48.jpg"
-    },
-    {
-      "id": "30c23e1a3fe82dc3f569ce271089f68f",
-      "url": "https://animenewsnetwork.com/news/2026-12-25/booty-royale-never-go-down-without-a-fight-anime-video-previews-theme-song/.245218",
-      "source": "Anime News Network",
-      "category": "manga",
-      "published_at": "2026-12-25T06:50:11Z",
-      "published_epoch": 1798181411,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwNjRlM2IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMxMGI5ODEiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMTBiOTgxIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzEwYjk4MSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5HQTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Booty Royale: Never Go Down Without a Fight! Anime's Video Previews Theme Song",
-      "summary_original": "The official website for the television anime of Rui Takatō's Booty Royale: Never Go Down Without a Fight! (Hagure Idol Jigokuhen) manga began streaming...",
-      "title_ar": "Booty Royale: Never Go Down Without a Fight! Anime's Video Previews Theme Song",
-      "summary_ar": "The official website for the television anime of Rui Takatō's Booty Royale: Never Go Down Without a Fight! (Hagure Idol Jigokuhen) manga began streaming...",
-      "youtube_id": null,
-      "genres": [
-        "Action",
-        "Drama"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 96,
-      "lang": "en",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "ANN Manga",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZzI0Mmc0b0szeFR2VzNPYTkyUlo4ZVFJbng4aXR4dmFYWnFFNjRyWkVfQjlpUXJxbUhCVEFJeGhKWjdNbnhtVzNlR3pvOUk4UDc1LW1WZktObGJrOHZnNUpzWkN4bUZLS3Y4dldjU0tGNjNQV3lqbUh1WURmVjdtNC16TmRGaWZQdHFoaWtVcF84MmhFbzV4TzN1SmlkM0lsbzZoYkgyYW9rby0wSzR1OWJBNGYtN2JJSWt3c1RQRnpUYnBwUnMtWWkwaw?oc=5",
-          "priority": 91
-        },
-        {
-          "source": "Anime News Network",
-          "url": "https://animenewsnetwork.com/news/2026-12-25/booty-royale-never-go-down-without-a-fight-anime-video-previews-theme-song/.245218",
-          "priority": 96
-        }
-      ],
-      "first_seen_at": "2026-12-25T06:50:11Z",
-      "categories": [
-        "manga",
-        "anime"
-      ]
-    },
-    {
-      "id": "04253ec02a0fc077eab3ef0eab0fc725",
-      "url": "https://myanimelist.net/news/75093239?_location=rss",
-      "source": "MyAnimeList",
-      "category": "manga",
-      "published_at": "2026-12-25T05:34:23Z",
-      "published_epoch": 1798176863,
-      "image": "https://cdn.myanimelist.net/s/common/uploaded_files/1798176798-b896c37aee31770a6cb2c8c4fe302592.jpeg",
-      "title_original": "Manga 'Ninja to Koroshiya no Futarigurashi' Concludes Serialization",
-      "summary_original": "The February 2027 issue of monthly Comic Dengeki Daioh \"g\" magazine published the 60th and final chapter of Hundred Burger's Ninja to Koroshiya no Futarigurashi (A Ninja and an Assassin Under One Roof) manga on Friday, marking the end of its over six-year serialization. Hundred Burger began drawing the slice of life comedy manga in Comic Dengeki Daioh \"g\" magazine in February 2021. Kadokawa published the sixth volume in December 2025, with the seventh volume scheduled fo...",
-      "title_ar": "Manga 'Ninja to Koroshiya no Futarigurashi' Concludes Serialization",
-      "summary_ar": "The February 2027 issue of monthly Comic Dengeki Daioh \"g\" magazine published the 60th and final chapter of Hundred Burger's Ninja to Koroshiya no Futarigurashi (A Ninja and an Assassin Under One Roof) manga on Friday, marking the end of its over six-year serialization. Hundred Burger began drawing the slice of life comedy manga in Comic Dengeki Daioh \"g\" magazine in February 2021. Kadokawa published the sixth volume in December 2025, with the seventh volume scheduled fo...",
-      "youtube_id": null,
-      "genres": [
-        "Action",
-        "Comedy",
-        "Slice of Life"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 87,
-      "lang": "en",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "MyAnimeList",
-          "url": "https://myanimelist.net/news/75093239?_location=rss",
-          "priority": 87
-        }
-      ],
-      "first_seen_at": "2026-12-25T05:34:23Z",
-      "categories": [
-        "manga"
-      ],
-      "image_candidate": "https://cdn.myanimelist.net/s/common/uploaded_files/1798176798-b896c37aee31770a6cb2c8c4fe302592.jpeg"
-    },
-    {
-      "id": "6fb753f719dd3200f633fd1946a71378",
-      "url": "https://animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-i/.245207",
-      "source": "Anime News Network",
-      "category": "manhwa",
-      "published_at": "2026-12-25T05:00:00Z",
-      "published_epoch": 1798174800,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YzFkOTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiNlYzQ4OTkiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjZWM0ODk5IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI2VjNDg5OSIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5NQU5IV0E8L3RleHQ+PHRleHQgeD0iNDAwIiB5PSIyNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBsZXR0ZXItc3BhY2luZz0iMiI+T1RBS1UgTkVXUyBIVUI8L3RleHQ+PC9zdmc+",
-      "title_original": "Merry Christmas 2026 From Around the Anime World, Part I",
-      "summary_original": "Featuring Medalist, Bleach, Mashle, Isshiki-san Wants to Know Love, Solo Leveling, Persona, Street Fighter, Heidi, Sega, & more!",
-      "title_ar": "Merry Christmas 2026 From Around the Anime World, Part I",
-      "summary_ar": "Featuring Medalist, Bleach, Mashle, Isshiki-san Wants to Know Love, Solo Leveling, Persona, Street Fighter, Heidi, Sega, & more!",
-      "youtube_id": null,
-      "genres": [
-        "Action",
-        "Romance",
-        "Adventure",
-        "Isekai"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 96,
-      "lang": "en",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "Anime News Network",
-          "url": "https://animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-ii/.245224",
-          "priority": 96
-        },
-        {
-          "source": "Anime News Network",
-          "url": "https://animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-iii/.245225",
-          "priority": 96
-        },
-        {
-          "source": "Anime News Network",
-          "url": "https://animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-iv/.245227",
-          "priority": 96
-        },
-        {
-          "source": "Anime News Network",
-          "url": "https://animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-vi/.245235",
-          "priority": 96
-        },
-        {
-          "source": "Anime News Network",
-          "url": "https://animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-vii/.245239",
-          "priority": 96
-        },
-        {
-          "source": "Anime News Network",
-          "url": "https://animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-viii/.245240",
-          "priority": 96
-        },
-        {
-          "source": "Anime News Network",
-          "url": "https://animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-ix/.245242",
-          "priority": 96
-        },
-        {
-          "source": "Anime News Network",
-          "url": "https://animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-x/.245245",
-          "priority": 96
-        },
-        {
-          "source": "Anime News Network",
-          "url": "https://animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xii/.245266",
-          "priority": 96
-        },
-        {
-          "source": "Anime News Network",
-          "url": "https://animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xiv/.245271",
-          "priority": 96
-        },
-        {
-          "source": "Anime News Network",
-          "url": "https://animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xi/.245265",
-          "priority": 96
-        },
-        {
-          "source": "Anime News Network",
-          "url": "https://animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xiii/.245268",
-          "priority": 96
-        },
-        {
-          "source": "Anime News Network",
-          "url": "https://animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xv/.245272",
-          "priority": 96
-        }
-      ],
-      "first_seen_at": "2026-12-25T05:00:00Z",
-      "categories": [
-        "manhwa",
-        "manga",
-        "anime"
-      ]
-    },
-    {
-      "id": "a47a602a6320ce387fb09db41fee6ca0",
-      "url": "https://animenewsnetwork.com/news/2026-12-24/promise-me-the-spotlight-anime-streams-1st-promo-video/.245196",
-      "source": "Anime News Network",
-      "category": "anime",
-      "published_at": "2026-12-25T03:00:00Z",
-      "published_epoch": 1798167600,
-      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGIxMTIwIi8+PHN0b3Agb2Zmc2V0PSI1NSUiIHN0b3AtY29sb3I9IiMxNjIwMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYzRhNmUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjY4MCIgY3k9Ijk1IiByPSIxMjAiIGZpbGw9IiMzOGJkZjgiIGZpbGwtb3BhY2l0eT0iMC4xMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjM3MCIgcj0iMTUwIiBmaWxsPSIjMzhiZGY4IiBmaWxsLW9wYWNpdHk9IjAuMDgiLz48cmVjdCB4PSIzMzAiIHk9IjE2MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iIzM4YmRmOCIgZmlsbC1vcGFjaXR5PSIwLjciLz48dGV4dCB4PSI0MDAiIHk9IjIzNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSI0Ij5BTklNRTwvdGV4dD48dGV4dCB4PSI0MDAiIHk9IjI3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGxldHRlci1zcGFjaW5nPSIyIj5PVEFLVSBORVdTIEhVQjwvdGV4dD48L3N2Zz4=",
-      "title_original": "Promise Me the Spotlight Anime Streams 1st Promo Video",
-      "summary_original": "Haruna Mikawa, Taihi Kimura, Mai Kanno, Yukari Anzai star in studio Team TillDawn's anime",
-      "title_ar": "Promise Me the Spotlight Anime Streams 1st Promo Video",
-      "summary_ar": "Haruna Mikawa, Taihi Kimura, Mai Kanno, Yukari Anzai star in studio Team TillDawn's anime",
-      "youtube_id": null,
-      "genres": [
-        "Action"
-      ],
-      "score": null,
-      "isNSFW": false,
-      "is_adult": false,
-      "work_info": null,
-      "priority": 96,
-      "lang": "en",
-      "content_kind": "news",
-      "also_covered_by": [
-        {
-          "source": "Anime News Network",
-          "url": "https://animenewsnetwork.com/news/2026-12-24/promise-me-the-spotlight-anime-streams-1st-promo-video/.245196",
-          "priority": 96
-        }
-      ],
-      "first_seen_at": "2026-12-25T03:00:00Z",
-      "categories": [
-        "anime"
       ]
     }
   ]

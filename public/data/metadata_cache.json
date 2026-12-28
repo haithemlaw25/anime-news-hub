@@ -1355,8 +1355,8 @@
       "missing": [
         "mal_score"
       ],
-      "attempts": 1,
-      "exhausted": false
+      "attempts": 3,
+      "exhausted": true
     },
     "al:190244": {
       "title": "Date A Live F Last Date",
@@ -1364,6 +1364,18 @@
       "anilist_id": 190244,
       "mal_id": 63934,
       "missing": [
+        "mal_score"
+      ],
+      "attempts": 2,
+      "exhausted": false
+    },
+    "al:46129": {
+      "title": "Charisma",
+      "category": "anime",
+      "anilist_id": 46129,
+      "mal_id": 16129,
+      "missing": [
+        "description",
         "mal_score"
       ],
       "attempts": 1,
@@ -1754,6 +1766,198 @@
     "8565e3e9bd433ac5055b0acb7bc37f1f56cb8fb0bb74c3144cddaa99c7f36eaf": {
       "ok": true,
       "expires_at": 1801016130
+    },
+    "e57758e2a007c7b6d8b0f0d251690d08f0d44eaf5284a3442f1bef725b1e44e8": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "43e77d4cf992a097320d4bf4cc3ecf547f4745909de84a56a1d7cb7247146278": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "6aad236a4c30add459486a45251de90853f84bf6bef86bdfb284d3ea2bc82724": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "bbbadb09bb861106028c85b11a6f36e23cd099cc82052fc48bd86c2a65edef2d": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "96b4414dcca03b305009a4722d841fdae35848e887ff27c3f279f6cca95a4cb6": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "649a24d733f50acd4e0cfb5365a31f75e378e8a20380e92e49507eb8e5dee09d": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "8922eb895c21367f4517f2585dc02e84ae56a6ad743403451c3d0df4b77a0507": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "d288d0a4bf0886361f46a45f7ad39e043228caf16e02e5daa4dc51e884ebf80a": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "3ea506e11a2966784089aee94adc95e6cd39a5d148684cb3d3a4161349fbf3b9": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "5c3224df34d4a81fe96fb9ed6539aec5078504b09448ca96231aab103da47a00": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "5a4107ced7635c6b85c2f87aede1815641a9e536668a6a950b16de6880b7a390": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "089d8d84cd81c678545c961f31669b99da85060d5227973eaa1e0cefdad6e470": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "bbb00ae8d3809bbf015b92601bd0c61d70de16309a3a6b3065ecd75e374e9907": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "cdf80e8884b2568309cac94b3ee55e2af476f9753ef6beea31009d5aefe2657d": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "643bb97279b380ea4501de45ed316acc02c5087b7c5bcc5da66ffd8d78446b33": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "852d03b30b164a52a68320e4cede86f74f3cea729efd413ddd2ec15e5e4311a4": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "b1200ae8c5ecc4d41cf08968c97b8252ac61e7cf74af47f8185db99438888631": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "6dbf7582b4fb1b37442793ec1ad8fcd730c0881abbbd8cfe7322099afbc4ebf7": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "88e5f6a6a3fbb20002e42f2ff9171a36a0a51c5b97f03ca77c2bec5ae64c9f93": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "505225c0994be3f5e3a190e8fca93c7e35c61a704a620ab5ecb69438e95967a0": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "8f6c0325d1e4a40c0f3414a09572c992fbca841ab3ae30f0e37e5224acb32af1": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "0cf6361b8477124214994b697419d0bf39c1f1cd271c65c75e747496927a8510": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "64fe51bbd71b31987084237ef3b4099c4f7b04188fe2ce8369b63818181316f0": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "c0a43702bad8f8f68f3c7972656f153b2651d4834a02c00efeabbf82dbf3b466": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "614f6f4a6facf68d154811d738012c6ee51db7b8c97d7c5677e1b51736d31385": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "59c42c9af8593d54e1e9d86f21c3b6a5a2670bca2b5a6bf2fcf645fe65fcc120": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "af52fcb92fd0ac0bf324d140e24753b84b4edb74aa2a39d81c858775ee62784d": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "72e27745bc7ac3f1ba3f114007f5ef7826894b620597bb40171d09d7c85c7f32": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "ec4b01b7129f4d3744a77382929c144c261de7546d9505f594aeeacf5c487d32": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "99e582480ba2eccdc4c717e7ada41b26a1afe414b0c4b1b3a8efc6e2fb04825f": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "d96ee26471dd5274c2df4ecac8f3959fa6c49e9747b977beff0177737d66078a": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "94940df3d7acb80ee26dfbe2d97eb6218a3021184afc7e0893698db2e7ff6e0f": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "01220a78513102a8170cfe7580a07873c8d8f9eab2422989f2ea783d30dc0a08": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "f68f4d44dada537b2bd692f7c3c4e2bce1a90b14e78346488c3bd027c5738e11": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "7421719ced5cef1c4b86cd8814e34c63a06f68c38467cc3d6ec385f8cc2ab1a3": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "b6dd3f61af51710ca6eaba2667b7857a10dc1b7dee988509aa94de889f6197a8": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "6e31fc4a7e887bb7d1ec531c040102fa5e9f5e1316b5a681a7f9893bef171370": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "b0ab7705e7da0d8c3bf9bde2978a20243e1123cf959eb2f912706eae86fb58fc": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "927bf8cf498538ec1d63586b47b460a1965180a2bd95f5738e23e376d228c6aa": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "847647e57ad51249a3058f3d453b775941282a5015c68c44e36ad6851df76ffb": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "3a63a152ff5a575dab18bf5c166fdaa72613a0bc0e1260122f5c66d453cb8634": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "24a1cd4a016135623918712b7a97e32b8444baf1e37401c51342e09169d2e1f2": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "8c52f94a1de17c3f3e7330ffea3ef6190627fa473387a3d4be93edcbc9abf8be": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "3839030b413aac8cadcf5fdf51317d039841da0d99c45a3af298a9d7199d25ab": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "9c844fe8f913c69c27425d7b682f74f2fc9ba7698b61b9526c75834685504af9": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "7bd89ca68a527b64f28f3cb6b7323c5daf0dde308bc611c6433cf2ee1d856324": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "9a059cffe65b5adef3e08c13c67dd261830d17cdbf78ef0d1a45b670e3d956c8": {
+      "ok": true,
+      "expires_at": 1801043931
+    },
+    "5a47ab4d3ca6dc4eeb266ed800b1bb57231988cce953e5147ccd6e81e7d6a5d3": {
+      "ok": true,
+      "expires_at": 1801043931
     }
   },
   "og_image_cache": {
@@ -1985,6 +2189,61 @@
     "99a8429044e32cdff0b1bb014a54c632eb9a76be8e81854f8d47568db2c69a31": {
       "image": null,
       "expires_at": 1799028933,
+      "reason": "not-found"
+    },
+    "ed45894f27b0fb3a55e830c55c61e481be709b6e9f2f7f93aab8fb0a62cf667e": {
+      "image": null,
+      "expires_at": 1799056735,
+      "reason": "aggregator"
+    },
+    "0c0d3b9bbb49788d7af102478c1691ad10bd69988d9d2720715d1cd1d3929a1e": {
+      "image": null,
+      "expires_at": 1799056735,
+      "reason": "not-found"
+    },
+    "e1d210261b6638102b0a7f1f04d799e4adf1b3496094cd7dcd3a0b95e0ec7160": {
+      "image": null,
+      "expires_at": 1799056735,
+      "reason": "not-found"
+    },
+    "c044bb63926ad5e921c38e53b71b1272ae85e62dc674b312d2dcc484b4c40c53": {
+      "image": null,
+      "expires_at": 1799056735,
+      "reason": "not-found"
+    },
+    "61b52978f0917547369eb8209d9d5c72501be2fb40f8d71c45de49a9dfaf8ddd": {
+      "image": null,
+      "expires_at": 1799056735,
+      "reason": "not-found"
+    },
+    "fb2b56e275aa7cb9ccfec53b4cae443123b90e5a670f8269bf857c7afd4b33a1": {
+      "image": null,
+      "expires_at": 1799056735,
+      "reason": "not-found"
+    },
+    "ff0751256247a6ae21103a77ad5871270b7c6e600f7331dbaab2f11255b3cf90": {
+      "image": null,
+      "expires_at": 1799056735,
+      "reason": "not-found"
+    },
+    "0f5b2cb607f4a8de6743cc95c8e6b2cf15deca5745c9358b785b1a06682105aa": {
+      "image": null,
+      "expires_at": 1799056735,
+      "reason": "not-found"
+    },
+    "f017c8126f85137dc8329dc5c2082a14eccef427a40a5c588c7d5bc79b98a1d5": {
+      "image": null,
+      "expires_at": 1799056735,
+      "reason": "not-found"
+    },
+    "4768f408698cfe860cb6414a39ed0bdabf6bfc88bb2590f32d323f4080986de8": {
+      "image": null,
+      "expires_at": 1799056735,
+      "reason": "not-found"
+    },
+    "6ee417bf6d21128ced5d83b34795abab41e7499c19d07feca516cff63c245772": {
+      "image": null,
+      "expires_at": 1799056735,
       "reason": "not-found"
     }
   }
