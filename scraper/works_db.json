@@ -4926,7 +4926,7 @@
           "mal_url": "https://myanimelist.net/anime/65323",
           "trailer_url": null,
           "description": "Fuuta Okeya, a 14-year-old student, can see ghosts and wears a bandage on his left cheek to hide his striking birthmark. One day, a girl with a scar on her forehead named Kouko Ishigami, accompanied by a ghost of a tall and friendly man, transfers into his class. Fuuta quickly takes a liking to Kouko, wondering if it might be love at first sight. After waking up crying from a strange dream involving her, he feels a nostalgic connection to Kouko and becomes determined to befriend her. However, a chain of events forces Fuuta to reveal his birthmark to Kouko, to which she declares him to be the enemy of her life. A furious Kouko explains that the two are bound by reincarnation, and that...",
-          "match_confidence": 0.95,
+          "match_confidence": 0.85,
           "status_verified": false,
           "trailer_verified": false
         },
@@ -4985,6 +4985,924 @@
           "Supernatural"
         ],
         "is_adult": false
+      }
+    },
+    "anilist:113415": {
+      "updated_at": 1798424094,
+      "result": {
+        "work_info": {
+          "anilist_id": 113415,
+          "mal_id": 40748,
+          "title_en": "JUJUTSU KAISEN",
+          "title_romaji": "Jujutsu Kaisen",
+          "title_native": "呪術廻戦",
+          "synonyms": [
+            "JJK",
+            "Sorcery Fight",
+            "咒术回战",
+            "주술회전",
+            "มหาเวทย์ผนึกมาร",
+            "جوجوتسو كايسن",
+            "Магическая битва",
+            "咒術迴戰",
+            "Chú Thuật Hồi Chiến"
+          ],
+          "banner_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/113415-jQBSkxWAAk83.jpg",
+          "format": "TV",
+          "episodes": 24,
+          "chapters": null,
+          "status": "FINISHED",
+          "score": 84,
+          "anilist_score": 8.4,
+          "studio_or_author": "MAPPA",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx113415-LHBAeoZDIsnF.jpg",
+          "genres": [
+            "Action",
+            "Drama",
+            "Supernatural"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/113415",
+          "mal_url": "https://myanimelist.net/anime/40748",
+          "trailer_url": "https://www.youtube.com/watch?v=RIyb52EMx8c",
+          "description": "A boy fights... for \"the right death.\" Hardship, regret, shame: the negative feelings that humans feel become Curses that lurk in our everyday lives. The Curses run rampant throughout the world, capable of leading people to terrible misfortune and even death. What's more, the Curses can only be exorcised by another Curse. Itadori Yuji is a boy with tremendous physical strength, though he lives a completely ordinary high school life. One day, to save a friend who has been attacked by Curses, he eats the finger of the Double-Faced Specter, taking the Curse into his own soul. From then on, he shares one body with the Double-Faced Specter. Guided by the most powerful of sorcerers, Gojou...",
+          "match_confidence": 0.0,
+          "status_verified": false,
+          "trailer_verified": false,
+          "mal_score": 8.5,
+          "imdb_score": 8.5,
+          "imdb_url": "https://www.imdb.com/title/tt12343534/"
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx113415-LHBAeoZDIsnF.jpg",
+        "genres": [
+          "Action",
+          "Drama",
+          "Supernatural"
+        ],
+        "is_adult": false,
+        "_media_raw": {
+          "id": 113415,
+          "idMal": 40748,
+          "siteUrl": "https://anilist.co/anime/113415",
+          "title": {
+            "english": "JUJUTSU KAISEN",
+            "romaji": "Jujutsu Kaisen",
+            "native": "呪術廻戦"
+          },
+          "synonyms": [
+            "JJK",
+            "Sorcery Fight",
+            "咒术回战",
+            "주술회전",
+            "มหาเวทย์ผนึกมาร",
+            "جوجوتسو كايسن",
+            "Магическая битва",
+            "咒術迴戰",
+            "Chú Thuật Hồi Chiến"
+          ],
+          "description": "A boy fights... for \"the right death.\"<br>\n<br>\nHardship, regret, shame: the negative feelings that humans feel become Curses that lurk in our everyday lives. The Curses run rampant throughout the world, capable of leading people to terrible misfortune and even death. What's more, the Curses can only be exorcised by another Curse.<br>\n<br>\nItadori Yuji is a boy with tremendous physical strength, though he lives a completely ordinary high school life. One day, to save a friend who has been attacked by Curses, he eats the finger of the Double-Faced Specter, taking the Curse into his own soul. From then on, he shares one body with the Double-Faced Specter. Guided by the most powerful of sorcerers, Gojou Satoru, Itadori is admitted to the Tokyo Metropolitan Technical High School of Sorcery, an organization that fights the Curses... and thus begins the heroic tale of a boy who became a Curse to exorcise a Curse, a life from which he could never turn back.\n<br><br>\n(Source: Crunchyroll)<br>\n<br>\n<i>Note: The first episode received an early web premiere on September 19th, 2020. The regular TV broadcast started on October 3rd, 2020.</i>",
+          "format": "TV",
+          "episodes": 24,
+          "chapters": null,
+          "status": "FINISHED",
+          "startDate": {
+            "year": 2020,
+            "month": 10,
+            "day": 3
+          },
+          "endDate": {
+            "year": 2021,
+            "month": 3,
+            "day": 27
+          },
+          "nextAiringEpisode": null,
+          "averageScore": 84,
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx113415-LHBAeoZDIsnF.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx113415-LHBAeoZDIsnF.jpg"
+          },
+          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/113415-jQBSkxWAAk83.jpg",
+          "genres": [
+            "Action",
+            "Drama",
+            "Supernatural"
+          ],
+          "isAdult": false,
+          "trailer": {
+            "id": "RIyb52EMx8c",
+            "site": "youtube"
+          },
+          "studios": {
+            "nodes": [
+              {
+                "name": "MAPPA"
+              }
+            ]
+          },
+          "staff": {
+            "edges": [
+              {
+                "role": "ADR Director (English)",
+                "node": {
+                  "name": {
+                    "full": "Michael Sorich"
+                  }
+                }
+              },
+              {
+                "role": "Script (eps 1-24)",
+                "node": {
+                  "name": {
+                    "full": "Hiroshi Seko"
+                  }
+                }
+              },
+              {
+                "role": "Series Composition",
+                "node": {
+                  "name": {
+                    "full": "Hiroshi Seko"
+                  }
+                }
+              }
+            ]
+          },
+          "relations": {
+            "edges": [
+              {
+                "relationType": "SOURCE",
+                "node": {
+                  "id": 101517,
+                  "idMal": 113138,
+                  "siteUrl": "https://anilist.co/manga/101517",
+                  "type": "MANGA",
+                  "format": "MANGA",
+                  "status": "FINISHED",
+                  "startDate": {
+                    "year": 2018,
+                    "month": 3,
+                    "day": 5
+                  },
+                  "endDate": {
+                    "year": 2024,
+                    "month": 9,
+                    "day": 30
+                  },
+                  "nextAiringEpisode": null,
+                  "title": {
+                    "english": "Jujutsu Kaisen",
+                    "romaji": "Jujutsu Kaisen",
+                    "native": "呪術廻戦"
+                  }
+                }
+              },
+              {
+                "relationType": "PREQUEL",
+                "node": {
+                  "id": 131573,
+                  "idMal": 48561,
+                  "siteUrl": "https://anilist.co/anime/131573",
+                  "type": "ANIME",
+                  "format": "MOVIE",
+                  "status": "FINISHED",
+                  "startDate": {
+                    "year": 2021,
+                    "month": 12,
+                    "day": 24
+                  },
+                  "endDate": {
+                    "year": 2021,
+                    "month": 12,
+                    "day": 24
+                  },
+                  "nextAiringEpisode": null,
+                  "title": {
+                    "english": "JUJUTSU KAISEN 0",
+                    "romaji": "Jujutsu Kaisen 0",
+                    "native": "呪術廻戦 0"
+                  }
+                }
+              },
+              {
+                "relationType": "SEQUEL",
+                "node": {
+                  "id": 145064,
+                  "idMal": 51009,
+                  "siteUrl": "https://anilist.co/anime/145064",
+                  "type": "ANIME",
+                  "format": "TV",
+                  "status": "FINISHED",
+                  "startDate": {
+                    "year": 2023,
+                    "month": 7,
+                    "day": 6
+                  },
+                  "endDate": {
+                    "year": 2023,
+                    "month": 12,
+                    "day": 28
+                  },
+                  "nextAiringEpisode": null,
+                  "title": {
+                    "english": "JUJUTSU KAISEN Season 2",
+                    "romaji": "Jujutsu Kaisen 2nd Season",
+                    "native": "呪術廻戦 第2期"
+                  }
+                }
+              },
+              {
+                "relationType": "OTHER",
+                "node": {
+                  "id": 147463,
+                  "idMal": 38777,
+                  "siteUrl": "https://anilist.co/anime/147463",
+                  "type": "ANIME",
+                  "format": "ONA",
+                  "status": "FINISHED",
+                  "startDate": {
+                    "year": 2018,
+                    "month": 12,
+                    "day": 3
+                  },
+                  "endDate": {
+                    "year": 2018,
+                    "month": 12,
+                    "day": 8
+                  },
+                  "nextAiringEpisode": null,
+                  "title": {
+                    "english": null,
+                    "romaji": "Jujutsu Kaisen PV",
+                    "native": "呪術廻戦PV"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "mal:anime:54492": {
+      "updated_at": 1798424105,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 54492,
+          "title_en": "The Apothecary Diaries",
+          "title_romaji": "Kusuriya no Hitorigoto",
+          "title_native": null,
+          "synonyms": [],
+          "format": null,
+          "episodes": 24,
+          "chapters": null,
+          "status": "finished_airing",
+          "score": 88,
+          "mal_score": 8.8,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/1708/138033l.jpg",
+          "genres": [
+            "Drama",
+            "Historical",
+            "Medical",
+            "Mystery"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/54492",
+          "trailer_url": null,
+          "description": "Maomao, an apothecary's daughter, has been plucked from her peaceful life and sold to the lowest echelons of the imperial court. Now merely a maid, Maomao settles into her new mundane life and hides her extensive knowledge of medicine in order to avoid any unwanted attention. Not long after Maomao's arrival, the emperor's infant children inexplicably begin to experience grave symptoms—almost as if a curse has been cast. The curious Maomao easily solves the mystery and, to remain out of the limelight, attempts to leave an anonymous tip. Unfortunately, the dashing and perceptive eunuch Jinshi sees through it and manages to single her out. In recognition of her talent, Maomao is promoted...",
+          "imdb_score": 8.6,
+          "imdb_url": "https://www.imdb.com/title/tt26743760/",
+          "match_confidence": 0.0,
+          "status_verified": false,
+          "trailer_verified": false
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/1708/138033l.jpg",
+        "genres": [
+          "Drama",
+          "Historical",
+          "Medical",
+          "Mystery"
+        ],
+        "is_adult": false
+      }
+    },
+    "anilist:103890": {
+      "updated_at": 1798424106,
+      "result": {
+        "work_info": {
+          "anilist_id": 103890,
+          "mal_id": 114939,
+          "title_en": "Under Ninja",
+          "title_romaji": "Under Ninja",
+          "title_native": "アンダーニンジャ",
+          "synonyms": [
+            "地下忍者"
+          ],
+          "banner_image": null,
+          "format": "MANGA",
+          "episodes": null,
+          "chapters": null,
+          "status": "RELEASING",
+          "score": 68,
+          "anilist_score": 6.8,
+          "studio_or_author": "Kengo Hanazawa",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx103890-jUpMZluhZceu.png",
+          "genres": [
+            "Action",
+            "Comedy"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/manga/103890",
+          "mal_url": "https://myanimelist.net/manga/114939",
+          "trailer_url": "https://www.youtube.com/watch?v=AybX28jzoYM",
+          "description": "Ninjas enjoyed glory in the Japan of bygone times. They disappeared when their organizations were dissolved during the country's Allied occupation of Japan. However, their existence continued in secret. Some say that their ranks numbered 200,000 members. Among these, elite ninjas covertly dealt with crises at a national level. On the other hand, marginal members found work hard to come by. One of these ninjas between jobs was Kuro Kumogakure. (Source: K Manga)",
+          "match_confidence": 0.85,
+          "status_verified": true,
+          "trailer_verified": true,
+          "mal_score": 7.2,
+          "imdb_score": 6.5,
+          "imdb_url": "https://www.imdb.com/title/tt15378218/"
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx103890-jUpMZluhZceu.png",
+        "genres": [
+          "Action",
+          "Comedy"
+        ],
+        "is_adult": false,
+        "_media_raw": {
+          "id": 103890,
+          "idMal": 114939,
+          "siteUrl": "https://anilist.co/manga/103890",
+          "title": {
+            "english": "Under Ninja",
+            "romaji": "Under Ninja",
+            "native": "アンダーニンジャ"
+          },
+          "synonyms": [
+            "地下忍者"
+          ],
+          "description": "Ninjas enjoyed glory in the Japan of bygone times. They disappeared when their organizations were dissolved during the country's Allied occupation of Japan. However, their existence continued in secret. Some say that their ranks numbered 200,000 members. Among these, elite ninjas covertly dealt with crises at a national level. On the other hand, marginal members found work hard to come by. One of these ninjas between jobs was Kuro Kumogakure.<br><br>(Source: K Manga)",
+          "format": "MANGA",
+          "episodes": null,
+          "chapters": null,
+          "status": "RELEASING",
+          "startDate": {
+            "year": 2018,
+            "month": 7,
+            "day": 23
+          },
+          "endDate": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "nextAiringEpisode": null,
+          "averageScore": 68,
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx103890-jUpMZluhZceu.png",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx103890-jUpMZluhZceu.png"
+          },
+          "bannerImage": null,
+          "genres": [
+            "Action",
+            "Comedy"
+          ],
+          "isAdult": false,
+          "trailer": {
+            "id": "AybX28jzoYM",
+            "site": "youtube"
+          },
+          "studios": {
+            "nodes": []
+          },
+          "staff": {
+            "edges": [
+              {
+                "role": "Story & Art",
+                "node": {
+                  "name": {
+                    "full": "Kengo Hanazawa"
+                  }
+                }
+              },
+              {
+                "role": "Translator (Spanish)",
+                "node": {
+                  "name": {
+                    "full": "Marc Bernabé"
+                  }
+                }
+              },
+              {
+                "role": "Translator (Chinese)",
+                "node": {
+                  "name": {
+                    "full": "Ruoqi You"
+                  }
+                }
+              }
+            ]
+          },
+          "relations": {
+            "edges": [
+              {
+                "relationType": "ADAPTATION",
+                "node": {
+                  "id": 138788,
+                  "idMal": 49766,
+                  "siteUrl": "https://anilist.co/anime/138788",
+                  "type": "ANIME",
+                  "format": "TV",
+                  "status": "FINISHED",
+                  "startDate": {
+                    "year": 2023,
+                    "month": 10,
+                    "day": 6
+                  },
+                  "endDate": {
+                    "year": 2023,
+                    "month": 12,
+                    "day": 22
+                  },
+                  "nextAiringEpisode": null,
+                  "title": {
+                    "english": "UNDER NINJA",
+                    "romaji": "Under Ninja",
+                    "native": "アンダーニンジャ"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "mal:anime:2150": {
+      "updated_at": 1798424107,
+      "result": {
+        "work_info": {
+          "anilist_id": null,
+          "mal_id": 2150,
+          "title_en": "Moomin",
+          "title_romaji": "Tanoshii Muumin Ikka",
+          "title_native": null,
+          "synonyms": [],
+          "format": null,
+          "episodes": 78,
+          "chapters": null,
+          "status": "finished_airing",
+          "score": 83,
+          "mal_score": 8.3,
+          "studio_or_author": null,
+          "cover_image": "https://cdn.myanimelist.net/images/anime/13/26765l.jpg",
+          "genres": [
+            "Adventure",
+            "Fantasy",
+            "Iyashikei",
+            "Kids",
+            "Slice of Life"
+          ],
+          "is_adult": false,
+          "anilist_url": null,
+          "mal_url": "https://myanimelist.net/anime/2150",
+          "trailer_url": null,
+          "description": "Spring has finally arrived in Moomin Valley, giving way to another great adventure for Moomintroll and the rest of its inhabitants. With Snufkin coming home from his winter migration, the locals of the valley finally begin to rise from their hibernation. Finding a mysterious hat, the Moomins cannot bring themselves to throw it away due to its fine quality, instead hoping to eventually find its owner. While playing games with his friends, Moomin tries to hide in the silk hat. When his friends come looking for him, they are shocked to discover that Moomin has transformed into a hideous creature. Examining himself in the mirror, he is disgusted to find himself completely unrecognizable....",
+          "imdb_score": 8.4,
+          "imdb_url": "https://www.imdb.com/title/tt0247117/",
+          "match_confidence": 0.03,
+          "status_verified": false,
+          "trailer_verified": false
+        },
+        "image": "https://cdn.myanimelist.net/images/anime/13/26765l.jpg",
+        "genres": [
+          "Adventure",
+          "Fantasy",
+          "Iyashikei",
+          "Kids",
+          "Slice of Life"
+        ],
+        "is_adult": false
+      }
+    },
+    "anilist:190244": {
+      "updated_at": 1798424108,
+      "result": {
+        "work_info": {
+          "anilist_id": 190244,
+          "mal_id": 63934,
+          "title_en": null,
+          "title_romaji": "Date A Live F Last Date",
+          "title_native": "デート・ア・ライブF Last Date",
+          "synonyms": [
+            "DATE A LIVE F: Last Date"
+          ],
+          "banner_image": null,
+          "format": "MOVIE",
+          "episodes": 1,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "score": null,
+          "anilist_score": null,
+          "studio_or_author": "Fugaku",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx190244-u2yo4hPmVp6Z.png",
+          "genres": [
+            "Action",
+            "Comedy",
+            "Ecchi",
+            "Fantasy",
+            "Mecha",
+            "Romance",
+            "Sci-Fi"
+          ],
+          "is_adult": true,
+          "anilist_url": "https://anilist.co/anime/190244",
+          "mal_url": "https://myanimelist.net/anime/63934",
+          "trailer_url": "https://www.youtube.com/watch?v=h5Uvpe3z-VI",
+          "description": "Sequel to Date A Live V .",
+          "match_confidence": 0.23,
+          "status_verified": false,
+          "trailer_verified": false
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx190244-u2yo4hPmVp6Z.png",
+        "genres": [
+          "Action",
+          "Comedy",
+          "Ecchi",
+          "Fantasy",
+          "Mecha",
+          "Romance",
+          "Sci-Fi"
+        ],
+        "is_adult": true,
+        "_media_raw": {
+          "id": 190244,
+          "idMal": 63934,
+          "siteUrl": "https://anilist.co/anime/190244",
+          "title": {
+            "english": null,
+            "romaji": "Date A Live F Last Date",
+            "native": "デート・ア・ライブF Last Date"
+          },
+          "synonyms": [
+            "DATE A LIVE F: Last Date"
+          ],
+          "description": "Sequel to <i>Date A Live V</i>.",
+          "format": "MOVIE",
+          "episodes": 1,
+          "chapters": null,
+          "status": "NOT_YET_RELEASED",
+          "startDate": {
+            "year": 2027,
+            "month": 3,
+            "day": 26
+          },
+          "endDate": {
+            "year": 2027,
+            "month": 3,
+            "day": 26
+          },
+          "nextAiringEpisode": {
+            "episode": 1,
+            "airingAt": 1805986800
+          },
+          "averageScore": null,
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx190244-u2yo4hPmVp6Z.png",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx190244-u2yo4hPmVp6Z.png"
+          },
+          "bannerImage": null,
+          "genres": [
+            "Action",
+            "Comedy",
+            "Ecchi",
+            "Fantasy",
+            "Mecha",
+            "Romance",
+            "Sci-Fi"
+          ],
+          "isAdult": false,
+          "trailer": {
+            "id": "h5Uvpe3z-VI",
+            "site": "youtube"
+          },
+          "studios": {
+            "nodes": [
+              {
+                "name": "Fugaku"
+              }
+            ]
+          },
+          "staff": {
+            "edges": [
+              {
+                "role": "Director",
+                "node": {
+                  "name": {
+                    "full": "Junji Nishimura"
+                  }
+                }
+              },
+              {
+                "role": "Script",
+                "node": {
+                  "name": {
+                    "full": "Fumihiko Shimo"
+                  }
+                }
+              },
+              {
+                "role": "Character Design",
+                "node": {
+                  "name": {
+                    "full": "Naoto Nakamura"
+                  }
+                }
+              }
+            ]
+          },
+          "relations": {
+            "edges": [
+              {
+                "relationType": "PREQUEL",
+                "node": {
+                  "id": 151380,
+                  "idMal": 52196,
+                  "siteUrl": "https://anilist.co/anime/151380",
+                  "type": "ANIME",
+                  "format": "TV",
+                  "status": "FINISHED",
+                  "startDate": {
+                    "year": 2024,
+                    "month": 4,
+                    "day": 10
+                  },
+                  "endDate": {
+                    "year": 2024,
+                    "month": 6,
+                    "day": 26
+                  },
+                  "nextAiringEpisode": null,
+                  "title": {
+                    "english": "Date A Live V",
+                    "romaji": "Date A Live V",
+                    "native": "デート・ア・ライブV"
+                  }
+                }
+              },
+              {
+                "relationType": "SOURCE",
+                "node": {
+                  "id": 67523,
+                  "idMal": 37523,
+                  "siteUrl": "https://anilist.co/manga/67523",
+                  "type": "MANGA",
+                  "format": "NOVEL",
+                  "status": "FINISHED",
+                  "startDate": {
+                    "year": 2011,
+                    "month": 3,
+                    "day": 19
+                  },
+                  "endDate": {
+                    "year": 2020,
+                    "month": 3,
+                    "day": 19
+                  },
+                  "nextAiringEpisode": null,
+                  "title": {
+                    "english": "Date A Live",
+                    "romaji": "Date A Live",
+                    "native": "デート・ア・ライブ"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "anilist:151380": {
+      "updated_at": 1798424110,
+      "result": {
+        "work_info": {
+          "anilist_id": 151380,
+          "mal_id": 52196,
+          "title_en": "Date A Live V",
+          "title_romaji": "Date A Live V",
+          "title_native": "デート・ア・ライブV",
+          "synonyms": [
+            "Date A Live Season 5",
+            "พิชิตรัก พิทักษ์โลก ภาค 5",
+            "Рандеву с Жизнью 5"
+          ],
+          "banner_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/151380-EWQOtJmxe3JY.jpg",
+          "format": "TV",
+          "episodes": 12,
+          "chapters": null,
+          "status": "FINISHED",
+          "score": 77,
+          "anilist_score": 7.7,
+          "studio_or_author": "GEEKTOYS",
+          "cover_image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx151380-gvN5PjrybTw2.jpg",
+          "genres": [
+            "Action",
+            "Fantasy",
+            "Mecha",
+            "Romance",
+            "Sci-Fi"
+          ],
+          "is_adult": false,
+          "anilist_url": "https://anilist.co/anime/151380",
+          "mal_url": "https://myanimelist.net/anime/52196",
+          "trailer_url": "https://www.youtube.com/watch?v=INI4lzxSvAg",
+          "description": "Shidou Itsuka faces greater peril than ever due to his continued involvement with Ratatoskr. He has already sealed 10 Spirits, and Isaac Westcott, leader of Deus Ex Machina Industries, has finally decided to kill Shidou and plunder the Spirits' powers for himself. To achieve his goal, Isaac declares an all-out war against Ratatoskr, forcing the organization to exhaust its resources to ensure Shidou's survival. Despite being severely outnumbered and outmatched, a glimmer of hope exists in the form of the Spirit of Time, Kurumi Tokisaki. Shidou must seal and acquire Kurumi's power to travel to the past and confront the Spirit of Origin—the catalyst that started it all. (Source: MAL Rewrite)",
+          "match_confidence": 0.25,
+          "status_verified": false,
+          "trailer_verified": false,
+          "mal_score": 7.7
+        },
+        "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx151380-gvN5PjrybTw2.jpg",
+        "genres": [
+          "Action",
+          "Fantasy",
+          "Mecha",
+          "Romance",
+          "Sci-Fi"
+        ],
+        "is_adult": false,
+        "_media_raw": {
+          "id": 151380,
+          "idMal": 52196,
+          "siteUrl": "https://anilist.co/anime/151380",
+          "title": {
+            "english": "Date A Live V",
+            "romaji": "Date A Live V",
+            "native": "デート・ア・ライブV"
+          },
+          "synonyms": [
+            "Date A Live Season 5",
+            "พิชิตรัก พิทักษ์โลก ภาค 5",
+            "Рандеву с Жизнью 5"
+          ],
+          "description": "Shidou Itsuka faces greater peril than ever due to his continued involvement with Ratatoskr. He has already sealed 10 Spirits, and Isaac Westcott, leader of Deus Ex Machina Industries, has finally decided to kill Shidou and plunder the Spirits' powers for himself.\n<br><br>\nTo achieve his goal, Isaac declares an all-out war against Ratatoskr, forcing the organization to exhaust its resources to ensure Shidou's survival. Despite being severely outnumbered and outmatched, a glimmer of hope exists in the form of the Spirit of Time, Kurumi Tokisaki. Shidou must seal and acquire Kurumi's power to travel to the past and confront the Spirit of Origin—the catalyst that started it all.\n<br><br>\n(Source: MAL Rewrite)",
+          "format": "TV",
+          "episodes": 12,
+          "chapters": null,
+          "status": "FINISHED",
+          "startDate": {
+            "year": 2024,
+            "month": 4,
+            "day": 10
+          },
+          "endDate": {
+            "year": 2024,
+            "month": 6,
+            "day": 26
+          },
+          "nextAiringEpisode": null,
+          "averageScore": 77,
+          "coverImage": {
+            "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx151380-gvN5PjrybTw2.jpg",
+            "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx151380-gvN5PjrybTw2.jpg"
+          },
+          "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/151380-EWQOtJmxe3JY.jpg",
+          "genres": [
+            "Action",
+            "Fantasy",
+            "Mecha",
+            "Romance",
+            "Sci-Fi"
+          ],
+          "isAdult": false,
+          "trailer": {
+            "id": "INI4lzxSvAg",
+            "site": "youtube"
+          },
+          "studios": {
+            "nodes": [
+              {
+                "name": "GEEKTOYS"
+              }
+            ]
+          },
+          "staff": {
+            "edges": [
+              {
+                "role": "Series Composition",
+                "node": {
+                  "name": {
+                    "full": "Fumihiko Shimo"
+                  }
+                }
+              },
+              {
+                "role": "ADR Producer (English)",
+                "node": {
+                  "name": {
+                    "full": "Zachary Bolton"
+                  }
+                }
+              },
+              {
+                "role": "Character Design",
+                "node": {
+                  "name": {
+                    "full": "Naoto Nakamura"
+                  }
+                }
+              }
+            ]
+          },
+          "relations": {
+            "edges": [
+              {
+                "relationType": "SOURCE",
+                "node": {
+                  "id": 67523,
+                  "idMal": 37523,
+                  "siteUrl": "https://anilist.co/manga/67523",
+                  "type": "MANGA",
+                  "format": "NOVEL",
+                  "status": "FINISHED",
+                  "startDate": {
+                    "year": 2011,
+                    "month": 3,
+                    "day": 19
+                  },
+                  "endDate": {
+                    "year": 2020,
+                    "month": 3,
+                    "day": 19
+                  },
+                  "nextAiringEpisode": null,
+                  "title": {
+                    "english": "Date A Live",
+                    "romaji": "Date A Live",
+                    "native": "デート・ア・ライブ"
+                  }
+                }
+              },
+              {
+                "relationType": "PREQUEL",
+                "node": {
+                  "id": 116605,
+                  "idMal": 41461,
+                  "siteUrl": "https://anilist.co/anime/116605",
+                  "type": "ANIME",
+                  "format": "TV",
+                  "status": "FINISHED",
+                  "startDate": {
+                    "year": 2022,
+                    "month": 4,
+                    "day": 8
+                  },
+                  "endDate": {
+                    "year": 2022,
+                    "month": 6,
+                    "day": 24
+                  },
+                  "nextAiringEpisode": null,
+                  "title": {
+                    "english": "Date A Live IV",
+                    "romaji": "Date A Live IV",
+                    "native": "デート・ア・ライブIV"
+                  }
+                }
+              },
+              {
+                "relationType": "SEQUEL",
+                "node": {
+                  "id": 190244,
+                  "idMal": 63934,
+                  "siteUrl": "https://anilist.co/anime/190244",
+                  "type": "ANIME",
+                  "format": "MOVIE",
+                  "status": "NOT_YET_RELEASED",
+                  "startDate": {
+                    "year": 2027,
+                    "month": 3,
+                    "day": 26
+                  },
+                  "endDate": {
+                    "year": 2027,
+                    "month": 3,
+                    "day": 26
+                  },
+                  "nextAiringEpisode": {
+                    "episode": 1,
+                    "airingAt": 1805986800
+                  },
+                  "title": {
+                    "english": null,
+                    "romaji": "Date A Live F Last Date",
+                    "native": "デート・ア・ライブF Last Date"
+                  }
+                }
+              }
+            ]
+          }
+        }
       }
     }
   },
@@ -5086,7 +6004,23 @@
     "mal:manga:hataraku maou sama": "mal:manga:36723",
     "mal:manga:the devil is a part timer": "mal:manga:36723",
     "mal:anime:spirit circle": "mal:anime:65323",
-    "mal:anime:odoru sennen kazoku": "mal:anime:64695"
+    "mal:anime:odoru sennen kazoku": "mal:anime:64695",
+    "anilist:anime:jujutsu kaisen": "anilist:113415",
+    "anilist:anime:jjk": "anilist:113415",
+    "anilist:anime:sorcery fight": "anilist:113415",
+    "anilist:anime:جوجوتسو كايسن": "anilist:113415",
+    "anilist:anime:ch thu t h i chi n": "anilist:113415",
+    "mal:anime:the apothecary diaries": "mal:anime:54492",
+    "mal:anime:kusuriya no hitorigoto": "mal:anime:54492",
+    "anilist:manga:under ninja": "anilist:103890",
+    "mal:anime:moomin": "mal:anime:2150",
+    "mal:anime:tanoshii muumin ikka": "mal:anime:2150",
+    "anilist:anime:date a live f last date": "anilist:190244",
+    "anilist:anime:f last date": "anilist:190244",
+    "anilist:anime:date a live v": "anilist:151380",
+    "anilist:anime:v": "anilist:151380",
+    "anilist:anime:date a live season 5": "anilist:151380",
+    "anilist:anime:5": "anilist:151380"
   },
   "misses": {
     "manga:’": 1797865313,
@@ -5201,6 +6135,54 @@
     "jikan:anime:millennium family anime s 1st promo video": 1798409934,
     "anilist:anime:2026 3": 1798409934,
     "mal:anime:2026 3": 1798409934,
-    "jikan:anime:2026 3": 1798409934
+    "jikan:anime:2026 3": 1798409934,
+    "jikan-id:40748:jujutsu kaisen": 1798424104,
+    "anilist:anime:jujutsu kaisen": 1798424104,
+    "anilist:anime:the apothecary diaries": 1798424105,
+    "jikan-id:114939:under ninja": 1798424106,
+    "anilist:anime:moomin": 1798424107,
+    "anilist:manga:muku no kase": 1798424107,
+    "mal:manga:muku no kase": 1798424108,
+    "jikan:manga:muku no kase": 1798424108,
+    "jikan-id:63934:date a live f last date": 1798424108,
+    "anilist:anime:date a live f last date": 1798424109,
+    "jikan-id:52196:date a live v": 1798424110,
+    "anilist:anime:date a live v": 1798424110,
+    "anilist:anime:109 fanema": 1798424111,
+    "mal:anime:109 fanema": 1798424111,
+    "jikan:anime:109 fanema": 1798424111,
+    "anilist:anime:cllenn 2026 12": 1798424112,
+    "mal:anime:cllenn 2026 12": 1798424112,
+    "jikan:anime:cllenn 2026 12": 1798424112,
+    "anilist:anime:1 10 500": 1798424113,
+    "mal:anime:1 10 500": 1798424113,
+    "jikan:anime:1 10 500": 1798424113,
+    "anilist:anime:top10 200 get park 2026 12 25": 1798424114,
+    "mal:anime:top10 200 get park 2026 12 25": 1798424114,
+    "jikan:anime:top10 200 get park 2026 12 25": 1798424114,
+    "anilist:anime:vivant 2026": 1798424114,
+    "mal:anime:vivant 2026": 1798424114,
+    "jikan:anime:vivant 2026": 1798424114,
+    "anilist:anime:ai 1 ai 37 ai 79 30 72": 1798424115,
+    "mal:anime:ai 1 ai 37 ai 79 30 72": 1798424115,
+    "jikan:anime:ai 1 ai 37 ai 79 30 72": 1798424115,
+    "anilist:anime:fangrowth sun asterisk 3": 1798424116,
+    "mal:anime:fangrowth sun asterisk 3": 1798424116,
+    "jikan:anime:fangrowth sun asterisk 3": 1798424116,
+    "anilist:anime:2026 1": 1798424118,
+    "mal:anime:2026 1": 1798424118,
+    "jikan:anime:2026 1": 1798424118,
+    "anilist:manga:s dreams and ambitions their": 1798424118,
+    "mal:manga:s dreams and ambitions their": 1798424118,
+    "jikan:manga:reincarnated as the guaranteed doom minor lord i ll pull off a massive comeback with my game knowle": 1798424118,
+    "anilist:manga:hideshi hino legendary horror manga author passes away at 80": 1798424119,
+    "mal:manga:hideshi hino legendary horror manga author passes away at 80": 1798424119,
+    "jikan:manga:hideshi hino legendary horror manga author passes away at 80": 1798424119,
+    "anilist:anime:hj": 1798424119,
+    "mal:anime:hj": 1798424119,
+    "jikan:anime:hj": 1798424119,
+    "anilist:anime:web": 1798424120,
+    "mal:anime:web": 1798424120,
+    "jikan:anime:web": 1798424120
   }
 }
