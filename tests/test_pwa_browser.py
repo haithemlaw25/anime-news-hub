@@ -3,7 +3,9 @@
 The test serves the static public/ directory on localhost so Chromium can exercise
 real Service Worker and Cache Storage behavior without touching production.
 """
+import json
 import os
+import re
 from datetime import datetime, timedelta
 from pathlib import Path
 
@@ -11,6 +13,15 @@ from playwright.sync_api import sync_playwright
 
 
 BASE_URL = os.environ.get("PWA_BASE_URL", "http://127.0.0.1:4173")
+PUBLIC_DIR = Path(__file__).resolve().parents[1] / "public"
+HOME_SECTION_SLUGS = ("anime", "manhwa", "manga", "donghua", "novel")
+
+
+def _read_sw_cache_name() -> str:
+    sw_source = (PUBLIC_DIR / "sw.js").read_text(encoding="utf-8")
+    match = re.search(r"const\s+CACHE_NAME\s*=\s*['\"]([^'\"]+)['\"]", sw_source)
+    assert match, "CACHE_NAME constant not found in public/sw.js"
+    return match.group(1)
 
 
 def test_pwa_install_cache_scope_and_offline_fallback():
@@ -36,11 +47,13 @@ def test_pwa_install_cache_scope_and_offline_fallback():
         )
         page.evaluate("() => navigator.serviceWorker.ready")
 
+        cache_name = _read_sw_cache_name()
         shell_state = page.evaluate(
-            """async () => {
-              const cache = await caches.open('otaku-zone-v2');
+            """async (cacheName) => {
+              const cache = await caches.open(cacheName);
               const keys = (await cache.keys()).map(request => new URL(request.url).pathname);
               return {
+                cacheName,
                 keys,
                 unrelatedCachePreserved: await caches.has('third-party-app-cache'),
                 firebaseConfigCached: keys.includes('/firebase-config.js'),
@@ -48,7 +61,8 @@ def test_pwa_install_cache_scope_and_offline_fallback():
                 stylesheetCached: keys.includes('/css/style.css'),
                 manifestLinked: !!document.querySelector('link[rel="manifest"]')
               };
-            }"""
+            }""",
+            cache_name,
         )
         assert shell_state["unrelatedCachePreserved"], shell_state
         assert shell_state["firebaseConfigCached"], shell_state
@@ -65,12 +79,13 @@ def test_pwa_install_cache_scope_and_offline_fallback():
             }"""
         )
         latest_cache_entries = page.evaluate(
-            """async () => {
-              const cache = await caches.open('otaku-zone-v2');
+            """async (cacheName) => {
+              const cache = await caches.open(cacheName);
               return (await cache.keys()).filter(request =>
                 new URL(request.url).pathname === '/data/latest.json'
               ).map(request => new URL(request.url).search);
-            }"""
+            }""",
+            cache_name,
         )
         assert len(latest_cache_entries) == 1, latest_cache_entries
 
@@ -100,12 +115,21 @@ def test_core_feed_search_filters_and_bookmarks():
         page.goto(BASE_URL, wait_until="domcontentloaded")
 
         page.wait_for_function(
-            "() => document.querySelectorAll('#news-grid .news-card').length >= 24",
+            "() => document.querySelectorAll('#home-sections .home-section').length === 5 && "
+            "document.querySelectorAll('#home-sections .news-card').length === 20",
             timeout=20_000,
         )
-        assert page.locator("#news-grid .news-card img").nth(0).get_attribute("loading") == "eager"
-        assert page.locator("#news-grid .news-card img").nth(0).get_attribute("fetchpriority") == "high"
-        assert page.locator("#news-grid .news-card img").nth(2).get_attribute("loading") == "lazy"
+        assert page.locator("#home-sections").is_visible()
+        assert not page.locator("#news-grid").is_visible()
+        section_counts = page.evaluate(
+            """() => [...document.querySelectorAll('#home-sections .home-section')]
+              .map(sec => [sec.dataset.homeCategory, sec.querySelectorAll('.news-card').length])"""
+        )
+        assert section_counts == [[slug, 4] for slug in HOME_SECTION_SLUGS], section_counts
+        first_section_imgs = page.locator("#home-sections .home-section").first.locator(".news-card img")
+        assert first_section_imgs.nth(0).get_attribute("loading") == "eager"
+        assert first_section_imgs.nth(0).get_attribute("fetchpriority") == "high"
+        assert first_section_imgs.nth(2).get_attribute("loading") == "lazy"
         page.wait_for_function(
             """() => {
               const status = document.getElementById('feed-sync-state');
@@ -115,7 +139,7 @@ def test_core_feed_search_filters_and_bookmarks():
             timeout=20_000,
         )
 
-        first_title = page.locator("#news-grid .card-title").first.inner_text()
+        first_title = page.locator("#home-sections .card-title").first.inner_text()
         query = first_title[:12].strip()
         assert query
         page.locator("#oz-search-toggle").uncheck()
@@ -128,29 +152,29 @@ def test_core_feed_search_filters_and_bookmarks():
         page.locator("#oz-search-input").fill("")
         page.locator("#oz-search-toggle").check()
         page.wait_for_function(
-            "() => document.querySelectorAll('#news-grid .news-card').length >= 24",
+            "() => document.querySelectorAll('#home-sections .news-card').length === 20",
             timeout=10_000,
         )
 
         page.locator('button[aria-controls="otakuSubCategories"]').click()
         page.locator('[data-sb-category="anime"]').click()
         page.wait_for_function(
-            "() => document.querySelectorAll('#news-grid .news-card').length > 0",
-            timeout=10_000,
-        )
-        page.locator('[data-sb-category="all"]').click()
-        page.wait_for_function(
             "() => document.querySelectorAll('#news-grid .news-card').length >= 24",
             timeout=10_000,
         )
-
         page.locator("#load-more-btn").click()
         page.wait_for_function(
             "() => document.querySelectorAll('#news-grid .news-card').length > 24",
             timeout=10_000,
         )
 
-        bookmark = page.locator("#news-grid .card-bookmark-btn").first
+        page.locator('[data-sb-category="all"]').click()
+        page.wait_for_function(
+            "() => document.querySelectorAll('#home-sections .news-card').length === 20",
+            timeout=10_000,
+        )
+
+        bookmark = page.locator("#home-sections .card-bookmark-btn").first
         bookmark.click()
         saved_count = page.evaluate(
             "() => JSON.parse(localStorage.getItem('otaku_bookmarks_v1') || '[]').length"
@@ -167,7 +191,7 @@ def test_core_feed_search_filters_and_bookmarks():
 
         page.locator("#saved-back-btn").click()
         assert page.locator("#feed-view").is_visible()
-        page.locator("#news-grid .card-bookmark-btn").first.click()
+        page.locator("#home-sections .card-bookmark-btn").first.click()
         saved_count = page.evaluate(
             "() => JSON.parse(localStorage.getItem('otaku_bookmarks_v1') || '[]').length"
         )
@@ -186,7 +210,7 @@ def test_monthly_archive_search_loads_older_articles():
         page.goto(BASE_URL, wait_until="domcontentloaded")
 
         page.wait_for_function(
-            "() => document.querySelectorAll('#news-grid .news-card').length >= 24",
+            "() => document.querySelectorAll('#home-sections .news-card').length === 20",
             timeout=20_000,
         )
         page.locator("#oz-search-toggle").uncheck()
@@ -230,9 +254,14 @@ def test_manual_refresh_fetches_latest_without_timestamp_query():
         latest = page.evaluate(
             "() => fetch('/data/latest.json').then(response => response.json())"
         )
+        target_category = latest["articles"][0].get("category")
+        if target_category not in HOME_SECTION_SLUGS:
+            target_category = "anime"
         fresh_article = dict(latest["articles"][0])
         fresh_article.update({
             "id": "manual-refresh-regression-20261222",
+            "category": target_category,
+            "content_kind": "news",
             "title": "Manual Refresh Regression Article",
             "title_ar": "اختبار وصول خبر جديد عبر التحديث اليدوي",
             "summary": "Synthetic browser-test article used only to verify manual refresh.",
@@ -255,7 +284,7 @@ def test_manual_refresh_fetches_latest_without_timestamp_query():
             route.fulfill(
                 status=200,
                 content_type="application/json",
-                body=__import__("json").dumps(refreshed_payload, ensure_ascii=False),
+                body=json.dumps(refreshed_payload, ensure_ascii=False),
             )
 
         page.route("**/data/latest.json", fulfill_latest)
@@ -263,8 +292,10 @@ def test_manual_refresh_fetches_latest_without_timestamp_query():
         page.locator("#refresh-feed-btn").click()
 
         page.wait_for_function(
-            """() => [...document.querySelectorAll('#news-grid .card-title')]
-              .some(card => card.textContent.includes('اختبار وصول خبر جديد'))""",
+            """(category) => [...document.querySelectorAll(
+              `#home-sections [data-home-category="${category}"] .card-title`
+            )].some(card => card.textContent.includes('اختبار وصول خبر جديد'))""",
+            arg=target_category,
             timeout=15_000,
         )
         assert len(intercepted_urls) == 1, intercepted_urls
@@ -356,7 +387,7 @@ def test_accessibility_keyboard_names_and_responsive_layout():
         page = context.new_page()
         page.goto(BASE_URL, wait_until="domcontentloaded")
         page.wait_for_function(
-            "() => document.querySelectorAll('#news-grid .news-card').length > 0",
+            "() => document.querySelectorAll('#home-sections .news-card').length === 20",
             timeout=20_000,
         )
         assert page.locator('[data-sb-content-kind="review"]').count() == 1
@@ -422,10 +453,10 @@ def test_accessibility_keyboard_names_and_responsive_layout():
         page.locator("#oz-search-toggle").uncheck()
         page.locator("#oz-search-input").fill("")
         page.locator("#oz-search-toggle").check()
-        page.wait_for_function("() => document.querySelectorAll('#news-grid .news-card').length > 0")
+        page.wait_for_function("() => document.querySelectorAll('#home-sections .news-card').length === 20")
 
         # Article reader opens from a feed card and closes with Escape.
-        page.locator("#news-grid .card-read-btn").first.click()
+        page.locator("#home-sections .card-read-btn").first.click()
         page.wait_for_function("() => document.getElementById('article-modal').open")
         page.keyboard.press("Escape")
         page.wait_for_function("() => !document.getElementById('article-modal').open")
